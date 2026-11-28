@@ -1,5 +1,8 @@
 {
  "queries": [
-  {"key": "i-nara", "commons": ["Daibutsu Todai-ji Nara", "Todai-ji Great Buddha Hall", "Koganeyama Shrine Wakuya", "Nara Daibutsu old photograph"], "max": 10}
+  {"key": "i-chopard", "commons": ["Chopard", "Circus clown poster", "Circus clown old photograph", "Clown circus 1900"], "max": 10},
+  {"key": "i-swarovski", "commons": ["Swarovski Kristallwelten", "Crystal chandelier", "Innsbruck 1976 Winter Olympics", "Swarovski crystal"], "max": 10},
+  {"key": "i-fred", "commons": ["Beaufort scale storm sea", "Sailing ship rope shackle", "Rue Royale Paris", "Sailing rope braided cable"], "max": 10},
+  {"key": "i-coin", "commons": ["Ruby gemstone", "Vicenza", "Egyptian pharaoh ring", "Rough ruby crystal"], "max": 10}
  ]
 }
