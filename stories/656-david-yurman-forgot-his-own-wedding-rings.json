@@ -1,0 +1,159 @@
+{
+  "id": "656-david-yurman-forgot-his-own-wedding-rings",
+  "number": 656,
+  "title": "David Yurman forgot his own wedding rings",
+  "style": "deco",
+  "topic": "david yurman sybil yurman 1969 greenwich village sculpture studio welder painter married 1979 forgot wedding rings loft soldered simple gold bands same day buyer selling jewelry company offer too low kept company cable bracelet 1982",
+  "music": "music-656.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "David Yurman forgot his own wedding rings.",
+    "gold": [
+      "Yurman",
+      "forgot",
+      "rings."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "David Yurman forgot his own wedding rings.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1969, welder David Yurman met painter Sybil in Greenwich Village.",
+      "say": "In nineteen sixty nine, welder David Yurman met painter Sybil in Greenwich Village.",
+      "scene": {
+        "kind": "real",
+        "src": "656-david-yurman-forgot-his-own-wedding-rings-0.jpg",
+        "fit": "card",
+        "label": "Washington Square, Greenwich Village",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They married in 1979, ten years after they met.",
+      "say": "They married in nineteen seventy nine, ten years after they met.",
+      "scene": {
+        "kind": "title",
+        "text": "1979",
+        "sub": "The wedding",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "On the way to the ceremony, Sybil asked where the rings were.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Where are the rings",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "David had forgotten the rings, so he ran back to their loft.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Back to the loft",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "There, he soldered two simple gold bands.",
+      "scene": {
+        "kind": "real",
+        "src": "656-david-yurman-forgot-his-own-wedding-rings-1.jpg",
+        "fit": "card",
+        "label": "A gold wedding band",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That same day, they met a buyer about selling their jewelry business.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A buyer",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The offer was too low, Sybil said, so they kept the business.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Too low"
+      }
+    },
+    {
+      "text": "Their Cable bracelet debuted to buyers in 1982.",
+      "say": "Their Cable bracelet debuted to buyers in nineteen eighty two.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "The Cable bracelet",
+        "stones": 9
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "David Yurman forgot his own wedding rings. In 1969, welder David Yurman met painter Sybil in Greenwich Village. They married in 1979, ten years after they met. On the way to the ceremony, Sybil asked where the rings were. David had forgotten the rings, so he ran back to their loft. There, he soldered two simple gold bands. That same day, they met a buyer about selling their jewelry business. The offer was too low, Sybil said, so they kept the business. Their Cable bracelet debuted to buyers in 1982.",
+    "hashtags": [
+      "#davidyurman",
+      "#weddingrings",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.davidyurman.com/world-of-yurman/a-yurman-love-story.html",
+    "https://smagazineofficial.com/fashion/david-yurman-on-the-importance-of-an-engagement-ring-091913081",
+    "https://fortune.com/2020/08/10/sybil-david-yurman-fine-jewelry-designers/",
+    "https://en.wikipedia.org/wiki/David_Yurman",
+    "https://news.artnet.com/art-world/david-and-sybil-yurman-888770",
+    "https://www.jckonline.com/editorial-article/david-sybil-yurman-jewelry-week/",
+    "https://www.ajc.com/lifestyles/jewelry-designer-yurman-creates-coveted-pieces/rict8WQ9oMtqYEpA6WZqRK"
+  ],
+  "images": [
+    {
+      "src": "656-david-yurman-forgot-his-own-wedding-rings-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Erik Calonius",
+      "page": "https://commons.wikimedia.org/wiki/File:WASHINGTON_SQUARE_IN_GREENWICH_VILLAGE_-_NARA_-_548267.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "656-david-yurman-forgot-his-own-wedding-rings-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "A Minty Penguin",
+      "page": "https://commons.wikimedia.org/wiki/File:Gold_wedding_ring.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

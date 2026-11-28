@@ -1,0 +1,166 @@
+{
+  "id": "657-cellini-called-pearls-fishes-bones",
+  "number": 657,
+  "title": "Cellini called pearls fishes' bones",
+  "style": "gouache",
+  "topic": "benvenuto cellini autobiography memoir pearls fishes bones duchess eleonora di toledo duke cosimo de medici florence 1545 strand of big pearls many defects praised then told honest value duke bought them anyway duchess angry memoir begun 1558 age 58 bronzino",
+  "music": "music-657.wav",
+  "piece": {
+    "piece": "strand",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Cellini called pearls fishes' bones.",
+    "gold": [
+      "Cellini",
+      "pearls",
+      "bones."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Cellini called pearls fishes' bones.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1545, goldsmith Benvenuto Cellini returned to work for Duke Cosimo.",
+      "say": "In fifteen forty five, goldsmith Benvenuto Cellini returned to work for Duke Cosimo.",
+      "scene": {
+        "kind": "real",
+        "src": "657-cellini-called-pearls-fishes-bones-0.jpg",
+        "fit": "card",
+        "label": "Benvenuto Cellini, an engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The duchess, Eleonora di Toledo, wanted a strand of big pearls.",
+      "scene": {
+        "kind": "real",
+        "src": "657-cellini-called-pearls-fishes-bones-1.jpg",
+        "fit": "card",
+        "label": "Eleonora di Toledo, by Bronzino",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She asked Cellini to praise the pearls to the duke.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Praise them"
+      }
+    },
+    {
+      "text": "Cellini saw many defects in them and told her so.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Many defects",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Cellini wrote that pearls are fishes' bones that fade with time.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Fishes' bones"
+      }
+    },
+    {
+      "text": "By his account, he praised them, then told the duke the truth.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "The truth",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The duke bought the pearls anyway, to please his duchess.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Bought anyway",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The duchess was angry at Cellini's candor, and relations stayed strained.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Strained",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "He told the whole tale in his memoir, begun at age 58.",
+      "say": "He told the whole tale in his memoir, begun at age fifty eight.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "His memoir",
+        "cut": "oval"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Cellini called pearls fishes' bones. In 1545, goldsmith Benvenuto Cellini returned to work for Duke Cosimo. The duchess, Eleonora di Toledo, wanted a strand of big pearls. She asked Cellini to praise the pearls to the duke. Cellini saw many defects in them and told her so. Cellini wrote that pearls are fishes' bones that fade with time. By his account, he praised them, then told the duke the truth. The duke bought the pearls anyway, to please his duchess. The duchess was angry at Cellini's candor, and relations stayed strained. He told the whole tale in his memoir, begun at age 58.",
+    "hashtags": [
+      "#cellini",
+      "#pearls",
+      "#renaissance",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.fulltextarchive.com/book/The-Autobiography-of-Benvenuto-Cellini/8/",
+    "https://architecturehereandthere.com/2015/06/30/cellini-saltcellar-florence-italy-pearls",
+    "https://scispace.com/pdf/the-jewelry-of-eleonora-di-toledo-in-the-official-1545-2uv4r1occi.pdf",
+    "https://shop.uffizi.it/wp-content/uploads/2023/02/ELEONORA-di-TOLEDO-assaggio.pdf",
+    "https://www.ebsco.com/research-starters/literature-and-writing/autobiography-benvenuto-cellini",
+    "https://en.wikipedia.org/wiki/Benvenuto_Cellini"
+  ],
+  "images": [
+    {
+      "src": "657-cellini-called-pearls-fishes-bones-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Creator:Carlone Giovanni",
+      "page": "https://commons.wikimedia.org/wiki/File:Cellini,_Benvenuto_%C3%96NB.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "657-cellini-called-pearls-fishes-bones-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bronzino",
+      "page": "https://commons.wikimedia.org/wiki/File:Bronzino_-_Eleonora_di_Toledo_col_figlio_Giovanni_-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

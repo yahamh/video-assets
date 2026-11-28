@@ -1,0 +1,157 @@
+{
+  "id": "659-mclaren-s-f1-had-a-gold-engine-bay",
+  "number": 659,
+  "title": "McLaren's F1 had a gold engine bay",
+  "style": "deco",
+  "topic": "mclaren f1 gordon murray 1988 sketch three seat italian grand prix driver sits in the middle 106 cars 1992 1998 bmw v12 240.1 mph 1998 production car record gold foil engine bay about 16 grams heat reflector carbon fiber",
+  "music": "music-659.wav",
+  "piece": {
+    "piece": "eternity",
+    "stone": "ruby",
+    "stones": 9,
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "McLaren's F1 had a gold engine bay.",
+    "gold": [
+      "McLaren's",
+      "gold",
+      "bay."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "McLaren's F1 had a gold engine bay.",
+      "say": "McLaren's F one had a gold engine bay.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1988, Gordon Murray sketched a three-seat car while awaiting a flight.",
+      "say": "In nineteen eighty eight, Gordon Murray sketched a three-seat car while awaiting a flight.",
+      "scene": {
+        "kind": "title",
+        "text": "1988",
+        "sub": "Gordon Murray",
+        "piece": "ring",
+        "stone": "emerald",
+        "metal": "platinum",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The driver sits in the middle, with a passenger on each side.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "A middle seat",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "McLaren built 106 of them between 1992 and 1998.",
+      "say": "McLaren built one hundred six of them between nineteen ninety two and nineteen ninety eight.",
+      "scene": {
+        "kind": "real",
+        "src": "659-mclaren-s-f1-had-a-gold-engine-bay-0.jpg",
+        "fit": "card",
+        "label": "A 1994 McLaren F1",
+        "credit": "Photo: naeem mayet, CC BY 2.0"
+      }
+    },
+    {
+      "text": "BMW built a custom V12 engine for it.",
+      "say": "B M W built a custom V twelve engine for it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "A V12 engine",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "In 1998, it hit 240.1 miles per hour, a production-car record.",
+      "say": "In nineteen ninety eight, it hit two hundred forty point one miles per hour, a production car record.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A speed record"
+      }
+    },
+    {
+      "text": "Every car had its engine bay lined with gold foil.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Gold foil",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Gold reflects heat, which protected the carbon-fiber body.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Reflecting heat",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "That comes to about 16 grams of gold in each car.",
+      "say": "That comes to about sixteen grams of gold in each car.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "16 grams",
+        "cut": "pear"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "McLaren's F1 had a gold engine bay. In 1988, Gordon Murray sketched a three-seat car while awaiting a flight. The driver sits in the middle, with a passenger on each side. McLaren built 106 of them between 1992 and 1998. BMW built a custom V12 engine for it. In 1998, it hit 240.1 miles per hour, a production-car record. Every car had its engine bay lined with gold foil. Gold reflects heat, which protected the carbon-fiber body. That comes to about 16 grams of gold in each car. Photo: naeem mayet, CC BY 2.0.",
+    "hashtags": [
+      "#mclaren",
+      "#mclarenf1",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/McLaren_F1",
+    "https://www.slashgear.com/1894251/mclaren-f1-gold-engine-explained/",
+    "https://robbreport.com.my/motors/cars/mclaren-f1-facts/",
+    "https://jalopnik.com/the-most-exciting-part-of-the-mclaren-f1-is-way-less-im-1833924290",
+    "https://rmsothebys.com/stories/when-less-is-so-much-more/",
+    "https://supercarblondie.com/the-mclaren-f1-supercar-had-gold-lining-the-engine-bay"
+  ],
+  "images": [
+    {
+      "src": "659-mclaren-s-f1-had-a-gold-engine-bay-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "naeem mayet",
+      "page": "https://commons.wikimedia.org/wiki/File:1994_McLaren_F1-1_(29891722143).jpg",
+      "credit": "Photo: naeem mayet, CC BY 2.0"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "654-tesla-could-not-stand-pearls",
+  "number": 654,
+  "title": "Tesla could not stand pearls",
+  "style": "gouache",
+  "topic": "nikola tesla my inventions autobiography electrical experimenter 1919 hugo gernsback violent aversion earrings of women sight of a pearl almost give me a fit refused to speak to women wearing pearls crystals glitter camphor counted his steps",
+  "music": "music-654.wav",
+  "piece": {
+    "piece": "strand",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Tesla could not stand pearls.",
+    "gold": [
+      "Tesla",
+      "stand",
+      "pearls."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Tesla could not stand pearls.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Inventor Nikola Tesla ran his life story in a magazine in 1919.",
+      "say": "Inventor Nikola Tesla ran his life story in a magazine in nineteen nineteen.",
+      "scene": {
+        "kind": "real",
+        "src": "654-tesla-could-not-stand-pearls-0.jpg",
+        "fit": "card",
+        "label": "Nikola Tesla by Sarony",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In it, he listed the odd habits and dislikes he had developed.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Odd habits",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "He wrote of a violent aversion against the earrings of women.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Against earrings",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The sight of a pearl, he wrote, nearly gave him a fit.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A fit",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Later accounts say he would not speak to women wearing pearls.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Not a word"
+      }
+    },
+    {
+      "text": "Crystals, though, fascinated him with their glitter and sharp edges.",
+      "scene": {
+        "kind": "real",
+        "src": "654-tesla-could-not-stand-pearls-1.jpg",
+        "fit": "card",
+        "label": "Tesla with a glowing lamp",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Even camphor in the house made him uncomfortable.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Camphor",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "He also counted his steps whenever he walked.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Counting steps",
+        "cut": "pear"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Tesla could not stand pearls. Inventor Nikola Tesla ran his life story in a magazine in 1919. In it, he listed the odd habits and dislikes he had developed. He wrote of a violent aversion against the earrings of women. The sight of a pearl, he wrote, nearly gave him a fit. Later accounts say he would not speak to women wearing pearls. Crystals, though, fascinated him with their glitter and sharp edges. Even camphor in the house made him uncomfortable. He also counted his steps whenever he walked.",
+    "hashtags": [
+      "#nikolatesla",
+      "#pearls",
+      "#inventor",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://rastko.rs/istorija/tesla/ntesla-autobiography.html",
+    "https://worldradiohistory.com/Bookshelf/Biography/Tesla-Man-Out-Of-Time-heney-1981.pdf",
+    "https://www.pbs.org/newshour/science/5-things-you-didnt-know-about-nikola-tesla",
+    "https://www.electrochem.org/ecsnews/nikola-tesla-extraordinary-life-modern-prometheus",
+    "https://www.britannica.com/story/nikola-teslas-weird-obsession-with-pigeons",
+    "https://en.wikipedia.org/wiki/My_Inventions:_The_Autobiography_of_Nikola_Tesla",
+    "https://teslauniverse.com/nikola-tesla/timeline/1919/teslas-my-inventions"
+  ],
+  "images": [
+    {
+      "src": "654-tesla-could-not-stand-pearls-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Napoleon Sarony",
+      "page": "https://commons.wikimedia.org/wiki/File:Tesla_Sarony.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "654-tesla-could-not-stand-pearls-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Napoleon Sarony",
+      "page": "https://commons.wikimedia.org/wiki/File:Nikola_Tesla_by_Sarony_c1898.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

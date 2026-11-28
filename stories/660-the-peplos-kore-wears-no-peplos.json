@@ -1,0 +1,178 @@
+{
+  "id": "660-the-peplos-kore-wears-no-peplos",
+  "number": 660,
+  "title": "The Peplos Kore wears no peplos",
+  "style": "gouache",
+  "topic": "peplos kore acropolis athens 1886 parian marble 530 bc named after peplos vinzenz brinkmann paint analysis not wearing a peplos red paint hair face 35 holes two rows head metal wreath bronze earrings brooches fibulae acropolis museum",
+  "music": "music-660.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "morganite",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "The Peplos Kore wears no peplos.",
+    "gold": [
+      "Peplos",
+      "Kore",
+      "peplos."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The Peplos Kore wears no peplos.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1886, a marble girl was dug up on the Athens Acropolis.",
+      "say": "In eighteen eighty six, a marble girl was dug up on the Athens Acropolis.",
+      "scene": {
+        "kind": "real",
+        "src": "660-the-peplos-kore-wears-no-peplos-0.jpg",
+        "fit": "card",
+        "label": "A watercolor of the kore",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Scholars named her after the peplos, a rectangular garment.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A garment"
+      }
+    },
+    {
+      "text": "In the early 2000s, Vinzenz Brinkmann's team studied her paint.",
+      "say": "In the early two thousands, Vinzenz Brinkmann's team studied her paint.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Her paint",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "They confirmed she is not wearing a peplos at all.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "No peplos",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Red paint survives on her hair and face.",
+      "scene": {
+        "kind": "real",
+        "src": "660-the-peplos-kore-wears-no-peplos-1.jpg",
+        "fit": "card",
+        "label": "A painted reconstruction",
+        "credit": "Photo: ANA BELÉN CANTERO PAZ, CC BY 2.0"
+      }
+    },
+    {
+      "text": "35 holes in two rows around her head held a metal wreath.",
+      "say": "Thirty five holes in two rows around her head held a metal wreath.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A metal wreath",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Her ears have holes for bronze earrings.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Bronze earrings",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Her shoulders have hollows made for brooches.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Brooches",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "She is kept in the Acropolis Museum in Athens.",
+      "scene": {
+        "kind": "real",
+        "src": "660-the-peplos-kore-wears-no-peplos-2.jpg",
+        "fit": "card",
+        "label": "An old photograph",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "The Peplos Kore wears no peplos. In 1886, a marble girl was dug up on the Athens Acropolis. Scholars named her after the peplos, a rectangular garment. In the early 2000s, Vinzenz Brinkmann's team studied her paint. They confirmed she is not wearing a peplos at all. Red paint survives on her hair and face. 35 holes in two rows around her head held a metal wreath. Her ears have holes for bronze earrings. Her shoulders have hollows made for brooches. She is kept in the Acropolis Museum in Athens. Photo: ANA BELÉN CANTERO PAZ, CC BY 2.0.",
+    "hashtags": [
+      "#peploskore",
+      "#acropolis",
+      "#ancientgreece",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.classics.cam.ac.uk/museum/collections/peplos-kore",
+    "https://smarthistory.org/?p=5021",
+    "https://en.wikipedia.org/wiki/Peplos_Kore",
+    "https://brewminate.com/the-peplos-kore-idealized-young-woman-or-goddess-in-ancient-athens/",
+    "https://museum.classics.cam.ac.uk/collections/casts/peplos-kore-restored"
+  ],
+  "images": [
+    {
+      "src": "660-the-peplos-kore-wears-no-peplos-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Émile Gilliéron",
+      "page": "https://commons.wikimedia.org/wiki/File:Watercolor_of_Acropolis_kore_679_by_%C3%89mile_Gilli%C3%A9ron_(ArchEph_1887,_pl_9)_-_crop_1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "660-the-peplos-kore-wears-no-peplos-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "ANA BELÉN CANTERO PAZ",
+      "page": "https://commons.wikimedia.org/wiki/File:K%C3%B3re_del_Peplo.jpg",
+      "credit": "Photo: ANA BELÉN CANTERO PAZ, CC BY 2.0"
+    },
+    {
+      "src": "660-the-peplos-kore-wears-no-peplos-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown",
+      "page": "https://commons.wikimedia.org/wiki/File:Peplos_Kor%C3%A8,_GD000213.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
