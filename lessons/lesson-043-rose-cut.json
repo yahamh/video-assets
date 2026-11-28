@@ -1,0 +1,137 @@
+{
+ "id": "lesson-043-rose-cut",
+ "series": "lesson",
+ "number": 43,
+ "title": "What a rose cut is",
+ "topic": "rose cut diamond flat back domed top triangular facets no table no pavilion rose bud 3 to 24 facets 1500s Georgian candlelight foil closed mount soft glow rough diamond",
+ "music": "music-lesson-043.wav",
+ "hook": {
+  "text": "A rose cut is flat-backed and domed.",
+  "gold": [
+   "rose cut",
+   "flat-backed"
+  ]
+ },
+ "end": {
+  "line": "Renders made with",
+  "handle": "HeyGema"
+ },
+ "lines": [
+  {
+   "text": "A rose cut is flat-backed and domed.",
+   "scene": {
+    "kind": "photo",
+    "src": "ring-1d-render.webp",
+    "focus": {
+     "x": 0.5,
+     "y": 0.45,
+     "k": 1.3
+    },
+    "label": "A ring's stones"
+   }
+  },
+  {
+   "text": "The top is covered in triangular facets that rise to a point.",
+   "scene": {
+    "kind": "title",
+    "text": "Triangular facets",
+    "sub": "Rising to a point"
+   }
+  },
+  {
+   "text": "There is no faceted lower half and no flat table on top.",
+   "scene": {
+    "kind": "title",
+    "text": "No lower facets",
+    "sub": "No flat table"
+   }
+  },
+  {
+   "text": "The name comes from the pattern, which looks like a rose bud.",
+   "scene": {
+    "kind": "title",
+    "text": "A rose bud",
+    "sub": "Is the pattern"
+   }
+  },
+  {
+   "text": "Facets can number from as few as 3 up to 24.",
+   "say": "Facets can number from as few as three up to twenty four.",
+   "scene": {
+    "kind": "title",
+    "text": "3 to 24",
+    "sub": "Facets"
+   }
+  },
+  {
+   "text": "It began in the 1500s to keep more of the rough diamond.",
+   "say": "It began in the fifteen hundreds to keep more of the rough diamond.",
+   "scene": {
+    "kind": "title",
+    "text": "1500s",
+    "sub": "Keeps more rough"
+   }
+  },
+  {
+   "text": "In the Georgian era, it was thought to suit candlelight.",
+   "scene": {
+    "kind": "title",
+    "text": "Georgian era",
+    "sub": "Candlelight"
+   }
+  },
+  {
+   "text": "Jewelers often set it in a closed mount with foil behind.",
+   "scene": {
+    "kind": "title",
+    "text": "Foil behind",
+    "sub": "A closed mount"
+   }
+  },
+  {
+   "text": "With no facets underneath to bounce light, it glows soft and glassy.",
+   "scene": {
+    "kind": "title",
+    "text": "A soft glow",
+    "sub": "Glassy, not sparkly"
+   }
+  },
+  {
+   "text": "So a rose cut is a flat-backed stone with a faceted dome.",
+   "scene": {
+    "kind": "title",
+    "text": "Flat back",
+    "sub": "Faceted dome"
+   }
+  },
+  {
+   "text": "A render shows the setting and the stone before anything is cast.",
+   "scene": {
+    "kind": "compare",
+    "before": "matthew-rose-input.webp",
+    "after": "matthew-rose-render.webp",
+    "beforeLabel": "3D file",
+    "afterLabel": "Render"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "Jewelry render basics: what a rose cut is",
+  "caption": "A rose cut is flat-backed and domed. The top is covered in triangular facets that rise to a point, with no faceted lower half and no flat table, and the name comes from a pattern that looks like a rose bud. Facets can number from as few as 3 up to 24. The cut began in the 1500s as a way to keep more of the rough diamond. It was most popular in the Georgian era and was thought to suit candlelight, and with no facets underneath it glows soft and glassy instead of sparkling. The renders in this video were made with HeyGema.",
+  "hashtags": [
+   "#rosecut",
+   "#diamonds",
+   "#jewelrymaking",
+   "#jewelrydesign",
+   "#jewelryrendering"
+  ]
+ },
+ "sources": [
+  "https://www.britannica.com/art/rose-cut",
+  "https://www.langantiques.com/university/rose-cut/",
+  "https://gia.edu/gems-gemology/winter-2020-baroque-era-rose-cuts",
+  "https://rapaport.com/magazine-article/everythings-coming-up-rose-cuts/",
+  "https://www.royalcoster.com/blog/the-rose-cut-diamond",
+  "https://www.diamonds.pro/education/rose-cut-diamonds/"
+ ]
+}

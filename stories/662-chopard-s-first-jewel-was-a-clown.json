@@ -1,0 +1,177 @@
+{
+  "id": "662-chopard-s-first-jewel-was-a-clown",
+  "number": 662,
+  "title": "Chopard's first jewel was a clown",
+  "style": "deco",
+  "topic": "chopard first jewel clown caroline scheufele karl scheufele daughter circus clowns make people happy sketch diamonds coloured stones belly workshops made in secret christmas surprise first piece of jewellery elephant ladybird jewelry line launched 1985 watches since 1860",
+  "music": "music-662.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Chopard's first jewel was a clown.",
+    "gold": [
+      "first",
+      "jewel",
+      "clown."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Chopard's first jewel was a clown.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Chopard began in 1860 and made watches for more than a century.",
+      "say": "Chopard began in eighteen sixty and made watches for more than a century.",
+      "scene": {
+        "kind": "title",
+        "text": "1860",
+        "sub": "Only watches",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Karl Scheufele's daughter, Caroline, loved the circus and its clowns.",
+      "scene": {
+        "kind": "real",
+        "src": "662-chopard-s-first-jewel-was-a-clown-0.jpg",
+        "fit": "card",
+        "label": "Circus clowns on a poster",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She loved them because they make people happy.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Making people happy"
+      }
+    },
+    {
+      "text": "Her sketch showed a clown with diamonds and colored stones inside.",
+      "scene": {
+        "kind": "real",
+        "src": "662-chopard-s-first-jewel-was-a-clown-1.jpg",
+        "fit": "card",
+        "label": "A circus clown poster",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Her father had Chopard's workshops make it in secret.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Made in secret"
+      }
+    },
+    {
+      "text": "It was a Christmas surprise, and the stones moved inside.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A Christmas surprise",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It was the first piece of jewelry Chopard ever made.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "The first jewel",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The clown was followed by an elephant and a ladybug.",
+      "scene": {
+        "kind": "real",
+        "src": "662-chopard-s-first-jewel-was-a-clown-2.jpg",
+        "fit": "card",
+        "label": "A circus elephant",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The jewelry line launched in 1985.",
+      "say": "The jewelry line launched in nineteen eighty five.",
+      "scene": {
+        "kind": "title",
+        "text": "1985",
+        "sub": "The jewelry line",
+        "piece": "earrings",
+        "stone": "ruby",
+        "metal": "yellow",
+        "cut": "pear"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Chopard's first jewel was a clown. Chopard began in 1860 and made watches for more than a century. Karl Scheufele's daughter, Caroline, loved the circus and its clowns. She loved them because they make people happy. Her sketch showed a clown with diamonds and colored stones inside. Her father had Chopard's workshops make it in secret. It was a Christmas surprise, and the stones moved inside. It was the first piece of jewelry Chopard ever made. The clown was followed by an elephant and a ladybug. The jewelry line launched in 1985.",
+    "hashtags": [
+      "#chopard",
+      "#diamonds",
+      "#clown",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.chopard.com/intl/our-identity",
+    "https://www.chopard.com/us/happy-diamonds-legacy",
+    "https://www.luxuo.com/?p=145311",
+    "https://www.robbreport.com.sg/?p=136520",
+    "https://www.pressreader.com/malaysia/prestige-malaysia/20210501/281590948428180",
+    "https://www.katerinaperez.com/articles/chopard-celebrates-the-40th-anniversary-of-happy-diamonds"
+  ],
+  "images": [
+    {
+      "src": "662-chopard-s-first-jewel-was-a-clown-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+      "page": "https://commons.wikimedia.org/wiki/File:Five_celebrated_clowns_attached_to_Sands,_Nathans_Co's_Circus_LCCN96507697.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "662-chopard-s-first-jewel-was-a-clown-1.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Public Record Office of Northern Ireland",
+      "page": "https://commons.wikimedia.org/wiki/File:Clown_art_detail,_Dr_Hunter_Papers_-_Circus_Poster_(30954321938)_(cropped).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "662-chopard-s-first-jewel-was-a-clown-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Creator:McLoughlin Brothers",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Peep_at_the_Circus_MET_DP860283.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

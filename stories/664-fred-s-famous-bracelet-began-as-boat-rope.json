@@ -1,0 +1,173 @@
+{
+  "id": "664-fred-s-famous-bracelet-began-as-boat-rope",
+  "number": 664,
+  "title": "Fred's famous bracelet began as boat rope",
+  "style": "jewelbox",
+  "topic": "fred paris joaillier force 10 bracelet boat rope sailing cables braided 1966 eldest son wife birthday gold clasp first jewel beaufort scale 0 to 12 storm unisex sports jewelry fred samuel 1936 rue royale sailors",
+  "music": "music-664.wav",
+  "piece": {
+    "piece": "bracelet",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Fred's famous bracelet began as boat rope.",
+    "gold": [
+      "famous",
+      "bracelet",
+      "boat",
+      "rope."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Fred's famous bracelet began as boat rope.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Fred Samuel opened his jewelry house in Paris in 1936.",
+      "say": "Fred Samuel opened his jewelry house in Paris in nineteen thirty six.",
+      "scene": {
+        "kind": "title",
+        "text": "1936",
+        "sub": "Rue Royale",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "His family were keen sailors, and the sea inspired the house.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Keen sailors",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "In 1966, his eldest son braided sailing cables into a bracelet.",
+      "say": "In nineteen sixty six, his eldest son braided sailing cables into a bracelet.",
+      "scene": {
+        "kind": "real",
+        "src": "664-fred-s-famous-bracelet-began-as-boat-rope-0.jpg",
+        "fit": "card",
+        "label": "A sailing rope and shackle",
+        "credit": "Photo: Joe Mabel, CC BY 3.0"
+      }
+    },
+    {
+      "text": "The son gave the bracelet to his wife.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "A gift",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "For her birthday, it was redone with a gold clasp.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "A gold clasp",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "That bracelet became the first jewel of the Force 10 line.",
+      "say": "That bracelet became the first jewel of the Force ten line.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Force 10"
+      }
+    },
+    {
+      "text": "Fred meant it as sports jewelry for men and women alike.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Sports jewelry",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Force 10 is a storm wind on the Beaufort scale.",
+      "say": "Force ten is a storm wind on the Beaufort scale.",
+      "scene": {
+        "kind": "real",
+        "src": "664-fred-s-famous-bracelet-began-as-boat-rope-1.jpg",
+        "fit": "card",
+        "label": "A storm at sea",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That scale runs from 0 to 12.",
+      "say": "That scale runs from zero to twelve.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Zero to twelve",
+        "cut": "pear"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Fred's famous bracelet began as boat rope. Fred Samuel opened his jewelry house in Paris in 1936. His family were keen sailors, and the sea inspired the house. In 1966, his eldest son braided sailing cables into a bracelet. The son gave the bracelet to his wife. For her birthday, it was redone with a gold clasp. That bracelet became the first jewel of the Force 10 line. Fred meant it as sports jewelry for men and women alike. Force 10 is a storm wind on the Beaufort scale. That scale runs from 0 to 12. Photo: Joe Mabel, CC BY 3.0.",
+    "hashtags": [
+      "#fred",
+      "#force10",
+      "#bracelet",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.fred.com/en/maison-fred/edito-collection-force-10.html",
+    "https://www.fred.com/en/maison-fred/fred-90-of-going-beyond.html",
+    "https://www.luxuo.com/style/jewelry/how-the-fred-force-10-was-born-of-humble-sailing-cables.html",
+    "https://vogue.sg/fred-paris-90-anniversary/",
+    "https://www.journalduluxe.fr/fr/hbjo/l-air-marin-source-d-inspiration-du-force-10-par-fred/amp",
+    "https://en.wikipedia.org/wiki/Fred_Joaillier"
+  ],
+  "images": [
+    {
+      "src": "664-fred-s-famous-bracelet-began-as-boat-rope-0.jpg",
+      "license": "CC BY 3.0",
+      "cls": "by",
+      "artist": "Joe Mabel",
+      "page": "https://commons.wikimedia.org/wiki/File:Adventuress_-_rope_and_rigging_05.jpg",
+      "credit": "Photo: Joe Mabel, CC BY 3.0"
+    },
+    {
+      "src": "664-fred-s-famous-bracelet-began-as-boat-rope-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NOAA",
+      "page": "https://commons.wikimedia.org/wiki/File:Wea00816.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
