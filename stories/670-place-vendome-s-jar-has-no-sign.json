@@ -1,0 +1,168 @@
+{
+  "id": "670-place-vendome-s-jar-has-no-sign",
+  "number": 670,
+  "title": "Place Vendome's JAR has no sign",
+  "style": "jewelbox",
+  "topic": "jar joel arthur rosenthal 7 place vendome paris no street sign appointment personal reference never advertised bronx harvard needlepoint shop 1973 partner client gemstone mount 70 pieces a year unique 2002 london show flashlights metropolitan museum jewels by jar 2013 400 works",
+  "music": "music-670.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "pink",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Place Vendome's JAR has no sign.",
+    "gold": [
+      "Place",
+      "Vendome's",
+      "JAR",
+      "sign."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Place Vendome's JAR has no sign.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Joel Rosenthal grew up in the Bronx and later moved to Paris.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Bronx to Paris",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "In 1973, he opened a needlepoint shop with his partner.",
+      "say": "In nineteen seventy three, he opened a needlepoint shop with his partner.",
+      "scene": {
+        "kind": "title",
+        "text": "1973",
+        "sub": "A needlepoint shop",
+        "piece": "necklace",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Then a client asked him to design a mount for a gemstone.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A client's gemstone",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "That sent him into jewelry, and he signs his work JAR.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Signed JAR",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "His shop at 7 Place Vendome has no street sign.",
+      "say": "His shop at number seven Place Vendome has no street sign.",
+      "scene": {
+        "kind": "real",
+        "src": "670-place-vendome-s-jar-has-no-sign-0.jpg",
+        "fit": "card",
+        "label": "Place Vendome, Paris",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Visits are by appointment and personal reference.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "By appointment"
+      }
+    },
+    {
+      "text": "He makes about 70 pieces a year, each one unique.",
+      "say": "He makes about seventy pieces a year, each one unique.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Seventy a year",
+        "stones": 9
+      }
+    },
+    {
+      "text": "At his 2002 London show, visitors needed flashlights to see the jewels.",
+      "say": "At his two thousand two London show, visitors needed flashlights to see the jewels.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Flashlights"
+      }
+    },
+    {
+      "text": "In 2013, the Met showed more than 400 of his works.",
+      "say": "In twenty thirteen, the Met showed more than four hundred of his works.",
+      "scene": {
+        "kind": "title",
+        "text": "2013",
+        "sub": "The Met",
+        "piece": "earrings",
+        "stone": "peridot",
+        "metal": "platinum",
+        "cut": "pear"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Place Vendome's JAR has no sign. Joel Rosenthal grew up in the Bronx and later moved to Paris. In 1973, he opened a needlepoint shop with his partner. Then a client asked him to design a mount for a gemstone. That sent him into jewelry, and he signs his work JAR. His shop at 7 Place Vendome has no street sign. Visits are by appointment and personal reference. He makes about 70 pieces a year, each one unique. At his 2002 London show, visitors needed flashlights to see the jewels. In 2013, the Met showed more than 400 of his works.",
+    "hashtags": [
+      "#jar",
+      "#placevendome",
+      "#paris",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Joel_Arthur_Rosenthal",
+    "https://www.sothebys.com/en/articles/the-allure-of-jar-a-collectors-guide-to-the-worlds-most-elusive-jeweler",
+    "https://www.barnebys.com/blog/jar-the-most-mysterious-jewelry-brand-in-the-world",
+    "https://www.metmuseum.org/press-releases/jewels-by-jar-2013-exhibitions",
+    "https://amsterdamnews.com/news/2013/11/21/renowned-jewelry-designer-jar-view-met/",
+    "https://jckonline.com/?p=33461"
+  ],
+  "images": [
+    {
+      "src": "670-place-vendome-s-jar-has-no-sign-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Place_Vendome,_Paris,_France,_ca._1890-1900.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

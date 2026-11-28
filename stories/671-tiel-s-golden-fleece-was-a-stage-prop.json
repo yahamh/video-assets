@@ -1,0 +1,149 @@
+{
+  "id": "671-tiel-s-golden-fleece-was-a-stage-prop",
+  "number": 671,
+  "title": "Tiel's Golden Fleece was a stage prop",
+  "style": "deco",
+  "topic": "tiel golden fleece pendant 1559 flipje en streekmuseum netherlands claes vijgh american collector loan heavy security director alexandra van steen residue too light archeocare cultural heritage agency rijksdienst brass thin layer gold coloured paint hobby shop paris bijouterie du spectacle stage prop 1950s",
+  "music": "music-671.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "citrine",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Tiel's Golden Fleece was a stage prop.",
+    "gold": [
+      "Golden",
+      "Fleece",
+      "prop."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Tiel's Golden Fleece was a stage prop.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A museum in Tiel, the Netherlands, showed a golden fleece from 1559.",
+      "say": "A museum in Tiel, the Netherlands, showed a golden fleece from fifteen fifty nine.",
+      "scene": {
+        "kind": "real",
+        "src": "671-tiel-s-golden-fleece-was-a-stage-prop-0.jpg",
+        "fit": "card",
+        "label": "A Golden Fleece collar",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The museum tied it to Claes Vijgh, a leading man of Tiel.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Claes Vijgh",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "An American collector had lent it, and it hung under heavy security.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Heavy security"
+      }
+    },
+    {
+      "text": "The director noticed a residue that real gold never shows.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A strange residue",
+        "stones": 9
+      }
+    },
+    {
+      "text": "It also felt too light to be solid gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Too light"
+      }
+    },
+    {
+      "text": "The national heritage agency tested the metal and found brass.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Brass",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "A thin layer of gold-colored hobby shop paint covered it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Hobby shop paint",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A Paris maker of theater props had made it in the 1950s.",
+      "say": "A Paris maker of theater props had made it in the nineteen fifties.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "A Paris prop maker",
+        "cut": "pear"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Tiel's Golden Fleece was a stage prop. A museum in Tiel, the Netherlands, showed a golden fleece from 1559. The museum tied it to Claes Vijgh, a leading man of Tiel. An American collector had lent it, and it hung under heavy security. The director noticed a residue that real gold never shows. It also felt too light to be solid gold. The national heritage agency tested the metal and found brass. A thin layer of gold-colored hobby shop paint covered it. A Paris maker of theater props had made it in the 1950s.",
+    "hashtags": [
+      "#goldenfleece",
+      "#museum",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://nltimes.nl/2019/02/15/heavily-secured-gold-pendant-tiel-museum-fake",
+    "https://nos.nl/artikel/2271925-gouden-ridderorde-uit-1559-blijkt-60-jaar-oude-toneelprul",
+    "https://detielenaar.nl/nieuws/2019/02/namaak-gouden-vlies-ontmaskerd-in-flipje-en-streekmuseum-tiel/",
+    "https://heritageandmemorystudies.humanities.uva.nl/index.php/2019/02/28/medieval-knighthood-in-freshly-painted-golden-armour/",
+    "https://en.wikipedia.org/wiki/Order_of_the_Golden_Fleece"
+  ],
+  "images": [
+    {
+      "src": "671-tiel-s-golden-fleece-was-a-stage-prop-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Jebulon",
+      "page": "https://commons.wikimedia.org/wiki/File:Golden_fleece_close-up_church_Saint_Michael_Munich.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
