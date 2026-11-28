@@ -1,0 +1,178 @@
+{
+  "id": "661-nara-s-great-buddha-needed-japan-s-first-gold",
+  "number": 661,
+  "title": "Nara's Great Buddha needed Japan's first gold",
+  "style": "jewelbox",
+  "topic": "nara great buddha todai-ji daibutsu vairocana bronze japan little gold imported 749 wakuya mutsu province first gold emperor shomu miraculous sign era name gild mercury amalgam heated eye opening ceremony 752 head edo period",
+  "music": "music-661.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "citrine",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Nara's Great Buddha needed Japan's first gold.",
+    "gold": [
+      "Great",
+      "Buddha",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Nara's Great Buddha needed Japan's first gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The Great Buddha of Todai-ji in Nara is made of bronze.",
+      "scene": {
+        "kind": "real",
+        "src": "661-nara-s-great-buddha-needed-japan-s-first-gold-0.jpg",
+        "fit": "card",
+        "label": "The Great Buddha of Todai-ji",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Japan had little gold, so officials planned to import it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Little gold",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "In 749, Japan's first gold was found at Wakuya, in the north.",
+      "say": "In seven forty nine, Japan's first gold was found at Wakuya, in the north.",
+      "scene": {
+        "kind": "title",
+        "text": "749",
+        "sub": "Wakuya",
+        "piece": "earrings",
+        "stone": "ruby",
+        "metal": "platinum",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Emperor Shomu took it as a miraculous sign his project was blessed.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "A miraculous sign",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "He even changed the era name in thanks.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A new era name",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The gold was used to gild the Great Buddha.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Gilding the Buddha"
+      }
+    },
+    {
+      "text": "They coated it with gold dissolved in mercury, then heated it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Gold and mercury",
+        "stones": 9
+      }
+    },
+    {
+      "text": "The eye-opening ceremony was held in 752.",
+      "say": "The eye-opening ceremony was held in seven fifty two.",
+      "scene": {
+        "kind": "real",
+        "src": "661-nara-s-great-buddha-needed-japan-s-first-gold-1.jpg",
+        "fit": "card",
+        "label": "The Great Buddha Hall",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The head you see today dates from the Edo period.",
+      "scene": {
+        "kind": "real",
+        "src": "661-nara-s-great-buddha-needed-japan-s-first-gold-2.jpg",
+        "fit": "card",
+        "label": "The Great Buddha today",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Nara's Great Buddha needed Japan's first gold. The Great Buddha of Todai-ji in Nara is made of bronze. Japan had little gold, so officials planned to import it. In 749, Japan's first gold was found at Wakuya, in the north. Emperor Shomu took it as a miraculous sign his project was blessed. He even changed the era name in thanks. The gold was used to gild the Great Buddha. They coated it with gold dissolved in mercury, then heated it. The eye-opening ceremony was held in 752. The head you see today dates from the Edo period.",
+    "hashtags": [
+      "#nara",
+      "#japan",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://intojapanwaraku.com/culture/252721/",
+    "https://gov-online.go.jp/eng/publicity/book/hlj/html/202210/202210_01_en.html",
+    "https://www.nippon.com/en/articles/-/12981",
+    "https://www.worldhistory.org/Todaiji/",
+    "https://www.ancient-history-sites.com/?p=117991",
+    "https://en.wikipedia.org/wiki/Koganeyama_Shrine"
+  ],
+  "images": [
+    {
+      "src": "661-nara-s-great-buddha-needed-japan-s-first-gold-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Balon Greyjoy",
+      "page": "https://commons.wikimedia.org/wiki/File:20190121_T%C5%8Ddai-ji_Great_Buddha-2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "661-nara-s-great-buddha-needed-japan-s-first-gold-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Balon Greyjoy",
+      "page": "https://commons.wikimedia.org/wiki/File:20190121_T%C5%8Ddai-ji_Great_Buddha_Hall-1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "661-nara-s-great-buddha-needed-japan-s-first-gold-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Balon Greyjoy",
+      "page": "https://commons.wikimedia.org/wiki/File:20190121_T%C5%8Ddai-ji_Great_Buddha-1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
