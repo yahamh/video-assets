@@ -1,8 +1,10 @@
 {
  "queries": [
-  {"key": "i-chopard", "commons": ["Chopard", "Circus clown poster", "Circus clown old photograph", "Clown circus 1900"], "max": 10},
-  {"key": "i-swarovski", "commons": ["Swarovski Kristallwelten", "Crystal chandelier", "Innsbruck 1976 Winter Olympics", "Swarovski crystal"], "max": 10},
-  {"key": "i-fred", "commons": ["Beaufort scale storm sea", "Sailing ship rope shackle", "Rue Royale Paris", "Sailing rope braided cable"], "max": 10},
-  {"key": "i-coin", "commons": ["Ruby gemstone", "Vicenza", "Egyptian pharaoh ring", "Rough ruby crystal"], "max": 10}
+  {"key": "i-bicycle", "commons": ["Tiffany bicycle Smithsonian", "Columbia bicycle 1896", "Pope Manufacturing Company Columbia bicycle", "Victorian ladies safety bicycle"], "max": 10},
+  {"key": "i-elvisjet", "commons": ["Convair 880 Elvis Presley Lisa Marie", "Convair 880 airliner", "Graceland Memphis airplanes", "Elvis Presley airplane"], "max": 10},
+  {"key": "i-schlum", "commons": ["Jean Schlumberger jewelry", "Tiffany & Co. Fifth Avenue flagship", "Marche aux puces Paris flea market", "Meissen porcelain flowers"], "max": 10},
+  {"key": "i-webb", "commons": ["David Webb zebra bracelet", "Plains zebra", "Asheville North Carolina", "Zebra bracelet enamel"], "max": 10},
+  {"key": "i-jar", "commons": ["Place Vendome Paris", "Joel Arthur Rosenthal", "Jewels by JAR Metropolitan Museum", "Place Vendome column"], "max": 10},
+  {"key": "i-wchan", "commons": ["Wallace Chan", "Wallace Cut gemstone", "dental drill", "Michelangelo Pieta"], "max": 10}
  ]
 }
