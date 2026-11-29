@@ -1,0 +1,160 @@
+{
+  "id": "688-stanford-s-jewels-hung-in-a-saloon",
+  "number": 688,
+  "title": "Stanford's jewels hung in a saloon",
+  "style": "jewelbox",
+  "topic": "jane stanford jewels painted astley cooper 1897 london sell university san jose painter little fire into the sapphire policeman copy hung in a saloon poor prices 1905 trustees jewel fund library books bookplate athena painting 1898 cantor arts center",
+  "music": "music-688.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Stanford's jewels hung in a saloon.",
+    "gold": [
+      "Stanford's",
+      "jewels",
+      "saloon."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Stanford's jewels hung in a saloon.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1897, Jane Stanford took her jewels to London to sell.",
+      "say": "In eighteen ninety seven, Jane Stanford took her jewels to London to sell.",
+      "scene": {
+        "kind": "real",
+        "src": "688-stanford-s-jewels-hung-in-a-saloon-0.jpg",
+        "fit": "card",
+        "label": "Jane Stanford",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "First, she hired a San Jose painter to paint them.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "A painter",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Astley Cooper promised to put a little fire into the sapphire.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "A little fire",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "A policeman later told her a copy hung in a saloon.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "A copy in a saloon",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "London buyers offered poor prices, so most jewels came home.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Poor offers"
+      }
+    },
+    {
+      "text": "In 1905, she had the rest sold to buy library books.",
+      "say": "In nineteen oh five, she had the rest sold to buy library books.",
+      "scene": {
+        "kind": "real",
+        "src": "688-stanford-s-jewels-hung-in-a-saloon-1.jpg",
+        "fit": "card",
+        "label": "Stanford's Main Quad, about 1896",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Those books carry a bookplate of Jane showing jewels to Athena.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Jewels for Athena",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The painting, dated 1898, is kept in Stanford's Cantor Arts Center.",
+      "say": "The painting, dated eighteen ninety eight, is kept in Stanford's Cantor Arts Center.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "At the Cantor",
+        "cut": "pear"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Stanford's jewels hung in a saloon. In 1897, Jane Stanford took her jewels to London to sell. First, she hired a San Jose painter to paint them. Astley Cooper promised to put a little fire into the sapphire. A policeman later told her a copy hung in a saloon. London buyers offered poor prices, so most jewels came home. In 1905, she had the rest sold to buy library books. Those books carry a bookplate of Jane showing jewels to Athena. The painting, dated 1898, is kept in Stanford's Cantor Arts Center.",
+    "hashtags": [
+      "#stanford",
+      "#jewels",
+      "#janestanford",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://stanfordmag.org/contents/diamonds-aren-t-forever",
+    "https://www.americanheritage.com/astley-david-montague-cooper-and-matter-mrs-stanfords-jewels",
+    "https://cabinetmagazine.org/issues/24/marshall.php",
+    "https://en.wikipedia.org/wiki/Jane_Stanford",
+    "https://stanforddaily.com/2019/08/03/100-years-after-opening-green-library-is-still-guided-by-the-vision-of-jane-stanford/",
+    "https://stanfordmag.org/contents/pearls-for-wisdom",
+    "https://web.stanford.edu/dept/suma/news_room/documents/photos/JANE!/1-JANE!_captions.pdf"
+  ],
+  "images": [
+    {
+      "src": "688-stanford-s-jewels-hung-in-a-saloon-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Internet Archive identifier: womanofcenturyfo00will",
+      "page": "https://commons.wikimedia.org/wiki/File:JANE_LATHROP_STANFORD_A_woman_of_the_century_(page_686_crop).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "688-stanford-s-jewels-hung-in-a-saloon-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Arthur Clarence Pillsbury",
+      "page": "https://commons.wikimedia.org/wiki/File:Main_Quad_at_Stanford_University,_ca._1896_-_DPLA_-_793336a7f1b515306779cd675a1bd6f4.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": "686-madison-square-garden-s-diana-wore-gold",
+  "number": 686,
+  "title": "Madison Square Garden's Diana wore gold",
+  "style": "deco",
+  "topic": "saint-gaudens diana madison square garden stanford white gilded weathervane eighteen feet too heavy hammered copper 347 feet comstock nudity demolished 1925 philadelphia museum of art 1932 weather worn gold regilded 2013 180 square feet gold leaf",
+  "music": "music-686.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "citrine",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Madison Square Garden's Diana wore gold.",
+    "gold": [
+      "Diana",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Madison Square Garden's Diana wore gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Augustus Saint-Gaudens made her as a gold weathervane.",
+      "scene": {
+        "kind": "real",
+        "src": "686-madison-square-garden-s-diana-wore-gold-0.jpg",
+        "fit": "card",
+        "label": "Augustus Saint-Gaudens at work",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His first Diana was eighteen feet tall and far too heavy.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Too heavy"
+      }
+    },
+    {
+      "text": "So the sculptor made a smaller one of hammered copper.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Hammered copper",
+        "stones": 9
+      }
+    },
+    {
+      "text": "She stood 347 feet above the street, covered in gold.",
+      "say": "She stood three hundred forty seven feet above the street, covered in gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "347 feet up"
+      }
+    },
+    {
+      "text": "Critics led by Anthony Comstock were upset by her nudity.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Upset critics",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "She was taken down shortly before the Garden was demolished in 1925.",
+      "say": "She was taken down shortly before the Garden was demolished in nineteen twenty five.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Taken down",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In 1932, a Philadelphia museum took her in.",
+      "say": "In nineteen thirty two, a Philadelphia museum took her in.",
+      "scene": {
+        "kind": "real",
+        "src": "686-madison-square-garden-s-diana-wore-gold-1.jpg",
+        "fit": "card",
+        "label": "Diana in Philadelphia's museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "By then, weather had worn the gold away.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Worn away",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "In 2013, conservators regilded her with 180 square feet of gold leaf.",
+      "say": "In twenty thirteen, conservators regilded her with one hundred eighty square feet of gold leaf.",
+      "scene": {
+        "kind": "real",
+        "src": "686-madison-square-garden-s-diana-wore-gold-2.jpg",
+        "fit": "card",
+        "label": "Diana, regilded",
+        "credit": "Photo: Sailko, CC BY 3.0"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Madison Square Garden's Diana wore gold. Augustus Saint-Gaudens made her as a gold weathervane. His first Diana was eighteen feet tall and far too heavy. So the sculptor made a smaller one of hammered copper. She stood 347 feet above the street, covered in gold. Critics led by Anthony Comstock were upset by her nudity. She was taken down shortly before the Garden was demolished in 1925. In 1932, a Philadelphia museum took her in. By then, weather had worn the gold away. In 2013, conservators regilded her with 180 square feet of gold leaf. Photo: Sailko, CC BY 3.0.",
+    "hashtags": [
+      "#madisonsquaregarden",
+      "#goldleaf",
+      "#saintgaudens",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.philamuseum.org/case-studies/gilding-diana",
+    "https://www.ksl.com/article/30655777/philadelphia-museums-golden-goddess-glows-again",
+    "https://en.wikipedia.org/wiki/Diana_(Saint-Gaudens)",
+    "https://blog.mcny.org/2013/10/22/diana-by-augustus-saint-gaudens/",
+    "https://atlasobscura.com/places/the-golden-gal-of-old-madison-square-garden",
+    "https://www.nga.gov/artworks/55161-diana-tower"
+  ],
+  "images": [
+    {
+      "src": "686-madison-square-garden-s-diana-wore-gold-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Kenyon Cox",
+      "page": "https://commons.wikimedia.org/wiki/File:Augustus_Saint-Gaudens_MET_DT2583.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "686-madison-square-garden-s-diana-wore-gold-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Jason Zhang",
+      "page": "https://commons.wikimedia.org/wiki/File:Philadelphia_Museum_of_Art_grand_staircase,_March_2018.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "686-madison-square-garden-s-diana-wore-gold-2.jpg",
+      "license": "CC BY 3.0",
+      "cls": "by",
+      "artist": "Sailko",
+      "page": "https://commons.wikimedia.org/wiki/File:Augustus_saint-gaudens,_diana,_1892-93,_nell'atrio_del_philadelphia_museum_of_art.JPG",
+      "credit": "Photo: Sailko, CC BY 3.0"
+    }
+  ]
+}

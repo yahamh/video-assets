@@ -1,0 +1,169 @@
+{
+  "id": "685-eames-s-wedding-rings-were-bertoia-s",
+  "number": 685,
+  "title": "Eames's wedding rings were Bertoia's",
+  "style": "jewelbox",
+  "topic": "harry bertoia ray eames wedding rings cranbrook academy of art metal shop saarinen 1939 war metal scrap jewelry ruth bacon edmund bacon 1943 california charles and ray eames molded plywood knoll diamond chair over fifty public sculptures",
+  "music": "music-685.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "Eames's wedding rings were Bertoia's.",
+    "gold": [
+      "Eames's",
+      "wedding",
+      "rings",
+      "Bertoia's."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Eames's wedding rings were Bertoia's.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Harry Bertoia was born in Italy and moved to Detroit at fifteen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "From Italy to Detroit",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "In 1937, a scholarship took him to Cranbrook in Michigan.",
+      "say": "In nineteen thirty seven, a scholarship took him to Cranbrook in Michigan.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A scholarship",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Two years later, he was asked to reopen its metal shop.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "The metal shop",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "War needs swallowed the metal, so he turned to jewelry.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Scrap and jewelry",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "At Cranbrook, he made wedding rings for Ray Eames.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Rings for Ray"
+      }
+    },
+    {
+      "text": "He also made one for the wife of planner Edmund Bacon.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A planner's wife",
+        "stones": 9
+      }
+    },
+    {
+      "text": "In 1943, he moved to California to work for the Eameses.",
+      "say": "In nineteen forty three, he moved to California to work for the Eameses.",
+      "scene": {
+        "kind": "real",
+        "src": "685-eames-s-wedding-rings-were-bertoia-s-0.jpg",
+        "fit": "card",
+        "label": "An Eames plywood chair",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Later he designed wire chairs for Knoll, like the Diamond chair.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "The Diamond chair"
+      }
+    },
+    {
+      "text": "He went on to make over fifty public sculptures.",
+      "scene": {
+        "kind": "real",
+        "src": "685-eames-s-wedding-rings-were-bertoia-s-1.jpg",
+        "fit": "card",
+        "label": "A Bertoia fountain in Buffalo",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Eames's wedding rings were Bertoia's. Harry Bertoia was born in Italy and moved to Detroit at fifteen. In 1937, a scholarship took him to Cranbrook in Michigan. Two years later, he was asked to reopen its metal shop. War needs swallowed the metal, so he turned to jewelry. At Cranbrook, he made wedding rings for Ray Eames. He also made one for the wife of planner Edmund Bacon. In 1943, he moved to California to work for the Eameses. Later he designed wire chairs for Knoll, like the Diamond chair. He went on to make over fifty public sculptures.",
+    "hashtags": [
+      "#bertoia",
+      "#eames",
+      "#weddingring",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.davisart.com/blogs/curators-corner/harry-bertoia-jewelry/",
+    "https://harrybertoia.org/harry/",
+    "https://www.architectmagazine.com/?p=187535",
+    "https://en.wikipedia.org/wiki/Harry_Bertoia",
+    "https://gia.edu/exhibition-review-bent-cast-forged-jewelry-harry-bertoia",
+    "https://ganoksin.com/article/metalwork-jewelry-harry-bertoia",
+    "https://artjewelryforum.org/reviews/cranbrook-marks-bertoia-at-100-with-jewelry-exhibition/"
+  ],
+  "images": [
+    {
+      "src": "685-eames-s-wedding-rings-were-bertoia-s-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Hiart",
+      "page": "https://commons.wikimedia.org/wiki/File:LCW_(Lounge_Chair_Wood)_Chair_by_Charles_and_Ray_Eames,_Honolulu_Museum_of_Art_4410.1.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "685-eames-s-wedding-rings-were-bertoia-s-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Andre Carrotflower",
+      "page": "https://commons.wikimedia.org/wiki/File:Fountain_at_One_M%26T_Plaza,_Buffalo,_New_York_-_20200805.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

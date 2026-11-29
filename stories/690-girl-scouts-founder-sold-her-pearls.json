@@ -1,0 +1,161 @@
+{
+  "id": "690-girl-scouts-founder-sold-her-pearls",
+  "number": 690,
+  "title": "Girl Scouts' founder sold her pearls",
+  "style": "gouache",
+  "topic": "juliette gordon low daisy girl scouts founder sold pearls savannah georgia born october 31 1860 married william low 1886 pearls wedding present march 12 1912 first troop girl guides eighteen girls paid most costs sold pearl necklace founder's day wear pearls pearls for girls",
+  "music": "music-690.wav",
+  "piece": {
+    "piece": "strand",
+    "tone": "cream",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Girl Scouts' founder sold her pearls.",
+    "gold": [
+      "Girl",
+      "Scouts'",
+      "pearls."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Girl Scouts' founder sold her pearls.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Juliette Gordon Low, nicknamed Daisy, was born in Savannah.",
+      "scene": {
+        "kind": "real",
+        "src": "690-girl-scouts-founder-sold-her-pearls-0.jpg",
+        "fit": "card",
+        "label": "Juliette Gordon Low, painted in 1887",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "When she married William Low in 1886, he gave her pearls.",
+      "say": "When she married William Low in eighteen eighty six, he gave her pearls.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Wedding pearls",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "On March 12, 1912, she registered the first troop of Girl Guides.",
+      "say": "On March twelfth, nineteen twelve, she registered the first troop of Girl Guides.",
+      "scene": {
+        "kind": "title",
+        "text": "1912",
+        "sub": "The first troop",
+        "piece": "strand",
+        "stone": null,
+        "metal": "platinum"
+      }
+    },
+    {
+      "text": "It had eighteen girls, and she paid most of the costs herself.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Eighteen girls",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "To raise more money, she sold her pearl necklace.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A pearl sale",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Her birthday, October 31, became Girl Scouts' Founder's Day.",
+      "say": "Her birthday, October thirty first, became Girl Scouts' Founder's Day.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Founder's Day"
+      }
+    },
+    {
+      "text": "Some councils also run giving programs called Pearls for Girls.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Pearls for Girls",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Every October 31, Girl Scouts wear pearls to honor her.",
+      "say": "Every October thirty first, Girl Scouts wear pearls to honor her.",
+      "scene": {
+        "kind": "real",
+        "src": "690-girl-scouts-founder-sold-her-pearls-1.jpg",
+        "fit": "card",
+        "label": "Juliette Gordon Low, in a later portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Girl Scouts' founder sold her pearls. Juliette Gordon Low, nicknamed Daisy, was born in Savannah. When she married William Low in 1886, he gave her pearls. On March 12, 1912, she registered the first troop of Girl Guides. It had eighteen girls, and she paid most of the costs herself. To raise more money, she sold her pearl necklace. Her birthday, October 31, became Girl Scouts' Founder's Day. Some councils also run giving programs called Pearls for Girls. Every October 31, Girl Scouts wear pearls to honor her.",
+    "hashtags": [
+      "#girlscouts",
+      "#pearls",
+      "#julietteLow",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://gshistory.com/2022/10/31/wearing-pearls-for-founders-day/",
+    "https://www.womenshistory.org/education-resources/biographies/juliette-gordon-low",
+    "https://en.wikipedia.org/wiki/Juliette_Gordon_Low",
+    "https://www.biography.com/historical-figure/juliette-gordon-low",
+    "https://savingplaces.org/stories/dollars-for-daisy-how-girl-scouts-helped-save-their-founders-birthplace",
+    "https://www.gscm.org/en/support-us/donate-locally/pearls-for-girls.html",
+    "https://www.gsofsi.org/pearl"
+  ],
+  "images": [
+    {
+      "src": "690-girl-scouts-founder-sold-her-pearls-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Edward Hughes",
+      "page": "https://commons.wikimedia.org/wiki/File:Edward_Hughes_-_Juliette_Gordon_Low_-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "690-girl-scouts-founder-sold-her-pearls-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Painting_of_Juliette_Gordon_Low,_Founder_Girl_Scouts_of_USA.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

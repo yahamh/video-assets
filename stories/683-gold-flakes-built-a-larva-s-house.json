@@ -1,0 +1,171 @@
+{
+  "id": "683-gold-flakes-built-a-larva-s-house",
+  "number": 683,
+  "title": "Gold flakes built a larva's house",
+  "style": "deco",
+  "topic": "hubert duprat caddisfly larvae gold flakes pearls cases silk aquarium prospectors pan gold ariege river rubies diamonds three weeks winged insects empty case sculpture patented luxury market musee d'art moderne de paris 2020",
+  "music": "music-683.wav",
+  "piece": {
+    "piece": "pearl",
+    "tone": "cream",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Gold flakes built a larva's house.",
+    "gold": [
+      "Gold",
+      "flakes",
+      "larva's",
+      "house."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Gold flakes built a larva's house.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In streams, caddisfly larvae spin silk cases filled with sand and shell.",
+      "scene": {
+        "kind": "real",
+        "src": "683-gold-flakes-built-a-larva-s-house-0.jpg",
+        "fit": "card",
+        "label": "Caddis fly larvae and their cases",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "French artist Hubert Duprat watched prospectors pan for gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Panning for gold",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "He took larvae from their cases and gave them gold flakes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Gold flakes",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The larvae stuck the flakes together with their own silk.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Their own silk"
+      }
+    },
+    {
+      "text": "Over the years, he added pearls and even diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Pearls and diamonds",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "After about three weeks, each larva emerged as a winged insect.",
+      "scene": {
+        "kind": "real",
+        "src": "683-gold-flakes-built-a-larva-s-house-1.jpg",
+        "fit": "card",
+        "label": "Adult caddisflies in flight",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The empty case stayed behind as a tiny sculpture.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A tiny sculpture",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Duprat patented the process so the luxury market could not copy it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A patent",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "In 2020, a Paris museum gave his larvae a show.",
+      "say": "In twenty twenty, a Paris museum gave his larvae a show.",
+      "scene": {
+        "kind": "title",
+        "text": "2020",
+        "sub": "A Paris show",
+        "piece": "brooch",
+        "stone": "topaz",
+        "metal": "yellow",
+        "cut": "round"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Gold flakes built a larva's house. In streams, caddisfly larvae spin silk cases filled with sand and shell. French artist Hubert Duprat watched prospectors pan for gold. He took larvae from their cases and gave them gold flakes. The larvae stuck the flakes together with their own silk. Over the years, he added pearls and even diamonds. After about three weeks, each larva emerged as a winged insect. The empty case stayed behind as a tiny sculpture. Duprat patented the process so the luxury market could not copy it. In 2020, a Paris museum gave his larvae a show.",
+    "hashtags": [
+      "#caddisfly",
+      "#gold",
+      "#pearls",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://cabinetmagazine.org/issues/25/duprat.php",
+    "https://www.mam.paris.fr/en/node/1349",
+    "https://collection.fraclorraine.org/collection/print/168?lang=en",
+    "https://www.futura-sciences.com/planete/actualites/animaux-cabinet-curiosites-larves-phryganes-habillees-or-93648/",
+    "https://www.galerieartconcept.com/wp-content/uploads/2021/06/Artpress.pdf",
+    "https://www.ignant.com/?p=267729",
+    "https://gizmodo.com/these-insects-build-cocoons-of-gold-and-pearl-1611710309"
+  ],
+  "images": [
+    {
+      "src": "683-gold-flakes-built-a-larva-s-house-0.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:Annual_report_of_the_Forest,_Fish_and_Game_Commission_of_the_State_of_New_York_(1899)_(14752295221).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "683-gold-flakes-built-a-larva-s-house-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "USFWS Mountain Prairie",
+      "page": "https://commons.wikimedia.org/wiki/File:Caddisfly_adults_at_Seedskadee_National_Wildlife_Refuge_(50238042841).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

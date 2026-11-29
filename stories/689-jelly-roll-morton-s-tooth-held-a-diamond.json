@@ -1,0 +1,171 @@
+{
+  "id": "689-jelly-roll-morton-s-tooth-held-a-diamond",
+  "number": 689,
+  "title": "Jelly Roll Morton's tooth held a diamond",
+  "style": "deco",
+  "topic": "jelly roll morton diamond tooth new orleans vaudeville red hot peppers chicago suits cars diamond embedded in a tooth 1930s out of fashion alan lomax may 1938 library of congress half-carat diamond incisor over eight hours",
+  "music": "music-689.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "diamond",
+    "cut": "princess",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Jelly Roll Morton's tooth held a diamond.",
+    "gold": [
+      "Jelly",
+      "Roll",
+      "Morton's",
+      "diamond."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Jelly Roll Morton's tooth held a diamond.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "He was born in New Orleans and toured in vaudeville shows.",
+      "scene": {
+        "kind": "real",
+        "src": "689-jelly-roll-morton-s-tooth-held-a-diamond-0.jpg",
+        "fit": "card",
+        "label": "Jelly Roll Morton as a teenager",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His Red Hot Peppers records made him famous in Chicago.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Red Hot Peppers",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "He loved to show off with fancy suits and cars.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Suits and cars",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "He also had a diamond set right into a tooth.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A diamond tooth",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "By the 1930s, his style had gone out of fashion.",
+      "say": "By the nineteen thirties, his style had gone out of fashion.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Out of fashion",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "In May 1938, Alan Lomax invited him to the Library of Congress.",
+      "say": "In May nineteen thirty eight, Alan Lomax invited him to the Library of Congress.",
+      "scene": {
+        "kind": "real",
+        "src": "689-jelly-roll-morton-s-tooth-held-a-diamond-1.jpg",
+        "fit": "card",
+        "label": "Jelly Roll Morton in the late 1920s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Lomax wrote that he flashed a half-carat diamond when he smiled.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "A half-carat smile",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The short session ran over eight hours.",
+      "scene": {
+        "kind": "real",
+        "src": "689-jelly-roll-morton-s-tooth-held-a-diamond-2.jpg",
+        "fit": "card",
+        "label": "An Edison record of a Morton tune",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Jelly Roll Morton's tooth held a diamond. He was born in New Orleans and toured in vaudeville shows. His Red Hot Peppers records made him famous in Chicago. He loved to show off with fancy suits and cars. He also had a diamond set right into a tooth. By the 1930s, his style had gone out of fashion. In May 1938, Alan Lomax invited him to the Library of Congress. Lomax wrote that he flashed a half-carat diamond when he smiled. The short session ran over eight hours.",
+    "hashtags": [
+      "#jellyrollmorton",
+      "#jazz",
+      "#diamond",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.loc.gov/item/today-in-history/july-10",
+    "https://en.wikipedia.org/wiki/Jelly_Roll_Morton",
+    "https://courses.dcs.wisc.edu/wp/musicalperformers/?p=672",
+    "https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/jelly-roll-morton",
+    "https://medium.com/illumination/who-was-jelly-roll-morton-ff015dfa34f5",
+    "https://louisianamusichalloffame.org/fr/?p=3615",
+    "https://www.thecollector.com/jelly-roll-morton-inventor-jazz/",
+    "https://www.jazzstudiesonline.org/files/jso/resources/pdf/DoctorJazz.pdf"
+  ],
+  "images": [
+    {
+      "src": "689-jelly-roll-morton-s-tooth-held-a-diamond-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Photographer not credited.",
+      "page": "https://commons.wikimedia.org/wiki/File:TeenagedJellyRollMorton.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "689-jelly-roll-morton-s-tooth-held-a-diamond-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bloom photograph studio, Chicago",
+      "page": "https://commons.wikimedia.org/wiki/File:Jelly_Roll_Morton_(publicity_photo,_Bloom_photographic_studio,_c._1927).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "689-jelly-roll-morton-s-tooth-held-a-diamond-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "National Park Service",
+      "page": "https://commons.wikimedia.org/wiki/File:Edison_disc_record_%22The_Jelly_Roll_blues%22,_performed_by_The_Original_Memphis_Five,_recorded_in_New_York,_New_York_on_September_22,_1923.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

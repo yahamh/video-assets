@@ -1,0 +1,176 @@
+{
+  "id": "682-tolkien-s-one-ring-began-as-a-prize",
+  "number": 682,
+  "title": "Tolkien's One Ring began as a prize",
+  "style": "jewelbox",
+  "topic": "tolkien one ring hobbit 1937 gollum bets magic ring riddle game prize cannot find ring shows bilbo way out part politely lord of the rings dark rewrote chapter publisher nothing for years second edition 1951 thief baggins bilbo's lie wagner's ring both round likeness ended",
+  "music": "music-682.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Tolkien's One Ring began as a prize.",
+    "gold": [
+      "One",
+      "Ring",
+      "prize."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Tolkien's One Ring began as a prize.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1937, Gollum bets his magic ring in a riddle game.",
+      "say": "In nineteen thirty seven, Gollum bets his magic ring in a riddle game.",
+      "scene": {
+        "kind": "real",
+        "src": "682-tolkien-s-one-ring-began-as-a-prize-0.jpg",
+        "fit": "card",
+        "label": "J. R. R. Tolkien in the 1920s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Bilbo wins, but Gollum cannot find the ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "No ring found"
+      }
+    },
+    {
+      "text": "So he shows Bilbo the way out, and they part politely.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Polite goodbyes",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Later the ring turned dark, and a friendly bet no longer fit.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A darker ring",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "So Tolkien rewrote the chapter and heard nothing back for years.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "A long wait",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "In the 1951 edition, Gollum never means to give the ring away.",
+      "say": "In the nineteen fifty one edition, Gollum never means to give the ring away.",
+      "scene": {
+        "kind": "title",
+        "text": "1951",
+        "sub": "A new version",
+        "piece": "band",
+        "stone": null,
+        "metal": "platinum"
+      }
+    },
+    {
+      "text": "Tolkien explained the old version as a lie Bilbo told.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Bilbo's lie",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Asked about Wagner's Ring, he said both were round.",
+      "scene": {
+        "kind": "real",
+        "src": "682-tolkien-s-one-ring-began-as-a-prize-1.jpg",
+        "fit": "card",
+        "label": "Richard Wagner",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "There, he said, the likeness ended.",
+      "scene": {
+        "kind": "real",
+        "src": "682-tolkien-s-one-ring-began-as-a-prize-2.jpg",
+        "fit": "card",
+        "label": "The Rhinemaidens, by Arthur Rackham",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Tolkien's One Ring began as a prize. In 1937, Gollum bets his magic ring in a riddle game. Bilbo wins, but Gollum cannot find the ring. So he shows Bilbo the way out, and they part politely. Later the ring turned dark, and a friendly bet no longer fit. So Tolkien rewrote the chapter and heard nothing back for years. In the 1951 edition, Gollum never means to give the ring away. Tolkien explained the old version as a lie Bilbo told. Asked about Wagner's Ring, he said both were round. There, he said, the likeness ended.",
+    "hashtags": [
+      "#tolkien",
+      "#onering",
+      "#thehobbit",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_Hobbit",
+    "https://tolkiengateway.net/wiki/Riddles_in_the_Dark",
+    "https://cs.au.dk/~bouvin/tolkien/changesofhobbit.html",
+    "https://reactormag.com/hobbit-5",
+    "https://www.jonkers.co.uk/rare-book/12203/the-hobbit/j-r-r-tolkien",
+    "https://www.tolkiengateway.net/wiki/Der_Ring_des_Nibelungen",
+    "https://voegelinview.com/the-war-of-the-rings-richard-wagner-and-jrr-tolkien/",
+    "https://tolkiengateway.net/wiki/Letter_229"
+  ],
+  "images": [
+    {
+      "src": "682-tolkien-s-one-ring-began-as-a-prize-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown photo studio commissioned by Tolkien's students 1925/6 (private communication from Catherine McIlwaine, Tolkien ",
+      "page": "https://commons.wikimedia.org/wiki/File:J._R._R._Tolkien,_ca._1925.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "682-tolkien-s-one-ring-began-as-a-prize-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Franz von Lenbach",
+      "page": "https://commons.wikimedia.org/wiki/File:1895_Lenbach_Richard_Wagner_anagoria.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "682-tolkien-s-one-ring-began-as-a-prize-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Arthur Rackham",
+      "page": "https://commons.wikimedia.org/wiki/File:Rhinegold_and_the_Valkyries_p_010.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

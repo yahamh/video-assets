@@ -1,0 +1,178 @@
+{
+  "id": "687-vermeer-s-pearl-girl-hung-in-a-bedroom",
+  "number": 687,
+  "title": "Vermeer's pearl girl hung in a bedroom",
+  "style": "gouache",
+  "topic": "vermeer girl with a pearl earring mauritshuis 1665 tronie tracy chevalier nineteen poster sister's wall bedroom sixteen years wondered maid pearl not hers eleven children novel 1999",
+  "music": "music-687.wav",
+  "piece": {
+    "piece": "pearl",
+    "tone": "white",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Vermeer's pearl girl hung in a bedroom.",
+    "gold": [
+      "Vermeer's",
+      "pearl",
+      "girl",
+      "bedroom."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Vermeer's pearl girl hung in a bedroom.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Vermeer painted her around 1665, and nobody knows who she was.",
+      "say": "Vermeer painted her around sixteen sixty five, and nobody knows who she was.",
+      "scene": {
+        "kind": "real",
+        "src": "687-vermeer-s-pearl-girl-hung-in-a-bedroom-0.jpg",
+        "fit": "card",
+        "label": "Girl with a Pearl Earring, about 1665",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "At nineteen, Tracy Chevalier saw the painting on a poster.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A poster",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "She bought her own poster for her bedroom wall.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Her own poster",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It stayed there for about sixteen years.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Sixteen years",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "One morning, she wondered what made the girl look that way.",
+      "scene": {
+        "kind": "real",
+        "src": "687-vermeer-s-pearl-girl-hung-in-a-bedroom-1.jpg",
+        "fit": "card",
+        "label": "Girl with a Pearl Earring",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Her answer was that the girl worked in his house.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A maid",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "A maid could not afford a pearl, so it was not hers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Not her pearl"
+      }
+    },
+    {
+      "text": "Vermeer really had eleven children, so that house is noisy.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Eleven children",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The novel Girl with a Pearl Earring came out in 1999.",
+      "say": "The novel Girl with a Pearl Earring came out in nineteen ninety nine.",
+      "scene": {
+        "kind": "real",
+        "src": "687-vermeer-s-pearl-girl-hung-in-a-bedroom-2.jpg",
+        "fit": "card",
+        "label": "Girl with a Pearl Earring, in detail",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Vermeer's pearl girl hung in a bedroom. Vermeer painted her around 1665, and nobody knows who she was. At nineteen, Tracy Chevalier saw the painting on a poster. She bought her own poster for her bedroom wall. It stayed there for about sixteen years. One morning, she wondered what made the girl look that way. Her answer was that the girl worked in his house. A maid could not afford a pearl, so it was not hers. Vermeer really had eleven children, so that house is noisy. The novel Girl with a Pearl Earring came out in 1999.",
+    "hashtags": [
+      "#vermeer",
+      "#pearlearring",
+      "#pearls",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.npr.org/transcripts/186309064",
+    "https://essentialvermeer.com/interviews_newsletter/chevalier_interview.html",
+    "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring_(novel)",
+    "https://www.bookbrowse.com/author_interviews/full/index.cfm/author_number/227/tracy_chevalier",
+    "https://www.ted.com/speakers/tracy_chevalier",
+    "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring/",
+    "https://artsandculture.google.com/theme/xgKCl7zQJhT3KQ"
+  ],
+  "images": [
+    {
+      "src": "687-vermeer-s-pearl-girl-hung-in-a-bedroom-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Johannes Vermeer",
+      "page": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "687-vermeer-s-pearl-girl-hung-in-a-bedroom-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Johannes Vermeer",
+      "page": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Girl_with_a_Pearl_Earring_-_670_-_Mauritshuis.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "687-vermeer-s-pearl-girl-hung-in-a-bedroom-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Johannes Vermeer",
+      "page": "https://commons.wikimedia.org/wiki/File:Girl_with_a_Pearl_Earring_-_Hirox.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
