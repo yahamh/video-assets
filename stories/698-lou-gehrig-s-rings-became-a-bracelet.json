@@ -1,0 +1,160 @@
+{
+  "id": "698-lou-gehrig-s-rings-became-a-bracelet",
+  "number": 698,
+  "title": "Lou Gehrig's rings became a bracelet",
+  "style": "deco",
+  "topic": "lou gehrig rings pins awards diamond studded bracelet eleanor wedding anniversary 1937 seventeen charms world championship rawhide 1938 film pride of the yankees 1942 engraved to eleanor with all my love",
+  "music": "music-698.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "sapphire",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Lou Gehrig's rings became a bracelet.",
+    "gold": [
+      "rings",
+      "bracelet."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Lou Gehrig's rings became a bracelet.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Over his career, Lou Gehrig was given dozens of rings and pins.",
+      "scene": {
+        "kind": "real",
+        "src": "698-lou-gehrig-s-rings-became-a-bracelet-0.jpg",
+        "fit": "card",
+        "label": "Lou Gehrig in 1923",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A newspaper called them diamond studded rings given after each successful game.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Diamond studded",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "He had them reworked into one bracelet for his wife, Eleanor.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "A gift for Eleanor",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He gave it to her on their fourth wedding anniversary.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Four years married",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The back is engraved: To Eleanor, with all my love forever, Lou.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Engraved",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Seven of its seventeen charms mark World Championships.",
+      "scene": {
+        "kind": "real",
+        "src": "698-lou-gehrig-s-rings-became-a-bracelet-1.jpg",
+        "fit": "card",
+        "label": "Lou Gehrig's Hall of Fame plaque",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Another charm marks Rawhide, a 1938 film where he played himself.",
+      "say": "Another charm marks Rawhide, a nineteen thirty eight film where he played himself.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Rawhide",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Eleanor lent it to the 1942 film The Pride of the Yankees.",
+      "say": "Eleanor lent it to the nineteen forty two film The Pride of the Yankees.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "A film prop",
+        "cut": "round",
+        "petals": 8
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Lou Gehrig's rings became a bracelet. Over his career, Lou Gehrig was given dozens of rings and pins. A newspaper called them diamond studded rings given after each successful game. He had them reworked into one bracelet for his wife, Eleanor. He gave it to her on their fourth wedding anniversary. The back is engraved: To Eleanor, with all my love forever, Lou. Seven of its seventeen charms mark World Championships. Another charm marks Rawhide, a 1938 film where he played himself. Eleanor lent it to the 1942 film The Pride of the Yankees.",
+    "hashtags": [
+      "#lougehrig",
+      "#yankees",
+      "#bracelet",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://baseballhall.org/discover/shortstops/lou-gehrig-gift",
+    "https://baseballhall.org/discover/going-deep/bracelets-have-long-given-fans-a-chance-to-express-their-diamond-passion",
+    "https://baseballhall.org/discover/hall-of-fame-jewelry",
+    "https://sabr.org/bioproj/person/eleanor-gehrig/",
+    "https://admin-origin.www.warnerbros.com/blogs/2017/03/31/five-facts-pride-yankees-0",
+    "https://www.mlb.com/news/lou-gehrig-has-special-place-in-hall-of-fame",
+    "https://en.wikipedia.org/wiki/Rawhide_(1938_film)"
+  ],
+  "images": [
+    {
+      "src": "698-lou-gehrig-s-rings-became-a-bracelet-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Lou_Gehrig_in_1923.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "698-lou-gehrig-s-rings-became-a-bracelet-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "User R on en.wikipedia",
+      "page": "https://commons.wikimedia.org/wiki/File:HOF_Gehrig_Lou_plaque.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

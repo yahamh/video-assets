@@ -1,0 +1,147 @@
+{
+  "id": "694-tina-turner-s-luck-sat-on-her-thumb",
+  "number": 694,
+  "title": "Tina Turner's luck sat on her thumb",
+  "style": "jewelbox",
+  "topic": "tina turner thumb ring slim gold ring flea market 1970s good luck charm low point replica fans zurich jeweler looping group shop",
+  "music": "music-694.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Tina Turner's luck sat on her thumb.",
+    "gold": [
+      "luck",
+      "thumb."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Tina Turner's luck sat on her thumb.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Tina Turner wore a slim gold ring on her thumb every day.",
+      "scene": {
+        "kind": "real",
+        "src": "694-tina-turner-s-luck-sat-on-her-thumb-0.jpg",
+        "fit": "card",
+        "label": "Tina Turner in 1971",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She came across it at a flea market in the 1970s.",
+      "say": "She came across it at a flea market in the nineteen seventies.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A flea market",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "She said it was a low point in her life.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A low point",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The moment she slipped it on her thumb, she knew.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "She knew",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "It would be her good luck charm, she said.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A lucky charm",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "It reminded her that she, like the ring, could withstand hard knocks.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Hard knocks",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Later, she had her Zurich jeweler make a replica for her fans.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A replica",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The replica was sold to fans through the Looping Group Shop.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "For her fans"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Tina Turner's luck sat on her thumb. Tina Turner wore a slim gold ring on her thumb every day. She came across it at a flea market in the 1970s. She said it was a low point in her life. The moment she slipped it on her thumb, she knew. It would be her good luck charm, she said. It reminded her that she, like the ring, could withstand hard knocks. Later, she had her Zurich jeweler make a replica for her fans. The replica was sold to fans through the Looping Group Shop.",
+    "hashtags": [
+      "#tinaturner",
+      "#goldring",
+      "#luckycharm",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.nbcnews.com/news/nbcblk/imperfections-all-tina-turner-reflects-love-finding-joy-through-fashion-n1249582",
+    "https://hauteliving.com/?p=692384",
+    "https://www.blick.ch/people-tv/queen-of-rock-wird-heute-81-und-lueftet-ein-geheimnis-das-steckt-hinter-tina-turners-ring-id16213562.html",
+    "https://www.cheatsheet.com/news/tina-turner-always-wears-this-1-thing.html"
+  ],
+  "images": [
+    {
+      "src": "694-tina-turner-s-luck-sat-on-her-thumb-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rob Mieremet / Adam Cuerden",
+      "page": "https://commons.wikimedia.org/wiki/File:Tina_Turner-1971.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

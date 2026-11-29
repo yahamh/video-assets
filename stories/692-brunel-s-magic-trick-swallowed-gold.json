@@ -1,0 +1,165 @@
+{
+  "id": "692-brunel-s-magic-trick-swallowed-gold",
+  "number": 692,
+  "title": "Brunel's magic trick swallowed gold",
+  "style": "deco",
+  "topic": "brunel isambard kingdom coin trick children gold half sovereign 1843 windpipe bronchus brodie surgeon board upside down six weeks coughs delivered of my little coin ss great britain",
+  "music": "music-692.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Brunel's magic trick swallowed gold.",
+    "gold": [
+      "swallowed",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Brunel's magic trick swallowed gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1843, Isambard Kingdom Brunel did a coin trick for his children.",
+      "say": "In eighteen forty three, Isambard Kingdom Brunel did a coin trick for his children.",
+      "scene": {
+        "kind": "real",
+        "src": "692-brunel-s-magic-trick-swallowed-gold-0.jpg",
+        "fit": "card",
+        "label": "Isambard Kingdom Brunel, 1857",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The coin was a gold half-sovereign, and it slipped into his windpipe.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A gold coin"
+      }
+    },
+    {
+      "text": "Sir Benjamin Brodie, a famous surgeon, tried to get it out.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A famous surgeon",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Nothing worked, so a hinged board was built.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A hinged board",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Brunel was strapped to it and turned upside down.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Upside down",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "After about six weeks, a second try on the board worked.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Six weeks",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "After a few coughs, the coin dropped into his mouth.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A few coughs",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He wrote that he was delivered of his little coin.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "His little coin"
+      }
+    },
+    {
+      "text": "The gold coin had stayed in his windpipe for six weeks.",
+      "scene": {
+        "kind": "real",
+        "src": "692-brunel-s-magic-trick-swallowed-gold-1.jpg",
+        "fit": "card",
+        "label": "Brunel with the launching chains",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Brunel's magic trick swallowed gold. In 1843, Isambard Kingdom Brunel did a coin trick for his children. The coin was a gold half-sovereign, and it slipped into his windpipe. Sir Benjamin Brodie, a famous surgeon, tried to get it out. Nothing worked, so a hinged board was built. Brunel was strapped to it and turned upside down. After about six weeks, a second try on the board worked. After a few coughs, the coin dropped into his mouth. He wrote that he was delivered of his little coin. The gold coin had stayed in his windpipe for six weeks.",
+    "hashtags": [
+      "#brunel",
+      "#gold",
+      "#ssgreatbritain",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://thebrunelmuseum.com/?p=20378",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3078617",
+    "https://strangehistory.net/2012/12/20/not-suitable-for-engineers-choking-danger",
+    "https://hovehistory.blogspot.com/2020/04/young-isambard.html",
+    "https://www.christies.com.cn/lot/lot-714074",
+    "https://coinbooks.org/v23/esylum_v23n46a31.html",
+    "https://mjhughescoins.com/guides-and-info/knowledge-base/2006-two-pound-coin-brunel-paddington-station/"
+  ],
+  "images": [
+    {
+      "src": "692-brunel-s-magic-trick-swallowed-gold-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Robert Howlett",
+      "page": "https://commons.wikimedia.org/wiki/File:Robert_Howlett_(Isambard_Kingdom_Brunel_Standing_Before_the_Launching_Chains_of_the_Great_Eastern),_The_Metropolitan_Museum_of_Art_-_restoration1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "692-brunel-s-magic-trick-swallowed-gold-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Robert Howlett",
+      "page": "https://commons.wikimedia.org/wiki/File:1857_Isambard_Kingdom_Brunel_with_the_launching_chains_of_the_steamship_Great_Eastern_by_Robert_Howlett_(restoration1)_(cropped).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

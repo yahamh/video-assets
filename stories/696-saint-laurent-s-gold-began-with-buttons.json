@@ -1,0 +1,171 @@
+{
+  "id": "696-saint-laurent-s-gold-began-with-buttons",
+  "number": 696,
+  "title": "Saint Laurent's gold began with buttons",
+  "style": "gouache",
+  "topic": "yves saint laurent gold buttons pea coat 1962 first collection enlivened black with gold box gold buttons studio gold sequined dress 1966 david bailey loulou de la falaise jewelry 1972 claude lalanne body pieces musee yves saint laurent paris gold exhibition 2022 sixty years goddaughter anna klossowski 300 pieces",
+  "music": "music-696.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "amethyst",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Saint Laurent's gold began with buttons.",
+    "gold": [
+      "gold",
+      "buttons."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Saint Laurent's gold began with buttons.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1962, his first collection included a pea coat with gold buttons.",
+      "say": "In nineteen sixty two, his first collection included a pea coat with gold buttons.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Gold buttons",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "He said he always livened up black with gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Black and gold"
+      }
+    },
+    {
+      "text": "A box in his studio held gold buttons of many shapes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A box of buttons",
+        "stones": 9
+      }
+    },
+    {
+      "text": "A gold sequined dress from 1966 was photographed by David Bailey.",
+      "say": "A gold sequined dress from nineteen sixty six was photographed by David Bailey.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "A gold dress"
+      }
+    },
+    {
+      "text": "From 1972, Loulou de la Falaise designed the house's jewelry.",
+      "say": "From nineteen seventy two, Loulou de la Falaise designed the house's jewelry.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "House jewelry",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He worked with sculptor Claude Lalanne on gold body pieces.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Gold body pieces",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In 2022, a Paris museum opened an exhibition called Gold.",
+      "say": "In twenty twenty two, a Paris museum opened an exhibition called Gold.",
+      "scene": {
+        "kind": "real",
+        "src": "696-saint-laurent-s-gold-began-with-buttons-0.jpg",
+        "fit": "card",
+        "label": "The Gold exhibition, Paris",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It marked sixty years since his first collection.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Sixty years",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "His goddaughter showed 300 pieces of his jewelry there.",
+      "say": "His goddaughter showed three hundred pieces of his jewelry there.",
+      "scene": {
+        "kind": "real",
+        "src": "696-saint-laurent-s-gold-began-with-buttons-1.jpg",
+        "fit": "card",
+        "label": "Gold, Yves Saint Laurent museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Saint Laurent's gold began with buttons. In 1962, his first collection included a pea coat with gold buttons. He said he always livened up black with gold. A box in his studio held gold buttons of many shapes. A gold sequined dress from 1966 was photographed by David Bailey. From 1972, Loulou de la Falaise designed the house's jewelry. He worked with sculptor Claude Lalanne on gold body pieces. In 2022, a Paris museum opened an exhibition called Gold. It marked sixty years since his first collection. His goddaughter showed 300 pieces of his jewelry there.",
+    "hashtags": [
+      "#yvessaintlaurent",
+      "#gold",
+      "#fashion",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://museeyslparis.com/en/exhibitions/gold",
+    "https://www.yahoo.com/lifestyle/mus-e-yves-saint-laurent-091815299.html",
+    "https://ca.fashionnetwork.com/news/A-vibrant-exhibition-celebrates-the-gold-in-Yves-Saint-Laurent-s-fashion,1446799.html",
+    "https://ca.style.yahoo.com/glitters-lot-gold-mus-e-173407193.html",
+    "https://uk.phaidon.com/agenda/fashion/articles/2017/november/07/no-one-did-gold-like-yves-saint-laurent/",
+    "https://www.wallpaper.com/fashion/yves-saint-laurents-accessories-phaidon-book",
+    "https://us.modalova.com/zine/gold-golds-of-yves-saint-laurent-enchanting-exhibition"
+  ],
+  "images": [
+    {
+      "src": "696-saint-laurent-s-gold-began-with-buttons-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Arroser",
+      "page": "https://commons.wikimedia.org/wiki/File:Musee_YSL_Expo_Gold_(10).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "696-saint-laurent-s-gold-began-with-buttons-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Arroser",
+      "page": "https://commons.wikimedia.org/wiki/File:Musee_YSL_Expo_Gold_(6).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "700-johnny-cash-s-gold-cross-changed-hands",
+  "number": 700,
+  "title": "Johnny Cash's gold cross changed hands",
+  "style": "jewelbox",
+  "topic": "johnny cash gold cross necklace jelly roll grand ole opry induction march 10 2026 john carter cash box father's favorite piece of jewelry cash family uncle almost cried wore on stage",
+  "music": "music-700.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "emerald",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Johnny Cash's gold cross changed hands.",
+    "gold": [
+      "gold",
+      "cross"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Johnny Cash's gold cross changed hands.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In March 2026, Jelly Roll was inducted into the Grand Ole Opry.",
+      "say": "In March twenty twenty six, Jelly Roll was inducted into the Grand Ole Opry.",
+      "scene": {
+        "kind": "real",
+        "src": "700-johnny-cash-s-gold-cross-changed-hands-0.jpg",
+        "fit": "card",
+        "label": "The Grand Ole Opry House",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Backstage, Johnny Cash's son, John Carter Cash, handed him a box.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A box",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Inside was a gold cross necklace that had been Johnny Cash's.",
+      "scene": {
+        "kind": "real",
+        "src": "700-johnny-cash-s-gold-cross-changed-hands-1.jpg",
+        "fit": "card",
+        "label": "A Byzantine gold cross pendant",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "John Carter Cash said his father would want him to wear it.",
+      "scene": {
+        "kind": "real",
+        "src": "700-johnny-cash-s-gold-cross-changed-hands-2.jpg",
+        "fit": "card",
+        "label": "Johnny Cash and Cass Elliot, 1969",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He called it his father's favorite piece of jewelry.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A favorite",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It had stayed in the Cash family for a very long time.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "In the family"
+      }
+    },
+    {
+      "text": "Jelly Roll's uncle almost cried when he saw it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Almost cried",
+        "stones": 9
+      }
+    },
+    {
+      "text": "He wore it on stage at the Opry on March 10.",
+      "say": "He wore it on stage at the Opry on March tenth.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "On stage"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Johnny Cash's gold cross changed hands. In March 2026, Jelly Roll was inducted into the Grand Ole Opry. Backstage, Johnny Cash's son, John Carter Cash, handed him a box. Inside was a gold cross necklace that had been Johnny Cash's. John Carter Cash said his father would want him to wear it. He called it his father's favorite piece of jewelry. It had stayed in the Cash family for a very long time. Jelly Roll's uncle almost cried when he saw it. He wore it on stage at the Opry on March 10.",
+    "hashtags": [
+      "#johnnycash",
+      "#grandoleopry",
+      "#goldcross",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://tasteofcountry.com/jelly-roll-johnny-cash-cross-grand-ole-opry/",
+    "https://www.aol.com/articles/why-jelly-roll-wore-johnny-203514182.html",
+    "https://wjla.com/news/entertainment/jelly-roll-surprised-with-a-rare-johnny-cash-gift-ahead-of-grand-ole-opry-induction",
+    "https://www.aol.com/jelly-roll-surprised-rare-johnny-044156114.html"
+  ],
+  "images": [
+    {
+      "src": "700-johnny-cash-s-gold-cross-changed-hands-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Adam mcmaster at English Wikipedia",
+      "page": "https://commons.wikimedia.org/wiki/File:Opry-house,_Nashville.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "700-johnny-cash-s-gold-cross-changed-hands-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+      "page": "https://commons.wikimedia.org/wiki/File:Gold_Cross_Pendant_MET_sfl-2000-71s1b.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "700-johnny-cash-s-gold-cross-changed-hands-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "ABC Television.",
+      "page": "https://commons.wikimedia.org/wiki/File:Cass_Elliot_Johnny_Cash_1969.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
