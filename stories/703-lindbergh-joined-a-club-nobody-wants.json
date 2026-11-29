@@ -1,0 +1,162 @@
+{
+  "id": "703-lindbergh-joined-a-club-nobody-wants",
+  "number": 703,
+  "title": "Lindbergh joined a club nobody wants",
+  "style": "jewelbox",
+  "topic": "caterpillar club gold pin irvin air chute parachute silk silkworm caterpillar harold harris mccook field dayton 1922 lindbergh four emergency jumps airborne systems new jersey life depends on a silken thread",
+  "music": "music-703.wav",
+  "piece": {
+    "piece": "brooch",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Lindbergh joined a club nobody wants.",
+    "gold": [
+      "Lindbergh",
+      "club"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Lindbergh joined a club nobody wants.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The Caterpillar Club is named for the silkworm that spins parachute silk.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "A silkworm's thread",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "On October 20, 1922, test pilot Harold Harris bailed out over Dayton.",
+      "say": "On October twentieth, nineteen twenty two, test pilot Harold Harris bailed out over Dayton.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "A test pilot",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The club formed within weeks of his jump.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "A new club",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The maker gave a golden caterpillar pin to people its parachutes saved.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A golden pin"
+      }
+    },
+    {
+      "text": "Each pin is engraved with the owner's name, and it costs nothing.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Engraved",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Only a real emergency counts, so training jumps do not qualify.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A real emergency",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Charles Lindbergh qualified after four emergency parachute jumps.",
+      "scene": {
+        "kind": "real",
+        "src": "703-lindbergh-joined-a-club-nobody-wants-0.jpg",
+        "fit": "card",
+        "label": "A card Lindbergh dropped, 1927",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Airborne Systems of New Jersey still issues the gold pins.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Still issued",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "The club's motto is: Life depends on a silken thread.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "A silken thread",
+        "cut": "round",
+        "petals": 8
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Lindbergh joined a club nobody wants. The Caterpillar Club is named for the silkworm that spins parachute silk. On October 20, 1922, test pilot Harold Harris bailed out over Dayton. The club formed within weeks of his jump. The maker gave a golden caterpillar pin to people its parachutes saved. Each pin is engraved with the owner's name, and it costs nothing. Only a real emergency counts, so training jumps do not qualify. Charles Lindbergh qualified after four emergency parachute jumps. Airborne Systems of New Jersey still issues the gold pins. The club's motto is: Life depends on a silken thread.",
+    "hashtags": [
+      "#caterpillarclub",
+      "#parachute",
+      "#goldpin",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.atlasobscura.com/articles/joining-the-caterpillar-club-is-as-easy-as-escaping-a-fiery-plane",
+    "https://airandspace.si.edu/stories/editorial/first-members-caterpillar-club",
+    "https://en.wikipedia.org/wiki/Caterpillar_Club",
+    "https://www.irvingq.com/?p=20",
+    "https://fellows.co.uk/blog/antiques/2023/05/15/the-caterpillar-club",
+    "https://www.historic-uk.com/CultureUK/Caterpillar-Club/",
+    "https://www.mnhs.org/lindbergh/learn/aviation/army-airmail",
+    "https://www.nationalww2museum.org/war/articles/hitting-silk-caterpillar-club"
+  ],
+  "images": [
+    {
+      "src": "703-lindbergh-joined-a-club-nobody-wants-0.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "This file was contributed to Wikimedia Commons by Missouri Historical Society as part of a cooperation project. The donation was facilitated by the Digital Publ",
+      "page": "https://commons.wikimedia.org/wiki/File:Small_American_Flag_Parachute_with_Notes_from_Boy_Scouts_of_America_-_DPLA_-_56c8c62a6c08849cc4466b77b96c2008_(page_18).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

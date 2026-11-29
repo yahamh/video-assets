@@ -1,0 +1,171 @@
+{
+  "id": "708-hemmerle-s-cellar-hid-a-box-of-stamps",
+  "number": 708,
+  "title": "Hemmerle's cellar hid a box of stamps",
+  "style": "gouache",
+  "topic": "hemmerle munich jeweler 1893 joseph anton medals orders bavarian maximilian order 1905 125th anniversary 2018 cellar box old embossing stamps hidden treasures eleven jewels iron crowns sapphire tassels museum of fine arts boston 200 pieces a year",
+  "music": "music-708.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "sapphire",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Hemmerle's cellar hid a box of stamps.",
+    "gold": [
+      "cellar",
+      "stamps."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Hemmerle's cellar hid a box of stamps.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Hemmerle is a Munich jeweler founded in 1893 by two brothers.",
+      "say": "Hemmerle is a Munich jeweler founded in eighteen ninety three by two brothers.",
+      "scene": {
+        "kind": "real",
+        "src": "708-hemmerle-s-cellar-hid-a-box-of-stamps-0.jpg",
+        "fit": "card",
+        "label": "Munich's Maximilianstrasse, 1900",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They began by taking over a goldsmith that made medals.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "A medal maker",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Since 1905, the house has made the Bavarian Maximilian Order.",
+      "say": "Since nineteen oh five, the house has made the Bavarian Maximilian Order.",
+      "scene": {
+        "kind": "real",
+        "src": "708-hemmerle-s-cellar-hid-a-box-of-stamps-1.jpg",
+        "fit": "card",
+        "label": "Bavarian Crown order, 1893 drawing",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 2018, a box of old stamps turned up in the cellar.",
+      "say": "In twenty eighteen, a box of old stamps turned up in the cellar.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "A box of stamps",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "That anniversary collection became eleven jewels called Hidden Treasures.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Hidden Treasures"
+      }
+    },
+    {
+      "text": "One pair has black iron crowns with sapphire tassels.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Iron crowns",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The tassels knit hand-carved gem beads on silk, an old Austrian technique.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Knitted on silk",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "That pair was given to the Museum of Fine Arts, Boston.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A gift to Boston",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Hemmerle makes about 200 pieces a year.",
+      "say": "Hemmerle makes about two hundred pieces a year.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Two hundred a year",
+        "cut": "round"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Hemmerle's cellar hid a box of stamps. Hemmerle is a Munich jeweler founded in 1893 by two brothers. They began by taking over a goldsmith that made medals. Since 1905, the house has made the Bavarian Maximilian Order. In 2018, a box of old stamps turned up in the cellar. That anniversary collection became eleven jewels called Hidden Treasures. One pair has black iron crowns with sapphire tassels. The tassels knit hand-carved gem beads on silk, an old Austrian technique. That pair was given to the Museum of Fine Arts, Boston. Hemmerle makes about 200 pieces a year.",
+    "hashtags": [
+      "#hemmerle",
+      "#munich",
+      "#highjewelry",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hemmerle",
+    "https://hemmerle.com/about-us/",
+    "https://hemmerle.com/projects/130th-anniversary/",
+    "https://www.yahoo.com/lifestyle/hemmerle-celebrates-125-years-collection-080000210.html",
+    "https://www.mfa.org/node/118966",
+    "https://www.sothebys.com/en/articles/editorial-why-hemmerle-devotes-hundreds-of-hours-to-every-piece-of-jewelry",
+    "https://www.culturedmag.com/article/2020/01/27/hemmerle"
+  ],
+  "images": [
+    {
+      "src": "708-hemmerle-s-cellar-hid-a-box-of-stamps-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown photographer",
+      "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Maximilianstra%C3%9Fe_um_1900_001.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "708-hemmerle-s-cellar-hid-a-box-of-stamps-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Maximilian Gritzner, died 1902",
+      "page": "https://commons.wikimedia.org/wiki/File:Order_of_Merit_of_the_Bavarian_Crown_-_Grand_Cross_Collar_and_Star.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

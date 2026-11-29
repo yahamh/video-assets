@@ -1,0 +1,173 @@
+{
+ "id": "lesson-044-gold-plated-filled-vermeil",
+ "series": "lesson",
+ "number": 44,
+ "title": "Gold plated, gold filled and vermeil",
+ "topic": "gold plated versus gold filled versus gold vermeil FTC jewelry guides gold layer over base metal 0.175 micron 1/20 weight 5 percent sterling silver 2.5 microns 10 karat",
+ "music": "music-lesson-044.wav",
+ "hook": {
+  "text": "Gold plated is thinner than a hair.",
+  "gold": [
+   "Gold plated",
+   "thinner"
+  ]
+ },
+ "end": {
+  "line": "Renders made with",
+  "handle": "HeyGema"
+ },
+ "lines": [
+  {
+   "text": "Gold plated is thinner than a hair.",
+   "scene": {
+    "kind": "photo",
+    "src": "ring-1d-yellow-render.webp",
+    "focus": {
+     "x": 0.5,
+     "y": 0.4,
+     "k": 1.3
+    },
+    "label": "A gold ring's surface"
+   }
+  },
+  {
+   "text": "Three gold finishes are not gold all the way through.",
+   "scene": {
+    "kind": "title",
+    "text": "Not solid gold",
+    "sub": "A layer over metal"
+   }
+  },
+  {
+   "text": "Plating is a thin gold layer, usually over copper or brass.",
+   "scene": {
+    "kind": "photo",
+    "src": "render-matthew-yellow.webp",
+    "focus": {
+     "x": 0.5,
+     "y": 0.45,
+     "k": 1.4
+    },
+    "label": "A thin gold skin"
+   }
+  },
+  {
+   "text": "The FTC's example is 0.175 microns of gold.",
+   "say": "The F T C's example is point one seven five microns of gold.",
+   "scene": {
+    "kind": "title",
+    "text": "0.175 microns",
+    "sub": "The FTC's example"
+   }
+  },
+  {
+   "text": "Thinner layers wear through sooner.",
+   "scene": {
+    "kind": "title",
+    "text": "Thinner",
+    "sub": "Wears through sooner"
+   }
+  },
+  {
+   "text": "Gold filled bonds gold to a base metal with heat and pressure.",
+   "scene": {
+    "kind": "title",
+    "text": "Gold filled",
+    "sub": "Heat and pressure"
+   }
+  },
+  {
+   "text": "It must be at least 5% gold by weight.",
+   "say": "It must be at least five percent gold by weight.",
+   "scene": {
+    "kind": "mix",
+    "src": "ring-1d-yellow-render.webp",
+    "label": "Gold filled, by weight",
+    "parts": [
+     {
+      "name": "Gold",
+      "pct": 5
+     },
+     {
+      "name": "Base metal",
+      "pct": 95
+     }
+    ]
+   }
+  },
+  {
+   "text": "Vermeil needs a sterling silver base.",
+   "scene": {
+    "kind": "mix",
+    "src": "matthew-front-white-render.webp",
+    "label": "Sterling silver",
+    "parts": [
+     {
+      "name": "Silver",
+      "pct": 92.5
+     },
+     {
+      "name": "Copper",
+      "pct": 7.5
+     }
+    ]
+   }
+  },
+  {
+   "text": "Its gold layer must be at least 10 karat and 2.5 microns.",
+   "say": "Its gold layer must be at least ten karat and two point five microns.",
+   "scene": {
+    "kind": "title",
+    "text": "10 karat",
+    "sub": "At least 2.5 microns"
+   }
+  },
+  {
+   "text": "Plated is a skin, filled a jacket, vermeil gold on silver.",
+   "scene": {
+    "kind": "title",
+    "text": "Skin, jacket, coat",
+    "sub": "Plated, filled, vermeil"
+   }
+  },
+  {
+   "text": "A hair is about 70 microns wide, so plating is far thinner.",
+   "say": "A hair is about seventy microns wide, so plating is far thinner.",
+   "scene": {
+    "kind": "title",
+    "text": "About 70 microns",
+    "sub": "A hair's width"
+   }
+  },
+  {
+   "text": "A render shows the gold finish before anything is made.",
+   "scene": {
+    "kind": "compare",
+    "before": "ring-1d-yellow-input.webp",
+    "after": "ring-1d-yellow-render.webp",
+    "beforeLabel": "3D file",
+    "afterLabel": "Render"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "Jewelry render basics: gold plated, filled and vermeil",
+  "caption": "Gold plated, gold filled and vermeil are all a layer of gold over another metal. Plating is a thin layer, usually over copper or brass, and the FTC's example is 0.175 microns of gold, while a hair is about 70 microns wide. Thinner layers wear through sooner. Gold filled bonds gold to a base metal with heat and pressure and must be at least 5% gold by weight. Vermeil needs a sterling silver base and a gold layer of at least 10 karat and 2.5 microns. The renders in this video were made with HeyGema.",
+  "hashtags": [
+   "#goldplated",
+   "#goldfilled",
+   "#vermeil",
+   "#jewelrymaking",
+   "#jewelryrendering"
+  ]
+ },
+ "sources": [
+  "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23/section-23.3",
+  "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23/section-23.4",
+  "https://www.jewelers.org/education/jewelry-metals/gold-jewelry-guide",
+  "https://www.jewelersmutual.com/resources/individuals/gold/what-gold-plated-jewelry",
+  "https://www.garfieldrefining.com/resources/blog/different-types-of-gold-jewelry-gold-filled-vs-gold-plated-and-more/",
+  "https://stuller.com/articles/view/definition-of-plated-and-filled",
+  "https://www.bluenile.com/blog/diamonds-jewelry/gold-vermeil"
+ ]
+}

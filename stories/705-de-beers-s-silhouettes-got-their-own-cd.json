@@ -1,0 +1,166 @@
+{
+  "id": "705-de-beers-s-silhouettes-got-their-own-cd",
+  "number": 705,
+  "title": "De Beers's silhouettes got their own CD",
+  "style": "gouache",
+  "topic": "de beers shadows tv ads a diamond is forever silhouettes palladio karl jenkins andrea palladio diamond music cd 1996 sony classical escala britain's got talent 2008 sky sports football adverts j walter thompson",
+  "music": "music-705.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "De Beers's silhouettes got their own CD.",
+    "gold": [
+      "silhouettes",
+      "CD."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "De Beers's silhouettes got their own CD.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "De Beers's Shadows ads for A Diamond Is Forever showed only silhouettes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Only silhouettes",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Their music is the opening movement of Palladio, by Karl Jenkins.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Palladio",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Palladio is named for the sixteenth century architect Andrea Palladio.",
+      "say": "Palladio is named for the sixteenth century architect Andrea Palladio.",
+      "scene": {
+        "kind": "real",
+        "src": "705-de-beers-s-silhouettes-got-their-own-cd-0.jpg",
+        "fit": "card",
+        "label": "Andrea Palladio, engraved portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The whole piece runs about 16 minutes.",
+      "say": "The whole piece runs about sixteen minutes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Sixteen minutes",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A 1996 CD called Diamond Music was built on that theme.",
+      "say": "A nineteen ninety six CD called Diamond Music was built on that theme.",
+      "scene": {
+        "kind": "title",
+        "text": "1996",
+        "sub": "Diamond Music",
+        "piece": "ring",
+        "stone": "diamond",
+        "metal": "platinum",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Its cover echoed the ads, with shadowed figures and diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Shadowed figures"
+      }
+    },
+    {
+      "text": "In 2008, the string quartet eScala played Palladio on Britain's Got Talent.",
+      "say": "In two thousand eight, the string quartet eScala played Palladio on Britain's Got Talent.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A talent show",
+        "stones": 9
+      }
+    },
+    {
+      "text": "They reached the final, and Palladio became their signature tune.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Their signature tune"
+      }
+    },
+    {
+      "text": "Sky Sports then used it in football adverts from 19 July 2008.",
+      "say": "Sky Sports then used it in football adverts from July nineteenth, two thousand eight.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Football adverts",
+        "cut": "cushion"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "De Beers's silhouettes got their own CD. De Beers's Shadows ads for A Diamond Is Forever showed only silhouettes. Their music is the opening movement of Palladio, by Karl Jenkins. Palladio is named for the sixteenth century architect Andrea Palladio. The whole piece runs about 16 minutes. A 1996 CD called Diamond Music was built on that theme. Its cover echoed the ads, with shadowed figures and diamonds. In 2008, the string quartet eScala played Palladio on Britain's Got Talent. They reached the final, and Palladio became their signature tune. Sky Sports then used it in football adverts from 19 July 2008.",
+    "hashtags": [
+      "#debeers",
+      "#diamonds",
+      "#palladio",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.boosey.com/cr/music/Jenkins-Palladio/761",
+    "https://strategyonline.ca/1997/01/06/12913-19970106",
+    "https://www.soundonsound.com/people/karl-jenkins-unclassifiable-ethnic-classical-rock-fusion-becomes-world-class",
+    "https://www.adweek.com/brand-marketing/shadows-know-33272/",
+    "https://www.skysports.com/more-sports/news/3792685/skys-string-stars",
+    "https://www.scmp.com/article/687298/baroque-headbanging",
+    "https://en.wikipedia.org/wiki/Palladio_(Jenkins)",
+    "https://en.wikipedia.org/wiki/Escala_(group)"
+  ],
+  "images": [
+    {
+      "src": "705-de-beers-s-silhouettes-got-their-own-cd-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Raggio, Vincenzo (artist) (designer)",
+      "page": "https://commons.wikimedia.org/wiki/File:Andrea_Palladio,_PA04871.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

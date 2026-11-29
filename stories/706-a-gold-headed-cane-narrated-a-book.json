@@ -1,0 +1,161 @@
+{
+  "id": "706-a-gold-headed-cane-narrated-a-book",
+  "number": 706,
+  "title": "A gold-headed cane narrated a book",
+  "style": "jewelbox",
+  "topic": "gold-headed cane john radcliffe physician matthew baillie royal college of physicians william macmichael 1827 vinegar of marseilles perfume hollow head narrated book own voice",
+  "music": "music-706.wav",
+  "piece": {
+    "piece": "bracelet",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A gold-headed cane narrated a book.",
+    "gold": [
+      "gold-headed",
+      "cane"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A gold-headed cane narrated a book.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Doctor John Radcliffe of London owned a famous gold-headed cane.",
+      "scene": {
+        "kind": "real",
+        "src": "706-a-gold-headed-cane-narrated-a-book-0.jpg",
+        "fit": "card",
+        "label": "Dr. John Radcliffe, Kneller studio",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "After him, it passed from physician to physician, ending with Matthew Baillie.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Doctor to doctor"
+      }
+    },
+    {
+      "text": "Passing it to a younger doctor was a mark of eminence.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A mark of eminence",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Canes like it had hollow heads filled with perfume against bad air.",
+      "scene": {
+        "kind": "real",
+        "src": "706-a-gold-headed-cane-narrated-a-book-1.jpg",
+        "fit": "card",
+        "label": "Hogarth's doctors with canes, 1736",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The favorite filling was vinegar of Marseilles.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Perfumed vinegar",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Later, Baillie's widow gave the cane to the College of Physicians.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A gift",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In 1827, the librarian William Macmichael published The Gold-Headed Cane.",
+      "say": "In eighteen twenty seven, the librarian William Macmichael published The Gold-Headed Cane.",
+      "scene": {
+        "kind": "title",
+        "text": "1827",
+        "sub": "A book"
+      }
+    },
+    {
+      "text": "In the book, the cane tells the story in its own voice.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Its own voice",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The Royal College of Physicians in London still holds the cane.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Still kept in London",
+        "cut": "oval"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "A gold-headed cane narrated a book. Doctor John Radcliffe of London owned a famous gold-headed cane. After him, it passed from physician to physician, ending with Matthew Baillie. Passing it to a younger doctor was a mark of eminence. Canes like it had hollow heads filled with perfume against bad air. The favorite filling was vinegar of Marseilles. Later, Baillie's widow gave the cane to the College of Physicians. In 1827, the librarian William Macmichael published The Gold-Headed Cane. In the book, the cane tells the story in its own voice. The Royal College of Physicians in London still holds the cane.",
+    "hashtags": [
+      "#goldheadedcane",
+      "#medicalhistory",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://hekint.org/2019/07/11/the-gold-headed-cane-revisited/",
+    "https://rcseng.ac.uk/library-and-publications/library/blog/a-book-written-by-a-walking-stick/",
+    "https://shop.rcp.ac.uk/products/gold-headed-cane",
+    "https://history.rcp.ac.uk/blog/physicians-cane-and-secrets-it-contained",
+    "https://asclepion.blogspot.com/2010/06/gold-headed-cane.html"
+  ],
+  "images": [
+    {
+      "src": "706-a-gold-headed-cane-narrated-a-book-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Godfrey Kneller",
+      "page": "https://commons.wikimedia.org/wiki/File:Godfrey_Kneller_(1646-1723)_(studio_of)_-_John_Radcliffe_(1652%E2%80%931714)_-_X77_-_Royal_College_of_Physicians.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "706-a-gold-headed-cane-narrated-a-book-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "William Hogarth",
+      "page": "https://commons.wikimedia.org/wiki/File:William_Hogarth_-_A_Consultation_of_Physicians_-_B1981.25.1422_-_Yale_Center_for_British_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

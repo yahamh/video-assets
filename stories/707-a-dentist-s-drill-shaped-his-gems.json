@@ -1,0 +1,164 @@
+{
+  "id": "707-a-dentist-s-drill-shaped-his-gems",
+  "number": 707,
+  "title": "A dentist's drill shaped his gems",
+  "style": "deco",
+  "topic": "wallace chan hong kong gem carver dental drill michelangelo book cemetery statues wallace cut 1987 fourfold reflection titanium pacemaker 2007 british museum porcelain ring a new generation",
+  "music": "music-707.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "aquamarine",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A dentist's drill shaped his gems.",
+    "gold": [
+      "dentist's",
+      "drill"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A dentist's drill shaped his gems.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Wallace Chan was born in 1956 and grew up in Hong Kong.",
+      "say": "Wallace Chan was born in nineteen fifty six and grew up in Hong Kong.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Hong Kong"
+      }
+    },
+    {
+      "text": "At 16, he began an apprenticeship carving gemstones.",
+      "say": "At sixteen, he began an apprenticeship carving gemstones.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Carving gemstones",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "In a bookshop, he found a book on Michelangelo's sculptures.",
+      "scene": {
+        "kind": "real",
+        "src": "707-a-dentist-s-drill-shaped-his-gems-0.jpg",
+        "fit": "card",
+        "label": "Michelangelo's Pieta, Rome",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He could not afford to study abroad.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "No money abroad",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "So he studied statues in Hong Kong's cemeteries.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Cemetery statues",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "His 1987 Wallace Cut gives a fourfold reflection inside the stone.",
+      "say": "His nineteen eighty seven Wallace Cut gives a fourfold reflection inside the stone.",
+      "scene": {
+        "kind": "title",
+        "text": "1987",
+        "sub": "The Wallace Cut",
+        "piece": "stone",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "He made his own tools from dental drills and carves in water.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Carved in water",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He turned to titanium after reading about a titanium pacemaker.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Titanium"
+      }
+    },
+    {
+      "text": "His porcelain ring A New Generation is in the British Museum.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "In the British Museum",
+        "cut": "round",
+        "petals": 8
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "A dentist's drill shaped his gems. Wallace Chan was born in 1956 and grew up in Hong Kong. At 16, he began an apprenticeship carving gemstones. In a bookshop, he found a book on Michelangelo's sculptures. He could not afford to study abroad. So he studied statues in Hong Kong's cemeteries. His 1987 Wallace Cut gives a fourfold reflection inside the stone. He made his own tools from dental drills and carves in water. He turned to titanium after reading about a titanium pacemaker. His porcelain ring A New Generation is in the British Museum.",
+    "hashtags": [
+      "#wallacechan",
+      "#gemcarving",
+      "#titanium",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wallace_Chan",
+    "https://www.scmp.com/magazines/post-magazine/article/3136636/how-michaelangelo-opened-famous-jewellery-designers-eyes",
+    "https://artplugged.co.uk/?p=54249",
+    "https://www.sothebys.com/en/articles/wallace-chan-philosopher-jeweller",
+    "https://rapaport.com/magazine-article/magical-metamorphosis/",
+    "https://www.wallace-chan.com/innovations/",
+    "https://somethingcurated.com/2019/09/04/interview-in-the-studio-with-pioneering-jewellery-artist-wallace-chan"
+  ],
+  "images": [
+    {
+      "src": "707-a-dentist-s-drill-shaped-his-gems-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Jebulon",
+      "page": "https://commons.wikimedia.org/wiki/File:Michelangelo's_Piet%C3%A0_Saint_Peter's_Basilica_Vatican_City.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
