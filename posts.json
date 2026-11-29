@@ -8853,14 +8853,24 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1174125422217232",
+      "instagram": "https://www.instagram.com/reel/DgVbdeWthWd/",
+      "youtube": "https://www.youtube.com/watch?v=Xjyg6Euf3lc"
+    }
   },
   "630-maiden-lane-began-as-a-laundry-path": {
     "at": "2026-11-29T18:30:00Z",
     "zernio_id": "6b0a75067881834d5a740909",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgVeo16JvEd/"
+    }
   },
   "631-istanbul-s-grand-bazaar-began-as-a-vault": {
     "at": "2026-11-29T19:00:00Z",
@@ -8869,7 +8879,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2366823774168282",
+      "instagram": "https://www.instagram.com/reel/DgViK6hufrg/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7713670619438648577"
+    }
   },
   "632-a-platinum-flute-inspired-density-21-5": {
     "at": "2026-11-29T19:30:00Z",
@@ -8877,14 +8893,23 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1452382993730211",
+      "instagram": "https://www.instagram.com/reel/DgVlkkKBz64/"
+    }
   },
   "633-ian-fleming-bought-himself-a-gold-typewriter": {
     "at": "2026-11-29T20:00:00Z",
     "zernio_id": "6b0a7511bc85376c49377801",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgVpQQXoNi7/"
+    }
   },
   "634-margot-robbie-s-bront-bracelet-isn-t-hair": {
     "at": "2026-11-29T20:30:00Z",
@@ -8894,7 +8919,14 @@
       "instagram",
       "tiktok",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1488533653253006",
+      "instagram": "https://www.instagram.com/reel/DgVsZrASPfC/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7713693368991157510",
+      "youtube": "https://www.youtube.com/watch?v=IhawoggWFac"
+    }
   },
   "635-every-montblanc-nib-says-4810": {
     "at": "2026-11-29T21:00:00Z",
@@ -8902,7 +8934,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1153695550608067",
+      "instagram": "https://www.instagram.com/reel/DgVv1yjTbdM/"
+    }
   },
   "636-freud-s-secret-society-wore-matching-rings": {
     "at": "2026-11-29T21:30:00Z",
@@ -8910,7 +8947,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=4273828829580177",
+      "instagram": "https://www.instagram.com/reel/DgVzUhzpH0f/"
+    }
   },
   "637-fountain-pen-tips-were-once-miners-rubbish": {
     "at": "2026-11-29T22:00:00Z",
@@ -8918,7 +8960,12 @@
     "platforms": [
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgV26XQhVMR/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7713717140712459528"
+    }
   },
   "638-a-renaissance-necklace-held-a-toothpick": {
     "at": "2026-11-29T22:30:00Z",
@@ -8926,7 +8973,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2028541977826762",
+      "instagram": "https://www.instagram.com/reel/DgV6Ji3B3b2/"
+    }
   },
   "639-tchaikovsky-sold-the-tsarevich-s-cufflinks": {
     "at": "2026-11-29T23:00:00Z",
@@ -8935,7 +8987,13 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2568001737029972",
+      "instagram": "https://www.instagram.com/reel/DgV9v8qAPrM/",
+      "youtube": "https://www.youtube.com/watch?v=FZTb2CL8OFo"
+    }
   },
   "640-a-medici-lens-burned-diamonds": {
     "at": "2026-11-29T23:30:00Z",
@@ -9439,6 +9497,72 @@
   "701-diana-ross-s-diamonds-fooled-oprah": {
     "at": "2026-12-01T14:00:00Z",
     "zernio_id": "6b0c67b99bfe157df518ff24",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "youtube"
+    ]
+  },
+  "702-only-four-gold-leica-iis-were-made": {
+    "at": "2026-12-01T14:30:00Z",
+    "zernio_id": "6b0cb65b9e00acd939bb4731",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "703-lindbergh-joined-a-club-nobody-wants": {
+    "at": "2026-12-01T15:00:00Z",
+    "zernio_id": "6b0cb660060e9122ce905eae",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "704-miss-universe-s-crown-grew-in-palawan": {
+    "at": "2026-12-01T15:30:00Z",
+    "zernio_id": "6b0cb665060e9122ce905ed4",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "705-de-beers-s-silhouettes-got-their-own-cd": {
+    "at": "2026-12-01T16:00:00Z",
+    "zernio_id": "6b0cb66be5f0fc52a2563045",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "706-a-gold-headed-cane-narrated-a-book": {
+    "at": "2026-12-01T16:30:00Z",
+    "zernio_id": "6b0cb672e6b373b5fbd00ec5",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  "707-a-dentist-s-drill-shaped-his-gems": {
+    "at": "2026-12-01T17:00:00Z",
+    "zernio_id": "6b0cb677060e9122ce905f33",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "708-hemmerle-s-cellar-hid-a-box-of-stamps": {
+    "at": "2026-12-01T17:30:00Z",
+    "zernio_id": "6b0cb67d060e9122ce905f5a",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "709-miss-universe-s-canary-diamonds-share-one-rock": {
+    "at": "2026-12-01T18:00:00Z",
+    "zernio_id": "6b0cb682060e9122ce905f85",
     "platforms": [
       "facebook",
       "instagram",
@@ -10141,6 +10265,13 @@
   "lesson-043-rose-cut": {
     "at": "2026-12-05T16:00:00Z",
     "zernio_id": "6b0b58a8d207aec25937547d",
+    "platforms": [
+      "youtube"
+    ]
+  },
+  "lesson-044-gold-plated-filled-vermeil": {
+    "at": "2026-12-06T16:00:00Z",
+    "zernio_id": "6b0cb68a060e9122ce905fa6",
     "platforms": [
       "youtube"
     ]
