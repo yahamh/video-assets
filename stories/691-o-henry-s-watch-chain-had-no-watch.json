@@ -1,0 +1,168 @@
+{
+  "id": "691-o-henry-s-watch-chain-had-no-watch",
+  "number": 691,
+  "title": "O Henry's watch chain had no watch",
+  "style": "jewelbox",
+  "topic": "o. henry gift of the magi december 1905 new york sunday world jim gold watch father grandfather della knee-length hair wigmaker platinum fob chain tortoise shell combs jeweled rims no hair no watch four million 1906",
+  "music": "music-691.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "ruby",
+    "cut": "pear",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "O Henry's watch chain had no watch.",
+    "gold": [
+      "O",
+      "Henry's",
+      "watch",
+      "chain"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "O Henry's watch chain had no watch.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The Gift of the Magi first ran in December 1905.",
+      "say": "The Gift of the Magi first ran in December nineteen oh five.",
+      "scene": {
+        "kind": "real",
+        "src": "691-o-henry-s-watch-chain-had-no-watch-0.jpg",
+        "fit": "card",
+        "label": "O Henry",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Jim owns a gold watch from his father and grandfather.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A family watch",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Della sells her knee-length hair to a wigmaker.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Her long hair"
+      }
+    },
+    {
+      "text": "She spends the money on a platinum chain for Jim's watch.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A platinum chain",
+        "stones": 9
+      }
+    },
+    {
+      "text": "But Jim has sold the watch to buy her combs.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "The watch is gone"
+      }
+    },
+    {
+      "text": "The combs are tortoise shell, with jeweled rims.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Jeweled combs",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "So she has no hair for the combs.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "No hair",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "And he has no watch for the chain.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "No watch",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "O Henry's tale was reprinted in the 1906 book The Four Million.",
+      "say": "O Henry's tale was reprinted in the nineteen oh six book The Four Million.",
+      "scene": {
+        "kind": "real",
+        "src": "691-o-henry-s-watch-chain-had-no-watch-1.jpg",
+        "fit": "card",
+        "label": "William Sydney Porter",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "O Henry's watch chain had no watch. The Gift of the Magi first ran in December 1905. Jim owns a gold watch from his father and grandfather. Della sells her knee-length hair to a wigmaker. She spends the money on a platinum chain for Jim's watch. But Jim has sold the watch to buy her combs. The combs are tortoise shell, with jeweled rims. So she has no hair for the combs. And he has no watch for the chain. O Henry's tale was reprinted in the 1906 book The Four Million.",
+    "hashtags": [
+      "#ohenry",
+      "#giftofthemagi",
+      "#goldwatch",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.smithsonianmag.com/history/history-o-henrys-gift-magi-180973840/",
+    "https://en.wikipedia.org/wiki/The_Gift_of_the_Magi",
+    "https://www.britannica.com/topic/The-Gift-of-the-Magi",
+    "https://etc.usf.edu/lit2go/131/the-four-million/2387/the-gift-of-the-magi",
+    "https://www.history.com/this-day-in-history/december-10/the-gift-of-the-magi-is-published"
+  ],
+  "images": [
+    {
+      "src": "691-o-henry-s-watch-chain-had-no-watch-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "not stated",
+      "page": "https://commons.wikimedia.org/wiki/File:O._Henry's_Picture.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "691-o-henry-s-watch-chain-had-no-watch-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:William_Sydney_Porter.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
