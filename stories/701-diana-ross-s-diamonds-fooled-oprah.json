@@ -1,0 +1,168 @@
+{
+  "id": "701-diana-ross-s-diamonds-fooled-oprah",
+  "number": 701,
+  "title": "Diana Ross's diamonds fooled Oprah",
+  "style": "deco",
+  "topic": "diana ross central park 1983 great lawn thunderstorm rain concert diamond earrings oprah winfrey mascara lancome waterproof ten carats strived first ten carats five carats glamour girlhood firsts august 2026",
+  "music": "music-701.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Diana Ross's diamonds fooled Oprah.",
+    "gold": [
+      "diamonds",
+      "fooled",
+      "Oprah."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Diana Ross's diamonds fooled Oprah.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 2026, Oprah told Glamour about Diana Ross's rainy 1983 concert.",
+      "say": "In twenty twenty six, Oprah told Glamour about Diana Ross's rainy nineteen eighty three concert.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A rainy concert",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Ross sang on Central Park's Great Lawn as a thunderstorm broke.",
+      "scene": {
+        "kind": "real",
+        "src": "701-diana-ross-s-diamonds-fooled-oprah-0.jpg",
+        "fit": "card",
+        "label": "The Great Lawn, Central Park",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She kept singing as the rain fell.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Still singing",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Oprah remembers diamond earrings glittering and mascara that did not run.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Glittering"
+      }
+    },
+    {
+      "text": "The next day, she phoned Ross's production company with questions.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A phone call",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The mascara was Lancome waterproof, and the earrings were ten carats.",
+      "scene": {
+        "kind": "real",
+        "src": "701-diana-ross-s-diamonds-fooled-oprah-1.jpg",
+        "fit": "card",
+        "label": "Diana Ross in 1976",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She said she strived until she got her first ten carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Her first ten",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "She joked that she could have quit halfway.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Halfway",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Years later, Ross told her the pair was only five carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Only five",
+        "cut": "cushion"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Diana Ross's diamonds fooled Oprah. In 2026, Oprah told Glamour about Diana Ross's rainy 1983 concert. Ross sang on Central Park's Great Lawn as a thunderstorm broke. She kept singing as the rain fell. Oprah remembers diamond earrings glittering and mascara that did not run. The next day, she phoned Ross's production company with questions. The mascara was Lancome waterproof, and the earrings were ten carats. She said she strived until she got her first ten carats. She joked that she could have quit halfway. Years later, Ross told her the pair was only five carats.",
+    "hashtags": [
+      "#oprah",
+      "#dianaross",
+      "#diamonds",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://thegrio.com/2026/08/06/oprah-diamond-earrings-diana-ross/",
+    "https://parade.com/beauty/the-rainy-diana-ross-concert-that-revealed-her-go-to-beauty-secret",
+    "https://atlantablackstar.com/2026/08/11/oprah-winfrey-reveals-the-diana-ross-moment-that-had-her-chasing-10-carat-diamonds/",
+    "https://www.pastemagazine.com/music/diana-ross/diana-ross-central-park-performance-1983/",
+    "https://www.huffpost.com/entry/diana-ross-live-in-central-park_b_1503208",
+    "https://www.oprah.com/oprahshow/the-divine-diana-ross"
+  ],
+  "images": [
+    {
+      "src": "701-diana-ross-s-diamonds-fooled-oprah-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jim.henderson",
+      "page": "https://commons.wikimedia.org/wiki/File:Great_Lawn_Central_Park_jeh.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "701-diana-ross-s-diamonds-fooled-oprah-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Motown Records",
+      "page": "https://commons.wikimedia.org/wiki/File:Diana_Ross_1976.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
