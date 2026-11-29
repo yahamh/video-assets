@@ -1,0 +1,180 @@
+{
+  "id": "710-edison-s-records-began-with-gold-leaf",
+  "number": 710,
+  "title": "Edison's records began with gold leaf",
+  "style": "deco",
+  "topic": "edison gold moulded cylinder records 1902 national phonograph company gold leaf vaporized vacuum wax master electroplated copper moulds 160 rpm two minutes 100 grooves american cylinders ended 1912",
+  "music": "music-710.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Edison's records began with gold leaf.",
+    "gold": [
+      "records",
+      "gold",
+      "leaf."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Edison's records began with gold leaf.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1902, Edison introduced Gold Moulded cylinder records.",
+      "say": "In nineteen oh two, Edison introduced Gold Moulded cylinder records.",
+      "scene": {
+        "kind": "real",
+        "src": "710-edison-s-records-began-with-gold-leaf-0.jpg",
+        "fit": "card",
+        "label": "Edison and his early phonograph",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The gold was in the moulds, not in the records.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Gold in the moulds",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Gold leaf was vaporized in a vacuum onto a wax master.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Gold in a vacuum",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "That thin gold skin conducted electricity.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "A thin gold skin",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "So the master could be electroplated with copper.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Plated with copper",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Metal moulds then pressed out copies, so a performer played once.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Copies from moulds"
+      }
+    },
+    {
+      "text": "Each record spun at 160 revolutions a minute.",
+      "say": "Each record spun at one hundred sixty revolutions a minute.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "One sixty a minute",
+        "stones": 9
+      }
+    },
+    {
+      "text": "A cylinder played for about two minutes.",
+      "scene": {
+        "kind": "real",
+        "src": "710-edison-s-records-began-with-gold-leaf-1.jpg",
+        "fit": "card",
+        "label": "Making Edison cylinders, 1915",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It held 100 grooves to every inch.",
+      "say": "It held one hundred grooves to every inch.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "One hundred grooves",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Edison's American cylinders ended in 1912.",
+      "say": "Edison's American cylinders ended in nineteen twelve.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "The last cylinders",
+        "cut": "emerald"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Edison's records began with gold leaf. In 1902, Edison introduced Gold Moulded cylinder records. The gold was in the moulds, not in the records. Gold leaf was vaporized in a vacuum onto a wax master. That thin gold skin conducted electricity. So the master could be electroplated with copper. Metal moulds then pressed out copies, so a performer played once. Each record spun at 160 revolutions a minute. A cylinder played for about two minutes. It held 100 grooves to every inch. Edison's American cylinders ended in 1912.",
+    "hashtags": [
+      "#edison",
+      "#goldleaf",
+      "#phonograph",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://cylinders.library.ucsb.edu/history-goldmoulded.php",
+    "https://collections.vam.ac.uk/item/O321500/edison-gold-moulded-records-wax-cylinder-record-edison-thomas-alva",
+    "https://www2.avs.org/symposium2000/Papers/Paper_VT-WeM8.html",
+    "https://scholarsjunction.msstate.edu/cht-cylinder-recording/6",
+    "https://en.wikipedia.org/wiki/Edison_Records"
+  ],
+  "images": [
+    {
+      "src": "710-edison-s-records-began-with-gold-leaf-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326 )",
+      "page": "https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "710-edison-s-records-began-with-gold-leaf-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Making_blue_amberol_cylinder_records_in_Building_24,_%22this_machinery_went_through_the_fire.%22_(cbe8aacf-454f-4540-a5fd-9e3778aff15c).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
