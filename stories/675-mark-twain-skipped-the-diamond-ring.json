@@ -1,0 +1,175 @@
+{
+  "id": "675-mark-twain-skipped-the-diamond-ring",
+  "number": 675,
+  "title": "Mark Twain skipped the diamond ring",
+  "style": "gouache",
+  "topic": "mark twain livy olivia langdon engagement february 1869 ring too big finger bracelet necklace mary mason fairbanks cleveland plain gold fashion demanded diamond largest piece of furniture wedding ring february 1870 elmira 1884 tiffany diamond solitaire charles webster guess at the size",
+  "music": "music-675.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Mark Twain skipped the diamond ring.",
+    "gold": [
+      "Twain",
+      "skipped",
+      "diamond",
+      "ring."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Mark Twain skipped the diamond ring.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In February 1869, Twain announced his engagement to Livy Langdon.",
+      "say": "In February eighteen sixty nine, Twain announced his engagement to Livy Langdon.",
+      "scene": {
+        "kind": "real",
+        "src": "675-mark-twain-skipped-the-diamond-ring-0.jpg",
+        "fit": "card",
+        "label": "Mark Twain, in an old engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He wrote that she had no finger large enough for their ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Too big",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "He joked it would answer for a bracelet or a necklace.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A bracelet instead",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "A friend in Cleveland had the real ring made.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Made in Cleveland",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "It was plain gold, though fashion demanded a diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Plain gold",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "She called it the largest piece of furniture in the house.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Furniture"
+      }
+    },
+    {
+      "text": "It served as her wedding ring in February 1870.",
+      "say": "It served as her wedding ring in February eighteen seventy.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "The wedding ring",
+        "stones": 9
+      }
+    },
+    {
+      "text": "In 1884, he ordered a diamond solitaire ring from Tiffany's.",
+      "say": "In eighteen eighty four, he ordered a diamond solitaire ring from Tiffany's.",
+      "scene": {
+        "kind": "title",
+        "text": "1884",
+        "sub": "A Tiffany diamond",
+        "piece": "ring",
+        "stone": "diamond",
+        "metal": "platinum",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "He wrote to his manager, \"You must guess at the size.\"",
+      "scene": {
+        "kind": "real",
+        "src": "675-mark-twain-skipped-the-diamond-ring-1.jpg",
+        "fit": "card",
+        "label": "Mark Twain, later in life",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Mark Twain skipped the diamond ring. In February 1869, Twain announced his engagement to Livy Langdon. He wrote that she had no finger large enough for their ring. He joked it would answer for a bracelet or a necklace. A friend in Cleveland had the real ring made. It was plain gold, though fashion demanded a diamond. She called it the largest piece of furniture in the house. It served as her wedding ring in February 1870. In 1884, he ordered a diamond solitaire ring from Tiffany's. He wrote to his manager, \"You must guess at the size.\"",
+    "hashtags": [
+      "#marktwain",
+      "#engagementring",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.marktwainproject.org/letters/uccl00245",
+    "https://www.marktwainproject.org/letters/uccl00246/",
+    "https://marktwainproject.org/letters/uccl00247/",
+    "https://marktwainproject.org/letters/uccl00261/",
+    "https://marktwainproject.org/letters/uccl00262/",
+    "https://www.readbookonline.org/read/234/7397",
+    "https://marktwainstudies.com/?p=1465",
+    "https://twain.medill.northwestern.edu/category/cleveland.html",
+    "https://www.marktwainproject.org/letters/uccl03036",
+    "https://en.wikipedia.org/wiki/Olivia_Langdon_Clemens"
+  ],
+  "images": [
+    {
+      "src": "675-mark-twain-skipped-the-diamond-ring-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "G. Fay",
+      "page": "https://commons.wikimedia.org/wiki/File:Mark_Twain._(Samuel_Clemens).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "675-mark-twain-skipped-the-diamond-ring-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Charles Noel Flagg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mark_Twain_MET_ap17.96.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

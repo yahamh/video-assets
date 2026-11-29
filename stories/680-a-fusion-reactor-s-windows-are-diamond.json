@@ -1,0 +1,188 @@
+{
+  "id": "680-a-fusion-reactor-s-windows-are-diamond",
+  "number": 680,
+  "title": "A fusion reactor's windows are diamond",
+  "style": "deco",
+  "topic": "iter fusion reactor gyrotrons microwaves about one megawatt window diamond discs grown from gas chemical vapour deposition glass would melt 1.1 millimetres thick 60 discs hydrogen methane microwave plasma vacuum tritium diamond materials freiburg germany",
+  "music": "music-680.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A fusion reactor's windows are diamond.",
+    "gold": [
+      "fusion",
+      "reactor's",
+      "windows",
+      "diamond."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A fusion reactor's windows are diamond.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "ITER's reactor is heated by microwaves from machines called gyrotrons.",
+      "say": "Eater's reactor is heated by microwaves from machines called gyrotrons.",
+      "scene": {
+        "kind": "real",
+        "src": "680-a-fusion-reactor-s-windows-are-diamond-0.jpg",
+        "fit": "card",
+        "label": "A cutaway of ITER",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Each beam carries about one megawatt through a window.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "One megawatt",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Those windows are discs of diamond.",
+      "scene": {
+        "kind": "real",
+        "src": "680-a-fusion-reactor-s-windows-are-diamond-1.jpg",
+        "fit": "card",
+        "label": "A gyrotron diagram",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The diamond is grown from gas, not mined.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Grown from gas"
+      }
+    },
+    {
+      "text": "Glass would melt under that much microwave power.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Glass would melt",
+        "stones": 9
+      }
+    },
+    {
+      "text": "It grows from hydrogen and a little methane in a microwave plasma.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A microwave plasma"
+      }
+    },
+    {
+      "text": "That growth plasma looks like fusion plasma, with far less energy.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A tiny cousin",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The windows also keep the vacuum in and the tritium gas contained.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Vacuum and tritium",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The maker is Diamond Materials, in Freiburg, Germany.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Freiburg, Germany",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "ITER needs 60 discs, each only 1.1 millimeters thick.",
+      "say": "Eater needs sixty discs, each only one point one millimeters thick.",
+      "scene": {
+        "kind": "real",
+        "src": "680-a-fusion-reactor-s-windows-are-diamond-2.jpg",
+        "fit": "card",
+        "label": "ITER under construction",
+        "credit": "Photo: Oak Ridge National Laboratory, CC BY 2.0"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "A fusion reactor's windows are diamond. ITER's reactor is heated by microwaves from machines called gyrotrons. Each beam carries about one megawatt through a window. Those windows are discs of diamond. The diamond is grown from gas, not mined. Glass would melt under that much microwave power. It grows from hydrogen and a little methane in a microwave plasma. That growth plasma looks like fusion plasma, with far less energy. The windows also keep the vacuum in and the tritium gas contained. The maker is Diamond Materials, in Freiburg, Germany. ITER needs 60 discs, each only 1.1 millimeters thick. Photo: Oak Ridge National Laboratory, CC BY 2.0.",
+    "hashtags": [
+      "#iter",
+      "#diamond",
+      "#fusion",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://fusionforenergy.europa.eu/news/diamonds-for-fusion/",
+    "https://www.iter.org/node/25456",
+    "https://iter.org/newsline/-/3675",
+    "https://wwwaux.ipp.mpg.de/ipp_industry/en/page_11.html",
+    "https://www.kit.edu/kit/english/pi_2018_084_diamond-an-indispensable-material-in-fusion-technology.php",
+    "https://publikationen.bibliothek.kit.edu/1000174006/154553716"
+  ],
+  "images": [
+    {
+      "src": "680-a-fusion-reactor-s-windows-are-diamond-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "U.S. Department of Energy from United States",
+      "page": "https://commons.wikimedia.org/wiki/File:U.S._Department_of_Energy_-_Science_-_425_003_001_(9786811206).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "680-a-fusion-reactor-s-windows-are-diamond-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Siarhei Besarab",
+      "page": "https://commons.wikimedia.org/wiki/File:Diagram_of_a_gyrotron_for_the_Wendelstein_7-X_experiment.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "680-a-fusion-reactor-s-windows-are-diamond-2.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Oak Ridge National Laboratory",
+      "page": "https://commons.wikimedia.org/wiki/File:ITER_construction_in_2018_(41809718461).jpg",
+      "credit": "Photo: Oak Ridge National Laboratory, CC BY 2.0"
+    }
+  ]
+}

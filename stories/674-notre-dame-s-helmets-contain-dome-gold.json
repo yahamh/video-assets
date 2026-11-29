@@ -1,0 +1,172 @@
+{
+  "id": "674-notre-dame-s-helmets-contain-dome-gold",
+  "number": 674,
+  "title": "Notre Dame's helmets contain Dome gold",
+  "style": "deco",
+  "topic": "notre dame football gold helmets golden dome main building gold leaf by hand dry windless days regilded 2005 2023 student managers mixed paint gold collected from the dome 23.9 karat gold flake 2011 new finish usc hydro graphics managers stopped painting flake stayed",
+  "music": "music-674.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "topaz",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Notre Dame's helmets contain Dome gold.",
+    "gold": [
+      "helmets",
+      "contain",
+      "Dome",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Notre Dame's helmets contain Dome gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Notre Dame's football team plays in gold helmets.",
+      "scene": {
+        "kind": "real",
+        "src": "674-notre-dame-s-helmets-contain-dome-gold-0.jpg",
+        "fit": "card",
+        "label": "A Notre Dame running back",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The color nods to the Golden Dome on its Main Building.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "The Golden Dome",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "That dome wears real gold leaf, laid on by hand.",
+      "scene": {
+        "kind": "real",
+        "src": "674-notre-dame-s-helmets-contain-dome-gold-1.jpg",
+        "fit": "card",
+        "label": "The Golden Dome",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "For decades, student managers mixed the paint and painted them.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Student managers",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Gold collected from the Dome during regilding went into the paint.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Dome gold",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "In 2011, the team introduced a new gold finish against USC.",
+      "say": "In twenty eleven, the team introduced a new gold finish against USC.",
+      "scene": {
+        "kind": "title",
+        "text": "2011",
+        "sub": "A new finish",
+        "piece": "ring",
+        "stone": "topaz",
+        "metal": "yellow",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Student managers stopped painting, but the gold flake stayed.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "The flake stayed",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The flakes in that paint are 23.9 karat gold.",
+      "say": "The flakes in that paint are twenty-three point nine karat gold.",
+      "scene": {
+        "kind": "real",
+        "src": "674-notre-dame-s-helmets-contain-dome-gold-2.jpg",
+        "fit": "card",
+        "label": "Notre Dame's Main Building",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Notre Dame's helmets contain Dome gold. Notre Dame's football team plays in gold helmets. The color nods to the Golden Dome on its Main Building. That dome wears real gold leaf, laid on by hand. For decades, student managers mixed the paint and painted them. Gold collected from the Dome during regilding went into the paint. In 2011, the team introduced a new gold finish against USC. Student managers stopped painting, but the gold flake stayed. The flakes in that paint are 23.9 karat gold.",
+    "hashtags": [
+      "#notredame",
+      "#gold",
+      "#football",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://fightingirish.com/football-evolving-traditions-irish-helmets-as-iconic-as-ever",
+    "https://fightingirish.com/gold-returns-to-the-notre-dame-football-helmets",
+    "https://irish.nbcsports.com/2011/10/19/new-gold-standard-used-for-irish-helmets/",
+    "https://bleacherreport.com/articles/902494-notre-dame-football-new-helmets-vs-usc-really-emphasize-golden-dome",
+    "https://www.si.com/college/2019/08/09/best-college-football-helmets",
+    "https://www.irishcentral.com/sport/Top-ten-Notre-Dame-Fighting-Irish-football-traditions-are-revealed--166736276.html",
+    "https://news.nd.edu/news/golden-dome-to-be-regilded-for-the-tenth-time",
+    "https://ndsmcobserver.com/2005/03/golden-dome-to-shine-even-brighter"
+  ],
+  "images": [
+    {
+      "src": "674-notre-dame-s-helmets-contain-dome-gold-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "MC1 Daniel Hinton",
+      "page": "https://commons.wikimedia.org/wiki/File:University_of_Notre_Dame_running_back_Greg_Bryant_stretches_Sept._6,_2014,_before_a_football_game_at_Notre_Dame_Stadium_in_South_Bend,_Ind_140906-D-KC128-923.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "674-notre-dame-s-helmets-contain-dome-gold-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "John Dillenbeck",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Golden_Dome_Winter_2025.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "674-notre-dame-s-helmets-contain-dome-gold-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Tichnor Brothers, Publisher",
+      "page": "https://commons.wikimedia.org/wiki/File:Main_Building,_Notre_Dame_University,_Notre_Dame,_Indiana_(72399).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

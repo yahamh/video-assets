@@ -1,0 +1,176 @@
+{
+  "id": "672-elizabeth-taylor-won-diamonds-at-ping-pong",
+  "number": 672,
+  "title": "Elizabeth Taylor won diamonds at ping-pong",
+  "style": "gouache",
+  "topic": "elizabeth taylor richard burton ping pong table tennis gstaad switzerland 1970 perfect diamond ten points smallest diamond three small diamond rings eighth of a carat christie's 2011 taylor-burton diamond held out the little ring",
+  "music": "music-672.wav",
+  "piece": {
+    "piece": "eternity",
+    "stone": "diamond",
+    "metal": "platinum",
+    "stones": 9
+  },
+  "hook": {
+    "text": "Elizabeth Taylor won diamonds at ping-pong.",
+    "gold": [
+      "Taylor",
+      "diamonds",
+      "ping-pong."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Elizabeth Taylor won diamonds at ping-pong.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "She played Richard Burton at their home in Gstaad, around 1970.",
+      "say": "She played Richard Burton at their home in Gstaad, around nineteen seventy.",
+      "scene": {
+        "kind": "real",
+        "src": "672-elizabeth-taylor-won-diamonds-at-ping-pong-0.jpg",
+        "fit": "card",
+        "label": "Taylor and Burton in 1965",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Burton promised a perfect diamond if she won ten points.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A perfect diamond"
+      }
+    },
+    {
+      "text": "She won, so he went to town for the smallest diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "The smallest diamond",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He came back with three small diamond rings.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Three small rings",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The smallest weighed just one eighth of a carat.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "An eighth of a carat",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "They were nicknamed the Ping Pong diamonds.",
+      "scene": {
+        "kind": "real",
+        "src": "672-elizabeth-taylor-won-diamonds-at-ping-pong-1.jpg",
+        "fit": "card",
+        "label": "Elizabeth Taylor in 1965",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Taylor wore them next to her big Taylor-Burton diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Next to the big one",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "When people praised the big one, she held out the little ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "The little ring"
+      }
+    },
+    {
+      "text": "In 2011, Christie's sold all three rings far above their estimate.",
+      "say": "In twenty eleven, Christie's sold all three rings far above their estimate.",
+      "scene": {
+        "kind": "real",
+        "src": "672-elizabeth-taylor-won-diamonds-at-ping-pong-2.jpg",
+        "fit": "card",
+        "label": "Elizabeth Taylor in 1973",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Elizabeth Taylor won diamonds at ping-pong. She played Richard Burton at their home in Gstaad, around 1970. Burton promised a perfect diamond if she won ten points. She won, so he went to town for the smallest diamond. He came back with three small diamond rings. The smallest weighed just one eighth of a carat. They were nicknamed the Ping Pong diamonds. Taylor wore them next to her big Taylor-Burton diamond. When people praised the big one, she held out the little ring. In 2011, Christie's sold all three rings far above their estimate.",
+    "hashtags": [
+      "#elizabethtaylor",
+      "#diamonds",
+      "#pingpong",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.jckonline.com/editorial-article/beth-bernsteins-5-favorite-anecdotes-from-if-these-jewels-could-talk/",
+    "https://www.jckonline.com/?p=21447",
+    "https://www.thejewelleryeditor.com/jewellery/interview/liz-taylor-jewels-the-stories-behind-the-gems/",
+    "https://www.pricescope.com/blog/elizabeth-taylors-jewelry-pricescope-love-affair-part-one",
+    "https://grunge.com/759386/the-surprising-way-elizabeth-taylor-won-these-diamonds",
+    "https://thenationalnews.com/lifestyle/luxury/from-elizabeth-taylor-s-ping-pong-diamonds-to-napoleon-s-locket-famous-jewels-gifted-in-love-through-the-ages-1.1163549",
+    "https://en.wikipedia.org/wiki/Taylor%E2%80%93Burton_Diamond"
+  ],
+  "images": [
+    {
+      "src": "672-elizabeth-taylor-won-diamonds-at-ping-pong-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Bilsen, Joop van / Anefo",
+      "page": "https://commons.wikimedia.org/wiki/File:Liz_Taylor_and_Richard_Burton_1965i.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "672-elizabeth-taylor-won-diamonds-at-ping-pong-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Joop van Bilsen for Anefo",
+      "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Taylor_at_Schiphol_Airport_(1965).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "672-elizabeth-taylor-won-diamonds-at-ping-pong-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Anefo / Croes, R.C.",
+      "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Taylor_1973.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

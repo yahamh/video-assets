@@ -1,0 +1,157 @@
+{
+  "id": "679-kipling-s-iron-ring-scratches-your-drawing",
+  "number": 679,
+  "title": "Kipling's iron ring scratches your drawing",
+  "style": "jewelbox",
+  "topic": "iron ring canadian engineers rudyard kipling herbert haultain toronto ritual of the calling of an engineer little finger working hand rough facets scrape paper iron darkens skin stainless steel veterans hospital patients first ceremony april 25 1925 montreal six engineers obligation",
+  "music": "music-679.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Kipling's iron ring scratches your drawing.",
+    "gold": [
+      "Kipling's",
+      "iron",
+      "ring",
+      "scratches"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Kipling's iron ring scratches your drawing.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In the 1920s, Professor Herbert Haultain wanted a ritual for engineers.",
+      "say": "In the nineteen twenties, Professor Herbert Haultain wanted a ritual for engineers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A ritual"
+      }
+    },
+    {
+      "text": "He asked Rudyard Kipling to write the ritual.",
+      "scene": {
+        "kind": "real",
+        "src": "679-kipling-s-iron-ring-scratches-your-drawing-0.jpg",
+        "fit": "card",
+        "label": "Rudyard Kipling",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Engineers wear the ring on the little finger of the working hand.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "The working hand",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Its rough facets scrape the paper as they write or draw.",
+      "scene": {
+        "kind": "real",
+        "src": "679-kipling-s-iron-ring-scratches-your-drawing-1.jpg",
+        "fit": "card",
+        "label": "An engineer's Iron Ring",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The first rings were iron, but most are now stainless steel.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Iron to steel",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Patients at a Toronto veterans' hospital made the first rings.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Made by patients",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The first ceremony was held in Montreal on April 25, 1925.",
+      "say": "The first ceremony was held in Montreal on April twenty fifth, nineteen twenty five.",
+      "scene": {
+        "kind": "title",
+        "text": "1925",
+        "sub": "Montreal",
+        "piece": "band",
+        "stone": null,
+        "metal": "platinum"
+      }
+    },
+    {
+      "text": "Six engineers took the obligation.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Six engineers",
+        "cut": "emerald"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Kipling's iron ring scratches your drawing. In the 1920s, Professor Herbert Haultain wanted a ritual for engineers. He asked Rudyard Kipling to write the ritual. Engineers wear the ring on the little finger of the working hand. Its rough facets scrape the paper as they write or draw. The first rings were iron, but most are now stainless steel. Patients at a Toronto veterans' hospital made the first rings. The first ceremony was held in Montreal on April 25, 1925. Six engineers took the obligation.",
+    "hashtags": [
+      "#ironring",
+      "#kipling",
+      "#engineers",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Iron_Ring",
+    "https://en.wikipedia.org/wiki/Calling_of_an_Engineer",
+    "https://thecanadianencyclopedia.ca/en/article/iron-ring",
+    "https://blogs.scientificamerican.com/oscillator/ring-ritual-reminds-engineers-of-their-responsibility/",
+    "https://ironring.ca/?p=9"
+  ],
+  "images": [
+    {
+      "src": "679-kipling-s-iron-ring-scratches-your-drawing-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Elliott & Fry",
+      "page": "https://commons.wikimedia.org/wiki/File:Rudyard_Kipling_(portrait).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "679-kipling-s-iron-ring-scratches-your-drawing-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Mobilefolk",
+      "page": "https://commons.wikimedia.org/wiki/File:Ironring2005.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

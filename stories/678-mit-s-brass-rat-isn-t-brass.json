@@ -1,0 +1,166 @@
+{
+  "id": "678-mit-s-brass-rat-isn-t-brass",
+  "number": 678,
+  "title": "MIT's Brass Rat isn't brass",
+  "style": "gouache",
+  "topic": "mit class ring brass rat beaver great dome 1929 committee c brigham allen first standard ring beaver face dome on the shank lester gardner mechanical skills nickname not brass boston skyline cambridge skyline graduation class of 2012 endeavour sts-130 february 2010 lunar lander atop the great dome",
+  "music": "music-678.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "amethyst",
+    "cut": "emerald",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "MIT's Brass Rat isn't brass.",
+    "gold": [
+      "Brass",
+      "Rat",
+      "isn't",
+      "brass."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "MIT's Brass Rat isn't brass.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1929, a committee designed the first standard MIT ring.",
+      "say": "In nineteen twenty nine, a committee designed the first standard MIT ring.",
+      "scene": {
+        "kind": "title",
+        "text": "1929",
+        "sub": "A ring committee",
+        "piece": "band",
+        "stone": null,
+        "metal": "yellow"
+      }
+    },
+    {
+      "text": "It had to choose between the Great Dome and the beaver.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Dome or beaver",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The beaver won the face, and the Dome went on the shank.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "The beaver won",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "MIT's beaver mascot was praised for its mechanical skills.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "A mechanical beaver",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Students nicknamed it the Brass Rat, though the rings are not brass.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "The Brass Rat"
+      }
+    },
+    {
+      "text": "Students wear it with the Boston skyline facing them.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Boston skyline",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "At graduation, they turn it so the Cambridge skyline faces them.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Turned at graduation",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The Class of 2012's ring flew to space on Endeavour in 2010.",
+      "say": "The Class of twenty twelve's ring flew to space on Endeavour in twenty ten.",
+      "scene": {
+        "kind": "real",
+        "src": "678-mit-s-brass-rat-isn-t-brass-0.jpg",
+        "fit": "card",
+        "label": "Endeavour in orbit",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its design puts a lunar lander atop the Great Dome.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A lunar lander",
+        "cut": "round"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "MIT's Brass Rat isn't brass. In 1929, a committee designed the first standard MIT ring. It had to choose between the Great Dome and the beaver. The beaver won the face, and the Dome went on the shank. MIT's beaver mascot was praised for its mechanical skills. Students nicknamed it the Brass Rat, though the rings are not brass. Students wear it with the Boston skyline facing them. At graduation, they turn it so the Cambridge skyline faces them. The Class of 2012's ring flew to space on Endeavour in 2010. Its design puts a lunar lander atop the Great Dome.",
+    "hashtags": [
+      "#mit",
+      "#classring",
+      "#beaver",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://web.mit.edu/2009/ring/about.shtml",
+    "https://web.mit.edu/2001/ringcomm/b02-history.html",
+    "https://en.wikipedia.org/wiki/MIT_class_ring",
+    "https://cdn.technologyreview.com/s/615196/the-brass-rat",
+    "https://alum.mit.edu/node/97398",
+    "https://facts.mit.edu/fun-culture",
+    "https://news.mit.edu/2010/2012-brass-rats-giant-leap",
+    "https://production.thetech.com/2010/02/16/ringpremiere-v130-n5"
+  ],
+  "images": [
+    {
+      "src": "678-mit-s-brass-rat-isn-t-brass-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:STS-130_Endeavour_departure.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "677-ma-rainey-s-necklace-was-gold-coins",
+  "number": 677,
+  "title": "Ma Rainey's necklace was gold coins",
+  "style": "deco",
+  "topic": "ma rainey gertrude pridgett columbus georgia 1886 springer opera house mother of the blues ostrich plumes satin gowns gold capped front teeth thomas dorsey necklace of gold coins diamond tiaras paramount records 1923 gold-neck woman of the blues",
+  "music": "music-677.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "ruby",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Ma Rainey's necklace was gold coins.",
+    "gold": [
+      "necklace",
+      "gold",
+      "coins."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Ma Rainey's necklace was gold coins.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Gertrude Pridgett was born in Columbus, Georgia, in 1886.",
+      "say": "Gertrude Pridgett was born in Columbus, Georgia, in eighteen eighty six.",
+      "scene": {
+        "kind": "real",
+        "src": "677-ma-rainey-s-necklace-was-gold-coins-0.jpg",
+        "fit": "card",
+        "label": "Ma Rainey",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "At fourteen, she made her debut at the Springer Opera House.",
+      "scene": {
+        "kind": "real",
+        "src": "677-ma-rainey-s-necklace-was-gold-coins-1.jpg",
+        "fit": "card",
+        "label": "The Springer Opera House",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She became known as the Mother of the Blues.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Mother of the Blues",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "She wore ostrich plumes and satin gowns.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Plumes and satin",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Her front teeth were capped in gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Gold teeth",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Thomas Dorsey recalled that the gold in her teeth would sparkle.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Sparkling teeth",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Around her neck hung a necklace of gold coins.",
+      "scene": {
+        "kind": "real",
+        "src": "677-ma-rainey-s-necklace-was-gold-coins-2.jpg",
+        "fit": "card",
+        "label": "A gold coin necklace",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She also wore diamond tiaras on stage.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Diamond tiaras"
+      }
+    },
+    {
+      "text": "Paramount Records signed her in 1923.",
+      "say": "Paramount Records signed her in nineteen twenty three.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Paramount Records",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "She was nicknamed the Gold-Neck Woman of the Blues.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Gold-Neck Woman",
+        "cut": "oval"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Ma Rainey's necklace was gold coins. Gertrude Pridgett was born in Columbus, Georgia, in 1886. At fourteen, she made her debut at the Springer Opera House. She became known as the Mother of the Blues. She wore ostrich plumes and satin gowns. Her front teeth were capped in gold. Thomas Dorsey recalled that the gold in her teeth would sparkle. Around her neck hung a necklace of gold coins. She also wore diamond tiaras on stage. Paramount Records signed her in 1923. She was nicknamed the Gold-Neck Woman of the Blues.",
+    "hashtags": [
+      "#marainey",
+      "#blues",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ma_Rainey",
+    "https://www.georgiaencyclopedia.org/articles/arts-culture/gertrude-ma-rainey-1886-1939/",
+    "https://historiccolumbus.com/post/showstoppers-and-curtain-raisers-ma-rainey",
+    "https://grunge.com/260276/the-untold-truth-of-ma-rainey",
+    "https://tidal.com/magazine/article/ma-raineys-blues-power/1-76782",
+    "https://blogs.loc.gov/headlinesandheroes/2020/07/ma-rainey/",
+    "https://encyclopedia.com/education/news-wires-white-papers-and-books/rainey-ma"
+  ],
+  "images": [
+    {
+      "src": "677-ma-rainey-s-necklace-was-gold-coins-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:MaRainey.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "677-ma-rainey-s-necklace-was-gold-coins-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Springer_Opera_House_-_Interior_(Columbus,_Georgia).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "677-ma-rainey-s-necklace-was-gold-coins-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+      "page": "https://commons.wikimedia.org/wiki/File:Gold_necklace_with_coin_pendants_MET_DP107043.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

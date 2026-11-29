@@ -1,0 +1,179 @@
+{
+  "id": "676-mobile-phones-spooked-cern-s-diamond-guards",
+  "number": 676,
+  "title": "Mobile phones spooked CERN's diamond guards",
+  "style": "jewelbox",
+  "topic": "cern atlas detector large hadron collider beam conditions monitor eight diamond modules half millimetre thick chemical vapour deposition plasma radiation fast beam dump august 2008 noise spikes mobile phones rack copper tape shielding 9 september 2008 four each side 1.8 metres collision point",
+  "music": "music-676.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "diamond",
+    "cut": "princess",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Mobile phones spooked CERN's diamond guards.",
+    "gold": [
+      "phones",
+      "spooked",
+      "diamond",
+      "guards."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Mobile phones spooked CERN's diamond guards.",
+      "say": "Mobile phones spooked sern's diamond guards.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Inside the ATLAS detector, eight diamond modules watch for stray beam.",
+      "say": "Inside the Atlas detector, eight diamond modules watch for stray beam.",
+      "scene": {
+        "kind": "real",
+        "src": "676-mobile-phones-spooked-cern-s-diamond-guards-0.jpg",
+        "fit": "card",
+        "label": "The ATLAS detector",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Each sensor is a diamond pad half a millimeter thick.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "A diamond pad"
+      }
+    },
+    {
+      "text": "The diamond is grown from plasma, not mined.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Grown from plasma",
+        "stones": 9
+      }
+    },
+    {
+      "text": "It shrugs off radiation and answers fast.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Radiation proof"
+      }
+    },
+    {
+      "text": "If particles stray, the monitor tells the collider to dump the beam.",
+      "scene": {
+        "kind": "real",
+        "src": "676-mobile-phones-spooked-cern-s-diamond-guards-1.jpg",
+        "fit": "card",
+        "label": "The collider ring from space",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In late August 2008, the team saw strange noise spikes.",
+      "say": "In late August two thousand eight, the team saw strange noise spikes.",
+      "scene": {
+        "kind": "title",
+        "text": "2008",
+        "sub": "Noise spikes",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "cut": "princess"
+      }
+    },
+    {
+      "text": "They traced the spikes to mobile phones near the rack.",
+      "scene": {
+        "kind": "real",
+        "src": "676-mobile-phones-spooked-cern-s-diamond-guards-2.jpg",
+        "fit": "card",
+        "label": "A Nokia phone",
+        "credit": "Photo: StultuS, CC BY 3.0"
+      }
+    },
+    {
+      "text": "The fix was copper tape and shielding on the cables.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Copper tape",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Four modules sit on each side, 1.8 meters from the collision point.",
+      "say": "Four modules sit on each side, one point eight meters from the collision point.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "On guard",
+        "cut": "oval"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Mobile phones spooked CERN's diamond guards. Inside the ATLAS detector, eight diamond modules watch for stray beam. Each sensor is a diamond pad half a millimeter thick. The diamond is grown from plasma, not mined. It shrugs off radiation and answers fast. If particles stray, the monitor tells the collider to dump the beam. In late August 2008, the team saw strange noise spikes. They traced the spikes to mobile phones near the rack. The fix was copper tape and shielding on the cables. Four modules sit on each side, 1.8 meters from the collision point. Photo: StultuS, CC BY 3.0.",
+    "hashtags": [
+      "#cern",
+      "#diamond",
+      "#science",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://atlas-service-enews.web.cern.ch/2007-8/news_07-8/news_bcm.php",
+    "https://www-f9.ijs.si/~margan/Atlas/BCM/ATLAS_BCM_first_beams.pdf",
+    "https://pos.sissa.it/068/012/pdf",
+    "https://core.ac.uk/download/44193641.pdf",
+    "https://www.eurekalert.org/news-releases/646825",
+    "https://proceedings.jacow.org/IBIC2012/papers/tupa08.pdf"
+  ],
+  "images": [
+    {
+      "src": "676-mobile-phones-spooked-cern-s-diamond-guards-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Sindre Skrede",
+      "page": "https://commons.wikimedia.org/wiki/File:Atlas_detector_CERN_feb2007.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "676-mobile-phones-spooked-cern-s-diamond-guards-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+      "page": "https://commons.wikimedia.org/wiki/File:CERN_Collider,_France-Switzerland_(ASTER).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "676-mobile-phones-spooked-cern-s-diamond-guards-2.jpg",
+      "license": "CC BY 3.0",
+      "cls": "by",
+      "artist": "StultuS",
+      "page": "https://commons.wikimedia.org/wiki/File:Nokia_6310_(Type_NPE-4).jpg",
+      "credit": "Photo: StultuS, CC BY 3.0"
+    }
+  ]
+}
