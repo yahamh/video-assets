@@ -9000,7 +9000,11 @@
     "zernio_id": "6b0a80b1d5f454b7f513617e",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgWBDAzh7kT/"
+    }
   },
   "641-wordsworth-s-sister-wore-his-wedding-ring": {
     "at": "2026-11-30T00:00:00Z",
@@ -9009,7 +9013,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1562167489082576",
+      "instagram": "https://www.instagram.com/reel/DgWEiRKBboW/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7713748055979347218"
+    }
   },
   "642-shackleton-tossed-his-gold-into-the-snow": {
     "at": "2026-11-30T00:30:00Z",
@@ -9017,7 +9027,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=968894289418506",
+      "instagram": "https://www.instagram.com/reel/DgWH8uCIGCQ/"
+    }
   },
   "643-the-juicy-salif-s-gold-twin-dreads-lemons": {
     "at": "2026-11-30T01:00:00Z",
@@ -9025,7 +9040,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1084786941287068",
+      "instagram": "https://www.instagram.com/reel/DgWLVsGK_DE/"
+    }
   },
   "644-pharaoh-s-gold-statues-were-gilded-wood": {
     "at": "2026-11-30T01:30:00Z",
@@ -9033,7 +9053,12 @@
     "platforms": [
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgWOz-xuyJS/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7713770948817620232"
+    }
   },
   "645-gibson-s-sg-hid-its-knobs-under-diamonds": {
     "at": "2026-11-30T02:00:00Z",
@@ -9041,7 +9066,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1167290925738023",
+      "instagram": "https://www.instagram.com/reel/DgWSJ3wBjPq/"
+    }
   },
   "646-michelangelo-s-david-once-wore-gold": {
     "at": "2026-11-30T02:30:00Z",
@@ -9049,7 +9079,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2597929290700422",
+      "instagram": "https://www.instagram.com/reel/DgWVpmkByYr/"
+    }
   },
   "647-martin-s-diamond-guitar-is-a-star-map": {
     "at": "2026-11-30T03:00:00Z",
@@ -9059,14 +9094,25 @@
       "instagram",
       "tiktok",
       "youtube"
-    ]
+    ],
+    "status": "partial",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=3055910488117652",
+      "instagram": "https://www.instagram.com/reel/DgWZGwhi43r/",
+      "tiktok": "failed: You have created too many posts in the last 24 hours via the API. Please try posting directly in the TikTok app or wait before posting again.",
+      "youtube": "https://www.youtube.com/watch?v=ew5hgiXyK5o"
+    }
   },
   "648-the-medici-venus-had-golden-hair": {
     "at": "2026-11-30T03:30:00Z",
     "zernio_id": "6b0abae4408e645f8c299e30",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgWccmST8fv/"
+    }
   },
   "649-viking-age-wives-wore-their-husbands-savings": {
     "at": "2026-11-30T08:00:00Z",
@@ -9574,6 +9620,81 @@
     "zernio_id": "6b0cb90416ded6dfb8b60505",
     "platforms": [
       "instagram"
+    ]
+  },
+  "711-minecraft-s-diamond-began-as-an-emerald": {
+    "at": "2026-12-01T19:00:00Z",
+    "zernio_id": "6b0d07fc17bd817871a8a6c3",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "712-elvis-s-gold-suit-shed-gold": {
+    "at": "2026-12-01T19:30:00Z",
+    "zernio_id": "6b0d08019f2c7f95535034ff",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "713-diana-s-wedding-dress-hid-a-horseshoe": {
+    "at": "2026-12-01T20:00:00Z",
+    "zernio_id": "6b0d08049f2c7f955350350e",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  "714-california-s-name-came-from-fiction": {
+    "at": "2026-12-01T20:30:00Z",
+    "zernio_id": "6b0d080817bd817871a8a6fc",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok",
+      "youtube"
+    ]
+  },
+  "715-manhattan-s-pearl-street-held-no-pearls": {
+    "at": "2026-12-01T21:00:00Z",
+    "zernio_id": "6b0d080c17bd817871a8a715",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "716-pan-am-s-pilots-dressed-like-sea-captains": {
+    "at": "2026-12-01T21:30:00Z",
+    "zernio_id": "6b0d081078c99a748bfd81fd",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "717-youtube-s-diamond-award-has-no-diamond": {
+    "at": "2026-12-01T22:00:00Z",
+    "zernio_id": "6b0d0814a4b6e1cd7b410520",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "718-mario-s-coin-hunt-hit-300-billion": {
+    "at": "2026-12-01T22:30:00Z",
+    "zernio_id": "6b0d081817bd817871a8a733",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "719-every-total-eclipse-wears-a-diamond-ring": {
+    "at": "2026-12-01T23:00:00Z",
+    "zernio_id": "6b0d081ba4b6e1cd7b410555",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "youtube"
     ]
   },
   "ft-prongs-solitaire": {
