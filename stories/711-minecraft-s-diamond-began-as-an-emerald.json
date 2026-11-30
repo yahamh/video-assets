@@ -1,0 +1,167 @@
+{
+  "id": "711-minecraft-s-diamond-began-as-an-emerald",
+  "number": 711,
+  "title": "Minecraft's diamond began as an emerald",
+  "style": "gouache",
+  "topic": "minecraft diamond began as an emerald indev 0.31 january 2010 mojang renamed within two days emeralds villagers currency ruby carbon coal mohs 10",
+  "music": "music-711.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "emerald",
+    "cut": "emerald",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Minecraft's diamond began as an emerald.",
+    "gold": [
+      "diamond",
+      "emerald."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Minecraft's diamond began as an emerald.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Diamonds arrived in Minecraft in January 2010, in Indev version 0.31.",
+      "say": "Diamonds arrived in Minecraft in January twenty ten, in Indev version zero point three one.",
+      "scene": {
+        "kind": "title",
+        "text": "2010",
+        "sub": "Indev 0.31",
+        "piece": "stone",
+        "stone": "emerald",
+        "metal": "platinum",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "When the gem first appeared, the game called it an emerald.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "emerald",
+        "metal": "platinum",
+        "cut": "emerald",
+        "label": "Called an emerald"
+      }
+    },
+    {
+      "text": "Within two days, that emerald was renamed a diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "diamond",
+        "metal": "yellow",
+        "cut": "round",
+        "label": "Renamed a diamond"
+      }
+    },
+    {
+      "text": "Real emeralds came back later, as the villagers' trading currency.",
+      "scene": {
+        "kind": "real",
+        "src": "711-minecraft-s-diamond-began-as-an-emerald-0.jpg",
+        "fit": "card",
+        "label": "A raw emerald from Muzo, Colombia",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The villagers' currency was first planned to be a ruby.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "A ruby plan"
+      }
+    },
+    {
+      "text": "A real diamond is pure carbon, the same element as coal.",
+      "scene": {
+        "kind": "real",
+        "src": "711-minecraft-s-diamond-began-as-an-emerald-1.jpg",
+        "fit": "card",
+        "label": "A model of diamond's carbon crystal",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A diamond ranks 10 on the Mohs scale, the hardest natural mineral.",
+      "say": "A diamond ranks ten on the Mohs scale, the hardest natural mineral.",
+      "scene": {
+        "kind": "real",
+        "src": "711-minecraft-s-diamond-began-as-an-emerald-2.jpg",
+        "fit": "card",
+        "label": "Diamond crystals, Smithsonian collection",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Mojang, the game's maker, tells this story on its own pages.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Told by Mojang",
+        "cut": "cushion"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Minecraft's diamond began as an emerald. Diamonds arrived in Minecraft in January 2010, in Indev version 0.31. When the gem first appeared, the game called it an emerald. Within two days, that emerald was renamed a diamond. Real emeralds came back later, as the villagers' trading currency. The villagers' currency was first planned to be a ruby. A real diamond is pure carbon, the same element as coal. A diamond ranks 10 on the Mohs scale, the hardest natural mineral. Mojang, the game's maker, tells this story on its own pages.",
+    "hashtags": [
+      "#minecraft",
+      "#gaming",
+      "#diamonds",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.minecraft.net/pt-br/article/block-week-diamond-ore",
+    "https://www.minecraft.net/ko-kr/article/taking-inventory--diamond",
+    "https://minecraft.fandom.com/wiki/Diamond",
+    "https://minecraft.fandom.com/wiki/Emerald",
+    "https://www.tynker.com/minecraft/items/view/ruby/",
+    "https://www.gia.edu/diamond/gem-overview",
+    "https://www.britannica.com/topic/diamond-gemstone",
+    "https://rocksminerals.flexiblelearning.auckland.ac.nz/minerals/diamond.html"
+  ],
+  "images": [
+    {
+      "src": "711-minecraft-s-diamond-began-as-an-emerald-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Géry PARENT",
+      "page": "https://commons.wikimedia.org/wiki/File:Beryl,_calcite.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "711-minecraft-s-diamond-began-as-an-emerald-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "MartinThoma",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond-crystal-structure.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "711-minecraft-s-diamond-began-as-an-emerald-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Smithsonian Institution",
+      "page": "https://commons.wikimedia.org/wiki/File:Colorado_Diamond_Crystal,_Freedom_Diamond,_Uncle_Sam_Diamond,_Canary_Diamond.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "719-every-total-eclipse-wears-a-diamond-ring",
+  "number": 719,
+  "title": "Every total eclipse wears a diamond ring",
+  "style": "deco",
+  "topic": "total eclipse diamond ring effect last spot of sunlight corona baily's beads francis baily jedburgh scotland may 15 1836 halley 1715 shines twice before and after totality beads last seconds",
+  "music": "music-719.wav",
+  "piece": {
+    "piece": "ring",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Every total eclipse wears a diamond ring.",
+    "gold": [
+      "eclipse",
+      "diamond",
+      "ring."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Every total eclipse wears a diamond ring.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "As totality begins, the last spot of sunlight looks like a diamond.",
+      "scene": {
+        "kind": "real",
+        "src": "719-every-total-eclipse-wears-a-diamond-ring-0.jpg",
+        "fit": "card",
+        "label": "The diamond ring effect, 2024",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The ring is the Sun's glowing corona around the dark Moon.",
+      "scene": {
+        "kind": "real",
+        "src": "719-every-total-eclipse-wears-a-diamond-ring-1.jpg",
+        "fit": "card",
+        "label": "A total eclipse, 2017, NASA",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Just before it, sunlight shines through valleys on the Moon's rim.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Valleys on the Moon",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "That light breaks into a string of bright beads.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A string of beads",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "They are called Baily's beads, after the English astronomer Francis Baily.",
+      "say": "They are called Bailey's beads, after the English astronomer Francis Bailey.",
+      "scene": {
+        "kind": "real",
+        "src": "719-every-total-eclipse-wears-a-diamond-ring-2.jpg",
+        "fit": "card",
+        "label": "Baily's beads, 2017 eclipse",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Baily saw them over Jedburgh, Scotland, on May 15, 1836.",
+      "say": "Bailey saw them over Jedburgh, Scotland, on May fifteenth, eighteen thirty six.",
+      "scene": {
+        "kind": "title",
+        "text": "1836",
+        "sub": "Jedburgh",
+        "piece": "ring",
+        "stone": null,
+        "metal": "platinum"
+      }
+    },
+    {
+      "text": "Edmond Halley had spotted the effect earlier, in 1715.",
+      "say": "Edmond Halley had spotted the effect earlier, in seventeen fifteen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Halley, 1715",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The diamond ring shines twice, just before totality and just after it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Shines twice",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The beads last only a few seconds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Only seconds"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Every total eclipse wears a diamond ring. As totality begins, the last spot of sunlight looks like a diamond. The ring is the Sun's glowing corona around the dark Moon. Just before it, sunlight shines through valleys on the Moon's rim. That light breaks into a string of bright beads. They are called Baily's beads, after the English astronomer Francis Baily. Baily saw them over Jedburgh, Scotland, on May 15, 1836. Edmond Halley had spotted the effect earlier, in 1715. The diamond ring shines twice, just before totality and just after it. The beads last only a few seconds.",
+    "hashtags": [
+      "#eclipse",
+      "#diamondring",
+      "#astronomy",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://science.nasa.gov/image-article/apod-2015-march-28-diamond-rings-and-bailys-beads/",
+    "https://en.wikipedia.org/wiki/Baily%27s_beads",
+    "https://earthsky.org/space/this-date-in-science-bailys-beads-discovered/",
+    "https://www.timeanddate.com/eclipse/bailys-beads.html",
+    "https://www.popsci.com/eclipse-diamond-ring/",
+    "https://annex.exploratorium.edu/eclipse/what2.html",
+    "https://www.space.com/37744-eclipse-phenomena.html"
+  ],
+  "images": [
+    {
+      "src": "719-every-total-eclipse-wears-a-diamond-ring-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "LostXOR",
+      "page": "https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "719-every-total-eclipse-wears-a-diamond-ring-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Aubrey Gemignani",
+      "page": "https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse_(NHQ201708210100)_-_square_crop.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "719-every-total-eclipse-wears-a-diamond-ring-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "National Park Service/Jacob W. Frank, Craters of the Moon National Monument & Preserve",
+      "page": "https://commons.wikimedia.org/wiki/File:Baily's_beads_Total_Eclipse_2017_(36670128730).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

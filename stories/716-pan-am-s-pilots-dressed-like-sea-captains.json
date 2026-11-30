@@ -1,0 +1,172 @@
+{
+  "id": "716-pan-am-s-pilots-dressed-like-sea-captains",
+  "number": 716,
+  "title": "Pan Am's pilots dressed like sea captains",
+  "style": "deco",
+  "topic": "pan am pilots dressed like sea captains gold sleeve stripes four stripes captain three first officer juan trippe merchant marine of the air flying boat crews naval officers clippers sikorsky s-40 american clipper 1931",
+  "music": "music-716.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Pan Am's pilots dressed like sea captains.",
+    "gold": [
+      "pilots",
+      "sea",
+      "captains."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Pan Am's pilots dressed like sea captains.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Before the 1930s, airline pilots wore leftover First World War flying gear.",
+      "say": "Before the nineteen thirties, airline pilots wore leftover First World War flying gear.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Leftover flying gear",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Founder Juan Trippe wanted a merchant marine of the air.",
+      "scene": {
+        "kind": "real",
+        "src": "716-pan-am-s-pilots-dressed-like-sea-captains-0.jpg",
+        "fit": "card",
+        "label": "A China Clipper over San Francisco",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So Pan Am's flying-boat crews dressed almost like naval officers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Dressed like officers",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Gold stripes on the sleeve showed each pilot's rank.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Gold sleeve stripes"
+      }
+    },
+    {
+      "text": "Four stripes meant captain, the same as a navy captain.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Four stripes",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Three stripes marked a first officer, as in the navy.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Three stripes",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Its planes were called Clippers, after fast sailing ships of the 1800s.",
+      "say": "Its planes were called Clippers, after fast sailing ships of the eighteen hundreds.",
+      "scene": {
+        "kind": "real",
+        "src": "716-pan-am-s-pilots-dressed-like-sea-captains-1.jpg",
+        "fit": "card",
+        "label": "A Pan Am Clipper, Guam, about 1936",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The first, the Sikorsky S-40 American Clipper, flew in 1931.",
+      "say": "The first, the Sikorsky S forty American Clipper, flew in nineteen thirty one.",
+      "scene": {
+        "kind": "title",
+        "text": "1931",
+        "sub": "American Clipper",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Other airlines copied the look, and four stripes still mean captain.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Still four stripes",
+        "cut": "oval"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Pan Am's pilots dressed like sea captains. Before the 1930s, airline pilots wore leftover First World War flying gear. Founder Juan Trippe wanted a merchant marine of the air. So Pan Am's flying-boat crews dressed almost like naval officers. Gold stripes on the sleeve showed each pilot's rank. Four stripes meant captain, the same as a navy captain. Three stripes marked a first officer, as in the navy. Its planes were called Clippers, after fast sailing ships of the 1800s. The first, the Sikorsky S-40 American Clipper, flew in 1931. Other airlines copied the look, and four stripes still mean captain.",
+    "hashtags": [
+      "#panam",
+      "#aviation",
+      "#goldstripes",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Airline_pilot_uniforms",
+    "https://www.pilotmall.com/blogs/news/pilot-uniform-guide",
+    "https://johnnyjet.com/ask-pilot-spencer-pilots-uniform/",
+    "https://wahsonline.com/?p=8044",
+    "https://www.historynet.com/?p=13760900",
+    "https://scholar.library.miami.edu/digital/exhibits/show/legacy",
+    "https://en.wikipedia.org/wiki/Pan_Am"
+  ],
+  "images": [
+    {
+      "src": "716-pan-am-s-pilots-dressed-like-sea-captains-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Sunderland, Clyde H. , aerial photographer",
+      "page": "https://commons.wikimedia.org/wiki/File:China_Clipper_over_San_Francisco.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "716-pan-am-s-pilots-dressed-like-sea-captains-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "US Government",
+      "page": "https://commons.wikimedia.org/wiki/File:Sikorsky_S-42_Clipper_at_Guam.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "712-elvis-s-gold-suit-shed-gold",
+  "number": 712,
+  "title": "Elvis's gold suit shed gold",
+  "style": "jewelbox",
+  "topic": "elvis presley gold suit 1957 colonel tom parker nudie cohn tailor shop march 28 chicago international amphitheatre 12000 gold spangles flaked off knees heavy hot three times gold jacket black trousers graceland memphis",
+  "music": "music-712.wav",
+  "piece": {
+    "piece": "necklace",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Elvis's gold suit shed gold.",
+    "gold": [
+      "suit",
+      "shed",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Elvis's gold suit shed gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1957, Elvis's manager had a gold suit made for the stage.",
+      "say": "In nineteen fifty seven, Elvis's manager had a gold suit made for the stage.",
+      "scene": {
+        "kind": "real",
+        "src": "712-elvis-s-gold-suit-shed-gold-0.jpg",
+        "fit": "card",
+        "label": "Elvis in a 1957 film publicity photo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It came from the tailor shop of Nudie Cohn.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Nudie's shop",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He first wore the full suit on March 28, 1957, in Chicago.",
+      "say": "He first wore the full suit on March twenty eighth, nineteen fifty seven, in Chicago.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "First night, Chicago",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "About 12,000 people were there, at the International Amphitheatre.",
+      "say": "About twelve thousand people were there, at the International Amphitheatre.",
+      "scene": {
+        "kind": "title",
+        "text": "12,000",
+        "sub": "In the crowd",
+        "piece": "necklace",
+        "stone": null,
+        "metal": "yellow"
+      }
+    },
+    {
+      "text": "When he dropped to his knees, gold spangles flaked off.",
+      "scene": {
+        "kind": "real",
+        "src": "712-elvis-s-gold-suit-shed-gold-1.jpg",
+        "fit": "card",
+        "label": "Elvis on stage, 1956",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The cloth was also too heavy and hot to perform in.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Heavy and hot",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "He wore the full suit on stage only three times.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Only three times",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "After that, he mostly wore the gold jacket with black trousers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Jacket and trousers"
+      }
+    },
+    {
+      "text": "The suit is kept at Graceland in Memphis.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Kept at Graceland",
+        "cut": "round",
+        "petals": 8
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Elvis's gold suit shed gold. In 1957, Elvis's manager had a gold suit made for the stage. It came from the tailor shop of Nudie Cohn. He first wore the full suit on March 28, 1957, in Chicago. About 12,000 people were there, at the International Amphitheatre. When he dropped to his knees, gold spangles flaked off. The cloth was also too heavy and hot to perform in. He wore the full suit on stage only three times. After that, he mostly wore the gold jacket with black trousers. The suit is kept at Graceland in Memphis.",
+    "hashtags": [
+      "#elvis",
+      "#elvispresley",
+      "#goldsuit",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.biography.com/musicians/a70397036/elvis-presley-gold-lame-suit-true-story",
+    "https://www.elvispresleymusic.com.au/elvis-presley-1957.html",
+    "https://antiquetrader.com/collectibles/elvis-presley-still-a-style-icon",
+    "https://islandinthecity.substack.com/p/nothing-gold-can-stay",
+    "https://www.thecurrent.org/feature/2015/10/09/meeting-manuel-a-bedazzling-visit-with-a-nashville-legend",
+    "https://fashion2fiber.osu.edu/exhibits/show/fashion-and-music/like-a-rhinestone-cowboy--coun/manuel-american-designs",
+    "https://cabinetmagazine.org/issues/40/bracewell.php",
+    "https://www.smithsonianmag.com/arts-culture/how-rhinestone-cowboy-from-ukraine-left-his-mark-on-music-world-180982138/",
+    "https://en.wikipedia.org/wiki/Nudie_Cohn",
+    "https://nudieaday.blogspot.com/2009/07/famous-10000-gold-lame-nudie-suit.html"
+  ],
+  "images": [
+    {
+      "src": "712-elvis-s-gold-suit-shed-gold-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Metro-Goldwyn-Mayer, Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- BIOG",
+      "page": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "712-elvis-s-gold-suit-shed-gold-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Uncredited",
+      "page": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_-_TV_Radio_Mirror,_March_1957_01.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

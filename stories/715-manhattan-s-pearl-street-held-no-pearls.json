@@ -1,0 +1,170 @@
+{
+  "id": "715-manhattan-s-pearl-street-held-no-pearls",
+  "number": 715,
+  "title": "Manhattan's Pearl Street held no pearls",
+  "style": "jewelbox",
+  "topic": "manhattan pearl street held no pearls paerlstraet dutch lenape oyster shells shell middens paved oyster shells east river landfill fraunces tavern 54 pearl street edison pearl street station 1882",
+  "music": "music-715.wav",
+  "piece": {
+    "piece": "pearl",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Manhattan's Pearl Street held no pearls.",
+    "gold": [
+      "Pearl",
+      "pearls."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Manhattan's Pearl Street held no pearls.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The name is a direct translation of the Dutch Paerlstraet.",
+      "say": "The name is a direct translation of the Dutch word, pearl straat.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A Dutch name",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Heaps of oyster shells left by the Lenape lined the shore.",
+      "scene": {
+        "kind": "real",
+        "src": "715-manhattan-s-pearl-street-held-no-pearls-0.jpg",
+        "fit": "card",
+        "label": "A prehistoric oyster shell heap",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The street was named for those shell heaps.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Named for shells",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Dutch settlers were disappointed that the oysters made no pearls.",
+      "scene": {
+        "kind": "real",
+        "src": "715-manhattan-s-pearl-street-held-no-pearls-1.jpg",
+        "fit": "card",
+        "label": "New Amsterdam in 1660, Castello Plan",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The street was later paved with oyster shells.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Paved with shells"
+      }
+    },
+    {
+      "text": "The street first ran along the East River shoreline.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "By the river",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Landfill later pushed the river east and left it inland.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Landfill"
+      }
+    },
+    {
+      "text": "Fraunces Tavern stands at 54 Pearl Street.",
+      "say": "Fraunces Tavern stands at fifty four Pearl Street.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Number fifty four",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Edison's Pearl Street Station began supplying electricity there in 1882.",
+      "say": "Edison's Pearl Street Station began supplying electricity there in eighteen eighty two.",
+      "scene": {
+        "kind": "title",
+        "text": "1882",
+        "sub": "Edison's station",
+        "piece": "pearl",
+        "stone": null,
+        "metal": "platinum"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Manhattan's Pearl Street held no pearls. The name is a direct translation of the Dutch Paerlstraet. Heaps of oyster shells left by the Lenape lined the shore. The street was named for those shell heaps. Dutch settlers were disappointed that the oysters made no pearls. The street was later paved with oyster shells. The street first ran along the East River shoreline. Landfill later pushed the river east and left it inland. Fraunces Tavern stands at 54 Pearl Street. Edison's Pearl Street Station began supplying electricity there in 1882.",
+    "hashtags": [
+      "#newyork",
+      "#pearls",
+      "#manhattan",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://downtownny.com/news/oyster-history-downtown/",
+    "https://www.nypl.org/blog/2011/06/01/history-half-shell-intertwined-story-new-york-city-and-its-oysters",
+    "https://frauncestavernmuseum.org/pearls-of-old-new-york",
+    "https://en.wikipedia.org/wiki/Pearl_Street_(Manhattan)",
+    "https://downtownny.com/news/downtown-street-names-history/",
+    "https://forgotten-ny.com/?p=75194",
+    "https://archive.archaeology.org/online/features/nycolonial/name.html",
+    "https://ethw.org/Milestones:Pearl_Street_Station,_1882",
+    "https://en.wikipedia.org/wiki/Pearl_Street_Station"
+  ],
+  "images": [
+    {
+      "src": "715-manhattan-s-pearl-street-held-no-pearls-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Shell_mountain_of_prehistoric_oysters_(CHS-2701).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "715-manhattan-s-pearl-street-held-no-pearls-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Wolcott Adams (1874–1925) and I.N. Phelps Stokes (1867–1944)",
+      "page": "https://commons.wikimedia.org/wiki/File:Castelloplan.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

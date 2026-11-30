@@ -1,0 +1,164 @@
+{
+  "id": "713-diana-s-wedding-dress-hid-a-horseshoe",
+  "number": 713,
+  "title": "Diana's wedding dress hid a horseshoe",
+  "style": "deco",
+  "topic": "diana wedding dress 1981 david elizabeth emanuel tore up design two guards studio spare dress gold horseshoe 18 karat white diamonds queen mary lace train 25 feet something blue bow",
+  "music": "music-713.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Diana's wedding dress hid a horseshoe.",
+    "gold": [
+      "dress",
+      "horseshoe."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Diana's wedding dress hid a horseshoe.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "David and Elizabeth Emanuel designed it for the 1981 royal wedding.",
+      "say": "David and Elizabeth Emanuel designed it for the nineteen eighty one royal wedding.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "The Emanuels",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "They ripped up the design so no one else saw it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "A secret design",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Two guards watched their studio every night.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Two night guards",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "A spare dress was made in case the design leaked.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A spare dress"
+      }
+    },
+    {
+      "text": "They sewed a tiny gold horseshoe into the dress for luck.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A gold horseshoe",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "It was 18 karat gold, set with white diamonds.",
+      "say": "It was eighteen karat gold, set with white diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Set with diamonds",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The antique lace had once belonged to Queen Mary.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Queen Mary's lace",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The train was 25 feet long, the longest in royal history.",
+      "say": "The train was twenty five feet long, the longest in royal history.",
+      "scene": {
+        "kind": "real",
+        "src": "713-diana-s-wedding-dress-hid-a-horseshoe-0.jpg",
+        "fit": "card",
+        "label": "The royal wedding portrait, 1981",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Diana's something blue was a small bow in the waistband.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Something blue",
+        "cut": "round",
+        "petals": 8
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Diana's wedding dress hid a horseshoe. David and Elizabeth Emanuel designed it for the 1981 royal wedding. They ripped up the design so no one else saw it. Two guards watched their studio every night. A spare dress was made in case the design leaked. They sewed a tiny gold horseshoe into the dress for luck. It was 18 karat gold, set with white diamonds. The antique lace had once belonged to Queen Mary. The train was 25 feet long, the longest in royal history. Diana's something blue was a small bow in the waistband.",
+    "hashtags": [
+      "#princessdiana",
+      "#weddingdress",
+      "#royalwedding",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wedding_dress_of_Lady_Diana_Spencer",
+    "https://www.biography.com/royalty/princess-diana-wedding-dress-facts",
+    "https://www.theknot.com/content/princess-diana-wedding-dress",
+    "https://www.hellomagazine.com/brides/20201115100875/princess-diana-wedding-dress-secrets-david-emanuel/",
+    "https://www.aol.com/princess-diana-iconic-wedding-dress-153723436.html",
+    "https://www.foxnews.com/entertainment/princess-dianas-wedding-dress-designer-recalls-heart-stopping-moment-ceremony"
+  ],
+  "images": [
+    {
+      "src": "713-diana-s-wedding-dress-hid-a-horseshoe-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "United Press International",
+      "page": "https://commons.wikimedia.org/wiki/File:Wedding_of_Prince_Charles_and_Lady_Diana.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
