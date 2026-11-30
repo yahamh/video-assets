@@ -1,0 +1,172 @@
+{
+  "id": "729-betty-white-refused-his-diamond-ring",
+  "number": 729,
+  "title": "Betty White refused his diamond ring",
+  "style": "gouache",
+  "topic": "betty white allen ludden password game show 1961 proposed within weeks joke asked for a year gold ring set with diamonds wore it on a chain around his neck stuffed bunny earrings easter said yes june 14 1963 sands hotel las vegas",
+  "music": "music-729.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Betty White refused his diamond ring.",
+    "gold": [
+      "refused",
+      "diamond",
+      "ring."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Betty White refused his diamond ring.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1961, Betty White was a guest on the game show Password.",
+      "say": "In nineteen sixty one, Betty White was a guest on the game show Password.",
+      "scene": {
+        "kind": "real",
+        "src": "729-betty-white-refused-his-diamond-ring-0.jpg",
+        "fit": "card",
+        "label": "Allen Ludden hosting Password, 1971",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its host, Allen Ludden, began proposing within weeks.",
+      "scene": {
+        "kind": "real",
+        "src": "729-betty-white-refused-his-diamond-ring-1.jpg",
+        "fit": "card",
+        "label": "Allen Ludden, center, on Stumpers, 1976",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She took it for a joke, and he asked for a year.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "He kept asking",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "So he bought a gold ring set with diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "metal": "yellow",
+        "label": "A gold ring with diamonds",
+        "stone": "diamond",
+        "stones": 9
+      }
+    },
+    {
+      "text": "She gave it back, so he wore it himself on a chain.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "metal": "yellow",
+        "label": "On a chain",
+        "stone": "diamond",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Around Easter, he sent her a stuffed bunny wearing earrings.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "A stuffed bunny",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "When he called that night, she said yes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "She said yes",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "She later joked that the bunny had won her over.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "The bunny won"
+      }
+    },
+    {
+      "text": "They married in 1963 at the Sands Hotel in Las Vegas.",
+      "say": "They married in nineteen sixty three at the Sands Hotel in Las Vegas.",
+      "scene": {
+        "kind": "title",
+        "text": "1963",
+        "sub": "The Sands Hotel",
+        "piece": "band",
+        "stone": null,
+        "metal": "yellow"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Betty White refused his diamond ring. In 1961, Betty White was a guest on the game show Password. Its host, Allen Ludden, began proposing within weeks. She took it for a joke, and he asked for a year. So he bought a gold ring set with diamonds. She gave it back, so he wore it himself on a chain. Around Easter, he sent her a stuffed bunny wearing earrings. When he called that night, she said yes. She later joked that the bunny had won her over. They married in 1963 at the Sands Hotel in Las Vegas.",
+    "hashtags": [
+      "#bettywhite",
+      "#allenludden",
+      "#diamondring",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.foxnews.com/entertainment/betty-white-allen-ludden-look-romance",
+    "https://www.cheatsheet.com/entertainment/moment-betty-white-decided-marry-allen-ludden.html",
+    "https://www.yahoo.com/entertainment/betty-whites-lasting-love-story-120000406.html",
+    "https://wegotthiscovered.com/tv/a-look-at-betty-white-and-allen-luddens-fairytale-romance/",
+    "https://www.nickiswift.com/370554/the-truth-about-betty-whites-marriage-to-allen-ludden",
+    "https://www.thelist.com/366926/inside-betty-whites-marriage-with-late-husband-allen-ludden",
+    "https://news.amomama.com/298473-betty-whites-spouse-wore-ring-a-chain-hi.html",
+    "https://en.wikipedia.org/wiki/Allen_Ludden"
+  ],
+  "images": [
+    {
+      "src": "729-betty-white-refused-his-diamond-ring-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "ABC",
+      "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Montgomery_Allen_Ludden_Password_1971.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "729-betty-white-refused-his-diamond-ring-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NBC",
+      "page": "https://commons.wikimedia.org/wiki/File:Stumpers_Mike_Farrell_Allen_Ludden_Jamie_Farr_1976.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

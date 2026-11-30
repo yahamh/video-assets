@@ -1,0 +1,180 @@
+{
+  "id": "736-newton-s-alchemy-papers-sold-in-two-days",
+  "number": 736,
+  "title": "Newton's alchemy papers sold in two days",
+  "style": "jewelbox",
+  "topic": "isaac newton alchemy papers sotheby's july 1936 two day sale keynes nearly missed last minute bought alchemy papers last of the magicians reassembled half left to king's college cambridge turn base metals into gold",
+  "music": "music-736.wav",
+  "piece": {
+    "piece": "necklace",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Newton's alchemy papers sold in two days.",
+    "gold": [
+      "alchemy",
+      "papers",
+      "two",
+      "days."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Newton's alchemy papers sold in two days.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Isaac Newton worked on alchemy for more than thirty years.",
+      "scene": {
+        "kind": "real",
+        "src": "736-newton-s-alchemy-papers-sold-in-two-days-0.jpg",
+        "fit": "card",
+        "label": "A page of Newton's alchemy notes",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its dream was to turn base metals into gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Base metals into gold"
+      }
+    },
+    {
+      "text": "His papers then stayed in his family for nearly two centuries.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Two centuries in the family",
+        "stones": 9
+      }
+    },
+    {
+      "text": "In July 1936, they were sold at Sotheby's in London.",
+      "say": "In July nineteen thirty six, they were sold at Sotheby's in London.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Sotheby's, London"
+      }
+    },
+    {
+      "text": "The economist John Maynard Keynes nearly missed the sale.",
+      "say": "The economist John Maynard Kaynz nearly missed the sale.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Keynes nearly missed it",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He learned of it at the last minute.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "The last minute",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "He bought mostly the alchemy papers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "The alchemy papers",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "He called Newton the last of the magicians.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "The last magician",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Keynes reassembled about half of them and left them to King's College.",
+      "say": "Kaynz reassembled about half of them and left them to King's College.",
+      "scene": {
+        "kind": "real",
+        "src": "736-newton-s-alchemy-papers-sold-in-two-days-1.jpg",
+        "fit": "card",
+        "label": "Newton's copy of an alchemy text",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The whole sale lasted two days in July 1936.",
+      "say": "The whole sale lasted two days in July nineteen thirty six.",
+      "scene": {
+        "kind": "title",
+        "text": "1936",
+        "sub": "Two days at Sotheby's",
+        "piece": "necklace",
+        "stone": null,
+        "metal": "yellow"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Newton's alchemy papers sold in two days. Isaac Newton worked on alchemy for more than thirty years. Its dream was to turn base metals into gold. His papers then stayed in his family for nearly two centuries. In July 1936, they were sold at Sotheby's in London. The economist John Maynard Keynes nearly missed the sale. He learned of it at the last minute. He bought mostly the alchemy papers. He called Newton the last of the magicians. Keynes reassembled about half of them and left them to King's College. The whole sale lasted two days in July 1936.",
+    "hashtags": [
+      "#isaacnewton",
+      "#alchemy",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.neh.gov/humanities/2011/januaryfebruary/feature/newton-the-last-magician",
+    "https://press.princeton.edu/node/5578",
+    "https://newsinfo.iu.edu/news-archive/19824.html",
+    "https://newtonproject.ox.ac.uk/history-of-newtons-papers/sotheby-sale",
+    "https://www.sciencehistory.org/stories/magazine/the-newton-mess/",
+    "https://mathshistory.st-andrews.ac.uk/Extras/Keynes_Newton/"
+  ],
+  "images": [
+    {
+      "src": "736-newton-s-alchemy-papers-sold-in-two-days-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Isaac Newton",
+      "page": "https://commons.wikimedia.org/wiki/File:Isaac_Newton_alchemical_manuscript_page_AQ17_(2).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "736-newton-s-alchemy-papers-sold-in-two-days-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Starkey, George, 1627-1665; Newton, Isaac, 1642-1727",
+      "page": "https://commons.wikimedia.org/wiki/File:Isaac_Newton's_copy_of_the_Preparation_of_the_(Sophick)_Mercury_for_the_(Philosophers')_Stone_-_DPLA_-_f9e193b02eeba666478f5ee43ba60a64_(page_4).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

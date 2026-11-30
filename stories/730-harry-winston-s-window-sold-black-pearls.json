@@ -1,0 +1,178 @@
+{
+  "id": "730-harry-winston-s-window-sold-black-pearls",
+  "number": 730,
+  "title": "Harry Winston's window sold black pearls",
+  "style": "jewelbox",
+  "topic": "harry winston fifth avenue window tahitian black pearls assael swiss watches bartered for pearls japan 1973 marutea atoll few believed non white pearls would sell first strand sold in a week magazine ads pearl king 1993 sotheby's record strand",
+  "music": "music-730.wav",
+  "piece": {
+    "piece": "strand",
+    "tone": "black",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Harry Winston's window sold black pearls.",
+    "gold": [
+      "Winston's",
+      "black",
+      "pearls."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Harry Winston's window sold black pearls.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "After the war, one family held thousands of unsold Swiss watches.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "metal": "platinum",
+        "label": "Unsold Swiss watches",
+        "stone": "diamond"
+      }
+    },
+    {
+      "text": "Japan had no cash, so the watches were swapped for pearls.",
+      "scene": {
+        "kind": "piece",
+        "piece": "strand",
+        "metal": "yellow",
+        "label": "Watches for pearls",
+        "tone": "white"
+      }
+    },
+    {
+      "text": "In 1973, their son began producing Tahitian black pearls.",
+      "say": "In nineteen seventy three, their son began producing Tahitian black pearls.",
+      "scene": {
+        "kind": "real",
+        "src": "730-harry-winston-s-window-sold-black-pearls-0.jpg",
+        "fit": "card",
+        "label": "A black-lipped pearl oyster",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Few believed anyone would pay for pearls that were not white.",
+      "scene": {
+        "kind": "piece",
+        "piece": "pearl",
+        "metal": "yellow",
+        "label": "Few believed",
+        "tone": "black"
+      }
+    },
+    {
+      "text": "He took his first strands to his friend, Harry Winston.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "A friend in New York"
+      }
+    },
+    {
+      "text": "Winston put them in his Fifth Avenue window in New York.",
+      "scene": {
+        "kind": "real",
+        "src": "730-harry-winston-s-window-sold-black-pearls-1.jpg",
+        "fit": "card",
+        "label": "A Harry Winston boutique, today",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The first strand sold in about a week.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Sold in a week"
+      }
+    },
+    {
+      "text": "Magazine ads followed, and soon wealthy women across Manhattan wore them.",
+      "scene": {
+        "kind": "piece",
+        "piece": "strand",
+        "metal": "yellow",
+        "label": "Manhattan wore them",
+        "tone": "cream"
+      }
+    },
+    {
+      "text": "The press nicknamed him the Pearl King.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "The Pearl King",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In 1993, one of his strands set a record at Sotheby's.",
+      "say": "In nineteen ninety three, one of his strands set a record at Sotheby's.",
+      "scene": {
+        "kind": "title",
+        "text": "1993",
+        "sub": "A record strand",
+        "piece": "strand",
+        "stone": null,
+        "metal": "platinum",
+        "tone": "black"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Harry Winston's window sold black pearls. After the war, one family held thousands of unsold Swiss watches. Japan had no cash, so the watches were swapped for pearls. In 1973, their son began producing Tahitian black pearls. Few believed anyone would pay for pearls that were not white. He took his first strands to his friend, Harry Winston. Winston put them in his Fifth Avenue window in New York. The first strand sold in about a week. Magazine ads followed, and soon wealthy women across Manhattan wore them. The press nicknamed him the Pearl King. In 1993, one of his strands set a record at Sotheby's.",
+    "hashtags": [
+      "#harrywinston",
+      "#blackpearls",
+      "#tahitianpearls",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.cijintl.com/Magazine-2433-ASSAEL.html",
+    "https://money.cnn.com/magazines/fortune/fortune_archive/1999/12/20/270541/index.htm",
+    "https://www.jta.org/?p=439305",
+    "https://nationaljeweler.com/articles/9878-pearl-pioneer-salvador-assael-is-revealed-in-new-short-film",
+    "https://www.jckonline.com/editorial-article/black-pearl-jewelry/",
+    "https://katerinaperez.com/ru/articles/assael-korol-zhemchuga",
+    "https://4cs.gia.edu/en-us/blog/history-cultured-pearls-part-two-south-seas-tahiti/",
+    "https://rapaport.com/?p=16941",
+    "https://www.jckonline.com/editorial-article/pearl-legend-salvador-assael-dies/"
+  ],
+  "images": [
+    {
+      "src": "730-harry-winston-s-window-sold-black-pearls-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Dimitri Brosens",
+      "page": "https://commons.wikimedia.org/wiki/File:Pinctada_margaritifera_484773964.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "730-harry-winston-s-window-sold-black-pearls-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Kürschner ( talk ) 16:34, 16 January 2026 (UTC)",
+      "page": "https://commons.wikimedia.org/wiki/File:Harry_Winston,_K%C3%B6nigsallee,_D%C3%BCsseldorf,_Januar_2026.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
