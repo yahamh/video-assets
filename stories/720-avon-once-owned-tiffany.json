@@ -1,0 +1,173 @@
+{
+  "id": "720-avon-once-owned-tiffany",
+  "number": 720,
+  "title": "Avon once owned Tiffany",
+  "style": "gouache",
+  "topic": "avon owned tiffany late 1970s door to door cosmetics fifth avenue jeweler costume jewelry line cheaper goods customers complained quality 1984 sold group led by tiffany chairman chaney public again 1987",
+  "music": "music-720.wav",
+  "piece": {
+    "piece": "bracelet",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Avon once owned Tiffany.",
+    "gold": [
+      "Avon",
+      "Tiffany."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Avon once owned Tiffany.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Avon was the cosmetics company that sold door to door.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Door to door",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Tiffany was the famous jeweler on Fifth Avenue.",
+      "scene": {
+        "kind": "real",
+        "src": "720-avon-once-owned-tiffany-0.jpg",
+        "fit": "card",
+        "label": "Tiffany's flagship, Fifth Avenue",
+        "credit": "Photo: ajay_suresh, CC BY 2.0"
+      }
+    },
+    {
+      "text": "In the late 1970s, Avon bought Tiffany.",
+      "say": "In the late nineteen seventies, Avon bought Tiffany.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Bought Tiffany",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Avon's own jewelry line had begun in the early 1970s.",
+      "say": "Avon's own jewelry line had begun in the early nineteen seventies.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A new jewelry line",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Within a few years, it was among the world's largest.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Among the largest"
+      }
+    },
+    {
+      "text": "Under Avon, Tiffany began stocking cheaper goods.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Cheaper goods",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Customers complained that quality and service were slipping.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Complaints"
+      }
+    },
+    {
+      "text": "In 1984, Avon sold Tiffany.",
+      "say": "In nineteen eighty four, Avon sold Tiffany.",
+      "scene": {
+        "kind": "title",
+        "text": "1984",
+        "sub": "Sold",
+        "piece": "bracelet",
+        "stone": null,
+        "metal": "platinum"
+      }
+    },
+    {
+      "text": "The buyers were a group led by Tiffany's own chairman.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Led by its chairman",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "In 1987, Tiffany went public again.",
+      "say": "In nineteen eighty seven, Tiffany went public again.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Public again",
+        "cut": "emerald"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Avon once owned Tiffany. Avon was the cosmetics company that sold door to door. Tiffany was the famous jeweler on Fifth Avenue. In the late 1970s, Avon bought Tiffany. Avon's own jewelry line had begun in the early 1970s. Within a few years, it was among the world's largest. Under Avon, Tiffany began stocking cheaper goods. Customers complained that quality and service were slipping. In 1984, Avon sold Tiffany. The buyers were a group led by Tiffany's own chairman. In 1987, Tiffany went public again. Photo: ajay_suresh, CC BY 2.0.",
+    "hashtags": [
+      "#tiffany",
+      "#avon",
+      "#jewelryhistory",
+      "#jewelrystory",
+      "#brandhistory"
+    ]
+  },
+  "sources": [
+    "https://time.com/archive/6860553/retailing-avon-puts-tiffany-up-for-grabs/",
+    "https://tollbit.time.com/archive/6846009/business-avon-calling/",
+    "https://en.wikipedia.org/wiki/Tiffany_%26_Co.",
+    "https://www.encyclopedia.com/books/politics-and-business-magazines/tiffany-co-0",
+    "https://encyclopedia.com/fashion/news-wires-white-papers-and-books/tiffany-company",
+    "https://www.encyclopedia.com/social-sciences-and-law/economics-business-and-labor/businesses-and-occupations/avon-products-inc",
+    "https://www.avon.com/avon-timeline"
+  ],
+  "images": [
+    {
+      "src": "720-avon-once-owned-tiffany-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "ajay_suresh",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiffany_%26_Co._flagship_store_(53872772975).jpg",
+      "credit": "Photo: ajay_suresh, CC BY 2.0"
+    }
+  ]
+}

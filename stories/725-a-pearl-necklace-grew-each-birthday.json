@@ -1,0 +1,172 @@
+{
+  "id": "725-a-pearl-necklace-grew-each-birthday",
+  "number": 725,
+  "title": "A pearl necklace grew each birthday",
+  "style": "deco",
+  "topic": "add-a-pearl necklace juergens andersen chicago 1915 paul juergens german silversmith 1854 natural pearls importer a pearl for each birthday holiday milestone spread the cost",
+  "music": "music-725.wav",
+  "piece": {
+    "piece": "strand",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A pearl necklace grew each birthday.",
+    "gold": [
+      "pearl",
+      "necklace",
+      "birthday."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A pearl necklace grew each birthday.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1854, a German silversmith, Paul Juergens, opened a Chicago workshop.",
+      "say": "In eighteen fifty four, a German silversmith, Paul Juergens, opened a Chicago workshop.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A Chicago workshop",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "His firm grew into a major importer of natural pearls.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "An importer of pearls",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Natural pearls were costly, so few families could buy a strand.",
+      "scene": {
+        "kind": "real",
+        "src": "725-a-pearl-necklace-grew-each-birthday-0.jpg",
+        "fit": "card",
+        "label": "A pearl necklace, about 1901",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1915, the firm came up with a plan.",
+      "say": "In nineteen fifteen, the firm came up with a plan.",
+      "scene": {
+        "kind": "title",
+        "text": "1915",
+        "sub": "The plan",
+        "piece": "pearl",
+        "stone": null,
+        "metal": "platinum"
+      }
+    },
+    {
+      "text": "A girl's necklace would start with one pearl.",
+      "scene": {
+        "kind": "piece",
+        "piece": "pearl",
+        "metal": "platinum",
+        "label": "One pearl to start"
+      }
+    },
+    {
+      "text": "Another pearl was added for each birthday.",
+      "scene": {
+        "kind": "real",
+        "src": "725-a-pearl-necklace-grew-each-birthday-1.jpg",
+        "fit": "card",
+        "label": "A seed-pearl necklace, 1890",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Holidays and milestones could earn one too.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Holidays and milestones"
+      }
+    },
+    {
+      "text": "That spread the cost over many years.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Spread over years",
+        "stones": 9
+      }
+    },
+    {
+      "text": "The strand was finished when it was full.",
+      "scene": {
+        "kind": "piece",
+        "piece": "strand",
+        "metal": "platinum",
+        "label": "A full strand"
+      }
+    },
+    {
+      "text": "Juergens and Andersen named it Add-A-Pearl.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Add-A-Pearl"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "A pearl necklace grew each birthday. In 1854, a German silversmith, Paul Juergens, opened a Chicago workshop. His firm grew into a major importer of natural pearls. Natural pearls were costly, so few families could buy a strand. In 1915, the firm came up with a plan. A girl's necklace would start with one pearl. Another pearl was added for each birthday. Holidays and milestones could earn one too. That spread the cost over many years. The strand was finished when it was full. Juergens and Andersen named it Add-A-Pearl.",
+    "hashtags": [
+      "#pearls",
+      "#addapearl",
+      "#pearlnecklace",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://addapearl.com/jahistory-necklace",
+    "https://www.addapearl.com/pages/our-history",
+    "https://thepearlgirls.com/blogs/pearl-blog/the-origins-of-add-a-pearl-tradition",
+    "https://trademarks.justia.com/731/87/add-a-73187012.html",
+    "https://calgaryjournal.ca/2018/12/06/the-century-old-tradition-of-building-an-add-a-pearl-necklace/"
+  ],
+  "images": [
+    {
+      "src": "725-a-pearl-necklace-grew-each-birthday-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Kinney Brothers Tobacco Company",
+      "page": "https://commons.wikimedia.org/wiki/File:Actress_wearing_multi-strand_pearl_necklace,_from_the_Actresses_series_(T176)_issued_by_Sweet_Caporal_Cigarettes_MET_DP842604.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "725-a-pearl-necklace-grew-each-birthday-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown artist Unknown artist",
+      "page": "https://commons.wikimedia.org/wiki/File:Necklace_(England),_ca._1890_(CH_18470875).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "722-estee-lauder-s-necklace-was-a-ring",
+  "number": 722,
+  "title": "Estee Lauder's necklace was a ring",
+  "style": "deco",
+  "topic": "estee lauder yellow diamond necklace 47.14 carats heart shaped duchess of windsor ring 1987 sotheby's sale missing van cleef arpels pendant 1978 sotheby's new york december 5 2012 breast cancer research foundation evelyn lauder",
+  "music": "music-722.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "yellow",
+    "cut": "heart",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Estee Lauder's necklace was a ring.",
+    "gold": [
+      "necklace",
+      "ring."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Estee Lauder's necklace was a ring.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Its center is a heart-shaped yellow diamond of 47.14 carats.",
+      "say": "Its center is a heart-shaped yellow diamond of forty seven point one four carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "yellow",
+        "cut": "heart",
+        "metal": "yellow",
+        "label": "47.14 carats"
+      }
+    },
+    {
+      "text": "The Duchess of Windsor first wore that diamond as a ring.",
+      "scene": {
+        "kind": "real",
+        "src": "722-estee-lauder-s-necklace-was-a-ring-0.jpg",
+        "fit": "card",
+        "label": "The Duchess of Windsor, 1937",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Her jewels went to auction in 1987, without this diamond.",
+      "say": "Her jewels went to auction in nineteen eighty seven, without this diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Missing in 1987",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Sotheby's later learned Estee Lauder had bought it in the 1970s.",
+      "say": "Sotheby's later learned Estee Lauder had bought it in the nineteen seventies.",
+      "scene": {
+        "kind": "real",
+        "src": "722-estee-lauder-s-necklace-was-a-ring-1.jpg",
+        "fit": "card",
+        "label": "Estee Lauder, 1966",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Van Cleef and Arpels turned it into a pendant in 1978.",
+      "say": "Van Cleef and Arpels turned it into a pendant in nineteen seventy eight.",
+      "scene": {
+        "kind": "title",
+        "text": "1978",
+        "sub": "A new pendant",
+        "piece": "necklace",
+        "stone": "yellow",
+        "metal": "yellow",
+        "cut": "heart"
+      }
+    },
+    {
+      "text": "Her jewelry collection was later sold at Sotheby's in New York.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Sold in New York",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "That sale took place on December 5, 2012.",
+      "say": "That sale took place on December fifth, twenty twelve.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "December 5, 2012",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The money went to the Breast Cancer Research Foundation.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "For cancer research",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Her daughter-in-law, Evelyn Lauder, had founded that charity.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Evelyn Lauder"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Estee Lauder's necklace was a ring. Its center is a heart-shaped yellow diamond of 47.14 carats. The Duchess of Windsor first wore that diamond as a ring. Her jewels went to auction in 1987, without this diamond. Sotheby's later learned Estee Lauder had bought it in the 1970s. Van Cleef and Arpels turned it into a pendant in 1978. Her jewelry collection was later sold at Sotheby's in New York. That sale took place on December 5, 2012. The money went to the Breast Cancer Research Foundation. Her daughter-in-law, Evelyn Lauder, had founded that charity.",
+    "hashtags": [
+      "#esteelauder",
+      "#yellowdiamond",
+      "#vancleef",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://sothebys.com/en/auctions/ecatalogue/2012/magnificent-jewels-n08917/lot.420.html",
+    "https://artdaily.com/news/58699/images/close.gif",
+    "https://www.timescolonist.com/life/history-written-in-gem-stones-4564404",
+    "https://www.jckonline.com/?p=16750",
+    "https://www.bendavidjewelers.com/blog/sale-of-fancy-pink-and-yellow-diamonds-from-lauder-estate-to-benefit-breast-cancer-research",
+    "https://www.justluxe.com/fine-living/jewelry/feature-1861177.php",
+    "https://www.paulfrasercollectibles.com/blogs/watches-jewellery/wallis-simpson-diamond-necklace-valued-at-2m-in-lauder-auction"
+  ],
+  "images": [
+    {
+      "src": "722-estee-lauder-s-necklace-was-a-ring-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown",
+      "page": "https://commons.wikimedia.org/wiki/File:Wallis_Simpson_and_Edward_VIII_wedding_portrait.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "722-estee-lauder-s-necklace-was-a-ring-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "New York World-Telegram and the Sun staff photographer: Sauro, Bill, photographer.",
+      "page": "https://commons.wikimedia.org/wiki/File:Estee_Lauder_NYWTS_(cropped).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

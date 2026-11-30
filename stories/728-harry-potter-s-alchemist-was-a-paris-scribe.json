@@ -1,0 +1,187 @@
+{
+  "id": "728-harry-potter-s-alchemist-was-a-paris-scribe",
+  "number": 728,
+  "title": "Harry Potter's alchemist was a Paris scribe",
+  "style": "deco",
+  "topic": "nicolas flamel harry potter alchemist real paris scribe ecrivain public 1407 house rue de montmorency poor tenants prayers inn legend gold rowling philosopher's stone",
+  "music": "music-728.wav",
+  "piece": {
+    "piece": "bracelet",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Harry Potter's alchemist was a Paris scribe.",
+    "gold": [
+      "alchemist",
+      "Paris",
+      "scribe."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Harry Potter's alchemist was a Paris scribe.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The real Nicolas Flamel wrote letters and contracts for Parisians.",
+      "scene": {
+        "kind": "real",
+        "src": "728-harry-potter-s-alchemist-was-a-paris-scribe-0.jpg",
+        "fit": "card",
+        "label": "Nicolas Flamel, 1600s engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He gave much of his wealth to churches and the poor.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Gave to the poor",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "He had a stone house built in Paris for poor tenants.",
+      "scene": {
+        "kind": "real",
+        "src": "728-harry-potter-s-alchemist-was-a-paris-scribe-1.jpg",
+        "fit": "card",
+        "label": "Plan of Flamel's 1407 house",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They paid their rent with daily prayers for the dead.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Rent paid in prayers"
+      }
+    },
+    {
+      "text": "It still stands, among the oldest houses in Paris.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Among the oldest",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Today it is an inn and restaurant.",
+      "scene": {
+        "kind": "real",
+        "src": "728-harry-potter-s-alchemist-was-a-paris-scribe-2.jpg",
+        "fit": "card",
+        "label": "The old inn's door, Paris",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "No document from his life mentions alchemy or a philosopher's stone.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "No mention of alchemy",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "After he died, a legend said he had learned to make gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A legend of gold",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Rowling later made him the stone's maker in Harry Potter.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Harry Potter's stone",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "His house, dated 1407, stands at 51 rue de Montmorency.",
+      "say": "His house, dated fourteen oh seven, stands at fifty one rue de Montmorency.",
+      "scene": {
+        "kind": "title",
+        "text": "1407",
+        "sub": "Rue de Montmorency",
+        "piece": "bracelet",
+        "stone": null,
+        "metal": "yellow"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Harry Potter's alchemist was a Paris scribe. The real Nicolas Flamel wrote letters and contracts for Parisians. He gave much of his wealth to churches and the poor. He had a stone house built in Paris for poor tenants. They paid their rent with daily prayers for the dead. It still stands, among the oldest houses in Paris. Today it is an inn and restaurant. No document from his life mentions alchemy or a philosopher's stone. After he died, a legend said he had learned to make gold. Rowling later made him the stone's maker in Harry Potter. His house, dated 1407, stands at 51 rue de Montmorency.",
+    "hashtags": [
+      "#harrypotter",
+      "#nicolasflamel",
+      "#alchemy",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nicolas_Flamel",
+    "https://en.wikipedia.org/wiki/House_of_Nicolas_Flamel",
+    "https://www.medievalists.net/2026/10/nicolas-flamel-medieval-exhibition-paris/",
+    "https://atlasobscura.com/places/house-of-nicolas-flamel",
+    "https://www.sortiraparis.com/arts-culture/histoire-patrimoine/articles/248928-nicolas-flamel-s-house-the-oldest-one-in-paris/lang/en",
+    "https://www.paris.fr/evenements/nicolas-flamel-alchimiste-de-papier-117753",
+    "https://actualitte.com/article/133732/expos/comment-nicolas-flamel-est-devenu-alchimiste-apres-sa-mort"
+  ],
+  "images": [
+    {
+      "src": "728-harry-potter-s-alchemist-was-a-paris-scribe-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Balthasar Moncornet",
+      "page": "https://commons.wikimedia.org/wiki/File:Flamel.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "728-harry-potter-s-alchemist-was-a-paris-scribe-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Anonyme, graveur",
+      "page": "https://commons.wikimedia.org/wiki/File:Maison_de_Nicolas_Flamel,_G.30256.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "728-harry-potter-s-alchemist-was-a-paris-scribe-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Tangopaso",
+      "page": "https://commons.wikimedia.org/wiki/File:Porte_de_l'auberge_de_Nicolas_Flamel.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

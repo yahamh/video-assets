@@ -1,0 +1,168 @@
+{
+  "id": "724-gold-rings-greet-korean-babies",
+  "number": 724,
+  "title": "Gold rings greet Korean babies",
+  "style": "jewelbox",
+  "topic": "korean baby first birthday gold ring dolbanji doljanchi table of objects thread coins brush 24 karat one don 3.75 grams safety net half size 1.875",
+  "music": "music-724.wav",
+  "piece": {
+    "piece": "ring",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Gold rings greet Korean babies.",
+    "gold": [
+      "Gold",
+      "rings"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Gold rings greet Korean babies.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A Korean baby's first birthday party is called a doljanchi.",
+      "scene": {
+        "kind": "real",
+        "src": "724-gold-rings-greet-korean-babies-0.jpg",
+        "fit": "card",
+        "label": "Rice cakes for a doljanchi",
+        "credit": "Photo: by lesterhead, CC BY 2.0"
+      }
+    },
+    {
+      "text": "The baby sits before a table of objects and picks one.",
+      "scene": {
+        "kind": "real",
+        "src": "724-gold-rings-greet-korean-babies-1.jpg",
+        "fit": "card",
+        "label": "A doljanchi table, Korea",
+        "credit": "Photo: by lesterhead, CC BY 2.0"
+      }
+    },
+    {
+      "text": "A thread predicts a long life, and coins predict wealth.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Thread and coins",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Guests bring gifts, and the traditional gift is a gold ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "metal": "yellow",
+        "label": "A gold ring gift"
+      }
+    },
+    {
+      "text": "It is called a dolbanji, and the usual one is 24-karat gold.",
+      "say": "It is called a dolbanji, and the usual one is twenty four karat gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "24-karat gold",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Families treat that gold as a safety net they can sell.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A safety net",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Today, many givers choose a half-size ring instead.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Half-size rings",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The traditional unit of gold is the don.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "The don",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A standard baby ring weighs one don, or 3.75 grams.",
+      "say": "A standard baby ring weighs one don, or three point seven five grams.",
+      "scene": {
+        "kind": "title",
+        "text": "3.75",
+        "sub": "Grams of gold",
+        "piece": "ring",
+        "stone": null,
+        "metal": "yellow"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Gold rings greet Korean babies. A Korean baby's first birthday party is called a doljanchi. The baby sits before a table of objects and picks one. A thread predicts a long life, and coins predict wealth. Guests bring gifts, and the traditional gift is a gold ring. It is called a dolbanji, and the usual one is 24-karat gold. Families treat that gold as a safety net they can sell. Today, many givers choose a half-size ring instead. The traditional unit of gold is the don. A standard baby ring weighs one don, or 3.75 grams. Photo: by lesterhead, CC BY 2.0.",
+    "hashtags": [
+      "#korea",
+      "#goldring",
+      "#firstbirthday",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.koreaherald.com/article/3382859",
+    "https://www.koreatimes.co.kr/economy/others/20250424/soaring-gold-prices-threaten-koreas-first-birthday-ring-tradition",
+    "https://www.koreajoongangdaily.com/business/as-prices-rise-babys-ring-goes-byebye/11082154",
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/02/07/soaring-gold-prices-reshape-south-koreas-rituals",
+    "https://www.koreatimes.co.kr/amp/economy/20231106/soaring-price-makes-traditional-gold-ring-gift-for-babies-more-difficult",
+    "https://view.asiae.co.kr/en/article/2026090110191974597",
+    "https://www.koreaherald.com/article/2947555",
+    "https://www.koreatimes.co.kr/www/nation/2024/06/113_36327.html"
+  ],
+  "images": [
+    {
+      "src": "724-gold-rings-greet-korean-babies-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "by lesterhead",
+      "page": "https://commons.wikimedia.org/wiki/File:Korean_culture-Doljanchi-01.jpg",
+      "credit": "Photo: by lesterhead, CC BY 2.0"
+    },
+    {
+      "src": "724-gold-rings-greet-korean-babies-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "by lesterhead",
+      "page": "https://commons.wikimedia.org/wiki/File:Korean_culture-Doljanchi-02.jpg",
+      "credit": "Photo: by lesterhead, CC BY 2.0"
+    }
+  ]
+}
