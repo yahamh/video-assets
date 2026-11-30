@@ -1,0 +1,182 @@
+{
+  "id": "740-lollobrigida-sold-jewels-for-science",
+  "number": 740,
+  "title": "Lollobrigida sold jewels for science",
+  "style": "deco",
+  "topic": "gina lollobrigida bulgari jewels sold sotheby's geneva 14 may 2013 stem cell research children italian film star 1950s 1960s bought them herself sculptor age 85",
+  "music": "music-740.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "diamond",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Lollobrigida sold jewels for science.",
+    "gold": [
+      "Lollobrigida",
+      "jewels",
+      "science."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Lollobrigida sold jewels for science.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Gina Lollobrigida was an Italian film star of the 1950s and 1960s.",
+      "say": "Gina Lollobrigida was an Italian film star of the nineteen fifties and sixties.",
+      "scene": {
+        "kind": "real",
+        "src": "740-lollobrigida-sold-jewels-for-science-0.jpg",
+        "fit": "card",
+        "label": "Gina Lollobrigida",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She collected Bulgari jewels in those same decades.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Bulgari jewels",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "She wore them at the height of her fame.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "At the height of her fame",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "She bought them herself as her career grew.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Bought herself",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Later in life, she turned to sculpting.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "A sculptor"
+      }
+    },
+    {
+      "text": "Then she sold a group of the jewels at Sotheby's in Geneva.",
+      "scene": {
+        "kind": "real",
+        "src": "740-lollobrigida-sold-jewels-for-science-1.jpg",
+        "fit": "card",
+        "label": "Lake Geneva, in a painting",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She wanted the money to help stem cell research.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Stem cell research"
+      }
+    },
+    {
+      "text": "Her aim was stem cell treatment that children could get freely.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Treatment for children",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "She was 85 years old at the time.",
+      "say": "She was eighty five years old at the time.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Eighty five years old",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The sale was held on 14 May 2013.",
+      "say": "The sale was held on May fourteenth, twenty thirteen.",
+      "scene": {
+        "kind": "title",
+        "text": "14 May 2013",
+        "sub": "Sotheby's Geneva",
+        "piece": "necklace",
+        "stone": "diamond",
+        "metal": "yellow",
+        "cut": "pear"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Lollobrigida sold jewels for science. Gina Lollobrigida was an Italian film star of the 1950s and 1960s. She collected Bulgari jewels in those same decades. She wore them at the height of her fame. She bought them herself as her career grew. Later in life, she turned to sculpting. Then she sold a group of the jewels at Sotheby's in Geneva. She wanted the money to help stem cell research. Her aim was stem cell treatment that children could get freely. She was 85 years old at the time. The sale was held on 14 May 2013.",
+    "hashtags": [
+      "#ginalollobrigida",
+      "#bulgari",
+      "#jewelry",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.scotsman.com/news/world/lollobrigida-sell-jewels-stem-cell-research-1583242",
+    "https://jckonline.com/?p=74726",
+    "https://news.yahoo.com/actresss-geneva-jewel-auction-3m-213920367.html",
+    "https://www.hellomagazine.com/celebrities/391183/gina-lollobrigida-sothebys-auction-jewels",
+    "https://thecourtjeweller.com/2016/11/the-sunday-ring-gina-lollobrigidas.html",
+    "https://www.sothebys.com/en/videos/the-jewelry-collection-of-gina-lollobrigida-from-the-magnificent-jewels-and-noble-jewels-auction-may-2013"
+  ],
+  "images": [
+    {
+      "src": "740-lollobrigida-sold-jewels-for-science-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "United Artists",
+      "page": "https://commons.wikimedia.org/wiki/File:Gina_Lollobrigida_-_Publicity_still_(1956).png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "740-lollobrigida-sold-jewels-for-science-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Eugène Deshayes (* 1. Januar 1828 in Paris; † 1890 ebenda)",
+      "page": "https://commons.wikimedia.org/wiki/File:EUG%C3%88NE_DESHAYES_-_Lake_Geneva_near_Bouveret,_with_the_Dents_du_Midi_in_the_distance.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

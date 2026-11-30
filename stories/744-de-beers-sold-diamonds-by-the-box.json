@@ -1,0 +1,181 @@
+{
+  "id": "744-de-beers-sold-diamonds-by-the-box",
+  "number": 744,
+  "title": "De Beers sold diamonds by the box",
+  "style": "gouache",
+  "topic": "de beers sight rough diamonds ten times a year sightholders box of sorted rough take it or leave it charterhouse street london headquarters moved to gaborone botswana 2013 first sight november 2013 ten trips a year",
+  "music": "music-744.wav",
+  "piece": {
+    "piece": "rough",
+    "stone": "diamond"
+  },
+  "hook": {
+    "text": "De Beers sold diamonds by the box.",
+    "gold": [
+      "Beers",
+      "diamonds",
+      "box."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "De Beers sold diamonds by the box.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "De Beers sells its rough diamonds at events called sights.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A De Beers sight"
+      }
+    },
+    {
+      "text": "They are held ten times a year.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Ten times a year",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A sight is a box of sorted rough diamonds for one buyer.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A box for one buyer",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Only chosen buyers, called sightholders, could buy this way.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Sightholders only",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "De Beers named the value, and buyers took it or left it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Take it or leave it",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "For decades, sightholders collected their boxes at De Beers' London headquarters.",
+      "scene": {
+        "kind": "real",
+        "src": "744-de-beers-sold-diamonds-by-the-box-0.jpg",
+        "fit": "card",
+        "label": "17 Charterhouse Street, today",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That office stood on Charterhouse Street.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Charterhouse Street",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In 2013, the sights moved to Gaborone, Botswana.",
+      "say": "In twenty thirteen, the sights moved to Gaborone, Botswana.",
+      "scene": {
+        "kind": "real",
+        "src": "744-de-beers-sold-diamonds-by-the-box-1.jpg",
+        "fit": "card",
+        "label": "Gaborone, Botswana",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The first one there was held in November 2013.",
+      "say": "The first one there was held in November twenty thirteen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "The first sight there",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Sightholders now make ten trips a year to Gaborone.",
+      "scene": {
+        "kind": "title",
+        "text": "Ten",
+        "sub": "Trips a year to Gaborone",
+        "piece": "rough",
+        "stone": "diamond",
+        "metal": "platinum"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "De Beers sold diamonds by the box. De Beers sells its rough diamonds at events called sights. They are held ten times a year. A sight is a box of sorted rough diamonds for one buyer. Only chosen buyers, called sightholders, could buy this way. De Beers named the value, and buyers took it or left it. For decades, sightholders collected their boxes at De Beers' London headquarters. That office stood on Charterhouse Street. In 2013, the sights moved to Gaborone, Botswana. The first one there was held in November 2013. Sightholders now make ten trips a year to Gaborone.",
+    "hashtags": [
+      "#debeers",
+      "#roughdiamonds",
+      "#diamonds",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://rapaport.com/magazine-article/dtc-sight-week-revealed/",
+    "https://www.gia.edu/gems-gemology/winter-2014-rough-diamond-auctions-changes-pricing-distribution",
+    "https://www.gia.edu/gems-gemology/summer-2014-weldon-botswana-scintillating-moment",
+    "https://www.miningweekly.com/article/de-beers-holds-inaugural-international-sight-in-botswana-2013-11-12",
+    "https://jckonline.com/?p=21371",
+    "https://diamondmuseum.com/trade-and-distribution/",
+    "https://rapaport.com/magazine-article/a-more-accessible-de-beers/",
+    "https://en.wikipedia.org/wiki/Sightholder"
+  ],
+  "images": [
+    {
+      "src": "744-de-beers-sold-diamonds-by-the-box-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Mx. Granger",
+      "page": "https://commons.wikimedia.org/wiki/File:17_Charterhouse_Street_1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "744-de-beers-sold-diamonds-by-the-box-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Iulus Ascanius at English Wikipedia",
+      "page": "https://commons.wikimedia.org/wiki/File:GaboroneSkyline_cropped.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

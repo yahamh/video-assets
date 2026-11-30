@@ -1,0 +1,165 @@
+{
+ "id": "lesson-045-diamond-fluorescence",
+ "series": "lesson",
+ "number": 45,
+ "title": "Why some diamonds glow",
+ "topic": "diamond fluorescence glow under black light long-wave ultraviolet 365 nanometers blue most common quarter to a third GIA strength none faint medium strong very strong grading report sunlight whiter indoor light more yellow most stones no noticeable effect",
+ "music": "music-lesson-045.wav",
+ "hook": {
+  "text": "Some diamonds glow under black light.",
+  "gold": [
+   "diamonds",
+   "glow"
+  ]
+ },
+ "end": {
+  "line": "Renders made with",
+  "handle": "HeyGema"
+ },
+ "lines": [
+  {
+   "text": "Some diamonds glow under black light.",
+   "scene": {
+    "kind": "photo",
+    "src": "matthew-front-white-render.webp",
+    "label": "A diamond solitaire",
+    "focus": {
+     "x": 0.5,
+     "y": 0.35,
+     "k": 1.3
+    }
+   }
+  },
+  {
+   "text": "That glow is called fluorescence, and it is natural.",
+   "scene": {
+    "kind": "title",
+    "text": "Fluorescence",
+    "sub": "A natural glow"
+   }
+  },
+  {
+   "text": "About a quarter to a third of diamonds show some of it.",
+   "scene": {
+    "kind": "title",
+    "text": "A quarter to a third",
+    "sub": "Show some fluorescence"
+   }
+  },
+  {
+   "text": "Blue is by far the most common glow color.",
+   "scene": {
+    "kind": "title",
+    "text": "Mostly blue",
+    "sub": "The most common color"
+   }
+  },
+  {
+   "text": "It takes long-wave ultraviolet light, around 365 nanometers.",
+   "say": "It takes long wave ultraviolet light, around three sixty five nanometers.",
+   "scene": {
+    "kind": "title",
+    "text": "Long-wave UV",
+    "sub": "Around 365 nm"
+   }
+  },
+  {
+   "text": "The GIA rates its strength from none to very strong.",
+   "say": "The G I A rates its strength from none to very strong.",
+   "scene": {
+    "kind": "steps",
+    "items": [
+     "None",
+     "Faint",
+     "Medium",
+     "Strong",
+     "Very strong"
+    ],
+    "active": 4,
+    "label": "Fluorescence strength"
+   }
+  },
+  {
+   "text": "The report lists it beside polish and symmetry.",
+   "scene": {
+    "kind": "title",
+    "text": "On the report",
+    "sub": "Beside polish and symmetry"
+   }
+  },
+  {
+   "text": "Only strong and very strong stones change with the light.",
+   "scene": {
+    "kind": "steps",
+    "items": [
+     "None",
+     "Faint",
+     "Medium",
+     "Strong",
+     "Very strong"
+    ],
+    "active": 3,
+    "label": "Fluorescence strength"
+   }
+  },
+  {
+   "text": "In sunlight, a strong blue stone can look whiter.",
+   "scene": {
+    "kind": "title",
+    "text": "Sunlight",
+    "sub": "Strong blue looks whiter"
+   }
+  },
+  {
+   "text": "Under indoor light, the same stone can look more yellow.",
+   "scene": {
+    "kind": "title",
+    "text": "Indoor light",
+    "sub": "A little more yellow"
+   }
+  },
+  {
+   "text": "For most diamonds, you cannot see any effect at all.",
+   "scene": {
+    "kind": "photo",
+    "src": "mix585-render-front.webp",
+    "label": "Most stones show no change",
+    "focus": {
+     "x": 0.5,
+     "y": 0.4,
+     "k": 1.2
+    }
+   }
+  },
+  {
+   "text": "A render shows a stone in plain light, before it is set.",
+   "scene": {
+    "kind": "compare",
+    "before": "ring-1d-input.webp",
+    "after": "ring-1d-render.webp",
+    "beforeLabel": "3D file",
+    "afterLabel": "Render"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "Jewelry render basics: why some diamonds glow",
+  "caption": "About a quarter to a third of diamonds show some fluorescence, a glow under long-wave ultraviolet light of around 365 nanometers. Blue is by far the most common color. The GIA rates its strength from none to very strong, and the report lists it beside polish and symmetry. Only strong and very strong stones change with the light: in sunlight a strong blue stone can look whiter, and under indoor light it can look more yellow. For most diamonds you cannot see any effect. The renders in this video were made with HeyGema.",
+  "hashtags": [
+   "#diamonds",
+   "#fluorescence",
+   "#gia",
+   "#jewelrymaking",
+   "#jewelryrendering"
+  ]
+ },
+ "sources": [
+  "https://4cs.gia.edu/en-us/blog/diamond-fluorescence-good-bad/",
+  "https://www.gia.edu/doc/SU21_Luo.pdf",
+  "https://gia.edu/gems-gemology/summer-2013-luo-fluorescence-optical-defects",
+  "https://www.americangemsociety.org/fluorescence-in-natural-diamonds-a-marvel-of-nature-and-a-new-value-proposition/",
+  "https://www.gemsociety.org/article/diamond-fluorescence/",
+  "https://gem-a.com/gem-hub/fluorescence-in-diamonds/",
+  "https://reuvenveksler.com/education/fluorescence-in-natural-diamonds-and-gemstones-part-2-a-deep-dive/"
+ ]
+}

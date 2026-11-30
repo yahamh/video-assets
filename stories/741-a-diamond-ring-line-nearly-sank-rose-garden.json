@@ -1,0 +1,169 @@
+{
+  "id": "741-a-diamond-ring-line-nearly-sank-rose-garden",
+  "number": 741,
+  "title": "A diamond-ring line nearly sank Rose Garden",
+  "style": "gouache",
+  "topic": "lynn anderson rose garden i never promised you a rose garden joe south wrote 1967 billy joe royal first recorded glenn sutton husband producer refused not a girl's song line about diamond rings studio time left over clive davis next single country number one 1971 grammy best female country vocal performance",
+  "music": "music-741.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "pink",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A diamond-ring line nearly sank Rose Garden.",
+    "gold": [
+      "diamond-ring",
+      "Rose",
+      "Garden."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A diamond-ring line nearly sank Rose Garden.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Joe South wrote Rose Garden in 1967.",
+      "say": "Joe South wrote Rose Garden in nineteen sixty seven.",
+      "scene": {
+        "kind": "real",
+        "src": "741-a-diamond-ring-line-nearly-sank-rose-garden-0.jpg",
+        "fit": "card",
+        "label": "Joe South",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1970, Lynn Anderson wanted to record it for Columbia.",
+      "say": "In nineteen seventy, Lynn Anderson wanted to record it for Columbia.",
+      "scene": {
+        "kind": "real",
+        "src": "741-a-diamond-ring-line-nearly-sank-rose-garden-1.jpg",
+        "fit": "card",
+        "label": "A rose garden",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Her husband and producer, Glenn Sutton, refused.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "The producer said no",
+        "stones": 9
+      }
+    },
+    {
+      "text": "He said it was not a girl's song.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Not a girl's song"
+      }
+    },
+    {
+      "text": "One line about promising diamond rings was one a woman wouldn't sing.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "metal": "platinum",
+        "label": "A line about diamond rings",
+        "stone": "diamond",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "She kept bringing it to the studio because she loved it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "She kept bringing it in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "When studio time was left over, he gave in.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Studio time left over",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Columbia's president Clive Davis heard it and said, That's her next single.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Her next single",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It won the 1971 Grammy for Best Female Country Vocal Performance.",
+      "say": "It won the nineteen seventy one Grammy for Best Female Country Vocal Performance.",
+      "scene": {
+        "kind": "title",
+        "text": "1971",
+        "sub": "Grammy winner",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "cut": "cushion"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "A diamond-ring line nearly sank Rose Garden. Joe South wrote Rose Garden in 1967. In 1970, Lynn Anderson wanted to record it for Columbia. Her husband and producer, Glenn Sutton, refused. He said it was not a girl's song. One line about promising diamond rings was one a woman wouldn't sing. She kept bringing it to the studio because she loved it. When studio time was left over, he gave in. Columbia's president Clive Davis heard it and said, That's her next single. It won the 1971 Grammy for Best Female Country Vocal Performance.",
+    "hashtags": [
+      "#lynnanderson",
+      "#rosegarden",
+      "#countrymusic",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rose_Garden_(song)",
+    "https://barclaysjewelry.com/blogs/our-blog/music-friday-how-diamond-ring-lyrics-nearly-derailed-lynn-anderson-s-rose-garden",
+    "https://americansongwriter.com/the-questionable-reason-why-a-producer-almost-rejected-this-country-stars-only-no-1-hit-on-the-hot-100",
+    "https://www.songfacts.com/facts/lynn-anderson/i-never-promised-you-a-rose-garden"
+  ],
+  "images": [
+    {
+      "src": "741-a-diamond-ring-line-nearly-sank-rose-garden-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Capitol Records",
+      "page": "https://commons.wikimedia.org/wiki/File:Joe_South.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "741-a-diamond-ring-line-nearly-sank-rose-garden-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Vulturesong",
+      "page": "https://commons.wikimedia.org/wiki/File:Portland_International_Rose_Test_Garden_-_HCP_-_October_15,_2022_-_017.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
