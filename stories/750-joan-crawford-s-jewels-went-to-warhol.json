@@ -1,0 +1,174 @@
+{
+  "id": "750-joan-crawford-s-jewels-went-to-warhol",
+  "number": 750,
+  "title": "Joan Crawford's jewels went to Warhol",
+  "style": "gouache",
+  "topic": "joan crawford aquamarine suite necklace bracelet brooch verger freres paris 1935 the women 1939 andy warhol bought from her estate sotheby's new york 1988 warhol jewelry sale museum of fine arts boston 2012 hollywood glamour 2014",
+  "music": "music-750.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "aquamarine",
+    "cut": "emerald",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Joan Crawford's jewels went to Warhol.",
+    "gold": [
+      "Crawford's",
+      "jewels",
+      "Warhol."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Joan Crawford's jewels went to Warhol.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Joan Crawford was a film star and a jewelry collector.",
+      "scene": {
+        "kind": "real",
+        "src": "750-joan-crawford-s-jewels-went-to-warhol-0.jpg",
+        "fit": "card",
+        "label": "Joan Crawford, 1936",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She owned an aquamarine suite set with diamonds in gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "metal": "platinum",
+        "label": "An aquamarine suite",
+        "stone": "aquamarine",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It held a necklace and a bracelet, plus a brooch.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "metal": "yellow",
+        "label": "Three pieces",
+        "stone": "aquamarine",
+        "cut": "round",
+        "petals": 6
+      }
+    },
+    {
+      "text": "A Paris firm, Verger Freres, made it around 1935.",
+      "say": "A Paris firm, Vair zhay Frair, made it around nineteen thirty five.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Made in Paris",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "She wore it on screen in The Women, in 1939.",
+      "say": "She wore it on screen in The Women, in nineteen thirty nine.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Worn in The Women"
+      }
+    },
+    {
+      "text": "Andy Warhol, a big Crawford fan, bought the pieces from her estate.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Andy Warhol",
+        "stones": 9
+      }
+    },
+    {
+      "text": "In 1988, Sotheby's New York sold them in Warhol's jewelry sale.",
+      "say": "In nineteen eighty eight, Sotheby's New York sold them in Warhol's jewelry sale.",
+      "scene": {
+        "kind": "real",
+        "src": "750-joan-crawford-s-jewels-went-to-warhol-1.jpg",
+        "fit": "card",
+        "label": "Sotheby's",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The Museum of Fine Arts in Boston showed the suite in 2012.",
+      "say": "The Museum of Fine Arts in Boston showed the suite in twenty twelve.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Museum of Fine Arts",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It returned there for the show Hollywood Glamour in 2014.",
+      "say": "It returned there for the show Hollywood Glamour in twenty fourteen.",
+      "scene": {
+        "kind": "title",
+        "text": "2014",
+        "sub": "Back for Hollywood Glamour",
+        "piece": "necklace",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "cut": "emerald"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Joan Crawford's jewels went to Warhol. Joan Crawford was a film star and a jewelry collector. She owned an aquamarine suite set with diamonds in gold. It held a necklace and a bracelet, plus a brooch. A Paris firm, Verger Freres, made it around 1935. She wore it on screen in The Women, in 1939. Andy Warhol, a big Crawford fan, bought the pieces from her estate. In 1988, Sotheby's New York sold them in Warhol's jewelry sale. The Museum of Fine Arts in Boston showed the suite in 2012. It returned there for the show Hollywood Glamour in 2014.",
+    "hashtags": [
+      "#joancrawford",
+      "#aquamarine",
+      "#andywarhol",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.jckonline.com/?p=21212",
+    "https://cdn.antiquestradegazette.com/news/1999/joan-crawford-s-jewels-discovered-on-stand",
+    "https://www.bostonglobe.com/lifestyle/2012/03/23/joan-crawford-jewelry-goes-display-boston-museum-fine-arts/eiabHlO1zr7FtD16szPXgP/story.html",
+    "https://www.collectissim.com/en/joan-crawford-story-jewelry/",
+    "https://www.mfa.org/node/23551",
+    "https://theadventurine.com/culture/movies/stars-wore-their-own-jewels-in-the-women"
+  ],
+  "images": [
+    {
+      "src": "750-joan-crawford-s-jewels-went-to-warhol-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "George Hurrell",
+      "page": "https://commons.wikimedia.org/wiki/File:Joan_Crawford_-_1936_-_Hurrell.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "750-joan-crawford-s-jewels-went-to-warhol-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "ajay_suresh",
+      "page": "https://commons.wikimedia.org/wiki/File:Sotheby's_(51921999492).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

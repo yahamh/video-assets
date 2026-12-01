@@ -1,0 +1,163 @@
+{
+  "id": "754-taylor-swift-s-cat-got-a-ring",
+  "number": 754,
+  "title": "Taylor Swift's cat got a ring",
+  "style": "jewelbox",
+  "topic": "taylor swift cat benjamin button gold signet ring gigi hadid june 2024 cece fein-hughes london jeweler miniature portrait pearls two small diamonds ttpd tortured poets department instagram it's perfect 87 travis kelce jersey number",
+  "music": "music-754.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "ruby",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Taylor Swift's cat got a ring.",
+    "gold": [
+      "Swift's",
+      "cat",
+      "ring."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Taylor Swift's cat got a ring.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 2024, Gigi Hadid gave Taylor Swift a custom gold signet ring.",
+      "say": "In twenty twenty four, Gigi Hadid gave Taylor Swift a custom gold signet ring.",
+      "scene": {
+        "kind": "real",
+        "src": "754-taylor-swift-s-cat-got-a-ring-0.jpg",
+        "fit": "card",
+        "label": "A gold signet ring, Byzantine",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A London jeweler named Cece Fein-Hughes made it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A London jeweler",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The face holds a miniature portrait of her cat, Benjamin Button.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A cat in miniature",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "A ring of pearls frames the cat.",
+      "scene": {
+        "kind": "piece",
+        "piece": "pearl",
+        "metal": "yellow",
+        "label": "Pearls around the cat",
+        "tone": "white"
+      }
+    },
+    {
+      "text": "Two small diamonds sit beside the portrait.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Two small diamonds",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Inside the band, TTPD stands for her album The Tortured Poets Department.",
+      "say": "Inside the band, T T P D stands for her album The Tortured Poets Department.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "metal": "yellow",
+        "label": "Letters inside the band"
+      }
+    },
+    {
+      "text": "The jeweler posted it on Instagram on June 24.",
+      "say": "The jeweler posted it on Instagram on June twenty fourth.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A post on Instagram",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Hadid commented under the post that it was perfect.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "It's perfect"
+      }
+    },
+    {
+      "text": "Hidden on it is 87, Travis Kelce's Kansas City Chiefs jersey number.",
+      "say": "Hidden on it is eighty seven, Travis Kelce's Kansas City Chiefs jersey number.",
+      "scene": {
+        "kind": "title",
+        "text": "87",
+        "sub": "Travis Kelce's jersey number",
+        "piece": "ring",
+        "stone": "ruby",
+        "metal": "yellow",
+        "cut": "cushion"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Taylor Swift's cat got a ring. In 2024, Gigi Hadid gave Taylor Swift a custom gold signet ring. A London jeweler named Cece Fein-Hughes made it. The face holds a miniature portrait of her cat, Benjamin Button. A ring of pearls frames the cat. Two small diamonds sit beside the portrait. Inside the band, TTPD stands for her album The Tortured Poets Department. The jeweler posted it on Instagram on June 24. Hadid commented under the post that it was perfect. Hidden on it is 87, Travis Kelce's Kansas City Chiefs jersey number.",
+    "hashtags": [
+      "#taylorswift",
+      "#signetring",
+      "#pearls",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.marieclaire.com/fashion/gigi-hadid-gifts-taylor-swift-custom-ring-travis-kelce-cat",
+    "https://thejewelleryeditor.com/jewellery/article/story-behind-taylor-swifts-cat-ring-gigi-hadid-benjamin-button-kelce-travis",
+    "https://www.nbcnewyork.com/entertainment/entertainment-news/gigi-hadid-gifts-taylor-swift-custom-cat-ring-with-nod-to-travis-kelce/5536816/",
+    "https://www.scmp.com/magazines/style/luxury/article/3301939/pet-jewellery-latest-trend-driven-taylor-swift-gigi-hadid-gave-songstress-piece-featuring-her-cat",
+    "https://www.aol.com/exclusive-jeweler-behind-taylor-swifts-153000674.html",
+    "https://www.countrylife.co.uk/luxury/style/the-taylor-swift-effect-weve-never-experienced-anything-like-it-jeweller-cece-fein-hughes-consuming-passions"
+  ],
+  "images": [
+    {
+      "src": "754-taylor-swift-s-cat-got-a-ring-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+      "page": "https://commons.wikimedia.org/wiki/File:Gold_Signet_Ring_of_Michael_Zorianos_MET_LC_18_145_42_s9.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
