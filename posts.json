@@ -9656,7 +9656,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1679081330380053",
+      "instagram": "https://www.instagram.com/reel/DgZgg4xhgo8/"
+    }
   },
   "690-girl-scouts-founder-sold-her-pearls": {
     "at": "2026-12-01T08:30:00Z",
@@ -9665,14 +9670,24 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=4330086883950493",
+      "instagram": "https://www.instagram.com/reel/DgZjo6QyHVf/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7714250300529380615"
+    }
   },
   "691-o-henry-s-watch-chain-had-no-watch": {
     "at": "2026-12-01T09:00:00Z",
     "zernio_id": "6b0c15bdb036f29d37fe6430",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgZnR2YOpbV/"
+    }
   },
   "692-brunel-s-magic-trick-swallowed-gold": {
     "at": "2026-12-01T09:30:00Z",
@@ -9680,7 +9695,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1760915155761093",
+      "instagram": "https://www.instagram.com/reel/DgZqnvVg90B/"
+    }
   },
   "693-rita-hayworth-s-earrings-became-oscar-shoes": {
     "at": "2026-12-01T10:00:00Z",
@@ -9689,7 +9709,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=3067285383615568",
+      "instagram": "https://www.instagram.com/reel/DgZt_SjhNDa/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7714273790959602996"
+    }
   },
   "694-tina-turner-s-luck-sat-on-her-thumb": {
     "at": "2026-12-01T10:30:00Z",
@@ -9698,14 +9724,24 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1118789084308477",
+      "instagram": "https://www.instagram.com/reel/DgZxWyixh-r/",
+      "youtube": "https://www.youtube.com/watch?v=XbzrtowUNgg"
+    }
   },
   "695-napoleon-s-uniform-became-a-gold-gown": {
     "at": "2026-12-01T11:00:00Z",
     "zernio_id": "6b0c658d833427612ab12367",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgZ01hMzCc6/"
+    }
   },
   "696-saint-laurent-s-gold-began-with-buttons": {
     "at": "2026-12-01T11:30:00Z",
@@ -10190,6 +10226,79 @@
       "instagram",
       "tiktok",
       "youtube"
+    ]
+  },
+  "755-ascot-s-gold-cup-is-remade-every-year": {
+    "at": "2026-12-02T21:00:00Z",
+    "zernio_id": "6b0eb1b44efceacfa5400b41",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "756-kenneth-jay-lane-called-himself-a-fake": {
+    "at": "2026-12-02T21:30:00Z",
+    "zernio_id": "6b0eb1b8c22711fb72702133",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "757-pharrell-got-engaged-in-diamond-shades": {
+    "at": "2026-12-02T22:00:00Z",
+    "zernio_id": "6b0eb1bd0aa8d00d61420d28",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "758-tiffany-s-super-bowl-ad-took-fifty-years": {
+    "at": "2026-12-02T22:30:00Z",
+    "zernio_id": "6b0eb1c1641283b4f7c7fdef",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "759-kate-middleton-wore-fake-diamonds": {
+    "at": "2026-12-02T23:00:00Z",
+    "zernio_id": "6b0eb1c5641283b4f7c7fe15",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "youtube"
+    ]
+  },
+  "760-mariah-carey-played-morticia-for-kay": {
+    "at": "2026-12-02T23:30:00Z",
+    "zernio_id": "6b0eb1c912355869612b8d4c",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  "761-a-king-s-gold-cup-went-underground": {
+    "at": "2026-12-03T00:00:00Z",
+    "zernio_id": "6b0eb1cd641283b4f7c7fe3c",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "762-lucille-ball-collected-miriam-haskell-jewels": {
+    "at": "2026-12-03T00:30:00Z",
+    "zernio_id": "6b0eb1d16ea6a5afb50880ce",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "763-bond-s-diamonds-came-from-a-vogue-ad": {
+    "at": "2026-12-03T01:00:00Z",
+    "zernio_id": "6b0eb1d6641283b4f7c7fe56",
+    "platforms": [
+      "facebook",
+      "instagram"
     ]
   },
   "ft-prongs-solitaire": {
