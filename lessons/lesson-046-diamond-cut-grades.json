@@ -1,0 +1,161 @@
+{
+ "id": "lesson-046-diamond-cut-grades",
+ "series": "lesson",
+ "number": 46,
+ "title": "How a diamond's cut is graded",
+ "topic": "diamond cut grade gia excellent very good good fair poor round brilliant only fancy shapes no overall grade seven factors brightness fire scintillation weight ratio durability polish symmetry too shallow light leaks bottom too deep sides ags 0 to 10 zero ideal 2006 greatest effect on sparkle",
+ "music": "music-lesson-046.wav",
+ "hook": {
+  "text": "Cut decides how much a diamond sparkles.",
+  "gold": [
+   "Cut",
+   "sparkles."
+  ]
+ },
+ "end": {
+  "line": "Renders made with",
+  "handle": "HeyGema"
+ },
+ "lines": [
+  {
+   "text": "Cut decides how much a diamond sparkles.",
+   "scene": {
+    "kind": "photo",
+    "src": "matthew-front-white-render.webp",
+    "label": "A round brilliant solitaire",
+    "focus": {
+     "x": 0.5,
+     "y": 0.35,
+     "k": 1.3
+    }
+   }
+  },
+  {
+   "text": "Of the four Cs, cut has the greatest effect on sparkle.",
+   "scene": {
+    "kind": "title",
+    "text": "Cut",
+    "sub": "Greatest effect on sparkle"
+   }
+  },
+  {
+   "text": "The GIA grades it on five levels, Excellent to Poor.",
+   "say": "The G I A grades it on five levels, Excellent to Poor.",
+   "scene": {
+    "kind": "steps",
+    "items": [
+     "Excellent",
+     "Very good",
+     "Good",
+     "Fair",
+     "Poor"
+    ],
+    "active": 0,
+    "label": "GIA cut grades"
+   }
+  },
+  {
+   "text": "Only round brilliant diamonds get one, and fancy shapes get none.",
+   "scene": {
+    "kind": "photo",
+    "src": "mix585-render-front.webp",
+    "label": "A fancy shape has no overall cut grade",
+    "focus": {
+     "x": 0.5,
+     "y": 0.4,
+     "k": 1.2
+    }
+   }
+  },
+  {
+   "text": "Seven factors count, from brightness to symmetry.",
+   "scene": {
+    "kind": "title",
+    "text": "Seven factors",
+    "sub": "Brightness to symmetry"
+   }
+  },
+  {
+   "text": "Cut it too shallow, and light escapes through the bottom.",
+   "scene": {
+    "kind": "title",
+    "text": "Too shallow",
+    "sub": "Light leaks out the bottom"
+   }
+  },
+  {
+   "text": "Cut it too deep, and light leaks out the sides.",
+   "scene": {
+    "kind": "title",
+    "text": "Too deep",
+    "sub": "Light leaks out the sides"
+   }
+  },
+  {
+   "text": "The AGS grades cut from zero, the best, to ten.",
+   "say": "The A G S grades cut from zero, the best, to ten.",
+   "scene": {
+    "kind": "title",
+    "text": "AGS 0 to 10",
+    "sub": "Zero is the best"
+   }
+  },
+  {
+   "text": "Cut grades joined GIA reports in 2006.",
+   "say": "Cut grades joined G I A reports in two thousand six.",
+   "scene": {
+    "kind": "title",
+    "text": "2006",
+    "sub": "GIA's first cut grades"
+   }
+  },
+  {
+   "text": "A better cut sends more light back to your eye.",
+   "scene": {
+    "kind": "photo",
+    "src": "matthew-rose-render.webp",
+    "label": "More light back to the eye",
+    "focus": {
+     "x": 0.5,
+     "y": 0.35,
+     "k": 1.3
+    }
+   }
+  },
+  {
+   "text": "A render shows how that stone will look, before anything is made.",
+   "scene": {
+    "kind": "compare",
+    "before": "ring-1d-input.webp",
+    "after": "ring-1d-render.webp",
+    "beforeLabel": "3D file",
+    "afterLabel": "Render"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "Jewelry render basics: how diamond cut is graded",
+  "caption": "Of the four Cs, cut has the greatest effect on a diamond's sparkle. The GIA grades the cut of a round brilliant on five levels, from Excellent to Poor, and fancy shapes get no overall cut grade. Seven factors count, from brightness to symmetry. A stone cut too shallow lets light escape through the bottom, and one cut too deep lets it leak out the sides. The AGS scores cut from zero to ten, with zero the best, and the GIA began adding cut grades to its reports in 2006. The renders in this video were made with HeyGema.",
+  "hashtags": [
+   "#diamonds",
+   "#diamondcut",
+   "#gia",
+   "#jewelrymaking",
+   "#jewelryrendering"
+  ]
+ },
+ "sources": [
+  "https://www.gia.edu/diamond-cut/diamond-cut-basic-overview",
+  "https://4cs.gia.edu/en-us/blog/gia-diamond-cut-grade-six-things-to-know/",
+  "https://4cs.gia.edu/en-us/blog/gia-diamond-grading-reports-understanding-diamond-cut-grades/",
+  "https://www.gia.edu/gia-news-research/transformation-diamond-cut-quality-grading",
+  "https://www.jckonline.com/editorial-article/gia-to-implement-its-diamond-cut-grading-system-on-jan-1/",
+  "https://www.americangemsociety.org/agsdiamondgrading",
+  "https://www.whiteflash.com/diamond-education/ags-cut-grading/",
+  "https://www.pricescope.com/wiki/diamonds/ags-ideal-cut-diamond",
+  "https://en.wikipedia.org/wiki/Diamond_cut",
+  "https://www.brilliance.com/beginners-diamond-cut-value-guide",
+  "https://www.bluenile.com/sg/education/diamonds/cut",
+  "https://www.brilliantearth.com/news/4-cs-of-diamonds/"
+ ]
+}

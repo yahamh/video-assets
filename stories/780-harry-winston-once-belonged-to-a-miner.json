@@ -1,0 +1,168 @@
+{
+  "id": "780-harry-winston-once-belonged-to-a-miner",
+  "number": 780,
+  "title": "Harry Winston once belonged to a miner",
+  "style": "gouache",
+  "topic": "harry winston king of diamonds gentlemen prefer blondes 1953 aber diamond corporation toronto miner 51 percent 2004 rest 2006 renamed harry winston diamond corporation diavik mine 40 percent swatch group january 2013 dominion diamond nayla hayek closed 26 march 2013",
+  "music": "music-780.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "blue",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Harry Winston once belonged to a miner.",
+    "gold": [
+      "Harry",
+      "Winston",
+      "miner."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Harry Winston once belonged to a miner.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Harry Winston was nicknamed the King of Diamonds.",
+      "scene": {
+        "kind": "real",
+        "src": "780-harry-winston-once-belonged-to-a-miner-0.jpg",
+        "fit": "card",
+        "label": "A Harry Winston store",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 2004, a Toronto diamond miner bought 51 percent of the jeweler.",
+      "say": "In two thousand four, a Toronto diamond miner bought fifty one percent of the jeweler.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A miner buys in",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "In 2006, the miner bought the rest.",
+      "say": "In two thousand six, the miner bought the rest.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "The rest",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The miner then renamed itself Harry Winston Diamond Corporation.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A new name",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It also held 40 percent of the Diavik diamond mine in Canada.",
+      "say": "It also held forty percent of the Diavik diamond mine in Canada.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "The Diavik mine"
+      }
+    },
+    {
+      "text": "In January 2013, it agreed to sell the jewelry business to Swatch.",
+      "say": "In January twenty thirteen, it agreed to sell the jewelry business to Swatch.",
+      "scene": {
+        "kind": "title",
+        "text": "2013",
+        "sub": "Swatch buys the name",
+        "piece": "necklace",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "cut": "oval"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "The name went with the jeweler, so the miner became Dominion Diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Dominion Diamond",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Swatch's chairwoman said, Diamonds are still a girl's best friend.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A girl's best friend"
+      }
+    },
+    {
+      "text": "The sale closed on 26 March 2013.",
+      "say": "The sale closed on the twenty sixth of March, twenty thirteen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "metal": "yellow",
+        "label": "Sale closed",
+        "stone": "sapphire",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Harry Winston once belonged to a miner. Harry Winston was nicknamed the King of Diamonds. In 2004, a Toronto diamond miner bought 51 percent of the jeweler. In 2006, the miner bought the rest. The miner then renamed itself Harry Winston Diamond Corporation. It also held 40 percent of the Diavik diamond mine in Canada. In January 2013, it agreed to sell the jewelry business to Swatch. The name went with the jeweler, so the miner became Dominion Diamond. Swatch's chairwoman said, Diamonds are still a girl's best friend. The sale closed on 26 March 2013.",
+    "hashtags": [
+      "#harrywinston",
+      "#diamonds",
+      "#swatch",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://swatchgroup.com/en/services/archive/2013/press-release-harry-winston-diamond-corporation",
+    "https://prnewswire.co.uk/news-releases/dominion-diamond-corporation-announces-completion-of-the-sale-of-its-luxury-brand-segment-200116751.html",
+    "https://www.miningweekly.com/article/harry-winston-sells-luxury-brand-segment-to-watchmaker-swatch-2013-01-14",
+    "https://www.engineeringnews.co.za/article/dominion-diamond-completes-luxury-brand-sale-2013-03-26",
+    "https://www.theglobeandmail.com/globe-investor/harry-winston-to-focus-on-mining-after-deal-with-swatch/article7318489/?cmpid=rss1",
+    "https://canadianminingjournal.com/news/diamonds-harry-winston-sheds-retail-to-become-dominion-diamond",
+    "https://www.jckonline.com/2013/01/14/harry-winston-sold-to-swatch",
+    "https://toronto.ctvnews.ca/harry-winston-sells-jewelry-division-to-swatch-1.1113073",
+    "https://www.harrywinston.com/en/history"
+  ],
+  "images": [
+    {
+      "src": "780-harry-winston-once-belonged-to-a-miner-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Kürschner ( talk ) 16:10, 9 June 2025 (UTC)",
+      "page": "https://commons.wikimedia.org/wiki/File:Harry_Winston,_D%C3%BCsseldorf,_Juni_2025.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
