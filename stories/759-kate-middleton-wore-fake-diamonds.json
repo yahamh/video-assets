@@ -1,0 +1,168 @@
+{
+  "id": "759-kate-middleton-wore-fake-diamonds",
+  "number": 759,
+  "title": "Kate Middleton wore fake diamonds",
+  "style": "gouache",
+  "topic": "kate middleton royal wedding earrings robinson pelham 2011 qvc copy kenneth jay lane royal wedding earrings diamond jubilee june 2012 cubic zirconia fake pearls belinda hadden fabulous fakes alexander mcqueen sold out 24 hours",
+  "music": "music-759.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Kate Middleton wore fake diamonds.",
+    "gold": [
+      "Kate",
+      "Middleton",
+      "fake",
+      "diamonds."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Kate Middleton wore fake diamonds.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "At her 2011 wedding, she wore diamond earrings by Robinson Pelham.",
+      "say": "At her twenty eleven wedding, she wore diamond earrings by Robinson Pelham.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "metal": "yellow",
+        "label": "Her wedding earrings",
+        "stone": "diamond",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "QVC, the shopping channel, sold a copy within days of the wedding.",
+      "say": "Q V C, the shopping channel, sold a copy within days of the wedding.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A copy in days",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "It was called Royal Wedding Earrings, and Kenneth Jay Lane designed it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "metal": "rose",
+        "label": "Royal Wedding Earrings",
+        "stone": "diamond",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "In June 2012, she went to the Diamond Jubilee service.",
+      "say": "In June twenty twelve, she went to the Diamond Jubilee service.",
+      "scene": {
+        "kind": "real",
+        "src": "759-kate-middleton-wore-fake-diamonds-0.jpg",
+        "fit": "card",
+        "label": "Saint Paul's Cathedral, London",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She wore new drop earrings that looked like diamonds and pearls.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "metal": "yellow",
+        "label": "Drops of pearl",
+        "stone": "diamond",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Those were cubic zirconia and fake pearls.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Cubic zirconia",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Belinda Hadden made them for her Fabulous Fakes line.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Fabulous Fakes"
+      }
+    },
+    {
+      "text": "She wore them with a dress by Alexander McQueen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A McQueen dress",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Hadden's earrings sold out within 24 hours.",
+      "say": "Hadden's earrings sold out within twenty four hours.",
+      "scene": {
+        "kind": "title",
+        "text": "24",
+        "sub": "Hours to sell out",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "cut": "round"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Kate Middleton wore fake diamonds. At her 2011 wedding, she wore diamond earrings by Robinson Pelham. QVC, the shopping channel, sold a copy within days of the wedding. It was called Royal Wedding Earrings, and Kenneth Jay Lane designed it. In June 2012, she went to the Diamond Jubilee service. She wore new drop earrings that looked like diamonds and pearls. Those were cubic zirconia and fake pearls. Belinda Hadden made them for her Fabulous Fakes line. She wore them with a dress by Alexander McQueen. Hadden's earrings sold out within 24 hours.",
+    "hashtags": [
+      "#katemiddleton",
+      "#fakediamonds",
+      "#qvc",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.ibtimes.co.uk/kate-middleton-fake-earrings-dress-photos-diamond-350359",
+    "https://www.nbcnews.com/news/amp/wbna47737944",
+    "https://thejewelleryeditor.com/jewellery/article/kate-wears-fake-jewels-for-jubilee-celebrations",
+    "https://www.promiflash.de/news/2012/06/09/fake-herzogin-kate-trug-falsche-diamanten-im-ohr.html",
+    "https://www.jckonline.com/editorial-article/royal-replica-qvc-copies-kate-middletons-wedding-earrings/",
+    "https://jckonline.com/?p=22581",
+    "https://whatkatewore.com/2011/05/03/you-too-can-wear-kate-pippas-wedding-dresses-earrings-kinda-sorta/"
+  ],
+  "images": [
+    {
+      "src": "759-kate-middleton-wore-fake-diamonds-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Photochrom Print Collection",
+      "page": "https://commons.wikimedia.org/wiki/File:St._Paul's_Cathedral,_West_Front,_London,_England-LCCN2002696932.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

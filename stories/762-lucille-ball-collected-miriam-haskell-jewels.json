@@ -1,0 +1,166 @@
+{
+  "id": "762-lucille-ball-collected-miriam-haskell-jewels",
+  "number": 762,
+  "title": "Lucille Ball collected Miriam Haskell jewels",
+  "style": "gouache",
+  "topic": "miriam haskell costume jewelry 1926 mcalpin hotel new york frank hess macy's window dresser until 1960 glass beads faux pearls lucille ball gloria vanderbilt unsigned twenty years first mark 1947 world war two shell wood 1970s egyptian line king tut",
+  "music": "music-762.wav",
+  "piece": {
+    "piece": "strand",
+    "tone": "white",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Lucille Ball collected Miriam Haskell jewels.",
+    "gold": [
+      "Lucille",
+      "Ball",
+      "Miriam",
+      "Haskell"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Lucille Ball collected Miriam Haskell jewels.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1926, Miriam Haskell opened a jewelry shop in the McAlpin Hotel.",
+      "say": "In nineteen twenty six, Miriam Haskell opened a jewelry shop in the McAlpin Hotel.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A shop in New York"
+      }
+    },
+    {
+      "text": "Frank Hess, a Macy's window dresser, soon joined as her designer.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A window dresser",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He designed for her firm until 1960.",
+      "say": "He designed for her firm until nineteen sixty.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Until 1960",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The pieces were handmade from glass beads and faux pearls.",
+      "scene": {
+        "kind": "piece",
+        "piece": "pearl",
+        "metal": "yellow",
+        "label": "Beads and faux pearls",
+        "tone": "white"
+      }
+    },
+    {
+      "text": "Lucille Ball and Gloria Vanderbilt both collected her jewelry.",
+      "scene": {
+        "kind": "real",
+        "src": "762-lucille-ball-collected-miriam-haskell-jewels-0.jpg",
+        "fit": "card",
+        "label": "Lucille Ball, 1950s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "For about twenty years, her pieces carried no signature.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "No signature",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The first mark, her name in a circle, came in 1947.",
+      "say": "The first mark, her name in a circle, came in nineteen forty seven.",
+      "scene": {
+        "kind": "title",
+        "text": "1947",
+        "sub": "Her first signed pieces",
+        "piece": "strand",
+        "stone": null,
+        "metal": "yellow",
+        "tone": "white"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "With metal scarce in World War Two, Hess used shell and wood.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Shell and wood"
+      }
+    },
+    {
+      "text": "In the 1970s, an Egyptian line followed the touring King Tut show.",
+      "say": "In the nineteen seventies, an Egyptian line followed the touring King Tut show.",
+      "scene": {
+        "kind": "title",
+        "text": "1970s",
+        "sub": "An Egyptian line",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "cut": "round",
+        "petals": 8
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Lucille Ball collected Miriam Haskell jewels. In 1926, Miriam Haskell opened a jewelry shop in the McAlpin Hotel. Frank Hess, a Macy's window dresser, soon joined as her designer. He designed for her firm until 1960. The pieces were handmade from glass beads and faux pearls. Lucille Ball and Gloria Vanderbilt both collected her jewelry. For about twenty years, her pieces carried no signature. The first mark, her name in a circle, came in 1947. With metal scarce in World War Two, Hess used shell and wood. In the 1970s, an Egyptian line followed the touring King Tut show.",
+    "hashtags": [
+      "#miriamhaskell",
+      "#costumejewelry",
+      "#lucilleball",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Miriam_Haskell",
+    "https://wmagazine.com/story/miram-haskell",
+    "https://www.collectorsweekly.com/articles/an-interview-with-miriam-haskell-costume-jewelry-collector-and-author-sheila-pamfiloff/",
+    "https://www.antiquetrader.com/collectibles/miriam-haskell-jewelry",
+    "https://classicchicagomagazine.com/the-enduring-legacy-of-miriam-haskell",
+    "https://costumejewelrycollectors.com/vintage-costume-jewelry-research/designers-manufaturers-and-styles/jewelry-manufacturers/miriam-haskell-jewelry/"
+  ],
+  "images": [
+    {
+      "src": "762-lucille-ball-collected-miriam-haskell-jewels-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "CBS Television",
+      "page": "https://commons.wikimedia.org/wiki/File:LDBALL1950s.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

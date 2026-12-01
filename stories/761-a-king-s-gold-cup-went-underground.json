@@ -1,0 +1,175 @@
+{
+  "id": "761-a-king-s-gold-cup-went-underground",
+  "number": 761,
+  "title": "A king's gold cup went underground",
+  "style": "deco",
+  "topic": "king george v gold cup 1911 royal international horse show solid gold saint george dragon 1939 italian officer count bettoni cazzago buried villa garden second world war dug up immaculate condition never left britain lock and key london billy twomey dropped",
+  "music": "music-761.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "topaz",
+    "cut": "round",
+    "metal": "yellow",
+    "petals": 8
+  },
+  "hook": {
+    "text": "A king's gold cup went underground.",
+    "gold": [
+      "king's",
+      "gold",
+      "cup",
+      "underground."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A king's gold cup went underground.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1911, King George V commissioned a solid gold horse show cup.",
+      "say": "In nineteen eleven, King George the Fifth commissioned a solid gold horse show cup.",
+      "scene": {
+        "kind": "real",
+        "src": "761-a-king-s-gold-cup-went-underground-0.jpg",
+        "fit": "card",
+        "label": "Show jumping at a horse show",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It shows Saint George slaying the dragon.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Saint George and the dragon"
+      }
+    },
+    {
+      "text": "In 1939, an Italian officer won it and took it home.",
+      "say": "In nineteen thirty nine, an Italian officer won it and took it home.",
+      "scene": {
+        "kind": "title",
+        "text": "1939",
+        "sub": "An officer wins it",
+        "piece": "brooch",
+        "stone": "topaz",
+        "metal": "yellow",
+        "cut": "round",
+        "petals": 8
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "He buried it in the grounds of his villa.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Buried at a villa",
+        "stones": 9
+      }
+    },
+    {
+      "text": "He judged that underground was the safest place for it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "The safest place"
+      }
+    },
+    {
+      "text": "It stayed there through the Second World War.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Through the war",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "After the war, it came back to Britain in immaculate condition.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Back in Britain",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It has stayed in Britain ever since.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Home again",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Today, it is kept under lock and key in London.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Under lock and key",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "A later winner dropped it at the prize giving.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "A dropped cup",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A king's gold cup went underground. In 1911, King George V commissioned a solid gold horse show cup. It shows Saint George slaying the dragon. In 1939, an Italian officer won it and took it home. He buried it in the grounds of his villa. He judged that underground was the safest place for it. It stayed there through the Second World War. After the war, it came back to Britain in immaculate condition. It has stayed in Britain ever since. Today, it is kept under lock and key in London. A later winner dropped it at the prize giving.",
+    "hashtags": [
+      "#goldcup",
+      "#kinggeorge",
+      "#horseshow",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.britishshowjumping.co.uk/news/five-historic-trophies-to-be-won-at-the-longines-royal-international-horse-show",
+    "https://www.pressreader.com/uk/horse-hound/20180719/282978220781131",
+    "https://www.countrylife.co.uk/out-and-about/sporting-country-pursuits/10-iconic-sporting-trophies-and-the-intriguing-tales-behind-them-163404",
+    "https://thepjl.substack.com/p/hickstead-where-legends-are-made",
+    "https://www.fei.org/stories/100-years/celebrating-hickstead"
+  ],
+  "images": [
+    {
+      "src": "761-a-king-s-gold-cup-went-underground-0.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "State Library of Queensland",
+      "page": "https://commons.wikimedia.org/wiki/File:Horse_and_rider_going_over_a_show_jump_at_the_Royal_National_Show_Brisbane,_1948.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
