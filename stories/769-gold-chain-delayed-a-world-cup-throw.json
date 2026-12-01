@@ -1,0 +1,168 @@
+{
+  "id": "769-gold-chain-delayed-a-world-cup-throw",
+  "number": 769,
+  "title": "Gold chain delayed a World Cup throw",
+  "style": "jewelbox",
+  "topic": "jules kounde gold chain world cup 2022 france poland round of sixteen qatar december 4 laws of the game jewelry banned inspected throw in staff member undid clasp didier deschamps superstitious olivier giroud 52nd goal thierry henry 51",
+  "music": "music-769.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "citrine",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Gold chain delayed a World Cup throw.",
+    "gold": [
+      "Gold",
+      "chain",
+      "World",
+      "Cup",
+      "throw."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Gold chain delayed a World Cup throw.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "On December fourth, 2022, France played Poland at the World Cup.",
+      "say": "On December fourth, twenty twenty two, France played Poland at the World Cup.",
+      "scene": {
+        "kind": "title",
+        "text": "2022",
+        "sub": "France v Poland, Qatar",
+        "piece": "necklace",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "cut": "pear"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "Defender Jules Koundé wore a gold chain onto the pitch.",
+      "say": "Defender Jules Koon day wore a gold chain onto the pitch.",
+      "scene": {
+        "kind": "real",
+        "src": "769-gold-chain-delayed-a-world-cup-throw-0.jpg",
+        "fit": "card",
+        "label": "A gold chain, Metropolitan Museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The rules ban jewelry, and players are inspected before kickoff.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "No jewelry allowed",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "An official spotted the chain as he went for a throw in.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "metal": "platinum",
+        "label": "Spotted on the touchline",
+        "stone": "emerald",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A member of France's staff ran over and undid the clasp.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "metal": "yellow",
+        "label": "An undone clasp",
+        "stone": "topaz",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Coach Didier Deschamps said it was France's fault.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Not his fault",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "He added that Koundé is superstitious and wears the chain in training.",
+      "say": "He added that Koon day is superstitious and wears the chain in training.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "metal": "yellow",
+        "label": "A superstition",
+        "stone": "ruby",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Just before halftime, Olivier Giroud scored for France.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A goal for France",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It was his fifty second for France, passing Thierry Henry's fifty one.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "A new record"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Gold chain delayed a World Cup throw. On December fourth, 2022, France played Poland at the World Cup. Defender Jules Koundé wore a gold chain onto the pitch. The rules ban jewelry, and players are inspected before kickoff. An official spotted the chain as he went for a throw in. A member of France's staff ran over and undid the clasp. Coach Didier Deschamps said it was France's fault. He added that Koundé is superstitious and wears the chain in training. Just before halftime, Olivier Giroud scored for France. It was his fifty second for France, passing Thierry Henry's fifty one.",
+    "hashtags": [
+      "#worldcup",
+      "#france",
+      "#goldchain",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://global.espn.com/football/story/_/id/37634583/deschamps-bans-jewellery-says-kounde-lucky-escape-wrath",
+    "https://www.goal.com/en/news/explained-why-france-kounde-remove-necklace-world-cup-poland/blt7937c56fe827652d",
+    "https://www.foxsports.com/articles/soccer/kounde-forced-to-remove-gold-chains-during-world-cup-match",
+    "https://sports.yahoo.com/little-taste-sunday-league-frances-161735107.html",
+    "https://www.yahoo.com/news/world-cup-jules-kounde-remove-necklace-france-202348620.html",
+    "https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-4---the-players-equipment",
+    "https://en.wikipedia.org/wiki/Olivier_Giroud"
+  ],
+  "images": [
+    {
+      "src": "769-gold-chain-delayed-a-world-cup-throw-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+      "page": "https://commons.wikimedia.org/wiki/File:Necklace,_chain_MET_SF2213969.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "764-an-olympian-s-ring-fell-in-the-seine",
+  "number": 764,
+  "title": "An Olympian's ring fell in the Seine",
+  "style": "deco",
+  "topic": "gianmarco tamberi italy flag bearer high jump wedding ring lost seine paris 2024 opening ceremony boat parade instagram apology wife city of love riverbed tape replacement ring december 2024",
+  "music": "music-764.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "An Olympian's ring fell in the Seine.",
+    "gold": [
+      "Olympian's",
+      "ring",
+      "Seine."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "An Olympian's ring fell in the Seine.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "At the 2024 Olympics, athletes rode boats down the Seine.",
+      "say": "At the twenty twenty four Olympics, athletes rode boats down the Seine.",
+      "scene": {
+        "kind": "real",
+        "src": "764-an-olympian-s-ring-fell-in-the-seine-0.jpg",
+        "fit": "card",
+        "label": "A boat of athletes on the Seine",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Italy's high jumper Gianmarco Tamberi carried the flag.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Italy's flag bearer",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "His wedding ring slipped off his finger on the boat.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "metal": "platinum",
+        "label": "A ring slips off"
+      }
+    },
+    {
+      "text": "He watched it bounce, then drop into the river.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "metal": "yellow",
+        "label": "Into the river"
+      }
+    },
+    {
+      "text": "He apologized to his wife on Instagram, blaming his weight loss.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "An apology",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "He wrote that Paris was the best place to lose it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "The best place",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "He said the ring would stay in the City of Love forever.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "metal": "platinum",
+        "label": "Forever in Paris"
+      }
+    },
+    {
+      "text": "He joked that his wife could toss hers in too.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "metal": "rose",
+        "label": "A joke"
+      }
+    },
+    {
+      "text": "In December 2024, he posted a new ring held on with tape.",
+      "say": "In December twenty twenty four, he posted a new ring held on with tape.",
+      "scene": {
+        "kind": "title",
+        "text": "2024",
+        "sub": "A taped replacement",
+        "piece": "band",
+        "stone": null,
+        "metal": "rose"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "The old one stayed in the Seine.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "metal": "rose",
+        "label": "Still in the Seine"
+      }
+    }
+  ],
+  "post": {
+    "caption": "An Olympian's ring fell in the Seine. At the 2024 Olympics, athletes rode boats down the Seine. Italy's high jumper Gianmarco Tamberi carried the flag. His wedding ring slipped off his finger on the boat. He watched it bounce, then drop into the river. He apologized to his wife on Instagram, blaming his weight loss. He wrote that Paris was the best place to lose it. He said the ring would stay in the City of Love forever. He joked that his wife could toss hers in too. In December 2024, he posted a new ring held on with tape. The old one stayed in the Seine.",
+    "hashtags": [
+      "#paris2024",
+      "#olympics",
+      "#weddingring",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://olympics.com/en/news/paris-2024-gianmarco-tamberi-loses-wedding-ring-seine",
+    "https://africa.espn.com/olympics/story/_/id/40653689/olympian-tamberi-loses-wedding-ring-seine-apologizes-wife",
+    "https://amp.cbc.ca/lite/story/1.7277684",
+    "https://www.euronews.com/2024/07/27/sorry-my-love-italy-flagbearer-loses-wedding-ring-in-seine-during-opening-ceremony",
+    "https://www.ilrestodelcarlino.it/cronaca/nuova-fede-tamberi-scotch-7dab94b1",
+    "https://www.virgilio.it/sport/gimbo-tamberi-fede-dito-nastro-adesivo-tifosi-social-890308"
+  ],
+  "images": [
+    {
+      "src": "764-an-olympian-s-ring-fell-in-the-seine-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Sgt. 1st Class Kulani Lakanaria",
+      "page": "https://commons.wikimedia.org/wiki/File:U.S._Olympic_Team_participates_in_2024_Opening_Ceremonies_in_Paris_(240726-A-UW671-1010).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
