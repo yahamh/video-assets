@@ -1,0 +1,148 @@
+{
+ "id": "lesson-047-radiant-cut",
+ "series": "lesson",
+ "number": 47,
+ "title": "What a radiant cut is",
+ "topic": "radiant cut diamond henry grossbard late 1970s emerald cut outline round brilliant sparkle square or rectangle cut corners step facets crown brilliant facets pavilion about 70 facets forgives inclusions chipping yellow diamonds intensify color",
+ "music": "music-lesson-047.wav",
+ "hook": {
+  "text": "The radiant cut mixes emerald and brilliant.",
+  "gold": [
+   "radiant cut",
+   "brilliant."
+  ]
+ },
+ "end": {
+  "line": "Renders made with",
+  "handle": "HeyGema"
+ },
+ "lines": [
+  {
+   "text": "The radiant cut mixes emerald and brilliant.",
+   "scene": {
+    "kind": "photo",
+    "src": "mix585-render-front.webp",
+    "label": "An emerald-cut ring",
+    "focus": {
+     "x": 0.5,
+     "y": 0.45,
+     "k": 1.2
+    }
+   }
+  },
+  {
+   "text": "Master diamond cutter Henry Grossbard created it in the late 1970s.",
+   "say": "Master diamond cutter Henry Grossbard created it in the late nineteen seventies.",
+   "scene": {
+    "kind": "title",
+    "text": "Late 1970s",
+    "sub": "Henry Grossbard"
+   }
+  },
+  {
+   "text": "He wanted an emerald cut's outline with a round brilliant's sparkle.",
+   "scene": {
+    "kind": "title",
+    "text": "Emerald outline",
+    "sub": "Brilliant sparkle"
+   }
+  },
+  {
+   "text": "So the outline is a square or rectangle with cut corners.",
+   "scene": {
+    "kind": "title",
+    "text": "Cut corners",
+    "sub": "Square or rectangle"
+   }
+  },
+  {
+   "text": "The top has step facets, and the bottom has brilliant ones.",
+   "scene": {
+    "kind": "title",
+    "text": "Steps on top",
+    "sub": "Brilliant below"
+   }
+  },
+  {
+   "text": "In all, it has about 70 facets.",
+   "say": "In all, it has about seventy facets.",
+   "scene": {
+    "kind": "title",
+    "text": "About 70",
+    "sub": "Facets"
+   }
+  },
+  {
+   "text": "Brilliant facets forgive small flaws better than an emerald cut does.",
+   "scene": {
+    "kind": "title",
+    "text": "Forgives flaws",
+    "sub": "Better than steps"
+   }
+  },
+  {
+   "text": "The cut corners also help prevent chipping.",
+   "scene": {
+    "kind": "title",
+    "text": "Fewer chips",
+    "sub": "Cut corners"
+   }
+  },
+  {
+   "text": "Cutters often pick it for yellow diamonds, because it can intensify color.",
+   "scene": {
+    "kind": "title",
+    "text": "Yellow diamonds",
+    "sub": "Color can intensify"
+   }
+  },
+  {
+   "text": "So a radiant is an emerald cut's shape, filled with brilliant sparkle.",
+   "scene": {
+    "kind": "photo",
+    "src": "mix585-render-three-quarter.webp",
+    "label": "The emerald shape it borrows",
+    "focus": {
+     "x": 0.5,
+     "y": 0.45,
+     "k": 1.2
+    }
+   }
+  },
+  {
+   "text": "A render lets a client compare cuts before anything is made.",
+   "scene": {
+    "kind": "compare",
+    "before": "matthew-front-white-input.webp",
+    "after": "matthew-front-white-render.webp",
+    "beforeLabel": "3D file",
+    "afterLabel": "Render"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "Jewelry render basics: what a radiant cut is",
+  "caption": "The radiant cut was created in the late 1970s by master diamond cutter Henry Grossbard. It has an emerald cut's outline, a square or rectangle with cut corners, and about 70 facets that mix step facets on top with brilliant facets below. Brilliant facets forgive small flaws better than an emerald cut does, and cutters often choose the radiant for yellow diamonds. The renders in this video were made with HeyGema.",
+  "hashtags": [
+   "#diamonds",
+   "#radiantcut",
+   "#diamondcut",
+   "#jewelrymaking",
+   "#jewelryrendering"
+  ]
+ },
+ "sources": [
+  "https://jckonline.com/?p=36954",
+  "https://jckonline.com/?p=36532",
+  "https://en.wikipedia.org/wiki/Henry_Grossbard",
+  "https://www.royalcoster.com/blog/the-radiant-cut-diamond",
+  "https://thediamondcollective.world/engagement-rings/radiant-cut-diamond-guide/",
+  "https://4cs.gia.edu/en-us/blog/select-radiant-cut-diamond-2/",
+  "https://4cs.gia.edu/en-us/blog/radiant-cut-engagement-ring/",
+  "https://4cs.gia.edu/en-us/blog/guide-diamond-shapes-engagement-rings/",
+  "https://gia.edu/doc/Spring-2004-Gems-Gemology-Table-Proprietary-Patented-Diamond-Cuts.pdf",
+  "https://patents.google.com/patent/US4555916A/en",
+  "https://www.gia.edu/fancy-color-diamond/buyers-guide",
+  "https://en.wikipedia.org/wiki/Diamond_cut"
+ ]
+}
