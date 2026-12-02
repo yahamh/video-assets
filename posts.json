@@ -10192,7 +10192,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1010687708203480",
+      "instagram": "https://www.instagram.com/reel/DgcFN8ph5Ks/"
+    }
   },
   "730-harry-winston-s-window-sold-black-pearls": {
     "at": "2026-12-02T08:30:00Z",
@@ -10201,14 +10206,24 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1153376727099773",
+      "instagram": "https://www.instagram.com/reel/DgcIXmgvDE0/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7714621404691451156"
+    }
   },
   "731-conan-s-wedding-ring-needed-an-mit-physicist": {
     "at": "2026-12-02T09:00:00Z",
     "zernio_id": "6b0db579dba3fa7d11e80d5b",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgcMCetx74r/"
+    }
   },
   "732-goldfinger-s-lyricists-saw-no-footage": {
     "at": "2026-12-02T09:30:00Z",
@@ -10216,7 +10231,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2386844685383999",
+      "instagram": "https://www.instagram.com/reel/DgcPNPEtODu/"
+    }
   },
   "733-shirley-temple-s-blue-diamond-arrived-at-twelve": {
     "at": "2026-12-02T10:00:00Z",
@@ -10225,7 +10245,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2070915283615315",
+      "instagram": "https://www.instagram.com/reel/DgcSn9rtX3i/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7714644521618869524"
+    }
   },
   "734-tennessee-grows-pearls-in-a-lake": {
     "at": "2026-12-02T10:30:00Z",
@@ -10234,14 +10260,24 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=4598311567093259",
+      "instagram": "https://www.instagram.com/reel/DgcWGahhjij/",
+      "youtube": "https://www.youtube.com/watch?v=HS1__qUBqNI"
+    }
   },
   "735-single-ladies-began-without-beyonce-s-ring": {
     "at": "2026-12-02T11:00:00Z",
     "zernio_id": "6b0db59178077cd3d3283c9a",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgcZr2qOQKh/"
+    }
   },
   "736-newton-s-alchemy-papers-sold-in-two-days": {
     "at": "2026-12-02T11:30:00Z",
@@ -10674,6 +10710,80 @@
     "zernio_id": "6b0fabded0fb6efab49b56c2",
     "platforms": [
       "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "789-dietrich-s-earring-waited-73-years": {
+    "at": "2026-12-03T18:00:00Z",
+    "zernio_id": "6b10028a396f26b8293d609f",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "youtube"
+    ]
+  },
+  "790-taylor-swift-mailed-olivia-rodrigo-a-ring": {
+    "at": "2026-12-03T18:30:00Z",
+    "zernio_id": "6b100290905691d50fd3eb64",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  "791-usher-s-super-bowl-ring-held-a-pearl": {
+    "at": "2026-12-03T19:00:00Z",
+    "zernio_id": "6b100294905691d50fd3eb90",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "792-jason-statham-pitched-jewelry-outside-harrods": {
+    "at": "2026-12-03T19:30:00Z",
+    "zernio_id": "6b10029aded282a812f55974",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "793-jerry-seinfeld-hawked-jewelry-on-sidewalks": {
+    "at": "2026-12-03T20:00:00Z",
+    "zernio_id": "6b10029f5acb1f0a491d112b",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  "794-the-penny-black-s-printer-began-in-gold": {
+    "at": "2026-12-03T20:30:00Z",
+    "zernio_id": "6b1002a44acdfb9c38fe6558",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok",
+      "youtube"
+    ]
+  },
+  "795-lloyds-black-horse-hung-over-a-goldsmith": {
+    "at": "2026-12-03T21:00:00Z",
+    "zernio_id": "6b1002ab4acdfb9c38fe658f",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "796-hollywood-s-jeweler-also-cast-jet-parts": {
+    "at": "2026-12-03T21:30:00Z",
+    "zernio_id": "6b1002afaeb49d29b31195b3",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "797-a-golden-bottle-still-marks-fleet-street": {
+    "at": "2026-12-03T22:00:00Z",
+    "zernio_id": "6b1002b40de35061bbb8aad6",
+    "platforms": [
       "instagram",
       "tiktok"
     ]
