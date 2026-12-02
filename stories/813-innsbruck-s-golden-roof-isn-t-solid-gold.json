@@ -1,0 +1,170 @@
+{
+  "id": "813-innsbruck-s-golden-roof-isn-t-solid-gold",
+  "number": 813,
+  "title": "Innsbruck's Golden Roof isn't solid gold",
+  "style": "gouache",
+  "topic": "innsbruck golden roof goldenes dachl gothic balcony 2657 gilded copper tiles fire gilded maximilian i around 1500 nikolaus turing duke friedrich empty pockets legend tree ring dating 1497 reliefs two wives jester copies originals museum",
+  "music": "music-813.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "amethyst",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Innsbruck's Golden Roof isn't solid gold.",
+    "gold": [
+      "solid",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Innsbruck's Golden Roof isn't solid gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The Golden Roof tops a Gothic balcony in Innsbruck's old town.",
+      "scene": {
+        "kind": "real",
+        "src": "813-innsbruck-s-golden-roof-isn-t-solid-gold-0.jpg",
+        "fit": "card",
+        "label": "The Golden Roof",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It is covered with 2,657 gilded copper tiles.",
+      "say": "It is covered with two thousand six hundred fifty seven gilded copper tiles.",
+      "scene": {
+        "kind": "title",
+        "text": "2,657",
+        "sub": "Gilded copper tiles",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "The gold is a thin, fire-gilded skin on copper.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "A thin gold skin",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Emperor Maximilian the First had it built around 1500.",
+      "say": "Emperor Maximilian the First had it built around fifteen hundred.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Built for Maximilian",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "A legend says a duke nicknamed Empty Pockets built it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Duke Empty Pockets"
+      }
+    },
+    {
+      "text": "Tree-ring dating shows the roof dates from after 1497.",
+      "say": "Tree-ring dating shows the roof dates from after fourteen ninety seven.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Tree-ring dating",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "So Maximilian was the builder, and the duke story is a legend.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "The legend corrected",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The balcony reliefs show Maximilian with his two wives and a jester.",
+      "scene": {
+        "kind": "real",
+        "src": "813-innsbruck-s-golden-roof-isn-t-solid-gold-1.jpg",
+        "fit": "card",
+        "label": "The balcony reliefs",
+        "credit": "Photo: Hiroki Ogawa, CC BY 3.0"
+      }
+    },
+    {
+      "text": "Today's reliefs are copies, and the originals are kept in a museum.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "metal": "yellow",
+        "label": "Originals kept in a museum",
+        "stone": "amethyst"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Innsbruck's Golden Roof isn't solid gold. The Golden Roof tops a Gothic balcony in Innsbruck's old town. It is covered with 2,657 gilded copper tiles. The gold is a thin, fire-gilded skin on copper. Emperor Maximilian the First had it built around 1500. A legend says a duke nicknamed Empty Pockets built it. Tree-ring dating shows the roof dates from after 1497. So Maximilian was the builder, and the duke story is a legend. The balcony reliefs show Maximilian with his two wives and a jester. Today's reliefs are copies, and the originals are kept in a museum. Photo: Hiroki Ogawa, CC BY 3.0.",
+    "hashtags": [
+      "#innsbruck",
+      "#goldenroof",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Goldenes_Dachl",
+    "https://www.innsbruck.info/en/sightseeing/i/golden-roof.html",
+    "https://innsbruck.gv.at/en/freizeit/kultur/museen-stadtarchiv/museum-goldenes-dachl",
+    "https://www.hmdb.org/m.asp?m=126003",
+    "https://www.fodors.com/world/europe/austria/innsbruck-tirol-and-vorarlberg/things-to-do/sights/historic-home",
+    "https://innsbruck-altstadt.com/?p=3937",
+    "https://tyrol.com/activities/attractions/all-attractions/golden-roof-1",
+    "https://www.afar.com/places/goldenes-dachl-innsbruck"
+  ],
+  "images": [
+    {
+      "src": "813-innsbruck-s-golden-roof-isn-t-solid-gold-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Wilfredo Rodríguez (Wilfredor)",
+      "page": "https://commons.wikimedia.org/wiki/File:Goldenes_Dachl_from_Innsbruck_2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "813-innsbruck-s-golden-roof-isn-t-solid-gold-1.jpg",
+      "license": "CC BY 3.0",
+      "cls": "by",
+      "artist": "Hiroki Ogawa",
+      "page": "https://commons.wikimedia.org/wiki/File:Goldenes_Dachl_Innsbruck_Austria_-_panoramio_(3).jpg",
+      "credit": "Photo: Hiroki Ogawa, CC BY 3.0"
+    }
+  ]
+}

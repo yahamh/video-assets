@@ -1,0 +1,172 @@
+{
+  "id": "810-nordstrom-began-with-gold-rush-money",
+  "number": 810,
+  "title": "Nordstrom began with gold rush money",
+  "style": "gouache",
+  "topic": "nordstrom john w nordstrom sweden 1887 age 16 railways mines gold strike 1897 two years prospecting claim challenged sold share carl wallin shoemaker wallin and nordstrom shoe store seattle 1901 fourth avenue pike street named nordstrom 1930",
+  "music": "music-810.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "citrine",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Nordstrom began with gold rush money.",
+    "gold": [
+      "gold",
+      "money."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Nordstrom began with gold rush money.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "John Nordstrom left Sweden at sixteen, with almost nothing.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Almost nothing",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "He worked his way west on railways and in mines.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Working west",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "In 1897, he read about the gold strike in the north.",
+      "say": "In eighteen ninety seven, he read about the gold strike in the north.",
+      "scene": {
+        "kind": "title",
+        "text": "1897",
+        "sub": "The gold strike",
+        "piece": "stone",
+        "stone": "citrine",
+        "metal": "yellow",
+        "cut": "emerald"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "He left at once and dug for gold for about two years.",
+      "scene": {
+        "kind": "real",
+        "src": "810-nordstrom-began-with-gold-rush-money-0.jpg",
+        "fit": "card",
+        "label": "Gold rush miners, 1898",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Another miner challenged his claim, so he sold his share.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "He sold his share",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In the north, he had met a shoemaker named Carl Wallin.",
+      "scene": {
+        "kind": "real",
+        "src": "810-nordstrom-began-with-gold-rush-money-1.jpg",
+        "fit": "card",
+        "label": "A camp on the gold trail",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They opened a shoe store in Seattle in 1901.",
+      "say": "They opened a shoe store in Seattle in nineteen oh one.",
+      "scene": {
+        "kind": "title",
+        "text": "1901",
+        "sub": "Wallin and Nordstrom",
+        "piece": "eternity",
+        "stone": "topaz",
+        "metal": "yellow"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "It was called Wallin and Nordstrom, at Fourth Avenue and Pike Street.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Fourth and Pike",
+        "stones": 9
+      }
+    },
+    {
+      "text": "In 1930, the store became simply Nordstrom.",
+      "say": "In nineteen thirty, the store became simply Nordstrom.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "metal": "platinum",
+        "label": "Simply Nordstrom",
+        "stone": "citrine",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Nordstrom began with gold rush money. John Nordstrom left Sweden at sixteen, with almost nothing. He worked his way west on railways and in mines. In 1897, he read about the gold strike in the north. He left at once and dug for gold for about two years. Another miner challenged his claim, so he sold his share. In the north, he had met a shoemaker named Carl Wallin. They opened a shoe store in Seattle in 1901. It was called Wallin and Nordstrom, at Fourth Avenue and Pike Street. In 1930, the store became simply Nordstrom.",
+    "hashtags": [
+      "#nordstrom",
+      "#goldrush",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/John_W._Nordstrom",
+    "https://www.historylink.org/file/1677",
+    "https://encyclopedia.com/education/economics-magazines/nordstrom-john-w",
+    "https://archive.seattletimes.com/archive/20010529/newnordstrom29/success-came-a-step-at-a-time-for-nordstrom",
+    "https://ilctr.org/entrepreneur-hof/john-w-nordstrom",
+    "https://www.hhogman.se/j-nordstrom-family.htm"
+  ],
+  "images": [
+    {
+      "src": "810-nordstrom-began-with-gold-rush-money-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Hegg, E.A (1867-1948)",
+      "page": "https://commons.wikimedia.org/wiki/File:Miners_climb_Chilkoot.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "810-nordstrom-began-with-gold-rush-money-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Eric A. Hegg",
+      "page": "https://commons.wikimedia.org/wiki/File:Settlement_at_Sheep_Pass.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

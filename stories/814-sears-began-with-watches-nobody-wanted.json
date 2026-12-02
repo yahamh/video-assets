@@ -1,0 +1,175 @@
+{
+  "id": "814-sears-began-with-watches-nobody-wanted",
+  "number": 814,
+  "title": "Sears began with watches nobody wanted",
+  "style": "jewelbox",
+  "topic": "sears richard warren sears railway station agent minnesota 1886 jeweler refused shipment gold watches sold to station agents time zones 5000 dollars six months r w sears watch company mail alvah roebuck watchmaker chicago newspaper ad 1893 sears roebuck and company",
+  "music": "music-814.wav",
+  "piece": {
+    "piece": "band",
+    "stone": "diamond",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Sears began with watches nobody wanted.",
+    "gold": [
+      "watches",
+      "wanted."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Sears began with watches nobody wanted.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Richard Sears was a young railway station agent in Minnesota.",
+      "scene": {
+        "kind": "real",
+        "src": "814-sears-began-with-watches-nobody-wanted-0.jpg",
+        "fit": "card",
+        "label": "Richard Sears",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1886, a local jeweler refused a shipment of watches.",
+      "say": "In eighteen eighty six, a local jeweler refused a shipment of watches.",
+      "scene": {
+        "kind": "title",
+        "text": "1886",
+        "sub": "A refused shipment",
+        "piece": "earrings",
+        "stone": "topaz",
+        "metal": "yellow"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "They were gold watches, so he sold them to other station agents.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Gold watches",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Railroads wanted accurate time, since time zones were still new.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Time zones were new",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "In just six months, he had earned five thousand dollars.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Five thousand dollars",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "He founded the R. W. Sears Watch Company, selling by mail.",
+      "say": "He founded the R W Sears Watch Company, selling by mail.",
+      "scene": {
+        "kind": "real",
+        "src": "814-sears-began-with-watches-nobody-wanted-1.jpg",
+        "fit": "card",
+        "label": "A Sears catalog page, c.1902",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Customers mailed back broken watches, so he hired watchmaker Alvah Roebuck.",
+      "say": "Customers mailed back broken watches, so he hired watchmaker Alvah ROH-buck.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "A watchmaker hired",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Roebuck answered a newspaper ad that Sears placed in Chicago.",
+      "say": "ROH-buck answered a newspaper ad that Sears placed in Chicago.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "An ad in Chicago",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In 1893, the firm became Sears Roebuck and Company.",
+      "say": "In eighteen ninety three, the firm became Sears ROH-buck and Company.",
+      "scene": {
+        "kind": "title",
+        "text": "1893",
+        "sub": "Sears Roebuck",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Sears began with watches nobody wanted. Richard Sears was a young railway station agent in Minnesota. In 1886, a local jeweler refused a shipment of watches. They were gold watches, so he sold them to other station agents. Railroads wanted accurate time, since time zones were still new. In just six months, he had earned five thousand dollars. He founded the R. W. Sears Watch Company, selling by mail. Customers mailed back broken watches, so he hired watchmaker Alvah Roebuck. Roebuck answered a newspaper ad that Sears placed in Chicago. In 1893, the firm became Sears Roebuck and Company.",
+    "hashtags": [
+      "#sears",
+      "#goldwatch",
+      "#roebuck",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Richard_Warren_Sears",
+    "https://www.britannica.com/money/Richard-W-Sears",
+    "https://www.history.com/topics/early-20th-century-us/history-of-sears",
+    "https://www.wttw.com/node/34486",
+    "https://www.ndsu.edu/pubweb/~rcollins//huwepaper.pdf",
+    "https://en.wikipedia.org/wiki/Sears_catalog",
+    "https://www.smithsonianmag.com/innovation/before-folding-30-years-ago-the-sears-catalog-sold-some-surprising-products-180981504/"
+  ],
+  "images": [
+    {
+      "src": "814-sears-began-with-watches-nobody-wanted-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Richard_Warren_Sears.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "814-sears-began-with-watches-nobody-wanted-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "catalog: Sears, Roebuck and Company photograph: Dave Fey",
+      "page": "https://commons.wikimedia.org/wiki/File:Acme_Queen_Parlor_Organ,_%2427.45_at_c.1902_Sears_Roebuck_Catalog,_MIM_PHX.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

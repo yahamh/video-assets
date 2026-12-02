@@ -1,0 +1,183 @@
+{
+  "id": "809-mozart-s-golden-cross-was-called-copper",
+  "number": 809,
+  "title": "Mozart's golden cross was called copper",
+  "style": "deco",
+  "topic": "mozart order of the golden spur knight pope clement xiv 4 july 1770 age 14 golden cross red ribbon augsburg dinner october 1777 teased goldsmith copper tin hat and sword left bologna portrait 1777",
+  "music": "music-809.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "ruby",
+    "cut": "round",
+    "metal": "yellow",
+    "petals": 8
+  },
+  "hook": {
+    "text": "Mozart's golden cross was called copper.",
+    "gold": [
+      "golden",
+      "copper."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Mozart's golden cross was called copper.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "At fourteen, Mozart received a golden cross from the Pope.",
+      "scene": {
+        "kind": "real",
+        "src": "809-mozart-s-golden-cross-was-called-copper-0.jpg",
+        "fit": "card",
+        "label": "Order of the Golden Spur",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It made him a knight of the Order of the Golden Spur.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "The Golden Spur",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The cross hung from a red ribbon.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "metal": "platinum",
+        "label": "A red ribbon",
+        "stone": "ruby",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Seven years later, he wore it to a dinner in Augsburg.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A dinner in Augsburg",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "His hosts teased him about the cross.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Teased at dinner",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "One joked that a goldsmith would call it copper.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A goldsmith's verdict",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Mozart replied in the same tone that it was tin.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Mozart's reply"
+      }
+    },
+    {
+      "text": "Then he took his hat and sword and left.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Hat and sword",
+        "stones": 9
+      }
+    },
+    {
+      "text": "A 1777 portrait now in Bologna shows him wearing the order.",
+      "say": "A seventeen seventy seven portrait now in Bologna shows him wearing the order.",
+      "scene": {
+        "kind": "real",
+        "src": "809-mozart-s-golden-cross-was-called-copper-1.jpg",
+        "fit": "card",
+        "label": "The Bologna portrait, copy",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The Pope had knighted him on 4 July 1770.",
+      "say": "The Pope had knighted him on July fourth, seventeen seventy.",
+      "scene": {
+        "kind": "title",
+        "text": "1770",
+        "sub": "A knight at 14",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "cut": "pear"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Mozart's golden cross was called copper. At fourteen, Mozart received a golden cross from the Pope. It made him a knight of the Order of the Golden Spur. The cross hung from a red ribbon. Seven years later, he wore it to a dinner in Augsburg. His hosts teased him about the cross. One joked that a goldsmith would call it copper. Mozart replied in the same tone that it was tin. Then he took his hat and sword and left. A 1777 portrait now in Bologna shows him wearing the order. The Pope had knighted him on 4 July 1770.",
+    "hashtags": [
+      "#mozart",
+      "#goldenspur",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.classical-music.com/features/articles/why-did-the-pope-award-mozart-a-papal-knighthood-and-the-order-of-the-golden-spur",
+    "https://en.wikipedia.org/wiki/Mozart_and_the_Catholic_Church",
+    "https://en.wikipedia.org/wiki/Order_of_the_Golden_Spur",
+    "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/wolfgang-amadeus-mozart-1777.pdf",
+    "https://dme.mozarteum.at/DME/objs/raradocs/transcr/pdf_eng/0351_WAM_LM_1777_Feb17.pdf",
+    "https://projekt-gutenberg.org/authors/wolfgang-amadeus-mozart/books/mozarts-briefe/chapter/25",
+    "https://dme.mozarteum.at/DME/briefe/letter.php?mid=914"
+  ],
+  "images": [
+    {
+      "src": "809-mozart-s-golden-cross-was-called-copper-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Lindner, Eddy & Claus / Allen & Ginter",
+      "page": "https://commons.wikimedia.org/wiki/File:Order_of_the_Golden_Spur,_Holy_See,_from_the_World's_Decorations_series_(N30)_for_Allen_%26_Ginter_Cigarettes_MET_DP838293.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "809-mozart-s-golden-cross-was-called-copper-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Antonio Maria Nardi",
+      "page": "https://commons.wikimedia.org/wiki/File:Mozart_Bologna_portrait_copy.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

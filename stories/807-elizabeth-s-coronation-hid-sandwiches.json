@@ -1,0 +1,168 @@
+{
+  "id": "807-elizabeth-s-coronation-hid-sandwiches",
+  "number": 807,
+  "title": "Elizabeth's coronation hid sandwiches",
+  "style": "gouache",
+  "topic": "queen elizabeth coronation 1953 westminster abbey peers coronets silver balls baron six viscount sixteen no real pearls sandwiches hidden gyles brandreth hugo vickers odd pack fell out about 8000 guests",
+  "music": "music-807.wav",
+  "piece": {
+    "piece": "strand",
+    "tone": "white",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Elizabeth's coronation hid sandwiches.",
+    "gold": [
+      "coronation",
+      "sandwiches."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Elizabeth's coronation hid sandwiches.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Queen Elizabeth was crowned in Westminster Abbey on 2 June 1953.",
+      "say": "Queen Elizabeth was crowned in Westminster Abbey on June second, nineteen fifty three.",
+      "scene": {
+        "kind": "real",
+        "src": "807-elizabeth-s-coronation-hid-sandwiches-0.jpg",
+        "fit": "card",
+        "label": "Elizabeth on coronation day",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "As the crown touched her head, every peer put on a coronet.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Every peer's coronet"
+      }
+    },
+    {
+      "text": "Silver balls on the rim show rank: six for a baron.",
+      "scene": {
+        "kind": "real",
+        "src": "807-elizabeth-s-coronation-hid-sandwiches-1.jpg",
+        "fit": "card",
+        "label": "Lord Airedale, 1911 coronation",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Those balls stand in for pearls, and real pearls are not allowed.",
+      "scene": {
+        "kind": "piece",
+        "piece": "pearl",
+        "metal": "platinum",
+        "label": "No real pearls",
+        "tone": "white"
+      }
+    },
+    {
+      "text": "About 8,000 guests packed the Abbey for the long ceremony.",
+      "say": "About eight thousand guests packed the Abbey for the long ceremony.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "About 8,000 guests",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Some peers had smuggled sandwiches inside their coronets.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Sandwiches inside",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Writer Gyles Brandreth asked her years later, and she said, Oh, yes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Oh, yes",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Biographer Hugo Vickers wrote that the odd pack fell out.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A pack falls out"
+      }
+    },
+    {
+      "text": "A viscount's coronet carries sixteen silver balls.",
+      "scene": {
+        "kind": "piece",
+        "piece": "strand",
+        "metal": "yellow",
+        "label": "Sixteen silver balls",
+        "tone": "white"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Elizabeth's coronation hid sandwiches. Queen Elizabeth was crowned in Westminster Abbey on 2 June 1953. As the crown touched her head, every peer put on a coronet. Silver balls on the rim show rank: six for a baron. Those balls stand in for pearls, and real pearls are not allowed. About 8,000 guests packed the Abbey for the long ceremony. Some peers had smuggled sandwiches inside their coronets. Writer Gyles Brandreth asked her years later, and she said, Oh, yes. Biographer Hugo Vickers wrote that the odd pack fell out. A viscount's coronet carries sixteen silver balls.",
+    "hashtags": [
+      "#queenelizabeth",
+      "#coronation",
+      "#pearls",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.rct.uk/collection/exhibitions/an-exhibition-of-photographs-to-celebrate-the-80th-birthday-of-hm-the-queen/the-coronation-1953-the-crowning",
+    "https://www.britannica.com/topic/coronation-of-British-monarchs",
+    "https://en.wikipedia.org/wiki/Coronation_of_Elizabeth_II",
+    "https://debretts.com/peerage/ceremonial-robes",
+    "https://www.britannica.com/topic/coronet-headdress",
+    "https://en.wikipedia.org/wiki/Coronet",
+    "https://cambrianchambers.com/wp-content/uploads/2015/11/the-coronets-of-members-of-the-royal-family-and-of-the-peerage.pdf",
+    "https://spectator.com/article/the-comedy-of-the-queens-coronation/",
+    "https://www.pressreader.com/uk/the-mail-on-sunday/20180114/282565903545009",
+    "https://www.nationalworld.com/news/people/how-many-years-is-platinum-jubilee-when-was-queen-crowned-is-she-first-monarch-reach-anniversary-3716387"
+  ],
+  "images": [
+    {
+      "src": "807-elizabeth-s-coronation-hid-sandwiches-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Royal Collection RCIN 2153177",
+      "page": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_on_her_Coronation_Day_(cropped).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "807-elizabeth-s-coronation-hid-sandwiches-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Benjamin Stone",
+      "page": "https://commons.wikimedia.org/wiki/File:Lord_and_Lady_Airedale_at_the_coronation_of_King_George_V,_1911.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
