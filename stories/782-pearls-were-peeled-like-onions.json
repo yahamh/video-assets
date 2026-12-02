@@ -1,0 +1,169 @@
+{
+  "id": "782-pearls-were-peeled-like-onions",
+  "number": 782,
+  "title": "Pearls were peeled like onions",
+  "style": "deco",
+  "topic": "pearl peeling natural pearl nacre layers onion peeler sharp knife magnifier gloves sweat days weeks ruin slip dull pearl cheap sell more luck faking kunz 1908 book of the pearl 1902 newspaper saucers gulf master peeler alfardan the surgeon",
+  "music": "music-782.wav",
+  "piece": {
+    "piece": "pearl",
+    "tone": "white",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Pearls were peeled like onions.",
+    "gold": [
+      "peeled",
+      "onions."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Pearls were peeled like onions.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A natural pearl grows in thin layers, like an onion.",
+      "scene": {
+        "kind": "real",
+        "src": "782-pearls-were-peeled-like-onions-0.jpg",
+        "fit": "card",
+        "label": "Nacre in a nautilus shell",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A peeler shaved off dull outer layers to find a better pearl.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "A better pearl",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He worked under a magnifier, with a very sharp knife.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A very sharp knife",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A 1902 newspaper joked his eyes looked as big as saucers.",
+      "say": "A nineteen oh two newspaper joked his eyes looked as big as saucers.",
+      "scene": {
+        "kind": "title",
+        "text": "1902",
+        "sub": "A joke in print",
+        "piece": "ring",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "cut": "oval"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "He wore gloves, because hand sweat can harm a pearl.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Gloves on",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "One pearl could take days of work, sometimes weeks.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Days of work",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "One slip could ruin it, or peel it away to nothing.",
+      "scene": {
+        "kind": "real",
+        "src": "782-pearls-were-peeled-like-onions-1.jpg",
+        "fit": "card",
+        "label": "A pearl pendant, Tiffany",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A dull pearl bought cheap could sell for far more once peeled.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Bought cheap"
+      }
+    },
+    {
+      "text": "A Gulf master peeler of the Alfardan family was nicknamed The Surgeon.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "The Surgeon",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "Pearls were peeled like onions. A natural pearl grows in thin layers, like an onion. A peeler shaved off dull outer layers to find a better pearl. He worked under a magnifier, with a very sharp knife. A 1902 newspaper joked his eyes looked as big as saucers. He wore gloves, because hand sweat can harm a pearl. One pearl could take days of work, sometimes weeks. One slip could ruin it, or peel it away to nothing. A dull pearl bought cheap could sell for far more once peeled. A Gulf master peeler of the Alfardan family was nicknamed The Surgeon.",
+    "hashtags": [
+      "#pearls",
+      "#naturalpearls",
+      "#persiangulf",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://karipearls.com/peeling-pearls.html",
+    "https://perlas.com.mx/en/in-the-rescue-of-a-lost-craft-the-arcane-art-of-pearl-peeling/",
+    "https://aadl.org/node/451263",
+    "https://archive.aramcoworld.com/issue/199005/servants.of.the.pearl.htm",
+    "https://the-hidden-gem-podcast.podigee.io/4-hussain-alfardan",
+    "https://mci.si.edu/node/1235665",
+    "https://www.gcc-sg.org/ar/MediaCenter/DigitalLibrary/Documents/The%20Gulf%20Pearl.pdf"
+  ],
+  "images": [
+    {
+      "src": "782-pearls-were-peeled-like-onions-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "DGately27",
+      "page": "https://commons.wikimedia.org/wiki/File:Nautilus_Shell_and_Ammonite_Fossil.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "782-pearls-were-peeled-like-onions-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Tiffany & Co.",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiffany_and_Company_-_Sautoir_with_Pearl_Pendant_-_Walters_572034.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
