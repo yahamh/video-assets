@@ -10446,7 +10446,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1817590512864132",
+      "instagram": "https://www.instagram.com/reel/DgdGOiZy8e7/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7714760518623399188"
+    }
   },
   "749-nashville-s-deacon-won-her-ring-on-tv": {
     "at": "2026-12-02T18:00:00Z",
@@ -10455,14 +10461,24 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1879961543249836",
+      "instagram": "https://www.instagram.com/reel/DgdJ9LaBVT5/",
+      "youtube": "https://www.youtube.com/watch?v=ReGUY_qUW-M"
+    }
   },
   "750-joan-crawford-s-jewels-went-to-warhol": {
     "at": "2026-12-02T18:30:00Z",
     "zernio_id": "6b0e5acca02cd6a7933938b7",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgdNBo5Byme/"
+    }
   },
   "751-baseball-s-hall-of-fame-keeps-pearls": {
     "at": "2026-12-02T19:00:00Z",
@@ -10471,7 +10487,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1713474430380229",
+      "instagram": "https://www.instagram.com/reel/DgdQhmoqZrz/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7714783887183842580"
+    }
   },
   "752-nikola-jokic-s-wedding-ring-rode-his-shoe": {
     "at": "2026-12-02T19:30:00Z",
@@ -10479,14 +10501,23 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=29741935622103349",
+      "instagram": "https://www.instagram.com/reel/DgdT5fKh_7y/"
+    }
   },
   "753-simone-biles-s-goat-holds-546-diamonds": {
     "at": "2026-12-02T20:00:00Z",
     "zernio_id": "6b0e5addf9f4d3b8875eb5ee",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgdXaCTzNTj/"
+    }
   },
   "754-taylor-swift-s-cat-got-a-ring": {
     "at": "2026-12-02T20:30:00Z",
@@ -10496,7 +10527,14 @@
       "instagram",
       "tiktok",
       "youtube"
-    ]
+    ],
+    "status": "partial",
+    "out": {
+      "facebook": "failed: Facebook returned a gateway error while uploading the video. It may have been published anyway, so check your Page before retrying (a retry uploads the video again).",
+      "instagram": "https://www.instagram.com/reel/Dgda1X-tkMe/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7714806951888080180",
+      "youtube": "https://www.youtube.com/watch?v=9F4TMuZ3oBM"
+    }
   },
   "755-ascot-s-gold-cup-is-remade-every-year": {
     "at": "2026-12-02T21:00:00Z",
@@ -10504,7 +10542,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1524717737385573",
+      "instagram": "https://www.instagram.com/reel/DgdeQnPIlGV/"
+    }
   },
   "756-kenneth-jay-lane-called-himself-a-fake": {
     "at": "2026-12-02T21:30:00Z",
@@ -10512,7 +10555,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2051031405595759",
+      "instagram": "https://www.instagram.com/reel/DgdhruECKCt/"
+    }
   },
   "757-pharrell-got-engaged-in-diamond-shades": {
     "at": "2026-12-02T22:00:00Z",
@@ -10520,7 +10568,12 @@
     "platforms": [
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgdlI5KxYsu/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7714830281772961045"
+    }
   },
   "758-tiffany-s-super-bowl-ad-took-fifty-years": {
     "at": "2026-12-02T22:30:00Z",
@@ -11652,6 +11705,13 @@
   "lesson-046-diamond-cut-grades": {
     "at": "2026-12-08T16:00:00Z",
     "zernio_id": "6b0f631663d1d5009f22412a",
+    "platforms": [
+      "youtube"
+    ]
+  },
+  "lesson-047-radiant-cut": {
+    "at": "2026-12-09T16:00:00Z",
+    "zernio_id": "6b109ad77a9dff0742dbb589",
     "platforms": [
       "youtube"
     ]
