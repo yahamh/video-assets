@@ -1,0 +1,176 @@
+{
+  "id": "798-santa-began-with-three-bags-of-gold",
+  "number": 798,
+  "title": "Santa began with three bags of gold",
+  "style": "gouache",
+  "topic": "santa claus saint nicholas december 6 legend poor man three daughters bags of gold window night weddings golden legend thirteenth century painters three golden balls stockings drying fireplace patron saint pawnbrokers pawnshop sign three golden balls",
+  "music": "music-798.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "citrine",
+    "cut": "round",
+    "metal": "yellow",
+    "petals": 8
+  },
+  "hook": {
+    "text": "Santa began with three bags of gold.",
+    "gold": [
+      "bags",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Santa began with three bags of gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Every 6 December is Saint Nicholas Day.",
+      "say": "Every December sixth is Saint Nicholas Day.",
+      "scene": {
+        "kind": "title",
+        "text": "6 Dec",
+        "sub": "Saint Nicholas Day",
+        "piece": "ring",
+        "stone": "topaz",
+        "metal": "yellow",
+        "cut": "oval"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "The legend says a poor man had three daughters.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "A poor man's daughters",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Nicholas secretly threw bags of gold through their window at night.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Gold through a window",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The gold let all three of them marry.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Gold for weddings",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "A thirteenth-century book, The Golden Legend, tells the tale.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "The Golden Legend"
+      }
+    },
+    {
+      "text": "Painters drew the gold as three golden balls.",
+      "scene": {
+        "kind": "real",
+        "src": "798-santa-began-with-three-bags-of-gold-0.jpg",
+        "fit": "card",
+        "label": "A painting of Saint Nicholas",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Another telling says the gold fell into stockings by the fire.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Stockings by the fire",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Santa Claus grew out of this story.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Santa Claus",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Nicholas also became the patron saint of pawnbrokers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "The pawnbrokers' saint",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "A pawnshop's sign is still three golden balls hanging from a bar.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "A pawnshop's sign",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "Santa began with three bags of gold. Every 6 December is Saint Nicholas Day. The legend says a poor man had three daughters. Nicholas secretly threw bags of gold through their window at night. The gold let all three of them marry. A thirteenth-century book, The Golden Legend, tells the tale. Painters drew the gold as three golden balls. Another telling says the gold fell into stockings by the fire. Santa Claus grew out of this story. Nicholas also became the patron saint of pawnbrokers. A pawnshop's sign is still three golden balls hanging from a bar.",
+    "hashtags": [
+      "#santaclaus",
+      "#saintnicholas",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.britannica.com/biography/Saint-Nicholas",
+    "https://kids.britannica.com/students/article/Saint-Nicholas-Day/343752",
+    "https://time.com/5068085/st-nicholas-santa-history/",
+    "https://www.smithsonianmag.com/arts-culture/the-legend-of-the-christmas-stocking-160854441/",
+    "https://en.wikipedia.org/wiki/Saint_Nicholas",
+    "https://en.wikipedia.org/wiki/Pawnbroker",
+    "https://nationalgallery.org.uk/paintings/learn-about-art/paintings-in-depth/painting-saints/recognising-saints-objects/recognising-saints-golden-balls",
+    "https://www.nationalgallery.org.uk/paintings/girolamo-macchietti-the-charity-of-st-nicholas-of-bari"
+  ],
+  "images": [
+    {
+      "src": "798-santa-began-with-three-bags-of-gold-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Gentile da Fabriano",
+      "page": "https://commons.wikimedia.org/wiki/File:Gentile_da_Fabriano_063.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

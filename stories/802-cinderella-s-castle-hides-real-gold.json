@@ -1,0 +1,172 @@
+{
+  "id": "802-cinderella-s-castle-hides-real-gold",
+  "number": 802,
+  "title": "Cinderella's castle hides real gold",
+  "style": "jewelbox",
+  "topic": "cinderella castle magic kingdom walt disney world five glass mosaic murals archway dorothea redmond imagineer hanns joachim scharff sterling silver 14 karat gold tiles 500 colors stepsisters red anger green envy",
+  "music": "music-802.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "emerald",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Cinderella's castle hides real gold.",
+    "gold": [
+      "real",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Cinderella's castle hides real gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Five glass mosaic murals line the entry archway of Cinderella Castle.",
+      "scene": {
+        "kind": "real",
+        "src": "802-cinderella-s-castle-hides-real-gold-0.jpg",
+        "fit": "card",
+        "label": "Cinderella Castle",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The castle stands in the Magic Kingdom, at Walt Disney World.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "The Magic Kingdom",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Each panel is 15 feet high and 10 feet wide.",
+      "say": "Each panel is fifteen feet high and ten feet wide.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Fifteen feet high",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Disney artist Dorothea Redmond designed the murals.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "A Disney artist",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "A mosaic master, Hanns-Joachim Scharff, led the team that set them.",
+      "say": "A mosaic master, Hahns YOH-ah-kim Sharf, led the team that set them.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "A mosaic master",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Many of the tiles contain sterling silver and 14-karat gold.",
+      "say": "Many of the tiles contain sterling silver and fourteen karat gold.",
+      "scene": {
+        "kind": "title",
+        "text": "14K",
+        "sub": "Gold in the tiles",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "The glass comes in more than 500 colors.",
+      "say": "The glass comes in more than five hundred colors.",
+      "scene": {
+        "kind": "real",
+        "src": "802-cinderella-s-castle-hides-real-gold-1.jpg",
+        "fit": "card",
+        "label": "A glass mosaic, Met Museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "At the slipper fitting, one stepsister is tinted red with anger.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "metal": "platinum",
+        "label": "Red with anger",
+        "stone": "ruby",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "The other is tinted green with envy.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "metal": "yellow",
+        "label": "Green with envy",
+        "stone": "emerald",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "Cinderella's castle hides real gold. Five glass mosaic murals line the entry archway of Cinderella Castle. The castle stands in the Magic Kingdom, at Walt Disney World. Each panel is 15 feet high and 10 feet wide. Disney artist Dorothea Redmond designed the murals. A mosaic master, Hanns-Joachim Scharff, led the team that set them. Many of the tiles contain sterling silver and 14-karat gold. The glass comes in more than 500 colors. At the slipper fitting, one stepsister is tinted red with anger. The other is tinted green with envy.",
+    "hashtags": [
+      "#cinderella",
+      "#disney",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cinderella_Castle",
+    "https://d23.com/building-a-fairytale-the-construction-of-cinderella-castle-part-2/",
+    "https://celebrationspress.com/?p=48488",
+    "https://allears.net/?p=342047",
+    "https://allears.net/?p=8637",
+    "https://www.wdw-magazine.com/the-history-behind-the-cinderella-castle-mosaic-murals/"
+  ],
+  "images": [
+    {
+      "src": "802-cinderella-s-castle-hides-real-gold-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Magic_Kingdom_Castle_2014.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "802-cinderella-s-castle-hides-real-gold-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+      "page": "https://commons.wikimedia.org/wiki/File:Glass_mosaic_fragment_MET_LC-1719439688.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

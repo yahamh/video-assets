@@ -1,0 +1,174 @@
+{
+  "id": "803-hello-kitty-began-on-a-coin-purse",
+  "number": 803,
+  "title": "Hello Kitty began on a coin purse",
+  "style": "deco",
+  "topic": "hello kitty sanrio yuko shimizu 1974 first product coin purse 1975 japan five apples tall three apples cook islands gold coins 30th anniversary 2004 kimono one troy ounce 1500 made 40th 2014 half ounce",
+  "music": "music-803.wav",
+  "piece": {
+    "piece": "pearl",
+    "tone": "pink",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Hello Kitty began on a coin purse.",
+    "gold": [
+      "coin",
+      "purse."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Hello Kitty began on a coin purse.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Sanrio designer Yuko Shimizu drew Hello Kitty in 1974.",
+      "say": "Sanrio designer Yoo-koh Shee-mee-zoo drew Hello Kitty in nineteen seventy four.",
+      "scene": {
+        "kind": "real",
+        "src": "803-hello-kitty-began-on-a-coin-purse-0.jpg",
+        "fit": "card",
+        "label": "A Hello Kitty cafe",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Her first product was a coin purse, sold in Japan in 1975.",
+      "say": "Her first product was a coin purse, sold in Japan in nineteen seventy five.",
+      "scene": {
+        "kind": "real",
+        "src": "803-hello-kitty-began-on-a-coin-purse-1.jpg",
+        "fit": "card",
+        "label": "A vintage coin purse",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The little purse was an unexpected hit.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "An unexpected hit",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Her profile says she is five apples tall and weighs three apples.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Five apples tall"
+      }
+    },
+    {
+      "text": "For her 30th birthday, the Cook Islands issued Hello Kitty gold coins.",
+      "say": "For her thirtieth birthday, the Cook Islands issued Hello Kitty gold coins.",
+      "scene": {
+        "kind": "title",
+        "text": "2004",
+        "sub": "Her 30th year",
+        "piece": "necklace",
+        "stone": "pink",
+        "metal": "yellow",
+        "cut": "cushion"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "On the coins, she wears a kimono among blossoms.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A kimono on a coin",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The top coin held one troy ounce of nearly pure gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "One troy ounce",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Only 1,500 of those coins were struck.",
+      "say": "Only fifteen hundred of those coins were struck.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Only 1,500 made",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "For her 40th, in 2014, a half-ounce gold coin followed.",
+      "say": "For her fortieth, in twenty fourteen, a half-ounce gold coin followed.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A half-ounce coin",
+        "cut": "round"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Hello Kitty began on a coin purse. Sanrio designer Yuko Shimizu drew Hello Kitty in 1974. Her first product was a coin purse, sold in Japan in 1975. The little purse was an unexpected hit. Her profile says she is five apples tall and weighs three apples. For her 30th birthday, the Cook Islands issued Hello Kitty gold coins. On the coins, she wears a kimono among blossoms. The top coin held one troy ounce of nearly pure gold. Only 1,500 of those coins were struck. For her 40th, in 2014, a half-ounce gold coin followed.",
+    "hashtags": [
+      "#hellokitty",
+      "#sanrio",
+      "#goldcoin",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hello_Kitty",
+    "https://www.fastcompany.com/91220001/hello-kitty-50-birthday-origin-story",
+    "https://www.nippon.com/en/in-depth/d01053",
+    "https://www.pcgs.com/news/hello-kitty-and-her-coinage",
+    "https://coinscatalog.net/cook-islands/coin-1-4-oz-gold-25-dollars-elizabeth-ii-hello-kitty-dependency-of-new-zealand-bullion-coinage",
+    "https://coinscatalog.net/cook-islands/100-dollars-2004",
+    "https://www.numisquare.com/100-dollars-elizabeth-ii-hello-kitty-2004-4333898280.html",
+    "https://en.numista.com/233072"
+  ],
+  "images": [
+    {
+      "src": "803-hello-kitty-began-on-a-coin-purse-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Alexis Doine",
+      "page": "https://commons.wikimedia.org/wiki/File:Hello_Kitty_and_Friends_Cafe_(Universal_CityWalk).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "803-hello-kitty-began-on-a-coin-purse-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Kürschner ( talk ) 17:47, 24 November 2017 (UTC)",
+      "page": "https://commons.wikimedia.org/wiki/File:Geldt%C3%A4schchen_aus_K%C3%A4ngurufell_(2).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

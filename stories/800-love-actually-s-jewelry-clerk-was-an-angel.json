@@ -1,0 +1,155 @@
+{
+  "id": "800-love-actually-s-jewelry-clerk-was-an-angel",
+  "number": 800,
+  "title": "Love Actually's jewelry clerk was an angel",
+  "style": "deco",
+  "topic": "love actually 2003 film rowan atkinson rufus jewelry clerk department store alan rickman harry gold necklace gift wrapped slowly leave it emma freud 2015 over wrapped on purpose angel richard curtis commentary heavenly helper selfridges oxford street",
+  "music": "music-800.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "sapphire",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Love Actually's jewelry clerk was an angel.",
+    "gold": [
+      "clerk",
+      "angel."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Love Actually's jewelry clerk was an angel.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The 2003 film features Rowan Atkinson as a department store jewelry clerk.",
+      "say": "The twenty oh three film features Rowan Atkinson as a department store jewelry clerk.",
+      "scene": {
+        "kind": "title",
+        "text": "2003",
+        "sub": "Love Actually",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "Alan Rickman's Harry wants a gold necklace gift wrapped.",
+      "say": "Alan Rickman's Harry wants a gold necklace gift wrapped.",
+      "scene": {
+        "kind": "real",
+        "src": "800-love-actually-s-jewelry-clerk-was-an-angel-0.jpg",
+        "fit": "card",
+        "label": "A gold necklace, Met Museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Rufus wraps it slowly and elaborately, until Harry says to leave it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Wrapped slowly",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Script editor Emma Freud wrote in 2015 that Rufus stalled on purpose.",
+      "say": "Script editor Emma Freud wrote in twenty fifteen that Rufus stalled on purpose.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Stalling on purpose",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "He wanted to stop Harry buying it, because he was an angel.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "An angel in disguise",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In his commentary, Richard Curtis said Rufus began as a heavenly helper.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "A heavenly helper"
+      }
+    },
+    {
+      "text": "Rickman was reportedly as frustrated as his character.",
+      "say": "Rickman was reportedly as frustrated as his character.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "As frustrated as Harry",
+        "stones": 9
+      }
+    },
+    {
+      "text": "The wrapping scene was shot at Selfridges on Oxford Street.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "metal": "platinum",
+        "label": "Selfridges, Oxford Street",
+        "stone": "sapphire",
+        "cut": "round"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Love Actually's jewelry clerk was an angel. The 2003 film features Rowan Atkinson as a department store jewelry clerk. Alan Rickman's Harry wants a gold necklace gift wrapped. Rufus wraps it slowly and elaborately, until Harry says to leave it. Script editor Emma Freud wrote in 2015 that Rufus stalled on purpose. He wanted to stop Harry buying it, because he was an angel. In his commentary, Richard Curtis said Rufus began as a heavenly helper. Rickman was reportedly as frustrated as his character. The wrapping scene was shot at Selfridges on Oxford Street.",
+    "hashtags": [
+      "#loveactually",
+      "#rowanatkinson",
+      "#christmas",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Love_Actually",
+    "https://www.mentalfloss.com/article/60705/23-fun-facts-about-love-actually",
+    "https://www.ladbible.com/entertainment/film/rowan-atkinson-love-actually-present-scene-angel-447320-20231128",
+    "https://tyla.com/entertainment/tv-and-film/love-actually-necklace-scene-rowan-atkinson-angel-029516-20241209",
+    "https://stylist.co.uk/life/love-actually-writer-emma-freud-reveals-things-facts-we-never-knew-about-the-film-behind-the-scenes-movie-christmas/62902",
+    "https://www.joe.ie/movies-tv/love-actually-gift-wrapping-scene-786859",
+    "https://www.buzzfeed.com/josephlongo/love-actually-behind-the-scenes-facts",
+    "https://imdb.com/news/ni63859190"
+  ],
+  "images": [
+    {
+      "src": "800-love-actually-s-jewelry-clerk-was-an-angel-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+      "page": "https://commons.wikimedia.org/wiki/File:Gold_Necklace_with_Ornaments_MET_DP369467.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

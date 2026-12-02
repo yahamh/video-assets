@@ -1,0 +1,154 @@
+{
+  "id": "801-snoopy-was-covered-in-9-917-diamonds",
+  "number": 801,
+  "title": "Snoopy was covered in 9,917 diamonds",
+  "style": "gouache",
+  "topic": "snoopy diamond figure ever shining star tse sui luen hong kong jeweler peanuts beagle 9917 diamonds 783 black diamonds 415 rubies 207 carats 5.5 inches 14 cm unveiled 2009 guinness world records most expensive snoopy memorabilia",
+  "music": "music-801.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Snoopy was covered in 9,917 diamonds.",
+    "gold": [
+      "9,917",
+      "diamonds."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Snoopy was covered in 9,917 diamonds.",
+      "say": "Snoopy was covered in nine thousand nine hundred seventeen diamonds.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Snoopy is the daydreaming beagle of the Peanuts comic strip.",
+      "scene": {
+        "kind": "real",
+        "src": "801-snoopy-was-covered-in-9-917-diamonds-0.jpg",
+        "fit": "card",
+        "label": "Charles M. Schulz Museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Hong Kong jeweler Tse Sui Luen turned him into a diamond figure.",
+      "say": "Hong Kong jeweler Chay Sway Lun turned him into a diamond figure.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "A Hong Kong jeweler"
+      }
+    },
+    {
+      "text": "It named the figure The Ever-Shining Star.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "The Ever-Shining Star",
+        "stones": 9
+      }
+    },
+    {
+      "text": "The figure stands just five and a half inches tall.",
+      "say": "The figure stands just five and a half inches tall.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Five and a half inches"
+      }
+    },
+    {
+      "text": "Yet it carries 9,917 diamonds, plus 783 black diamonds.",
+      "say": "Yet it carries nine thousand nine hundred seventeen diamonds, plus seven hundred eighty three black diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Diamonds and black diamonds",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It also carries 415 rubies, and the stones weigh 207 carats together.",
+      "say": "It also carries four hundred fifteen rubies, and the stones weigh two hundred seven carats together.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "metal": "platinum",
+        "label": "415 rubies",
+        "stone": "ruby",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It debuted in Hong Kong in 2009.",
+      "say": "It debuted in Hong Kong in two thousand nine.",
+      "scene": {
+        "kind": "title",
+        "text": "2009",
+        "sub": "Debut",
+        "piece": "ring",
+        "stone": "diamond",
+        "metal": "platinum",
+        "cut": "round"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "Guinness World Records lists it as the most expensive Snoopy memorabilia.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "A Guinness record",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Snoopy was covered in 9,917 diamonds. Snoopy is the daydreaming beagle of the Peanuts comic strip. Hong Kong jeweler Tse Sui Luen turned him into a diamond figure. It named the figure The Ever-Shining Star. The figure stands just five and a half inches tall. Yet it carries 9,917 diamonds, plus 783 black diamonds. It also carries 415 rubies, and the stones weigh 207 carats together. It debuted in Hong Kong in 2009. Guinness World Records lists it as the most expensive Snoopy memorabilia.",
+    "hashtags": [
+      "#snoopy",
+      "#peanuts",
+      "#diamonds",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.guinnessworldrecords.com/world-records/most-expensive-snoopy-memorabilia",
+    "https://corporate.tslj.com/en/about/art.php",
+    "https://corporate.tslj.com/en/about/milestones.php",
+    "https://www.luxuo.com/style/jewelry/diamond-snoopy.html",
+    "https://pursuitist.com/207-carat-diamond-snoopy/",
+    "https://www.trendhunter.com/trends/diamond-snoopy"
+  ],
+  "images": [
+    {
+      "src": "801-snoopy-was-covered-in-9-917-diamonds-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Koavf",
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_M._Schulz_Museum_original_building.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "805-the-bachelor-s-jeweler-rarely-watches-it",
+  "number": 805,
+  "title": "The Bachelor's jeweler rarely watches it",
+  "style": "jewelbox",
+  "topic": "neil lane bachelor bachelorette engagement rings jeweler designed more than a decade barely watched television takes a peek brooklyn teenager flea markets trinkets gia place vendome paris shop window antique brooch los angeles 1980s six rings each season",
+  "music": "music-805.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "pear",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "The Bachelor's jeweler rarely watches it.",
+    "gold": [
+      "rarely",
+      "watches"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The Bachelor's jeweler rarely watches it.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Neil Lane has made The Bachelor's engagement rings for over a decade.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "The Bachelor's rings",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Yet he barely watched television when the show first came to him.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Barely watched",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Today he still only takes a peek at it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Only a peek",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "He started as a Brooklyn teenager, selling trinkets at flea markets.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Flea markets",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A jewelry shop window near Place Vendome in Paris pulled him in.",
+      "say": "A jewelry shop window near Plahss von-DOHM in Paris pulled him in.",
+      "scene": {
+        "kind": "real",
+        "src": "805-the-bachelor-s-jeweler-rarely-watches-it-0.jpg",
+        "fit": "card",
+        "label": "Place Vendome, Paris",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In the 1980s, he moved to Los Angeles to start a business.",
+      "say": "In the nineteen eighties, he moved to Los Angeles to start a business.",
+      "scene": {
+        "kind": "title",
+        "text": "1980s",
+        "sub": "To Los Angeles",
+        "piece": "brooch",
+        "stone": "emerald",
+        "metal": "yellow",
+        "cut": "round",
+        "petals": 8
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "Pear and oval diamonds were unpopular when the show began.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Pears and ovals",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Now they are among the most popular shapes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Now they are popular"
+      }
+    },
+    {
+      "text": "Each season, he takes about six rings to the set.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "metal": "yellow",
+        "label": "Six rings a season",
+        "stone": "diamond",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The Bachelor's jeweler rarely watches it. Neil Lane has made The Bachelor's engagement rings for over a decade. Yet he barely watched television when the show first came to him. Today he still only takes a peek at it. He started as a Brooklyn teenager, selling trinkets at flea markets. A jewelry shop window near Place Vendome in Paris pulled him in. In the 1980s, he moved to Los Angeles to start a business. Pear and oval diamonds were unpopular when the show began. Now they are among the most popular shapes. Each season, he takes about six rings to the set.",
+    "hashtags": [
+      "#neillane",
+      "#thebachelor",
+      "#engagementring",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://nationaljeweler.com/articles/10512-there-s-so-much-more-to-neil-lane-than-the-bachelor",
+    "https://www.1stdibs.com/introspective-magazine/de/neil-lane/",
+    "https://4cs.gia.edu/?p=10289",
+    "https://cdn.shopify.com/s/files/1/0075/1475/1087/files/Neil_Lane_New_York_Times_3.11.19.pdf",
+    "https://cdn.shopify.com/s/files/1/0075/1475/1087/files/8.9.21_Neil_Lane_Page_Six.pdf",
+    "https://www.yahoo.com/news/neil-lane-dishes-designing-engagement-180000603.html",
+    "https://www.marieclaire.com/culture/news/a25728/bachelor-jeweler-neil-lane-interview"
+  ],
+  "images": [
+    {
+      "src": "805-the-bachelor-s-jeweler-rarely-watches-it-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Nicolas Vigier",
+      "page": "https://commons.wikimedia.org/wiki/File:Place_Vendome_01.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

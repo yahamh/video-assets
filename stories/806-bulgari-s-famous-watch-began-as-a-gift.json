@@ -1,0 +1,165 @@
+{
+  "id": "806-bulgari-s-famous-watch-began-as-a-gift",
+  "number": 806,
+  "title": "Bulgari's famous watch began as a gift",
+  "style": "deco",
+  "topic": "bulgari bvlgari bvlgari watch 1975 gianni bulgari christmas gift best clients 100 made digital display yellow gold case roman coins temple columns never for sale word of mouth 1977 gerald genta collection name engraved twice bezel",
+  "music": "music-806.wav",
+  "piece": {
+    "piece": "band",
+    "stone": "aquamarine",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Bulgari's famous watch began as a gift.",
+    "gold": [
+      "began",
+      "gift."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Bulgari's famous watch began as a gift.",
+      "say": "BOOL-guh-ree's famous watch began as a gift.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1975, Gianni Bulgari planned a special watch for his best clients.",
+      "say": "In nineteen seventy five, JAH-nee BOOL-guh-ree planned a special watch for his best clients.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A gift for clients",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It was a Christmas gift for the top 100 clients.",
+      "say": "It was a Christmas gift for the top one hundred clients.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "A Christmas gift"
+      }
+    },
+    {
+      "text": "So only 100 of those first watches were made.",
+      "say": "So only one hundred of those first watches were made.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Only 100 made",
+        "stones": 9
+      }
+    },
+    {
+      "text": "That first watch had a digital display, which was very fashionable then.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "A digital display"
+      }
+    },
+    {
+      "text": "Its yellow gold case drew on Roman coins and temple columns.",
+      "scene": {
+        "kind": "real",
+        "src": "806-bulgari-s-famous-watch-began-as-a-gift-0.jpg",
+        "fit": "card",
+        "label": "A Roman denarius",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was never for sale, yet demand spread by word of mouth.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Word of mouth",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In 1977, designer Gerald Genta reworked it into a full collection.",
+      "say": "In nineteen seventy seven, designer Jeh-RALD JEN-tuh reworked it into a full collection.",
+      "scene": {
+        "kind": "title",
+        "text": "1977",
+        "sub": "Bvlgari Bvlgari",
+        "piece": "eternity",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "cut": "round"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "It was named Bvlgari Bvlgari.",
+      "say": "It was named BOOL-guh-ree BOOL-guh-ree.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Bvlgari Bvlgari",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The name appears twice on the bezel, copying Roman coins.",
+      "say": "The name appears twice on the bezel, copying Roman coins.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "metal": "yellow",
+        "label": "The name, twice",
+        "stone": "aquamarine"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Bulgari's famous watch began as a gift. In 1975, Gianni Bulgari planned a special watch for his best clients. It was a Christmas gift for the top 100 clients. So only 100 of those first watches were made. That first watch had a digital display, which was very fashionable then. Its yellow gold case drew on Roman coins and temple columns. It was never for sale, yet demand spread by word of mouth. In 1977, designer Gerald Genta reworked it into a full collection. It was named Bvlgari Bvlgari. The name appears twice on the bezel, copying Roman coins.",
+    "hashtags": [
+      "#bulgari",
+      "#bvlgaribvlgari",
+      "#watch",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.sothebys.com/en/articles/icons-of-design-bulgari-1",
+    "https://openers.jp/en/watch-and-jewelry/18447",
+    "https://swisswatches-magazine.com/?p=89516",
+    "https://mediakit.bulgari.com/BB-CITIES/a-45-year-young-icon/",
+    "https://www.bulgari.com/en-in/bvlgari-history/1970",
+    "https://www.watchonista.com/articles/novelties/happy-happy-birthday-birthday-bvlgari-bvlgari",
+    "https://monochrome-watches.com/bulgari-bulgari-50th-anniversary-marble-dials-38mm-automatic-gold-review-price/"
+  ],
+  "images": [
+    {
+      "src": "806-bulgari-s-famous-watch-began-as-a-gift-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Graearms",
+      "page": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_Silver_Denarius_Depicting_Emperor_Caracalla_(198-217_CE).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
