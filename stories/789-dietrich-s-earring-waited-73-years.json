@@ -1,0 +1,177 @@
+{
+  "id": "789-dietrich-s-earring-waited-73-years",
+  "number": 789,
+  "title": "Dietrich's earring waited 73 years",
+  "style": "gouache",
+  "topic": "marlene dietrich earring blackpool pleasure beach big dipper 1934 gold earring pearl lost january 2007 lake drained infusion ride 73 years glass eye false teeth toupee 85 pounds coins photographs matched",
+  "music": "music-789.wav",
+  "piece": {
+    "piece": "pearl",
+    "tone": "white",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Dietrich's earring waited 73 years.",
+    "gold": [
+      "73",
+      "years."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Dietrich's earring waited 73 years.",
+      "say": "DEE-trick's earring waited seventy three years.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1934, Marlene Dietrich visited Blackpool Pleasure Beach.",
+      "say": "In nineteen thirty four, Mar-LAY-nuh DEE-trick visited Blackpool Pleasure Beach.",
+      "scene": {
+        "kind": "real",
+        "src": "789-dietrich-s-earring-waited-73-years-0.jpg",
+        "fit": "card",
+        "label": "Marlene Dietrich, 1930s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The park's boss invited her to ride its famous Big Dipper.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "The Big Dipper",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Afterward, she was missing a gold earring set with a pearl.",
+      "scene": {
+        "kind": "piece",
+        "piece": "pearl",
+        "metal": "yellow",
+        "label": "A gold and pearl earring",
+        "tone": "white"
+      }
+    },
+    {
+      "text": "A search was requested, but nothing was found.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A search",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "In January 2007, builders drained a park lake for a new ride.",
+      "say": "In January two thousand seven, builders drained a park lake for a new ride.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A drained lake",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "At the bottom lay the earring, in good condition.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "In good condition",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Staff matched it to photographs of her visit.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Matched to photos",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "That was 73 years after she lost it.",
+      "say": "That was seventy three years after she lost it.",
+      "scene": {
+        "kind": "title",
+        "text": "73",
+        "sub": "Years later",
+        "piece": "pearl",
+        "stone": null,
+        "metal": "yellow",
+        "tone": "white"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "The same mud held a glass eye and false teeth.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Glass eye, false teeth"
+      }
+    },
+    {
+      "text": "It also held a toupee and 85 pounds in coins.",
+      "say": "It also held a too-PAY and eighty five pounds in coins.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A toupee and coins",
+        "stones": 9
+      }
+    }
+  ],
+  "post": {
+    "caption": "Dietrich's earring waited 73 years. In 1934, Marlene Dietrich visited Blackpool Pleasure Beach. The park's boss invited her to ride its famous Big Dipper. Afterward, she was missing a gold earring set with a pearl. A search was requested, but nothing was found. In January 2007, builders drained a park lake for a new ride. At the bottom lay the earring, in good condition. Staff matched it to photographs of her visit. That was 73 years after she lost it. The same mud held a glass eye and false teeth. It also held a toupee and 85 pounds in coins.",
+    "hashtags": [
+      "#marlenedietrich",
+      "#pearls",
+      "#blackpool",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://alibi.com/news/odds-ends-118/",
+    "https://www.newsru.co.il/rest/11jan2007/marlen.html",
+    "https://www.blackpooltimeline.co.uk/marlene-dietrich-at-opera-house/",
+    "https://adventure.howstuffworks.com/destinations/theme-parks/10-surprising-things-people-lose-on-roller-coasters8.htm",
+    "https://www.blackpoolgazette.co.uk/business/consumer/10-of-the-strangest-items-found-at-blackpool-pleasure-beach-over-the-years-4488272",
+    "https://www.inkl.com/news/marlene-dietrich-girl-with-the-pearl-earring",
+    "https://en.wikipedia.org/wiki/Blackpool_Pleasure_Beach"
+  ],
+  "images": [
+    {
+      "src": "789-dietrich-s-earring-waited-73-years-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "für die Datei Arths-at",
+      "page": "https://commons.wikimedia.org/wiki/File:Marlene_Dietrich_Ross-Verlag_0875(crop).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

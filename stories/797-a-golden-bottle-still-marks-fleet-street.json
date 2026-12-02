@@ -1,0 +1,163 @@
+{
+  "id": "797-a-golden-bottle-still-marks-fleet-street",
+  "number": 797,
+  "title": "A golden bottle still marks Fleet Street",
+  "style": "deco",
+  "topic": "hoares bank golden bottle fleet street richard hoare goldsmith apprentice 1665 goldsmiths company 1672 cheapside sign pepys 1690 moved lord mayor 1712 37 fleet street twelve generations family owned",
+  "music": "music-797.wav",
+  "piece": {
+    "piece": "band",
+    "stone": "topaz",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A golden bottle still marks Fleet Street.",
+    "gold": [
+      "bottle",
+      "Street."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A golden bottle still marks Fleet Street.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Richard Hoare was a horse dealer's son from Smithfield.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A horse dealer's son"
+      }
+    },
+    {
+      "text": "In 1665, he was apprenticed to a London goldsmith.",
+      "say": "In sixteen sixty five, he was apprenticed to a London goldsmith.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A goldsmith's apprentice",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "In 1672, he became a free member of the Goldsmiths' Company.",
+      "say": "In sixteen seventy two, he became a free member of the Goldsmiths' Company.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "The Goldsmiths' Company",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "His shop's sign was a golden bottle, on Cheapside.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "A golden bottle",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Goldsmiths kept valuables safe, so many began lending and became bankers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Goldsmith bankers",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Samuel Pepys was one of Hoare's early customers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Samuel Pepys",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "In 1690, he moved to Fleet Street and took the sign along.",
+      "say": "In sixteen ninety, he moved to Fleet Street and took the sign along.",
+      "scene": {
+        "kind": "title",
+        "text": "1690",
+        "sub": "To Fleet Street",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "A stylized golden bottle still marks the door at 37 Fleet Street.",
+      "say": "A stylized golden bottle still marks the door at thirty seven Fleet Street.",
+      "scene": {
+        "kind": "real",
+        "src": "797-a-golden-bottle-still-marks-fleet-street-0.jpg",
+        "fit": "card",
+        "label": "Hoare's banking house, 1838",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The Hoare family has owned the bank for twelve generations.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "metal": "yellow",
+        "label": "Twelve generations",
+        "stone": "topaz"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A golden bottle still marks Fleet Street. Richard Hoare was a horse dealer's son from Smithfield. In 1665, he was apprenticed to a London goldsmith. In 1672, he became a free member of the Goldsmiths' Company. His shop's sign was a golden bottle, on Cheapside. Goldsmiths kept valuables safe, so many began lending and became bankers. Samuel Pepys was one of Hoare's early customers. In 1690, he moved to Fleet Street and took the sign along. A stylized golden bottle still marks the door at 37 Fleet Street. The Hoare family has owned the bank for twelve generations.",
+    "hashtags": [
+      "#hoaresbank",
+      "#fleetstreet",
+      "#goldsmith",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.hoaresbank.co.uk/Richard-Hoare",
+    "https://www.hoaresbank.co.uk/The_Birth_of_Banking",
+    "https://en.wikipedia.org/wiki/Hoares_bank",
+    "https://en.wikipedia.org/wiki/Richard_Hoare_(banker)",
+    "https://www.fleetstreetheritage.co.uk/143.pdf",
+    "https://spearswms.com/wealth/c-hoare-and-co-anniversary/",
+    "https://victorianweb.org/art/architecture/parker/1.html",
+    "https://www.timeout.com/london/things-to-do/london-mystery-exclusive-banking"
+  ],
+  "images": [
+    {
+      "src": "797-a-golden-bottle-still-marks-fleet-street-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "WHP, after Shepherd",
+      "page": "https://commons.wikimedia.org/wiki/File:ONL_(1887)_1.054_-_Hoare's_Old_Banking_House,_1838.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

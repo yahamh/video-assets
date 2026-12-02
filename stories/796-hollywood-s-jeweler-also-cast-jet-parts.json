@@ -1,0 +1,165 @@
+{
+  "id": "796-hollywood-s-jeweler-also-cast-jet-parts",
+  "number": 796,
+  "title": "Hollywood's jeweler also cast jet parts",
+  "style": "jewelbox",
+  "topic": "joseff of hollywood eugene joseff foundry gold finish glare studio lights vivien leigh gone with the wind early 1940s airplane parts from jewelry to jets joan castle joseff 1948 lockheed boeing aerospace casting 2018",
+  "music": "music-796.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "emerald",
+    "cut": "emerald",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Hollywood's jeweler also cast jet parts.",
+    "gold": [
+      "cast",
+      "jet parts."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Hollywood's jeweler also cast jet parts.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Eugene Joseff came to Hollywood from the Midwest in the late 1920s.",
+      "say": "Eugene JOH-sef came to Hollywood from the Midwest in the late nineteen twenties.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "From the Midwest",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "He had learned metal casting at a foundry.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "A foundry"
+      }
+    },
+    {
+      "text": "He made a gold finish that cut glare under studio lights.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A glare-cutting finish",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Vivien Leigh wore his jewelry in Gone with the Wind.",
+      "scene": {
+        "kind": "real",
+        "src": "796-hollywood-s-jeweler-also-cast-jet-parts-0.jpg",
+        "fit": "card",
+        "label": "Vivien Leigh, 1939",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In the early 1940s, his foundry also began casting airplane parts.",
+      "say": "In the early nineteen forties, his foundry also began casting airplane parts.",
+      "scene": {
+        "kind": "title",
+        "text": "1940s",
+        "sub": "Airplane parts",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "The company slogan became From Jewelry to Jets.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "From Jewelry to Jets",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "From 1948, his widow, Joan Castle Joseff, ran both businesses until 2010.",
+      "say": "From nineteen forty eight, his widow, Joan Castle JOH-sef, ran both businesses until twenty ten.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Both businesses",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The family firm made aerospace parts for Lockheed and Boeing.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Aerospace parts",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Its aerospace casting branch ran until 2018.",
+      "say": "Its aerospace casting branch ran until twenty eighteen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "metal": "yellow",
+        "label": "Until 2018",
+        "stone": "emerald",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Hollywood's jeweler also cast jet parts. Eugene Joseff came to Hollywood from the Midwest in the late 1920s. He had learned metal casting at a foundry. He made a gold finish that cut glare under studio lights. Vivien Leigh wore his jewelry in Gone with the Wind. In the early 1940s, his foundry also began casting airplane parts. The company slogan became From Jewelry to Jets. From 1948, his widow, Joan Castle Joseff, ran both businesses until 2010. The family firm made aerospace parts for Lockheed and Boeing. Its aerospace casting branch ran until 2018.",
+    "hashtags": [
+      "#joseffofhollywood",
+      "#hollywood",
+      "#costumejewelry",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://joseff-hollywood.com/",
+    "https://www.sfomuseum.org/exhibitions/joseff-hollywood-jeweler-stars/gallery",
+    "https://www.hollywoodreporter.com/news/costume-jewels-camille-gone-wind-more-hit-auction-block-1057625",
+    "https://www.collectorsweekly.com/articles/lost-hollywood-jewelry-trove-uncovered/",
+    "https://sfvbj.com/news/from-custom-jewelry-to-jet-parts/",
+    "https://en.wikipedia.org/wiki/Joseff_of_Hollywood",
+    "https://antiquetrader.com/collectibles/joseff-of-hollywood",
+    "https://www.bejeweledmag.com/?p=6296"
+  ],
+  "images": [
+    {
+      "src": "796-hollywood-s-jeweler-also-cast-jet-parts-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Vivien_Leigh_Gone_Wind2.jpg : Trailer screenshot derivative work: Wilfredor ( talk )",
+      "page": "https://commons.wikimedia.org/wiki/File:Vivien_Leigh_Gone_Wind_Restored.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

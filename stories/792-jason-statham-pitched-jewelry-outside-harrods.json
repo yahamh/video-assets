@@ -1,0 +1,163 @@
+{
+  "id": "792-jason-statham-pitched-jewelry-outside-harrods",
+  "number": 792,
+  "title": "Jason Statham pitched jewelry outside Harrods",
+  "style": "gouache",
+  "topic": "jason statham street seller father cheap costume jewelry harrods milk crate diving commonwealth games 1990 sales patter tommy hilfiger levis guy ritchie authentic unknown no acting lesson lock stock and two smoking barrels 1998",
+  "music": "music-792.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "topaz",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Jason Statham pitched jewelry outside Harrods.",
+    "gold": [
+      "outside",
+      "Harrods."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Jason Statham pitched jewelry outside Harrods.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Statham's father was a street seller, and Jason learned young.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "A street seller"
+      }
+    },
+    {
+      "text": "As a boy, he hawked cheap jewelry, following his father's lead.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Cheap jewelry",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He also dived for Great Britain at the 1990 Commonwealth Games.",
+      "say": "He also dived for Great Britain at the nineteen ninety Commonwealth Games.",
+      "scene": {
+        "kind": "title",
+        "text": "1990",
+        "sub": "Commonwealth Games",
+        "piece": "bracelet",
+        "stone": "topaz",
+        "metal": "yellow"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "Diving paid little, so he sat outside Harrods and pitched jewelry.",
+      "scene": {
+        "kind": "real",
+        "src": "792-jason-statham-pitched-jewelry-outside-harrods-0.jpg",
+        "fit": "card",
+        "label": "Harrods, London",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He called it costume jewelry, sold with some street theater.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Street theater",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Director Guy Ritchie wanted an authentic unknown for his first film.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "An authentic unknown",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Ritchie asked him to demonstrate his sales patter.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Sales patter",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Statham had never had an acting lesson, yet Ritchie cast him.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Cast anyway"
+      }
+    },
+    {
+      "text": "That film was Lock Stock and Two Smoking Barrels, in 1998.",
+      "say": "That film was Lock Stock and Two Smoking Barrels, from nineteen ninety eight.",
+      "scene": {
+        "kind": "title",
+        "text": "1998",
+        "sub": "Lock Stock",
+        "piece": "necklace",
+        "stone": "citrine",
+        "metal": "platinum",
+        "cut": "oval"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Jason Statham pitched jewelry outside Harrods. Statham's father was a street seller, and Jason learned young. As a boy, he hawked cheap jewelry, following his father's lead. He also dived for Great Britain at the 1990 Commonwealth Games. Diving paid little, so he sat outside Harrods and pitched jewelry. He called it costume jewelry, sold with some street theater. Director Guy Ritchie wanted an authentic unknown for his first film. Ritchie asked him to demonstrate his sales patter. Statham had never had an acting lesson, yet Ritchie cast him. That film was Lock Stock and Two Smoking Barrels, in 1998.",
+    "hashtags": [
+      "#jasonstatham",
+      "#lockstock",
+      "#harrods",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jason_Statham",
+    "https://www.biography.com/actors/jason-statham",
+    "https://nzherald.co.nz/entertainment/the-rise-of-the-stath-jason-stathams-unlikely-journey-from-b-movie-bruiser-to-hollywood-superstar/KXIWRWKNIUZIZOWBPL7KCMJGHY",
+    "https://www.scmp.com/article/398268/lucky-charm",
+    "https://www.looper.com/341342/the-untold-truth-of-jason-statham",
+    "https://www.todayifoundout.com/?p=46973",
+    "https://goalcast.com/jason-statham-street-vendor-to-superstar",
+    "https://www.mentalfloss.com/article/68781/12-fascinating-facts-about-lock-stock-and-two-smoking-barrels"
+  ],
+  "images": [
+    {
+      "src": "792-jason-statham-pitched-jewelry-outside-harrods-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "user: Sokkk y",
+      "page": "https://commons.wikimedia.org/wiki/File:Harrods_(London).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
