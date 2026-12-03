@@ -11010,7 +11010,11 @@
     "zernio_id": "6b100290905691d50fd3eb64",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/Dgfx0mKB-lZ/"
+    }
   },
   "791-usher-s-super-bowl-ring-held-a-pearl": {
     "at": "2026-12-03T19:00:00Z",
@@ -11019,7 +11023,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1198566812828656",
+      "instagram": "https://www.instagram.com/reel/Dgf1ZjKIM1l/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7715155067862600967"
+    }
   },
   "792-jason-statham-pitched-jewelry-outside-harrods": {
     "at": "2026-12-03T19:30:00Z",
@@ -11027,14 +11037,23 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1889100695420035",
+      "instagram": "https://www.instagram.com/reel/Dgf4r8NPJEX/"
+    }
   },
   "793-jerry-seinfeld-hawked-jewelry-on-sidewalks": {
     "at": "2026-12-03T20:00:00Z",
     "zernio_id": "6b10029f5acb1f0a491d112b",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/Dgf8HVLtA-z/"
+    }
   },
   "794-the-penny-black-s-printer-began-in-gold": {
     "at": "2026-12-03T20:30:00Z",
@@ -11044,7 +11063,14 @@
       "instagram",
       "tiktok",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1637169074392623",
+      "instagram": "https://www.instagram.com/reel/Dgf_xiatwQT/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7715178261990460692",
+      "youtube": "https://www.youtube.com/watch?v=3WaRM6w68Ns"
+    }
   },
   "795-lloyds-black-horse-hung-over-a-goldsmith": {
     "at": "2026-12-03T21:00:00Z",
@@ -11052,7 +11078,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1267739146014260",
+      "instagram": "https://www.instagram.com/reel/DggDA3MSh4m/"
+    }
   },
   "796-hollywood-s-jeweler-also-cast-jet-parts": {
     "at": "2026-12-03T21:30:00Z",
@@ -11060,7 +11091,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2371379730295952",
+      "instagram": "https://www.instagram.com/reel/DggGZyHCUNf/"
+    }
   },
   "797-a-golden-bottle-still-marks-fleet-street": {
     "at": "2026-12-03T22:00:00Z",
@@ -12171,6 +12207,13 @@
   "lesson-047-radiant-cut": {
     "at": "2026-12-09T16:00:00Z",
     "zernio_id": "6b109ad77a9dff0742dbb589",
+    "platforms": [
+      "youtube"
+    ]
+  },
+  "lesson-048-oval-cut": {
+    "at": "2026-12-10T16:00:00Z",
+    "zernio_id": "6b11e720f425cba5699d47d5",
     "platforms": [
       "youtube"
     ]
