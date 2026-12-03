@@ -1,0 +1,171 @@
+{
+  "id": "834-queen-victoria-s-golden-piano-has-monkeys",
+  "number": 834,
+  "title": "Queen Victoria's golden piano has monkeys",
+  "style": "gouache",
+  "topic": "queen victoria erard grand piano 1856 buckingham palace state rooms gold leaf gilded francois theodore rochard miniature painter cherubs singeries monkeys playing instruments mischief white drawing room christmas broadcast 2018 elizabeth albert mendelssohn stephen hough bbc proms prom 40 16 august 2019",
+  "music": "music-834.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Queen Victoria's golden piano has monkeys.",
+    "gold": [
+      "golden",
+      "monkeys."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Queen Victoria's golden piano has monkeys.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1856, an Erard grand piano was supplied to Queen Victoria.",
+      "say": "In eighteen fifty six, an AIR-ar grand piano was supplied to Queen Victoria.",
+      "scene": {
+        "kind": "real",
+        "src": "834-queen-victoria-s-golden-piano-has-monkeys-0.jpg",
+        "fit": "card",
+        "label": "Another Erard grand piano",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "It was a showpiece for the State Rooms at Buckingham Palace.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A showpiece for the palace"
+      }
+    },
+    {
+      "text": "The whole case is gilded with gold leaf.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A case gilded in gold leaf",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A miniature painter named Rochard covered it with cherubs.",
+      "say": "A miniature painter named Roh-SHAR covered it with cherubs.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Painted by Rochard",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "He also added comic scenes of monkeys playing instruments.",
+      "scene": {
+        "kind": "real",
+        "src": "834-queen-victoria-s-golden-piano-has-monkeys-1.jpg",
+        "fit": "card",
+        "label": "Inlay on another Erard",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The monkeys cause mischief all over the lid and sides.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Monkey mischief",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Queen Elizabeth sat beside it for her 2018 Christmas broadcast.",
+      "say": "Queen Elizabeth sat beside it for her twenty eighteen Christmas broadcast.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "The 2018 Christmas broadcast",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "It normally stands in the White Drawing Room at Buckingham Palace.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "The White Drawing Room",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Stephen Hough played it at the BBC Proms on 16 August 2019.",
+      "say": "Stephen Hough played it at the BBC Proms on August sixteenth, twenty nineteen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Played at the Proms"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Queen Victoria's golden piano has monkeys. In 1856, an Erard grand piano was supplied to Queen Victoria. It was a showpiece for the State Rooms at Buckingham Palace. The whole case is gilded with gold leaf. A miniature painter named Rochard covered it with cherubs. He also added comic scenes of monkeys playing instruments. The monkeys cause mischief all over the lid and sides. Queen Elizabeth sat beside it for her 2018 Christmas broadcast. It normally stands in the White Drawing Room at Buckingham Palace. Stephen Hough played it at the BBC Proms on 16 August 2019.",
+    "hashtags": [
+      "#queenvictoria",
+      "#piano",
+      "#goldleaf",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://rct.uk/collection/2426/grand-piano",
+    "https://classicfm.com/music-news/queens-speech-gold-grand-piano-erard",
+    "https://www.pianistmagazine.com/blogs/fit-for-a-queen-the-story-behind-the-royal-familys-golden-piano/",
+    "https://stonehouses.co.uk/blog/the-queens-piano-made-with-24ct-gold-leaf",
+    "https://www.udiscovermusic.com/classical-news/stephen-hough-queens-piano-bbc-proms/",
+    "https://www.royal.uk/bbc-proms-celebrate-200th-anniversary-queen-victorias-birth",
+    "https://www.rct.uk/collection/conservation/conserving-the-erard-piano/replacing-varnish-losses",
+    "https://www.pressreader.com/uk/bbc-music-magazine/20190612/284580244302291"
+  ],
+  "images": [
+    {
+      "src": "834-queen-victoria-s-golden-piano-has-monkeys-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Sébastien Érard",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Pianoforte_MET_mi59.76.R.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "834-queen-victoria-s-golden-piano-has-monkeys-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Sébastien Érard",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Pianoforte_MET_mi59.76.AV2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

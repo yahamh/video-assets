@@ -1,0 +1,177 @@
+{
+  "id": "840-jackie-o-wore-the-moon",
+  "number": 840,
+  "title": "Jackie O wore the Moon",
+  "style": "gouache",
+  "topic": "jackie onassis kennedy lalaounis moon earrings 1969 apollo 11 landing aristotle onassis hand-hammered gold globe craters rubies swirl orbit beads spacecraft 18-karat pucci mini dress flip-flops athens nightclub daughters diamonds",
+  "music": "music-840.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "ruby",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Jackie O wore the Moon.",
+    "gold": [
+      "Jackie",
+      "Moon."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Jackie O wore the Moon.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Apollo 11 landed on the Moon on 20 July 1969.",
+      "say": "Apollo eleven landed on the Moon on July twentieth, nineteen sixty nine.",
+      "scene": {
+        "kind": "real",
+        "src": "840-jackie-o-wore-the-moon-0.jpg",
+        "fit": "card",
+        "label": "The Apollo 11 crew",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "Aristotle Onassis ordered earrings for his wife Jackie to mark it.",
+      "scene": {
+        "kind": "real",
+        "src": "840-jackie-o-wore-the-moon-1.jpg",
+        "fit": "card",
+        "label": "Aristotle Onassis, 1968",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Greek jeweler Ilias Lalaounis made the pair in 18-karat gold.",
+      "say": "Greek jeweler Eel-YAHS Lah-lah-OO-nis made the pair in eighteen karat gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Made by Lalaounis",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "A hand-hammered gold globe copies the cratered Moon and holds rubies.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "metal": "yellow",
+        "label": "A cratered globe with rubies",
+        "stone": "ruby",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "A swirl stands for the orbit, and beads below echo a spacecraft.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A swirl and a spacecraft",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "She wore them to an all-night party at an Athens nightclub.",
+      "scene": {
+        "kind": "real",
+        "src": "840-jackie-o-wore-the-moon-2.jpg",
+        "fit": "card",
+        "label": "Jacqueline Kennedy, 1961",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Her outfit was a Pucci mini dress and flip-flops.",
+      "say": "Her outfit was a POO-chee mini dress and flip-flops.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A Pucci dress and flip-flops",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Only a few photographs of the design survive in the maker's archive.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Only a few photographs"
+      }
+    },
+    {
+      "text": "Lalaounis's daughters later made a new edition with diamonds.",
+      "say": "Lah-lah-OO-nis's daughters later made a new edition with diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "metal": "platinum",
+        "label": "A later edition with diamonds",
+        "stone": "diamond",
+        "cut": "round"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Jackie O wore the Moon. Apollo 11 landed on the Moon on 20 July 1969. Aristotle Onassis ordered earrings for his wife Jackie to mark it. Greek jeweler Ilias Lalaounis made the pair in 18-karat gold. A hand-hammered gold globe copies the cratered Moon and holds rubies. A swirl stands for the orbit, and beads below echo a spacecraft. She wore them to an all-night party at an Athens nightclub. Her outfit was a Pucci mini dress and flip-flops. Only a few photographs of the design survive in the maker's archive. Lalaounis's daughters later made a new edition with diamonds.",
+    "hashtags": [
+      "#jackieo",
+      "#earrings",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.sothebys.com/en/articles/the-earrings-made-famous-by-jacqueline-kennedy-onassis",
+    "https://theadventurine.com/culture/celebrity/the-story-behind-jackie-kennedys-moon-earrings",
+    "https://www.vo-plus.com/en/jewelry-features/apollo-earrings-the-50th-anniversary",
+    "https://www.lelandlittle.com/story/the-stuff-of-legend-lalaounis-jewelry/118449/",
+    "https://dkfarnum.com/collection/archive/lalaounis-18k-jackie-o-lunar-earrings/",
+    "https://www.yahoo.com/lifestyle/moon-landing-changed-jewelry-history-205900067.html"
+  ],
+  "images": [
+    {
+      "src": "840-jackie-o-wore-the-moon-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:Apollo_11_Crew.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "840-jackie-o-wore-the-moon-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Anefo",
+      "page": "https://commons.wikimedia.org/wiki/File:Aristoteles_Onassis,_Bestanddeelnr_921-8245.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "840-jackie-o-wore-the-moon-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Robert LeRoy Knudsen",
+      "page": "https://commons.wikimedia.org/wiki/File:Mrs_Kennedy_in_the_Diplomatic_Reception_Room_cropped.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

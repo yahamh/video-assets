@@ -1,0 +1,174 @@
+{
+  "id": "839-fettuccine-alfredo-earned-golden-cutlery",
+  "number": 839,
+  "title": "Fettuccine Alfredo earned golden cutlery",
+  "style": "deco",
+  "topic": "alfredo di lelio fettuccine alfredo rome via della scrofa 1908 ines butter parmesan 1914 restaurant 1920 mary pickford douglas fairbanks honeymoon 1927 gold fork and spoon engraved to alfredo the king of the noodles king of hollywood il vero alfredo armando 1950",
+  "music": "music-839.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Fettuccine Alfredo earned golden cutlery.",
+    "gold": [
+      "Fettuccine",
+      "cutlery."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Fettuccine Alfredo earned golden cutlery.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1908, Alfredo di Lelio cooked buttery fettuccine for his ailing wife.",
+      "say": "In nineteen oh eight, Alfredo di LAY-lee-oh cooked buttery fettuccine for his ailing wife.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Pasta for his wife"
+      }
+    },
+    {
+      "text": "In 1914, he opened his own restaurant in Rome, called simply Alfredo.",
+      "say": "In nineteen fourteen, he opened his own restaurant in Rome, called simply Alfredo.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A restaurant in Rome",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Mary Pickford and Douglas Fairbanks ate there on their honeymoon in 1920.",
+      "say": "Mary Pickford and Douglas Fairbanks ate there on their honeymoon in nineteen twenty.",
+      "scene": {
+        "kind": "real",
+        "src": "839-fettuccine-alfredo-earned-golden-cutlery-0.jpg",
+        "fit": "card",
+        "label": "Pickford and Fairbanks, 1920",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Seven years later, they gave Alfredo a gold fork and spoon.",
+      "say": "Seven years later, in nineteen twenty seven, they gave Alfredo a gold fork and spoon.",
+      "scene": {
+        "kind": "title",
+        "text": "1927",
+        "sub": "A gold fork and spoon",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "cut": "round",
+        "petals": 8
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "The pair was engraved, To Alfredo the King of the noodles.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "King of the noodles",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Fairbanks was called the King of Hollywood, and Pickford was its Queen.",
+      "scene": {
+        "kind": "real",
+        "src": "839-fettuccine-alfredo-earned-golden-cutlery-1.jpg",
+        "fit": "card",
+        "label": "Doug and Mary, 1920",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Alfredo served the dish with the gold utensils to famous guests.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Served with gold utensils",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "He and his son Armando opened Il Vero Alfredo in 1950.",
+      "say": "He and his son Armando opened Eel VAIR-oh Al-FRAY-doh in nineteen fifty.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Il Vero Alfredo",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "That restaurant still stands in Rome today.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Still standing in Rome",
+        "stones": 9
+      }
+    }
+  ],
+  "post": {
+    "caption": "Fettuccine Alfredo earned golden cutlery. In 1908, Alfredo di Lelio cooked buttery fettuccine for his ailing wife. In 1914, he opened his own restaurant in Rome, called simply Alfredo. Mary Pickford and Douglas Fairbanks ate there on their honeymoon in 1920. Seven years later, they gave Alfredo a gold fork and spoon. The pair was engraved, To Alfredo the King of the noodles. Fairbanks was called the King of Hollywood, and Pickford was its Queen. Alfredo served the dish with the gold utensils to famous guests. He and his son Armando opened Il Vero Alfredo in 1950. That restaurant still stands in Rome today.",
+    "hashtags": [
+      "#fettuccinealfredo",
+      "#gold",
+      "#rome",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://ilveroalfredo.it/en/?p=770",
+    "https://lithub.com/the-invention-of-fettuccine-alfredo-a-love-story",
+    "https://melmagazine.com/en-us/story/alfredo-di-lelio",
+    "https://www.thetakeout.com/1727587/alfredo-sauce-origins-hollywood",
+    "https://en.wikipedia.org/wiki/Alfredo_alla_Scrofa",
+    "https://en.wikipedia.org/wiki/Fettuccine_Alfredo",
+    "https://tastingtable.com/1712245/worlds-first-fettuccine-alfredo-roman-restaurant"
+  ],
+  "images": [
+    {
+      "src": "839-fettuccine-alfredo-earned-golden-cutlery-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bain News Service, publisher",
+      "page": "https://commons.wikimedia.org/wiki/File:%22Mary_Pickford_and_Douglas_Fairbanks_arriving_at_Southampton,_exclusive_photograph_by_the_%22Walturdaw%22_Co._Ltd._June_21-20%22_LCCN2014710991.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "839-fettuccine-alfredo-earned-golden-cutlery-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bain News Service, publisher",
+      "page": "https://commons.wikimedia.org/wiki/File:Doug_(Fairbanks)_%26_Mary_(Pickford)_LCCN2014710767.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

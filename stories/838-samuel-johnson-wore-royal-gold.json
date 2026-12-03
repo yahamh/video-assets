@@ -1,0 +1,177 @@
+{
+  "id": "838-samuel-johnson-wore-royal-gold",
+  "number": 838,
+  "title": "Samuel Johnson wore royal gold",
+  "style": "jewelbox",
+  "topic": "samuel johnson touch piece queen anne king's evil scrofula royal touch gold angel coin henry vii 1485 archangel michael dragon ribbon william iii superstition 1714 british museum",
+  "music": "music-838.wav",
+  "piece": {
+    "piece": "necklace",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Samuel Johnson wore royal gold.",
+    "gold": [
+      "Johnson",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Samuel Johnson wore royal gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "English monarchs touched the sick, believing it cured scrofula.",
+      "scene": {
+        "kind": "real",
+        "src": "838-samuel-johnson-wore-royal-gold-0.jpg",
+        "fit": "card",
+        "label": "Queen Anne, after Kneller",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "From 1485, each patient got a gold coin called an angel.",
+      "say": "From fourteen eighty five, each patient got a gold coin called an angel.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A gold coin called an angel",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "It shows the archangel Michael slaying a dragon.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Michael and the dragon",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The coin was pierced and hung on a ribbon around the neck.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Hung on a ribbon",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "As a toddler, Samuel Johnson was touched by Queen Anne.",
+      "scene": {
+        "kind": "real",
+        "src": "838-samuel-johnson-wore-royal-gold-1.jpg",
+        "fit": "card",
+        "label": "Samuel Johnson, by Reynolds",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He wore that gold touch piece for the rest of his life.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Worn for life",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Queen Anne was the last monarch to touch the sick.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "The last monarch to do it"
+      }
+    },
+    {
+      "text": "William the Third had called the ritual a silly superstition.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "A silly superstition",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The ceremony ended in England with Anne's death in 1714.",
+      "say": "The ceremony ended in England with Anne's death in seventeen fourteen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "It ended in 1714",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Johnson's touch piece is kept in the British Museum.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Kept in the British Museum",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Samuel Johnson wore royal gold. English monarchs touched the sick, believing it cured scrofula. From 1485, each patient got a gold coin called an angel. It shows the archangel Michael slaying a dragon. The coin was pierced and hung on a ribbon around the neck. As a toddler, Samuel Johnson was touched by Queen Anne. He wore that gold touch piece for the rest of his life. Queen Anne was the last monarch to touch the sick. William the Third had called the ritual a silly superstition. The ceremony ended in England with Anne's death in 1714. Johnson's touch piece is kept in the British Museum.",
+    "hashtags": [
+      "#samueljohnson",
+      "#goldcoin",
+      "#royal",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.royalmint.com/stories/collect/the-kings-evil-and-the-tradition-of-touch-coins/",
+    "https://artsandculture.google.com/asset/dr-johnson-s-touch-piece/NQGA8zFgYd7png",
+    "https://en.wikipedia.org/wiki/Touch_piece",
+    "https://history.rcp.ac.uk/blog/touching-kings-evil-short-history",
+    "https://collection.sciencemuseumgroup.org.uk/objects/co107061/gold-touchpiece-issued-by-queen-anne",
+    "https://foundlingmuseum.org.uk/?p=12657"
+  ],
+  "images": [
+    {
+      "src": "838-samuel-johnson-wore-royal-gold-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Godfrey Kneller",
+      "page": "https://commons.wikimedia.org/wiki/File:Studio_of_Kneller_-_Portrait_of_Queen_Anne.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "838-samuel-johnson-wore-royal-gold-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Joshua Reynolds",
+      "page": "https://commons.wikimedia.org/wiki/File:Samuel_Johnson_by_Joshua_Reynolds.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

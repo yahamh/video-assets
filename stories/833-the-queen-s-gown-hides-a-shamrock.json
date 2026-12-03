@@ -1,0 +1,170 @@
+{
+  "id": "833-the-queen-s-gown-hides-a-shamrock",
+  "number": 833,
+  "title": "The Queen's gown hides a shamrock",
+  "style": "deco",
+  "topic": "elizabeth ii coronation gown 2 june 1953 norman hartnell westminster abbey gold silver bullion thread pearls seed pearls crystals diamantes leek daffodil wales garter king of arms welsh guards cap badge lullingstone silk farm lady hart dyke four-leaf shamrock left hand luck new zealand australia 1954",
+  "music": "music-833.wav",
+  "piece": {
+    "piece": "strand",
+    "tone": "white",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "The Queen's gown hides a shamrock.",
+    "gold": [
+      "gown",
+      "shamrock."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The Queen's gown hides a shamrock.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Norman Hartnell designed Elizabeth's coronation gown for 2 June 1953.",
+      "say": "Norman Hartnell designed Elizabeth's coronation gown for June second, nineteen fifty three.",
+      "scene": {
+        "kind": "real",
+        "src": "833-the-queen-s-gown-hides-a-shamrock-0.jpg",
+        "fit": "card",
+        "label": "Elizabeth II, coronation day",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "Its embroidery used gold and silver bullion thread with seed pearls.",
+      "scene": {
+        "kind": "real",
+        "src": "833-the-queen-s-gown-hides-a-shamrock-1.jpg",
+        "fit": "card",
+        "label": "Hartnell's workroom, 1944",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "For Wales, Hartnell wanted to sew a daffodil.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "A daffodil for Wales",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The Garter King of Arms insisted that it must be the leek.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "It must be the leek",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "So he copied the leek from a Welsh Guards cap badge.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A Welsh Guards cap badge"
+      }
+    },
+    {
+      "text": "The silk came from a silk farm at Lullingstone Castle in Kent.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Silk from a farm in Kent",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Hartnell secretly stitched one extra four-leaf shamrock into the skirt.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "One extra shamrock",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "It sat where her left hand could touch it for luck.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Within reach of her left hand",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "She wore the gown again in 1954, in New Zealand and Australia.",
+      "say": "She wore the gown again in nineteen fifty four, in New Zealand and Australia.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Worn again in 1954",
+        "cut": "round"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The Queen's gown hides a shamrock. Norman Hartnell designed Elizabeth's coronation gown for 2 June 1953. Its embroidery used gold and silver bullion thread with seed pearls. For Wales, Hartnell wanted to sew a daffodil. The Garter King of Arms insisted that it must be the leek. So he copied the leek from a Welsh Guards cap badge. The silk came from a silk farm at Lullingstone Castle in Kent. Hartnell secretly stitched one extra four-leaf shamrock into the skirt. It sat where her left hand could touch it for luck. She wore the gown again in 1954, in New Zealand and Australia.",
+    "hashtags": [
+      "#coronation",
+      "#queenelizabeth",
+      "#pearls",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.rct.uk/collection/stories/the-coronation-dress-of-queen-elizabeth-ii",
+    "https://en.wikipedia.org/wiki/Coronation_gown_of_Elizabeth_II",
+    "https://www.vam.ac.uk/articles/silver-and-gold-by-norman-hartnell",
+    "https://uk.style.yahoo.com/norman-hartnell-inside-making-queens-095100203.html",
+    "https://fashion-era.com/coronation_dress.htm",
+    "https://hellomagazine.com/hfm/490308/queen-elizabeth-coronation-dress",
+    "https://www.yahoo.com/style/hidden-good-luck-charm-sewn-140500175.html",
+    "https://rct.uk/collection/exhibitions/platinum-jubilee-the-queens-coronation/windsor-castle/queen-elizabeth-iis-coronation-dress"
+  ],
+  "images": [
+    {
+      "src": "833-the-queen-s-gown-hides-a-shamrock-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Royal Collection RCIN 2153177",
+      "page": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_on_her_Coronation_Day_(cropped).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "833-the-queen-s-gown-hides-a-shamrock-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Ministry of Information Photo Division Photographer",
+      "page": "https://commons.wikimedia.org/wiki/File:In_the_workrooms_of_the_fashion_designer_Norman_Hartnell_in_London,_two_women_apply_studs_by_hand_to_the_belt_and_shoulder_pieces_of_an_afternoon_frock,_1944._D23066.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
