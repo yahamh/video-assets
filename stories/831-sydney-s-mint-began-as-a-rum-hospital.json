@@ -1,0 +1,173 @@
+{
+  "id": "831-sydney-s-mint-began-as-a-rum-hospital",
+  "number": 831,
+  "title": "Sydney's mint began as a rum hospital",
+  "style": "gouache",
+  "topic": "sydney mint rum hospital 1810 governor three men monopoly rum southern wing 1816 gold rush 1851 royal mint first overseas branch 1853 first sovereigns 23 june 1855 paler silver francis miller chlorine 1867 99.5 percent",
+  "music": "music-831.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "peridot",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Sydney's mint began as a rum hospital.",
+    "gold": [
+      "mint",
+      "hospital."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Sydney's mint began as a rum hospital.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1810, the colony's governor was short of money.",
+      "say": "In eighteen ten, the colony's governor was short of money.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A governor short of money",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "So three men built a hospital in return for a rum monopoly.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "A rum monopoly"
+      }
+    },
+    {
+      "text": "People nicknamed it the Rum Hospital.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "The Rum Hospital",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Its southern wing later became the Sydney Mint.",
+      "scene": {
+        "kind": "real",
+        "src": "831-sydney-s-mint-began-as-a-rum-hospital-0.jpg",
+        "fit": "card",
+        "label": "The Sydney Mint, about 1870",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1853, London approved it as the Royal Mint's first overseas branch.",
+      "say": "In eighteen fifty three, London approved it as the Royal Mint's first overseas branch.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A first overseas branch",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Its first sovereigns were struck on 23 June 1855.",
+      "say": "Its first sovereigns were struck on June twenty third, eighteen fifty five.",
+      "scene": {
+        "kind": "real",
+        "src": "831-sydney-s-mint-began-as-a-rum-hospital-1.jpg",
+        "fit": "card",
+        "label": "A Sydney sovereign, 1855",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "Australian gold carried extra silver, so Sydney's coins looked paler.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Paler coins",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A rumor called them poor gold, but tests found slightly more gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Slightly more gold",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "A Sydney assayer's 1867 chlorine method still refines gold to 99.5 percent.",
+      "say": "A Sydney assayer's eighteen sixty seven chlorine method still refines gold to ninety nine point five percent.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "A refining method",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Sydney's mint began as a rum hospital. In 1810, the colony's governor was short of money. So three men built a hospital in return for a rum monopoly. People nicknamed it the Rum Hospital. Its southern wing later became the Sydney Mint. In 1853, London approved it as the Royal Mint's first overseas branch. Its first sovereigns were struck on 23 June 1855. Australian gold carried extra silver, so Sydney's coins looked paler. A rumor called them poor gold, but tests found slightly more gold. A Sydney assayer's 1867 chlorine method still refines gold to 99.5 percent.",
+    "hashtags": [
+      "#sydney",
+      "#mint",
+      "#sovereign",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sydney_Mint",
+    "https://mhnsw.au/stories/museum-stories/a-rum-deal/",
+    "https://www.lbma.org.uk/wonders-of-gold/items/royal-mint-sydney",
+    "https://collections.sea.museum/objects/23299/queen-victoria-one-sovereign-sydney-mint-australia-1855",
+    "https://www.kuenker.de/en/information/presseinformationen/aktuelle-mitteilungen/221",
+    "https://apps.environment.nsw.gov.au/dpcheritageapp/ViewHeritageItemDetails.aspx?ID=5045151",
+    "https://www.mja.com.au/journal/2012/196/1/well-drink-200th-anniversary-australias-oldest-hospital",
+    "https://www.perthmint.com/news/collector/coin-collecting/the-1868-type-ii-sydney-mint-sovereign---a-turning-point-in-refining/",
+    "https://www.lbma.org.uk/wonders-of-gold/items/miller-process"
+  ],
+  "images": [
+    {
+      "src": "831-sydney-s-mint-began-as-a-rum-hospital-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "attributed to Charles Pickering",
+      "page": "https://commons.wikimedia.org/wiki/File:Sydney_Mint_1870_SLNSW_FL1229069.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "831-sydney-s-mint-began-as-a-rum-hospital-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Sydney branch of the Royal Mint",
+      "page": "https://commons.wikimedia.org/wiki/File:Sovereign,_1855,_Sydney_Mint,_State_Library_of_New_South_Wales,_SAFE_DNC_1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

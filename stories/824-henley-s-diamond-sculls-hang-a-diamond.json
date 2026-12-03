@@ -1,0 +1,174 @@
+{
+  "id": "824-henley-s-diamond-sculls-hang-a-diamond",
+  "number": 824,
+  "title": "Henley's Diamond Sculls hang a diamond",
+  "style": "deco",
+  "topic": "henley royal regatta diamond challenge sculls 1844 trophy 1850 miniature crossed silver sculls gold knot wreath gems diamond pendant winner does not keep pineapple cup silver-gilt names engraved silver plates stuart mackenzie six in a row 1957 1962 jack kelly 1947 1949 princess grace brother",
+  "music": "music-824.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Henley's Diamond Sculls hang a diamond.",
+    "gold": [
+      "Diamond",
+      "diamond."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Henley's Diamond Sculls hang a diamond.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Henley Royal Regatta has rowed the Diamond Sculls since 1844.",
+      "say": "Henley Royal Regatta has rowed the Diamond Sculls since eighteen forty four.",
+      "scene": {
+        "kind": "real",
+        "src": "824-henley-s-diamond-sculls-hang-a-diamond-0.jpg",
+        "fit": "card",
+        "label": "Henley Regatta, 1890s",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "The prize is a pair of miniature crossed silver sculls.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Crossed silver sculls"
+      }
+    },
+    {
+      "text": "A gold knot ties them inside a wreath set with gems.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A gold knot and a wreath",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A big diamond hangs from the bottom.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "metal": "platinum",
+        "label": "A diamond drop",
+        "stone": "diamond",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The sculls pass from winner to winner, so nobody keeps them.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Nobody keeps them",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "What the winner keeps is a silver-gilt cup topped with a pineapple.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A pineapple cup",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "The winners' names are engraved on silver plates in the case.",
+      "scene": {
+        "kind": "real",
+        "src": "824-henley-s-diamond-sculls-hang-a-diamond-1.jpg",
+        "fit": "card",
+        "label": "Jack Beresford at Henley",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Princess Grace's brother Jack Kelly won it in 1947 and 1949.",
+      "say": "Princess Grace's brother Jack Kelly won it in nineteen forty seven and nineteen forty nine.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Princess Grace's brother",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Stuart Mackenzie of Australia won six in a row, 1957 to 1962.",
+      "say": "Stuart Mackenzie of Australia won six in a row, nineteen fifty seven to nineteen sixty two.",
+      "scene": {
+        "kind": "title",
+        "text": "1957",
+        "sub": "Six in a row",
+        "piece": "earrings",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "cut": "pear"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Henley's Diamond Sculls hang a diamond. Henley Royal Regatta has rowed the Diamond Sculls since 1844. The prize is a pair of miniature crossed silver sculls. A gold knot ties them inside a wreath set with gems. A big diamond hangs from the bottom. The sculls pass from winner to winner, so nobody keeps them. What the winner keeps is a silver-gilt cup topped with a pineapple. The winners' names are engraved on silver plates in the case. Princess Grace's brother Jack Kelly won it in 1947 and 1949. Stuart Mackenzie of Australia won six in a row, 1957 to 1962.",
+    "hashtags": [
+      "#henley",
+      "#rowing",
+      "#diamond",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.hrr.co.uk/open-events-trophies/",
+    "https://teara.govt.nz/node/221160",
+    "https://www.sail-world.com/-25375/",
+    "https://collection.rrm.co.uk/objects/5378",
+    "https://collection.rrm.co.uk/objects/9033",
+    "https://words.fromoldbooks.org/Brewer-DictionaryOfPhraseAndFable/d/diamond-sculls.html",
+    "https://row-360.com/zeidler-wins-henley-diamond-sculls-2026",
+    "https://en.wikipedia.org/wiki/Diamond_Challenge_Sculls"
+  ],
+  "images": [
+    {
+      "src": "824-henley-s-diamond-sculls-hang-a-diamond-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Photoglob Zürich, reprinted by Detroit Publishing Co.",
+      "page": "https://commons.wikimedia.org/wiki/File:Henley_Regatta,_Henley-on-Thames,_England,_1890s.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "824-henley-s-diamond-sculls-hang-a-diamond-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Agence Rol. Agence photographique (commanditaire)",
+      "page": "https://commons.wikimedia.org/wiki/File:R%C3%A9gates_de_Henley_(Jack)_Beresford_(vainqueur_du_Diamond_Challenge_Sculls)_-_btv1b53051317s.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

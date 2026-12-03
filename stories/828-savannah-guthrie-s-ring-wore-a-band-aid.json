@@ -1,0 +1,167 @@
+{
+  "id": "828-savannah-guthrie-s-ring-wore-a-band-aid",
+  "number": 828,
+  "title": "Savannah Guthrie's ring wore a Band-Aid",
+  "style": "gouache",
+  "topic": "savannah guthrie today show engagement ring band-aid too big lost kitchen trash paper towel jay leno tonight show may 2013 michael feldman proposal call it off",
+  "music": "music-828.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Savannah Guthrie's ring wore a Band-Aid.",
+    "gold": [
+      "ring",
+      "Band-Aid."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Savannah Guthrie's ring wore a Band-Aid.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In May 2013, Savannah Guthrie announced her engagement on the Today show.",
+      "say": "In May twenty thirteen, Savannah Guthrie announced her engagement on the Today show.",
+      "scene": {
+        "kind": "real",
+        "src": "828-savannah-guthrie-s-ring-wore-a-band-aid-0.jpg",
+        "fit": "card",
+        "label": "Savannah Guthrie, Today show",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "On proposal day, she had told him they should call it off.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Call it off",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "She did not realize it was a proposal until he knelt.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Down on one knee",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The ring was too big, so she wrapped a Band-Aid around it.",
+      "scene": {
+        "kind": "real",
+        "src": "828-savannah-guthrie-s-ring-wore-a-band-aid-1.jpg",
+        "fit": "card",
+        "label": "A Band-Aid",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She often took it off because it bothered her.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Off and on"
+      }
+    },
+    {
+      "text": "One afternoon at home, she found it missing and panicked.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Missing at home",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "She searched the drain first, then dug through the trash.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "The drain, then the trash",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "It turned up wrapped in a paper towel in the kitchen trash.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "In a paper towel",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "She told Jay Leno, who joked she should not tell her fiance.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Told on late night",
+        "cut": "round"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Savannah Guthrie's ring wore a Band-Aid. In May 2013, Savannah Guthrie announced her engagement on the Today show. On proposal day, she had told him they should call it off. She did not realize it was a proposal until he knelt. The ring was too big, so she wrapped a Band-Aid around it. She often took it off because it bothered her. One afternoon at home, she found it missing and panicked. She searched the drain first, then dug through the trash. It turned up wrapped in a paper towel in the kitchen trash. She told Jay Leno, who joked she should not tell her fiance.",
+    "hashtags": [
+      "#savannahguthrie",
+      "#engagementring",
+      "#today",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.today.com/allday/savannah-leno-i-almost-trashed-my-engagement-ring-6c10647842",
+    "https://www.bendavidjewelers.com/blog/savannah-guthrie-tells-jay-leno-how-her-band-aid-wrapped-engagement-ring-ended-up-in-the-kitchen-trash",
+    "https://www.christianpost.com/trends/savannah-guthrie-engaged-to-michael-feldman-shows-off-massive-ring.html",
+    "https://www.nbc.com/nbc-insider/savannah-guthrie-husband-proposal",
+    "https://www.hellomagazine.com/brides/429448/today-show-stars-engagement-rings-hoda-kotb-jenna-bush-hager"
+  ],
+  "images": [
+    {
+      "src": "828-savannah-guthrie-s-ring-wore-a-band-aid-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Naval Aircrewman Mechanical 3rd Class Michelle Marzec",
+      "page": "https://commons.wikimedia.org/wiki/File:Savannah_Guthrie_May_20_2014_Today_Show.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "828-savannah-guthrie-s-ring-wore-a-band-aid-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "User:W0lfie",
+      "page": "https://commons.wikimedia.org/wiki/File:Band-Aid_close-up.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

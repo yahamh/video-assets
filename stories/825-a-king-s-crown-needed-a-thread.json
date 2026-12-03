@@ -1,0 +1,173 @@
+{
+  "id": "825-a-king-s-crown-needed-a-thread",
+  "number": 825,
+  "title": "A king's crown needed a thread",
+  "style": "gouache",
+  "topic": "george vi coronation 12 may 1937 westminster abbey st edward's crown cosmo lang archbishop red thread marker front wrong way round dean juggling bishop stood on train thumb over oath",
+  "music": "music-825.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "ruby",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A king's crown needed a thread.",
+    "gold": [
+      "crown",
+      "thread."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A king's crown needed a thread.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "George the Sixth was crowned in Westminster Abbey on 12 May 1937.",
+      "say": "George the Sixth was crowned in Westminster Abbey on May twelfth, nineteen thirty seven.",
+      "scene": {
+        "kind": "real",
+        "src": "825-a-king-s-crown-needed-a-thread-0.jpg",
+        "fit": "card",
+        "label": "George VI's coronation, 1937",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "St Edward's Crown is worn only at the moment of crowning.",
+      "say": "Saint Edward's Crown is worn only at the moment of crowning.",
+      "scene": {
+        "kind": "real",
+        "src": "825-a-king-s-crown-needed-a-thread-1.jpg",
+        "fit": "card",
+        "label": "St Edward's Crown",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Archbishop Cosmo Lang marked its front with a bit of red thread.",
+      "say": "Archbishop Cosmo Lang marked its front with a bit of red thread.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A marker on the front",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "During the service, he thought the Dean had handed it over backwards.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Handed over backwards",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "But the thread was gone, and he blamed whoever took it off.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "The marker was gone",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "After all the fumbling, nobody was sure it went on right.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Nobody was sure"
+      }
+    },
+    {
+      "text": "The King wrote that he never knew whether it was right.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "The King never knew",
+        "stones": 9
+      }
+    },
+    {
+      "text": "In the same service, a bishop stood on the King's train.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A bishop on the train"
+      }
+    },
+    {
+      "text": "Another bishop covered the words of the oath with his thumb.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A thumb over the oath",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A king's crown needed a thread. George the Sixth was crowned in Westminster Abbey on 12 May 1937. St Edward's Crown is worn only at the moment of crowning. Archbishop Cosmo Lang marked its front with a bit of red thread. During the service, he thought the Dean had handed it over backwards. But the thread was gone, and he blamed whoever took it off. After all the fumbling, nobody was sure it went on right. The King wrote that he never knew whether it was right. In the same service, a bishop stood on the King's train. Another bishop covered the words of the oath with his thumb.",
+    "hashtags": [
+      "#coronation",
+      "#crown",
+      "#royal",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.churchtimes.co.uk/articles/2023/28-april/features/features/cosmo-lang-and-the-last-king",
+    "https://www.inkl.com/news/george-vi-s-coronation-day-sinking-feeling-over-most-important-ceremony-of-life",
+    "https://ca.news.yahoo.com/riots-crown-jewel-mishaps-banned-014556586.html",
+    "https://nzherald.co.nz/lifestyle/king-charles-iii-coronation-the-embarrassing-coronation-blunders-the-king-will-want-to-avoid/AOGFO3BHW5F35MTHYBIOEIRGJQ",
+    "https://westminster-abbey.org/abbey-commemorations/royals/george-vi",
+    "https://premierchristianity.com/royal-family/charles-will-be-hoping-the-coronation-is-free-from-these-amusing-mishaps/15509.article",
+    "https://www.royal.uk/royal-archives-coronation?ch=4",
+    "https://en.wikipedia.org/wiki/Coronation_of_George_VI_and_Elizabeth",
+    "https://enoughofthistomfoolery.wordpress.com/2023/05/04/a-brief-history-of-british-coronations-1902-1937-king-george-vi-and-queen-elizabeth/",
+    "https://www.hrp.org.uk/tower-of-london/history-and-stories/the-crown-jewels/"
+  ],
+  "images": [
+    {
+      "src": "825-a-king-s-crown-needed-a-thread-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Frank O. Salisbury",
+      "page": "https://commons.wikimedia.org/wiki/File:Coronation_of_H.M._George_VI_and_Queen_Elizabeth.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "825-a-king-s-crown-needed-a-thread-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Firebrace",
+      "page": "https://commons.wikimedia.org/wiki/File:Saint_Edward's_Crown.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

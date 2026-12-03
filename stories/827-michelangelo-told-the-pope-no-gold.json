@@ -1,0 +1,170 @@
+{
+  "id": "827-michelangelo-told-the-pope-no-gold",
+  "number": 827,
+  "title": "Michelangelo told the Pope no gold",
+  "style": "deco",
+  "topic": "michelangelo sistine chapel ceiling pope julius 1508 300 figures nine scenes genesis 1512 touched with gold condivi vasari biographers scaffolding burden men do not wear gold look poor those painted here were poor also legend",
+  "music": "music-827.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Michelangelo told the Pope no gold.",
+    "gold": [
+      "Michelangelo",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Michelangelo told the Pope no gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Pope Julius hired Michelangelo to paint the Sistine ceiling in 1508.",
+      "say": "Pope Julius hired Michelangelo to paint the Sistine ceiling in fifteen oh eight.",
+      "scene": {
+        "kind": "real",
+        "src": "827-michelangelo-told-the-pope-no-gold-0.jpg",
+        "fit": "card",
+        "label": "The Sistine ceiling",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It holds more than 300 figures in nine scenes from Genesis.",
+      "say": "It holds more than three hundred figures in nine scenes from Genesis.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Nine scenes from Genesis",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "In 1512, the Pope wanted the finished vault touched with gold.",
+      "say": "In fifteen twelve, the Pope wanted the finished vault touched with gold.",
+      "scene": {
+        "kind": "title",
+        "text": "1512",
+        "sub": "Touched with gold",
+        "piece": "bracelet",
+        "stone": "amethyst",
+        "metal": "yellow"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "Two of Michelangelo's early biographers tell what he said next.",
+      "scene": {
+        "kind": "real",
+        "src": "827-michelangelo-told-the-pope-no-gold-1.jpg",
+        "fit": "card",
+        "label": "Michelangelo, by del Conte",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "First, he called rebuilding the scaffolding a great burden.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "A great burden",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Then he joked that he never saw men wearing gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Men wear no gold",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The Pope said the ceiling would look poor.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "It would look poor",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He replied that the people painted there were poor too.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Poor too"
+      }
+    },
+    {
+      "text": "So the ceiling was left exactly as it was, with no gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Left with no gold",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "Michelangelo told the Pope no gold. Pope Julius hired Michelangelo to paint the Sistine ceiling in 1508. It holds more than 300 figures in nine scenes from Genesis. In 1512, the Pope wanted the finished vault touched with gold. Two of Michelangelo's early biographers tell what he said next. First, he called rebuilding the scaffolding a great burden. Then he joked that he never saw men wearing gold. The Pope said the ceiling would look poor. He replied that the people painted there were poor too. So the ceiling was left exactly as it was, with no gold.",
+    "hashtags": [
+      "#michelangelo",
+      "#sistinechapel",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling",
+    "https://www.scotsman.com/whats-on/arts-and-entertainment/a-glimpse-of-heaven-the-story-of-michaelangelos-masterpiece-the-ceiling-of-the-sistine-chapel-2463459",
+    "https://michelangelobuonarrotietornato.com/2021/06/05/cappella-sistina-quando-non-volli-aggiungere-oro/",
+    "https://www.gutenberg.org/files/19332/19332-0.txt",
+    "http://www.eyewitnesstohistory.com/michelangelo.htm",
+    "https://en.wikipedia.org/wiki/Art_patronage_of_Julius_II"
+  ],
+  "images": [
+    {
+      "src": "827-michelangelo-told-the-pope-no-gold-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Gary Todd from Xinzheng, China",
+      "page": "https://commons.wikimedia.org/wiki/File:Sistine_Chapel_Ceiling_by_Michelangelo_(48466107736).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "827-michelangelo-told-the-pope-no-gold-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Attributed to Jacopino del Conte",
+      "page": "https://commons.wikimedia.org/wiki/File:Jacopo_del_Conte_-_Portrait_of_Michelangelo_-_WGA5207.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
