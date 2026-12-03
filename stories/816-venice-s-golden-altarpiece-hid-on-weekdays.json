@@ -1,0 +1,169 @@
+{
+  "id": "816-venice-s-golden-altarpiece-hid-on-weekdays",
+  "number": 816,
+  "title": "Venice's golden altarpiece hid on weekdays",
+  "style": "gouache",
+  "topic": "pala d'oro st mark's basilica venice high altar gold enamel 1,927 gems 3.34 metres 2.12 metres constantinople doge ordelaffo falier 1105 pala feriale painted wooden cover weekdays liturgical celebrations paolo veneziano 1343 1345 bonesegna 1342 gothic frame",
+  "music": "music-816.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "ruby",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Venice's golden altarpiece hid on weekdays.",
+    "gold": [
+      "golden",
+      "weekdays."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Venice's golden altarpiece hid on weekdays.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The Pala d'Oro stands behind the high altar of St Mark's.",
+      "say": "The PAH-lah DOH-roh stands behind the high altar of Saint Mark's.",
+      "scene": {
+        "kind": "real",
+        "src": "816-venice-s-golden-altarpiece-hid-on-weekdays-0.jpg",
+        "fit": "card",
+        "label": "The Pala d'Oro",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It is a panel of gold and enamel.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Gold and enamel"
+      }
+    },
+    {
+      "text": "It is set with 1,927 precious stones and gems.",
+      "say": "It is set with one thousand nine hundred twenty seven precious stones and gems.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "1,927 stones and gems",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Its enamels came from Constantinople, on a doge's order, around 1105.",
+      "say": "Its enamels came from Constantinople, on a doge's order, around eleven oh five.",
+      "scene": {
+        "kind": "title",
+        "text": "1105",
+        "sub": "A doge's order",
+        "piece": "necklace",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "cut": "oval"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "On ordinary days, a painted wooden cover hid all of it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A painted cover"
+      }
+    },
+    {
+      "text": "The cover came off only for liturgical celebrations.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Off for celebrations",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Paolo Veneziano and his sons painted that cover in the 1340s.",
+      "say": "POW-loh veh-neh-ZYAH-noh and his sons painted that cover in the thirteen forties.",
+      "scene": {
+        "kind": "real",
+        "src": "816-venice-s-golden-altarpiece-hid-on-weekdays-1.jpg",
+        "fit": "card",
+        "label": "Paolo Veneziano's painted cover",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1342, a goldsmith added a Gothic frame and more gems.",
+      "say": "In thirteen forty two, a goldsmith added a Gothic frame and more gems.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "A Gothic frame",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "So Venice's golden altarpiece spent weekdays out of sight.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Out of sight",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Venice's golden altarpiece hid on weekdays. The Pala d'Oro stands behind the high altar of St Mark's. It is a panel of gold and enamel. It is set with 1,927 precious stones and gems. Its enamels came from Constantinople, on a doge's order, around 1105. On ordinary days, a painted wooden cover hid all of it. The cover came off only for liturgical celebrations. Paolo Veneziano and his sons painted that cover in the 1340s. In 1342, a goldsmith added a Gothic frame and more gems. So Venice's golden altarpiece spent weekdays out of sight.",
+    "hashtags": [
+      "#venice",
+      "#paladoro",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.basilicasanmarco.it/en/?p=3170",
+    "https://en.wikipedia.org/wiki/Pala_d%27Oro",
+    "https://www.thebyzantinelegacy.com/pala",
+    "https://haaimagehosting.omeka.fas.harvard.edu/items/show/1684"
+  ],
+  "images": [
+    {
+      "src": "816-venice-s-golden-altarpiece-hid-on-weekdays-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Ptyx",
+      "page": "https://commons.wikimedia.org/wiki/File:Pala_D'OroII.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "816-venice-s-golden-altarpiece-hid-on-weekdays-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Paolo Veneziano",
+      "page": "https://commons.wikimedia.org/wiki/File:Paolo_Veneziano_-_Altarpiece_(detail)_-_WGA16998.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

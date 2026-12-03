@@ -1,0 +1,181 @@
+{
+  "id": "821-tarot-s-oldest-cards-wear-gold-leaf",
+  "number": 821,
+  "title": "Tarot's oldest cards wear gold leaf",
+  "style": "deco",
+  "topic": "tarot visconti-sforza deck milan 1450 northern italy 1400s trionfi card game nobles fortune-telling centuries later tooled gold ground gold leaf punched 78 cards yale female knight page morgan library 35 cards",
+  "music": "music-821.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "amethyst",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Tarot's oldest cards wear gold leaf.",
+    "gold": [
+      "gold",
+      "leaf."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Tarot's oldest cards wear gold leaf.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Tarot began in northern Italy in the 1400s as a card game.",
+      "say": "Tarot began in northern Italy in the fourteen hundreds as a card game.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A card game in Italy",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Nobles played it for fun, long before anyone told fortunes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Played for fun"
+      }
+    },
+    {
+      "text": "Fortune-telling came centuries later.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Fortunes came later",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Milan's Visconti and Sforza families had the oldest surviving decks painted.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Milan's ruling families"
+      }
+    },
+    {
+      "text": "Each card was painted over a tooled gold ground.",
+      "scene": {
+        "kind": "real",
+        "src": "821-tarot-s-oldest-cards-wear-gold-leaf-0.jpg",
+        "fit": "card",
+        "label": "A Cary-Yale tarot card",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Behind the figures is real gold leaf that was tooled and punched.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Gold leaf, punched",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A full pack had 78 cards.",
+      "say": "A full pack had seventy eight cards.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Seventy-eight cards",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Yale's own deck has a female knight and page in each suit.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "A knight and a page",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The Visconti-Sforza deck dates from about 1450.",
+      "say": "The Visconti-Sforza deck dates from about fourteen fifty.",
+      "scene": {
+        "kind": "title",
+        "text": "1450",
+        "sub": "The Visconti-Sforza deck",
+        "piece": "earrings",
+        "stone": "topaz",
+        "metal": "yellow",
+        "cut": "pear"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "Today the Morgan Library in New York keeps 35 of its cards.",
+      "say": "Today the Morgan Library in New York keeps thirty five of its cards.",
+      "scene": {
+        "kind": "real",
+        "src": "821-tarot-s-oldest-cards-wear-gold-leaf-1.jpg",
+        "fit": "card",
+        "label": "A Visconti-Sforza reprint",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Tarot's oldest cards wear gold leaf. Tarot began in northern Italy in the 1400s as a card game. Nobles played it for fun, long before anyone told fortunes. Fortune-telling came centuries later. Milan's Visconti and Sforza families had the oldest surviving decks painted. Each card was painted over a tooled gold ground. Behind the figures is real gold leaf that was tooled and punched. A full pack had 78 cards. Yale's own deck has a female knight and page in each suit. The Visconti-Sforza deck dates from about 1450. Today the Morgan Library in New York keeps 35 of its cards.",
+    "hashtags": [
+      "#tarot",
+      "#goldleaf",
+      "#medieval",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.themorgan.org/print/186226",
+    "https://www.themorgan.org/manuscript/158525",
+    "https://www.metmuseum.org/perspectives/tarot-2",
+    "https://library.yale.edu/news/cards-library-partners-work-together-solve-mysteries-rare-tarot-deck",
+    "https://beinecke.library.yale.edu/node/64988",
+    "https://en.wikipedia.org/wiki/Visconti-Sforza_tarot_deck"
+  ],
+  "images": [
+    {
+      "src": "821-tarot-s-oldest-cards-wear-gold-leaf-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bonifacio Bembo",
+      "page": "https://commons.wikimedia.org/wiki/File:Cary-Yale_Tarot_deck_-_The_Empress.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "821-tarot-s-oldest-cards-wear-gold-leaf-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Pierre André Leclercq",
+      "page": "https://commons.wikimedia.org/wiki/File:Arcana_N%C2%B021_card_in_Visconti_Sforza_tarot_deck_(scan_2025).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

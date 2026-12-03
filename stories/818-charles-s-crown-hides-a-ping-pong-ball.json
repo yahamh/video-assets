@@ -1,0 +1,183 @@
+{
+  "id": "818-charles-s-crown-hides-a-ping-pong-ball",
+  "number": 818,
+  "title": "Charles's crown hides a ping-pong ball",
+  "style": "deco",
+  "topic": "prince of wales coronet 1969 investiture caernarfon castle charles louis osman goldsmith architect garrard turned down extravagant welsh gold crosses fleurs-de-lys electroformed orb failed ping-pong ball inside thirteen diamonds scorpio jewel house tower of london",
+  "music": "music-818.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "sapphire",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Charles's crown hides a ping-pong ball.",
+    "gold": [
+      "ping-pong",
+      "ball."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Charles's crown hides a ping-pong ball.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Charles became Prince of Wales at Caernarfon Castle in 1969.",
+      "say": "Charles became Prince of Wales at Car-NAR-von Castle in nineteen sixty nine.",
+      "scene": {
+        "kind": "real",
+        "src": "818-charles-s-crown-hides-a-ping-pong-ball-0.jpg",
+        "fit": "card",
+        "label": "Caernarfon Castle",
+        "credit": "Photo: Herbert Ortner, CC BY 4.0"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "Architect and goldsmith Louis Osman designed his coronet.",
+      "scene": {
+        "kind": "real",
+        "src": "818-charles-s-crown-hides-a-ping-pong-ball-1.jpg",
+        "fit": "card",
+        "label": "The Prince of Wales feathers",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Garrard's earlier design had been turned down as too extravagant.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Too extravagant",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Its crosses and fleurs-de-lys are made from Welsh gold.",
+      "say": "Its crosses and fleur-de-lees are made from Welsh gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Welsh gold",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "To keep it light, he electroformed the gold over a mold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Built to stay light"
+      }
+    },
+    {
+      "text": "With days to go, the fragile orb on top failed.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "The orb failed",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A helper suggested electroforming a ping-pong ball instead.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A ping-pong ball",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "It cannot come out without ruining the gold, so it stays.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "It stays inside",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Thirteen diamonds make the shape of Scorpio, his star sign.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Thirteen diamonds",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "The coronet is kept in the Tower of London's Jewel House.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "The Tower's Jewel House",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "Charles's crown hides a ping-pong ball. Charles became Prince of Wales at Caernarfon Castle in 1969. Architect and goldsmith Louis Osman designed his coronet. Garrard's earlier design had been turned down as too extravagant. Its crosses and fleurs-de-lys are made from Welsh gold. To keep it light, he electroformed the gold over a mold. With days to go, the fragile orb on top failed. A helper suggested electroforming a ping-pong ball instead. It cannot come out without ruining the gold, so it stays. Thirteen diamonds make the shape of Scorpio, his star sign. The coronet is kept in the Tower of London's Jewel House. Photo: Herbert Ortner, CC BY 4.0.",
+    "hashtags": [
+      "#princecharles",
+      "#coronet",
+      "#welshgold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Coronet_of_Charles,_Prince_of_Wales",
+    "https://rct.uk/collection/69058",
+    "https://www.yahoo.com/lifestyle/surprising-history-ping-pong-ball-120000614.html",
+    "https://www.grunge.com/1010097/why-is-there-a-ping-pong-ball-in-king-charles-old-crown/",
+    "https://aboutmygeneration.com/2020/03/19/the-crown-jewels-and-the-ping-pong-ball/",
+    "https://ibtimes.com/prince-charles-coronet-had-absurd-item-hidden-he-wasnt-aware-2787839",
+    "https://www.womanandhome.com/life/royal-news/the-history-of-the-prince-of-wales-coronet-a-rare-crown-william-will-wear-at-charles-coronation",
+    "https://blog.nationalarchives.gov.uk/the-investiture-of-the-prince-of-wales"
+  ],
+  "images": [
+    {
+      "src": "818-charles-s-crown-hides-a-ping-pong-ball-0.jpg",
+      "license": "CC BY 4.0",
+      "cls": "by",
+      "artist": "Herbert Ortner",
+      "page": "https://commons.wikimedia.org/wiki/File:Caernarfon_Castle_1994.jpg",
+      "credit": "Photo: Herbert Ortner, CC BY 4.0"
+    },
+    {
+      "src": "818-charles-s-crown-hides-a-ping-pong-ball-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Hilda Ahnfelt",
+      "page": "https://commons.wikimedia.org/wiki/File:Prince_of_Wales_coat_of_arms_from_Ahnfelt.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

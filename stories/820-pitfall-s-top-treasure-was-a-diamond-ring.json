@@ -1,0 +1,163 @@
+{
+  "id": "820-pitfall-s-top-treasure-was-a-diamond-ring",
+  "number": 820,
+  "title": "Pitfall's top treasure was a diamond ring",
+  "style": "jewelbox",
+  "topic": "pitfall atari 2600 activision david crane 1982 running man ten minutes design thousand hours programming four kilobytes thirty-two treasures twenty minutes three lives money bag 2,000 diamond ring 5,000 raiders of the lost ark billboard 64 weeks four million copies",
+  "music": "music-820.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Pitfall's top treasure was a diamond ring.",
+    "gold": [
+      "top",
+      "diamond",
+      "ring."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Pitfall's top treasure was a diamond ring.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Activision's David Crane made Pitfall for the Atari 2600 in 1982.",
+      "say": "Activision's David Crane made Pitfall for the Atari twenty six hundred in nineteen eighty two.",
+      "scene": {
+        "kind": "real",
+        "src": "820-pitfall-s-top-treasure-was-a-diamond-ring-0.jpg",
+        "fit": "card",
+        "label": "An Atari 2600 console",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Design took about ten minutes, but programming took about a thousand hours.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A thousand hours",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "The whole game had to fit in 4 kilobytes.",
+      "say": "The whole game had to fit in four kilobytes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Four kilobytes",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Harry has twenty minutes and three lives to find thirty-two treasures.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Thirty-two treasures",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A money bag is worth 2,000 points, a diamond ring 5,000.",
+      "say": "A money bag is worth two thousand points, a diamond ring five thousand.",
+      "scene": {
+        "kind": "title",
+        "text": "5,000",
+        "sub": "Points for the ring",
+        "piece": "necklace",
+        "stone": "diamond",
+        "metal": "platinum",
+        "cut": "round"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "The jungle was influenced by Raiders of the Lost Ark.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Raiders of the Lost Ark"
+      }
+    },
+    {
+      "text": "It topped Billboard's video game chart for 64 weeks in a row.",
+      "say": "It topped Billboard's video game chart for sixty four weeks in a row.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Sixty-four weeks",
+        "stones": 9
+      }
+    },
+    {
+      "text": "It sold over four million copies on the Atari 2600.",
+      "say": "It sold over four million copies on the Atari twenty six hundred.",
+      "scene": {
+        "kind": "real",
+        "src": "820-pitfall-s-top-treasure-was-a-diamond-ring-1.jpg",
+        "fit": "card",
+        "label": "An Atari 2600 and cartridges",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Pitfall's top treasure was a diamond ring. Activision's David Crane made Pitfall for the Atari 2600 in 1982. Design took about ten minutes, but programming took about a thousand hours. The whole game had to fit in 4 kilobytes. Harry has twenty minutes and three lives to find thirty-two treasures. A money bag is worth 2,000 points, a diamond ring 5,000. The jungle was influenced by Raiders of the Lost Ark. It topped Billboard's video game chart for 64 weeks in a row. It sold over four million copies on the Atari 2600.",
+    "hashtags": [
+      "#pitfall",
+      "#atari",
+      "#retrogaming",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Pitfall!",
+    "https://vgpavilion.com/mags/1982/12/vi/conquering-pitfall",
+    "https://blog.activision.com/ar/activision/2019-04/RetroVision-Feature-Part-1-Happy-37th-Birthday-Pitfall-Harry",
+    "https://techcrunch.com/2009/06/29/the-making-of-pitfall-for-the-atari-2600",
+    "https://gameinformer.com/b/features/archive/2013/08/02/the-pitfalls-of-atari-development-a-retrospective-on-the-industry-s-first-platformer",
+    "https://theboar.org/2022/09/concept-to-console-the-development-of-pitfall"
+  ],
+  "images": [
+    {
+      "src": "820-pitfall-s-top-treasure-was-a-diamond-ring-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Evan-Amos",
+      "page": "https://commons.wikimedia.org/wiki/File:Atari-2600-Console.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "820-pitfall-s-top-treasure-was-a-diamond-ring-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "A7N8X",
+      "page": "https://commons.wikimedia.org/wiki/File:Atari_2600_pronta_per_il_gioco.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
