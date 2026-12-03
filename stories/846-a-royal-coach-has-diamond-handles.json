@@ -1,0 +1,180 @@
+{
+  "id": "846-a-royal-coach-has-diamond-handles",
+  "number": 846,
+  "title": "A royal coach has diamond handles",
+  "style": "gouache",
+  "topic": "diamond jubilee state coach jim frecklington manly australia royal mews queen elizabeth 80th birthday 2006 first used 2014 door handles gold-plated michael baker new zealand jeweller 24 diamonds 130 sapphires crown hms victory oak gold leaf stone of scone fragment mary rose shackleton coronation 6 may 2023 king charles queen camilla",
+  "music": "music-846.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "sapphire",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A royal coach has diamond handles.",
+    "gold": [
+      "coach",
+      "handles."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A royal coach has diamond handles.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Jim Frecklington of Manly, Australia, built the Diamond Jubilee State Coach.",
+      "say": "Jim FRECK-ling-ton of Manly, Australia, built the Diamond Jubilee State Coach.",
+      "scene": {
+        "kind": "real",
+        "src": "846-a-royal-coach-has-diamond-handles-0.jpg",
+        "fit": "card",
+        "label": "Diamond Jubilee State Coach",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It began as a gift for the Queen's 80th birthday in 2006.",
+      "say": "It began as a gift for the Queen's eightieth birthday in two thousand six.",
+      "scene": {
+        "kind": "title",
+        "text": "2006",
+        "sub": "A gift for the Queen",
+        "piece": "earrings",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "cut": "round"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "It missed that birthday, and the Queen first used it in 2014.",
+      "say": "It missed that birthday, and the Queen first used it in twenty fourteen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Used from 2014"
+      }
+    },
+    {
+      "text": "Each door handle was gold-plated by New Zealand jeweler Michael Baker.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Plated by Michael Baker",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Each handle holds 24 diamonds and 130 sapphires.",
+      "say": "Each handle holds twenty four diamonds and one hundred thirty sapphires.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "metal": "yellow",
+        "label": "Diamonds and sapphires",
+        "stone": "diamond"
+      }
+    },
+    {
+      "text": "The roof's crown is carved from HMS Victory oak.",
+      "scene": {
+        "kind": "real",
+        "src": "846-a-royal-coach-has-diamond-handles-1.jpg",
+        "fit": "card",
+        "label": "HMS Victory's gun deck",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Under the Queen's seat sits a fragment of the Stone of Scone.",
+      "say": "Under the Queen's seat sits a fragment of the Stone of Skoon.",
+      "scene": {
+        "kind": "real",
+        "src": "846-a-royal-coach-has-diamond-handles-2.jpg",
+        "fit": "card",
+        "label": "The Coronation Chair, Stone",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Panels hold wood from over 100 historic sites, including the Mary Rose.",
+      "say": "Panels hold wood from over one hundred historic sites, including the Mary Rose.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Wood from 100 sites",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "It carried the King and Queen to their coronation in 2023.",
+      "say": "It carried the King and Queen to their coronation in twenty twenty three.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "The 2023 coronation",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A royal coach has diamond handles. Jim Frecklington of Manly, Australia, built the Diamond Jubilee State Coach. It began as a gift for the Queen's 80th birthday in 2006. It missed that birthday, and the Queen first used it in 2014. Each door handle was gold-plated by New Zealand jeweler Michael Baker. Each handle holds 24 diamonds and 130 sapphires. The roof's crown is carved from HMS Victory oak. Under the Queen's seat sits a fragment of the Stone of Scone. Panels hold wood from over 100 historic sites, including the Mary Rose. It carried the King and Queen to their coronation in 2023.",
+    "hashtags": [
+      "#royalcoach",
+      "#diamonds",
+      "#sapphires",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Diamond_Jubilee_State_Coach",
+    "https://nzherald.co.nz/business/kiwi-jewellers-handles-grace-queens-mobile-time-capsule/QD4A4SZXPBIQ3JACT7NFXHVLGA",
+    "https://www.dawn.com/news/272464",
+    "https://guidelondon.org.uk/blog/british-monarchy/new-diamond-jubilee-carriage",
+    "https://www.designweek.co.uk/issues/june-2014/queens-new-carriage-features-fragments-from-historical-artifacts/",
+    "https://manlyobserver.com.au/manly-maker-carries-charles-to-the-throne/"
+  ],
+  "images": [
+    {
+      "src": "846-a-royal-coach-has-diamond-handles-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Department for Culture, Media and Sport",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_Jubilee_State_Coach_(52898907437).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "846-a-royal-coach-has-diamond-handles-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Andy Li",
+      "page": "https://commons.wikimedia.org/wiki/File:HMS_Victory_gun_deck.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "846-a-royal-coach-has-diamond-handles-2.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Cornell University Library",
+      "page": "https://commons.wikimedia.org/wiki/File:Coronation_Chair_with_Stone_of_Scone,_Westminster_Abbey_(3611549960).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

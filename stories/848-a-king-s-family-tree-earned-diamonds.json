@@ -1,0 +1,171 @@
+{
+  "id": "848-a-king-s-family-tree-earned-diamonds",
+  "number": 848,
+  "title": "A king's family tree earned diamonds",
+  "style": "deco",
+  "topic": "lyte jewel james i 1610 thomas lyte somerset illuminated pedigree family tree brut trojan enamelled gold locket openwork cover diamonds monogram IR iacobus rex miniature nicholas hilliard 1611 portrait waddesdon bequest baron ferdinand de rothschild british museum 1898",
+  "music": "music-848.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "amethyst",
+    "cut": "round",
+    "metal": "yellow",
+    "petals": 8
+  },
+  "hook": {
+    "text": "A king's family tree earned diamonds.",
+    "gold": [
+      "family",
+      "diamonds."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A king's family tree earned diamonds.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Thomas Lyte of Somerset made King James a family tree.",
+      "say": "Thomas Lyte of Somerset made King James the First a family tree.",
+      "scene": {
+        "kind": "real",
+        "src": "848-a-king-s-family-tree-earned-diamonds-0.jpg",
+        "fit": "card",
+        "label": "King James I, by van Somer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It traced the king back to Brut, the mythical Trojan founder.",
+      "say": "It traced the king back to Brute, the mythical Trojan founder.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Back to a Trojan founder",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The king thanked Lyte with a jewel in 1610.",
+      "say": "The king thanked Lyte with a jewel in sixteen ten.",
+      "scene": {
+        "kind": "title",
+        "text": "1610",
+        "sub": "A jewel for Lyte",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "cut": "round",
+        "petals": 8
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "The gold locket is enameled, with an openwork cover set with diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "An enameled gold locket",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "On the cover, a monogram reads IR, for Iacobus Rex.",
+      "say": "On the cover, a monogram reads I R, for Yah-KOH-boos Rex.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "The monogram IR"
+      }
+    },
+    {
+      "text": "Inside is a miniature of James by Nicholas Hilliard.",
+      "scene": {
+        "kind": "real",
+        "src": "848-a-king-s-family-tree-earned-diamonds-1.jpg",
+        "fit": "card",
+        "label": "James I, by Nicholas Hilliard",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Lyte wore the jewel in a portrait painted in 1611.",
+      "say": "Lyte wore the jewel in a portrait painted in sixteen eleven.",
+      "scene": {
+        "kind": "real",
+        "src": "848-a-king-s-family-tree-earned-diamonds-2.jpg",
+        "fit": "card",
+        "label": "Thomas Lyte, 1611",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It came to the British Museum in the Waddesdon Bequest of 1898.",
+      "say": "It came to the British Museum in the Waddesdon Bequest of eighteen ninety eight.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "The Waddesdon Bequest",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A king's family tree earned diamonds. Thomas Lyte of Somerset made King James a family tree. It traced the king back to Brut, the mythical Trojan founder. The king thanked Lyte with a jewel in 1610. The gold locket is enameled, with an openwork cover set with diamonds. On the cover, a monogram reads IR, for Iacobus Rex. Inside is a miniature of James by Nicholas Hilliard. Lyte wore the jewel in a portrait painted in 1611. It came to the British Museum in the Waddesdon Bequest of 1898.",
+    "hashtags": [
+      "#lytejewel",
+      "#jacobean",
+      "#diamonds",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.britishmuseum.org/explore/highlights/highlight_objects/pe_mla/t/the_lyte_jewel.aspx",
+    "https://en.wikipedia.org/wiki/Lyte_Jewel",
+    "https://en.wikipedia.org/wiki/Thomas_Lyte_(antiquary)",
+    "https://thomaslyte.com/the-lyte-jewel-culture-round-up/",
+    "https://artsandculture.google.com/asset/the-lyte-jewel/dQE4CNeRfc_fNA",
+    "https://museums.eu/article/details/110239/ten-star-rothschild-treasures-from-the-new-british-museum-gallery"
+  ],
+  "images": [
+    {
+      "src": "848-a-king-s-family-tree-earned-diamonds-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Paul van Somer I",
+      "page": "https://commons.wikimedia.org/wiki/File:Paul_van_Somer_(c._1576-1621)_-_James_VI_%5E_I_(1566-1625)_-_RCIN_404446_-_Royal_Collection.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "848-a-king-s-family-tree-earned-diamonds-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Nicholas Hilliard",
+      "page": "https://commons.wikimedia.org/wiki/File:Nicholas_Hilliard_-_James_I_of_England_and_VI_of_Scotland_-_B2001.2.1393_-_Yale_Center_for_British_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "848-a-king-s-family-tree-earned-diamonds-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "anonymous",
+      "page": "https://commons.wikimedia.org/wiki/File:Thomas_Lyte_1611.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

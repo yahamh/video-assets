@@ -1,0 +1,171 @@
+{
+  "id": "850-cartier-s-necklace-hid-a-tiara",
+  "number": 850,
+  "title": "Cartier's necklace hid a tiara",
+  "style": "jewelbox",
+  "topic": "cartier london 1937 art deco black opals diamonds necklace tiara brooches mary cavendish marchioness of hartington duchess of devonshire 1938 mistress of the robes 1953 1967 coronation 2 june 1953 emerald fennell wuthering heights premiere 2026 sotheby's geneva november 2026",
+  "music": "music-850.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Cartier's necklace hid a tiara.",
+    "gold": [
+      "necklace",
+      "tiara."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Cartier's necklace hid a tiara.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Cartier London made it around 1937, a coronation year.",
+      "say": "Cartier London made it around nineteen thirty seven, a coronation year.",
+      "scene": {
+        "kind": "title",
+        "text": "1937",
+        "sub": "Cartier London",
+        "piece": "necklace",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "cut": "oval"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "Mary Cavendish, a marchioness, commissioned it with black opals and diamonds.",
+      "scene": {
+        "kind": "real",
+        "src": "850-cartier-s-necklace-hid-a-tiara-0.jpg",
+        "fit": "card",
+        "label": "Another black opal",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "It converts to a necklace or a tiara, and parts become brooches.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A necklace, a tiara, brooches",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Her husband became the Duke of Devonshire in 1938.",
+      "say": "Her husband became the Duke of Devonshire in nineteen thirty eight.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "A duchess from 1938",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "She was the Queen's Mistress of the Robes from 1953 to 1967.",
+      "say": "She was the Queen's Mistress of the Robes from nineteen fifty three to nineteen sixty seven.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Mistress of the Robes",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "She wore it as a necklace to the 1953 coronation.",
+      "say": "She wore it as a necklace to the nineteen fifty three coronation.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "The 1953 coronation"
+      }
+    },
+    {
+      "text": "Director Emerald Fennell wore it to the Wuthering Heights premiere in 2026.",
+      "say": "Director Emerald Fennell wore it to the Wuthering Heights premiere in twenty twenty six.",
+      "scene": {
+        "kind": "real",
+        "src": "850-cartier-s-necklace-hid-a-tiara-1.jpg",
+        "fit": "card",
+        "label": "Odeon Leicester Square",
+        "credit": "Photo: surprise truck, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Sotheby's lent the necklace for that red carpet.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Lent by Sotheby's"
+      }
+    },
+    {
+      "text": "Sotheby's then offered it at auction in Geneva in November 2026.",
+      "say": "Sotheby's then offered it at auction in Geneva in November twenty twenty six.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Auction in Geneva",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Cartier's necklace hid a tiara. Cartier London made it around 1937, a coronation year. Mary Cavendish, a marchioness, commissioned it with black opals and diamonds. It converts to a necklace or a tiara, and parts become brooches. Her husband became the Duke of Devonshire in 1938. She was the Queen's Mistress of the Robes from 1953 to 1967. She wore it as a necklace to the 1953 coronation. Director Emerald Fennell wore it to the Wuthering Heights premiere in 2026. Sotheby's lent the necklace for that red carpet. Sotheby's then offered it at auction in Geneva in November 2026. Photo: James St. John, CC BY 2.0. Photo: surprise truck, CC BY 2.0.",
+    "hashtags": [
+      "#cartier",
+      "#artdeco",
+      "#opal",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.sothebys.com/en/buy/auction/2026/royal-noble-jewelry-ge2609/art-deco-black-opal-and-diamond-tiara-necklace",
+    "https://www.thecourtjeweller.com/2026/02/the-hartington-opal-necklace-made-by-cartier-makes-its-red-carpet-debut.html",
+    "https://royalwatcherblog.com/2025/07/29/devonshire-cartier-opal-tiara",
+    "https://www.chatsworth.org/visit-chatsworth/chatsworth-estate/history-of-chatsworth/mary-alice-cavendish-duchess-of-devonshire/"
+  ],
+  "images": [
+    {
+      "src": "850-cartier-s-necklace-hid-a-tiara-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Precious_opal_(Lightning_Ridge,_New_South_Wales,_Australia)_3_(29801544831).jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "850-cartier-s-necklace-hid-a-tiara-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "surprise truck",
+      "page": "https://commons.wikimedia.org/wiki/File:Odeon_Leicester_Square_(385914275).jpg",
+      "credit": "Photo: surprise truck, CC BY 2.0"
+    }
+  ]
+}

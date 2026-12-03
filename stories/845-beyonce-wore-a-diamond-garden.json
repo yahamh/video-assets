@@ -1,0 +1,165 @@
+{
+  "id": "845-beyonce-wore-a-diamond-garden",
+  "number": 845,
+  "title": "Beyonce wore a diamond garden",
+  "style": "deco",
+  "topic": "beyonce met gala 4 may 2026 chopard garden of kalahari necklace 6.41-carat brilliant-cut diamond queen of kalahari 342-carat rough diamond karowe mine botswana caroline scheufele 23 diamonds sunflower pansy paris 2017 shirley bassey diamonds are forever",
+  "music": "music-845.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Beyonce wore a diamond garden.",
+    "gold": [
+      "Beyonce",
+      "garden."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Beyonce wore a diamond garden.",
+      "say": "Bee-YON-say wore a diamond garden.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Chopard showed its Garden of Kalahari suite in Paris in 2017.",
+      "say": "Chopard showed its Garden of Kalahari suite in Paris in twenty seventeen.",
+      "scene": {
+        "kind": "title",
+        "text": "2017",
+        "sub": "The Garden of Kalahari",
+        "piece": "necklace",
+        "stone": "diamond",
+        "metal": "platinum",
+        "cut": "round"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "Its diamonds were cut from one 342-carat rough stone from Botswana.",
+      "say": "Its diamonds were cut from one three hundred forty two carat rough stone from Botswana.",
+      "scene": {
+        "kind": "real",
+        "src": "845-beyonce-wore-a-diamond-garden-0.jpg",
+        "fit": "card",
+        "label": "Rough diamonds from Africa",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Caroline Scheufele of Chopard bought it and named it Queen of Kalahari.",
+      "say": "Caroline SHOY-fuh-luh of Chopard bought it and named it Queen of Kalahari.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Named Queen of Kalahari",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "It yielded 23 diamonds, five of them over 20 carats.",
+      "say": "It yielded twenty three diamonds, five of them over twenty carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Five over twenty carats",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A 50-carat brilliant became a sunflower, and a 26-carat heart a pansy.",
+      "say": "A fifty carat brilliant became a sunflower, and a twenty six carat heart a pansy.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A sunflower and a pansy",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Dame Shirley Bassey sang Diamonds Are Forever at the show.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Shirley Bassey sang"
+      }
+    },
+    {
+      "text": "Beyonce wore a Garden of Kalahari necklace to the 2026 Met Gala.",
+      "say": "Bee-YON-say wore a Garden of Kalahari necklace to the twenty twenty six Met Gala.",
+      "scene": {
+        "kind": "real",
+        "src": "845-beyonce-wore-a-diamond-garden-1.jpg",
+        "fit": "card",
+        "label": "Beyonce at the 2026 Met Gala",
+        "credit": "Photo: SWinxy, CC BY 4.0"
+      }
+    },
+    {
+      "text": "Its center stone is a 6.41-carat brilliant-cut diamond.",
+      "say": "Its center stone is a six point four one carat brilliant cut diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "A brilliant-cut center stone"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Beyonce wore a diamond garden. Chopard showed its Garden of Kalahari suite in Paris in 2017. Its diamonds were cut from one 342-carat rough stone from Botswana. Caroline Scheufele of Chopard bought it and named it Queen of Kalahari. It yielded 23 diamonds, five of them over 20 carats. A 50-carat brilliant became a sunflower, and a 26-carat heart a pansy. Dame Shirley Bassey sang Diamonds Are Forever at the show. Beyonce wore a Garden of Kalahari necklace to the 2026 Met Gala. Its center stone is a 6.41-carat brilliant-cut diamond. Photo: James St. John, CC BY 2.0. Photo: SWinxy, CC BY 4.0.",
+    "hashtags": [
+      "#beyonce",
+      "#chopard",
+      "#metgala",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.chopard.com/us/the-queen-of-kalahari",
+    "https://thejewelleryeditor.com/jewellery/article/queen-of-kalahari-diamond-chopard",
+    "https://www.tatlerasia.com/style/jewellery/exclusive-chopard-s-caroline-scheufele-tells-the-story-behind-the-queen-of-kalahari",
+    "https://www.tatlerasia.com/style/jewellery/met-gala-2026-the-best-jewellery-on-the-red-carpet",
+    "https://www.dayandnightmagazine.com/chopard-unveils-garden-of-kalahari-at-paris/amp/",
+    "https://katerinaperez.com/articles/met-gala-jewellery-2026",
+    "https://www.businesstoday.com.my/2026/05/05/beyonce-and-sabrina-carpenter-lead-chopards-diamond-moment-at-met-gala-2026/"
+  ],
+  "images": [
+    {
+      "src": "845-beyonce-wore-a-diamond-garden-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamonds_(Africa)_(17798244940).jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "845-beyonce-wore-a-diamond-garden-1.jpg",
+      "license": "CC BY 4.0",
+      "cls": "by",
+      "artist": "SWinxy",
+      "page": "https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_485.jpg",
+      "credit": "Photo: SWinxy, CC BY 4.0"
+    }
+  ]
+}
