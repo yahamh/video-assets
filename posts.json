@@ -10956,7 +10956,11 @@
     "zernio_id": "6b0fabd4d0fb6efab49b568d",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgfkHRWAMg7/"
+    }
   },
   "787-pearls-once-paid-for-ten-pigs": {
     "at": "2026-12-03T17:00:00Z",
@@ -10964,7 +10968,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1502856351753070",
+      "instagram": "https://www.instagram.com/reel/Dgfnu9Dv33X/"
+    }
   },
   "788-tiffany-s-diamond-posed-with-basquiat": {
     "at": "2026-12-03T17:30:00Z",
@@ -10973,7 +10982,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "partial",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1506352238043099",
+      "instagram": "https://www.instagram.com/reel/Dgfq8pcNKIY/",
+      "tiktok": "failed: You have created too many posts in the last 24 hours via the API. Please try posting directly in the TikTok app or wait before posting again."
+    }
   },
   "789-dietrich-s-earring-waited-73-years": {
     "at": "2026-12-03T18:00:00Z",
@@ -10982,7 +10997,13 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1674413930789165",
+      "instagram": "https://www.instagram.com/reel/Dgfut3yz5KP/",
+      "youtube": "https://www.youtube.com/watch?v=rT3MnhN6bQs"
+    }
   },
   "790-taylor-swift-mailed-olivia-rodrigo-a-ring": {
     "at": "2026-12-03T18:30:00Z",
@@ -11334,6 +11355,80 @@
     "platforms": [
       "facebook",
       "instagram"
+    ]
+  },
+  "833-the-queen-s-gown-hides-a-shamrock": {
+    "at": "2026-12-04T20:00:00Z",
+    "zernio_id": "6b11b82f769bfbccc69854cf",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  "834-queen-victoria-s-golden-piano-has-monkeys": {
+    "at": "2026-12-04T20:30:00Z",
+    "zernio_id": "6b11b834ebc66280f476489b",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok",
+      "youtube"
+    ]
+  },
+  "835-bentley-was-rescued-by-diamond-money": {
+    "at": "2026-12-04T21:00:00Z",
+    "zernio_id": "6b11b83c769bfbccc6985526",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "836-hirst-s-diamond-skull-has-real-teeth": {
+    "at": "2026-12-04T21:30:00Z",
+    "zernio_id": "6b11b841ebc66280f47648e8",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "837-the-gates-of-paradise-needed-lasers": {
+    "at": "2026-12-04T22:00:00Z",
+    "zernio_id": "6b11b847769bfbccc6985561",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "838-samuel-johnson-wore-royal-gold": {
+    "at": "2026-12-04T22:30:00Z",
+    "zernio_id": "6b11b84cebc66280f4764922",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "839-fettuccine-alfredo-earned-golden-cutlery": {
+    "at": "2026-12-04T23:00:00Z",
+    "zernio_id": "6b11b852ebc66280f4764957",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "youtube"
+    ]
+  },
+  "840-jackie-o-wore-the-moon": {
+    "at": "2026-12-04T23:30:00Z",
+    "zernio_id": "6b11b858aaba0d1035aa673b",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  "841-rolls-royce-s-suv-borrowed-a-diamond-s-name": {
+    "at": "2026-12-05T00:00:00Z",
+    "zernio_id": "6b11b85c975f839cc321545a",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
     ]
   },
   "ft-prongs-solitaire": {
