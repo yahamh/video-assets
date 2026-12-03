@@ -1,0 +1,144 @@
+{
+ "id": "lesson-048-oval-cut",
+ "series": "lesson",
+ "number": 48,
+ "title": "What an oval cut is",
+ "topic": "oval cut diamond lazare kaplan mid-1900s modified brilliant 56 to 58 facets round brilliant 57 58 length to width ratio 1.3 to 1.5 more surface looks bigger bow tie dark shadow middle facets less light faint normal broad dark dull grading report does not show it",
+ "music": "music-lesson-048.wav",
+ "hook": {
+  "text": "An oval is a round brilliant, stretched.",
+  "gold": [
+   "oval",
+   "stretched."
+  ]
+ },
+ "end": {
+  "line": "Renders made with",
+  "handle": "HeyGema"
+ },
+ "lines": [
+  {
+   "text": "An oval is a round brilliant, stretched.",
+   "scene": {
+    "kind": "photo",
+    "src": "bridal-render.webp",
+    "label": "A round brilliant centre stone",
+    "focus": {
+     "x": 0.5,
+     "y": 0.3,
+     "k": 1.6
+    }
+   }
+  },
+  {
+   "text": "Lazare Kaplan developed the modern oval in the mid-1900s.",
+   "say": "Lazare Kaplan developed the modern oval in the mid nineteen hundreds.",
+   "scene": {
+    "kind": "title",
+    "text": "Mid-1900s",
+    "sub": "Lazare Kaplan"
+   }
+  },
+  {
+   "text": "It has about 56 to 58 facets, close to a round brilliant's.",
+   "say": "It has about fifty-six to fifty-eight facets, close to a round brilliant's.",
+   "scene": {
+    "kind": "title",
+    "text": "56 to 58",
+    "sub": "Facets"
+   }
+  },
+  {
+   "text": "The length runs 1.3 to 1.5 times the width.",
+   "say": "The length runs one point three to one point five times the width.",
+   "scene": {
+    "kind": "title",
+    "text": "1.3 to 1.5",
+    "sub": "Length to width"
+   }
+  },
+  {
+   "text": "A long outline shows more surface, so it looks bigger.",
+   "scene": {
+    "kind": "title",
+    "text": "More surface",
+    "sub": "Looks bigger"
+   }
+  },
+  {
+   "text": "Many ovals show a dark bow tie across the middle.",
+   "scene": {
+    "kind": "title",
+    "text": "Bow tie",
+    "sub": "Dark across the middle"
+   }
+  },
+  {
+   "text": "It forms where middle facets send less light to your eye.",
+   "scene": {
+    "kind": "title",
+    "text": "Less light",
+    "sub": "From the middle facets"
+   }
+  },
+  {
+   "text": "A faint one is normal; a broad, dark one looks dull.",
+   "scene": {
+    "kind": "title",
+    "text": "Faint is normal",
+    "sub": "Broad and dark looks dull"
+   }
+  },
+  {
+   "text": "Grading reports won't show it, so watch the stone move.",
+   "scene": {
+    "kind": "title",
+    "text": "Watch it move",
+    "sub": "Reports don't show it"
+   }
+  },
+  {
+   "text": "So an oval is round brilliant faceting in a longer shape.",
+   "scene": {
+    "kind": "title",
+    "text": "Round, stretched",
+    "sub": "Longer shape"
+   }
+  },
+  {
+   "text": "A render lets a client see the oval before anything is made.",
+   "scene": {
+    "kind": "compare",
+    "before": "matthew-front-white-input.webp",
+    "after": "matthew-front-white-render.webp",
+    "beforeLabel": "3D file",
+    "afterLabel": "Render"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "Jewelry render basics: what an oval cut is",
+  "caption": "The modern oval was developed by diamond cutter Lazare Kaplan in the mid-1900s. It is a brilliant cut with about 56 to 58 facets, close to a round brilliant's, and its length is mostly about 1.3 to 1.5 times its width. The long outline shows more surface, so an oval looks bigger, and many show a dark bow tie across the middle that a good cut keeps faint. The renders in this video were made with HeyGema.",
+  "hashtags": [
+   "#diamonds",
+   "#ovalcut",
+   "#diamondcut",
+   "#jewelrymaking",
+   "#jewelryrendering"
+  ]
+ },
+ "sources": [
+  "https://4cs.gia.edu/en-us/blog/oval-cut-diamond-guide/",
+  "https://www.sothebys.com/en/articles/comprehensive-buying-guide-oval-diamond-ring",
+  "https://www.royalcoster.com/blog/oval-cut-diamond",
+  "https://www.borsheims.com/blog/about-diamond-bowtie-effect/",
+  "https://rarecarat.com/blog/diamond-ring-tips/bow-tie-effect-in-ovals-and-how-to-avoid-them-rare-carat",
+  "https://zales.com/diamond/article/oval-cut-diamond",
+  "https://www.usajewels.com/blog/?p=491",
+  "https://www.gia.edu/gems-gemology/fall-2024-fancy-shaped-diamonds",
+  "https://4cs.gia.edu/en-us/blog/how-diamonds-shape-up/",
+  "https://www.gia.edu/gia-news-research/virtual-facet-patterns-and-diamond-design",
+  "https://www.fundinguniverse.com/company-histories/lazare-kaplan-international-inc-history/",
+  "https://en.wikipedia.org/wiki/Diamond_cut"
+ ]
+}
