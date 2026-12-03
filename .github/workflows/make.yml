@@ -79,11 +79,17 @@ jobs:
         # 24 Nov 2026: runs 139 and 141 failed here too (the mirror gave ffmpeg's 99 packages, mostly its
         # recommended graphics and speech extras, at a few kB a second). ffmpeg now installs without its
         # recommended packages (about half the download; only the audio filters in scripts/ are used).
+        # 3 Dec 2026: runs 206 and 207 failed because archive.ubuntu.com did not answer for 23 minutes, so each
+        # try now uses the next mirror (archive.ubuntu.com, then Azure, then kernel.org).
         timeout-minutes: 25
         run: |
-          sudo sed -i 's#azure\.archive\.ubuntu\.com#archive.ubuntu.com#g' /etc/apt/apt-mirrors.txt /etc/apt/sources.list /etc/apt/sources.list.d/* 2>/dev/null || true
           APT="-o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20"
+          MIRRORS="archive.ubuntu.com azure.archive.ubuntu.com mirrors.edge.kernel.org"
           for attempt in 1 2 3; do
+            host=$(echo $MIRRORS | cut -d' ' -f$attempt)
+            echo "apt try $attempt on $host"
+            printf 'http://%s/ubuntu/\tpriority:1\n' "$host" | sudo tee /etc/apt/apt-mirrors.txt > /dev/null
+            sudo sed -i "s#azure\.archive\.ubuntu\.com#$host#g" /etc/apt/sources.list /etc/apt/sources.list.d/* 2>/dev/null || true
             sudo timeout 120 apt-get $APT update -q \
               && sudo timeout 420 apt-get $APT install -y -q --no-install-recommends ffmpeg && break
             [ "$attempt" = 3 ] && exit 1

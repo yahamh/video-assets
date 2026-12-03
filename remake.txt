@@ -2,3 +2,4 @@
 # 24 Nov 2026: run 141 failed in its Tools step again (the mirror was too slow for ffmpeg's packages); make.yml now installs ffmpeg without its recommended packages, and this push queues the next run for story 467 and lesson 038.
 # re-queued 24 Nov 22:40 after a 503 from GitHub at 'Stories without a video' (run 148)
 # 3 Dec 2026 16:50: run 206 failed in its Tools step (the Ubuntu mirror was too slow for ffmpeg's packages, three tries, no video was made); re-queued for stories 833 to 841.
+# 3 Dec 2026 17:35: run 207 failed in Tools too (archive.ubuntu.com did not answer to apt-get update); make.yml now tries archive.ubuntu.com, then Azure, then kernel.org, one per try; re-queued for stories 833 to 841.
