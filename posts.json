@@ -11528,14 +11528,24 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=4930100727246244",
+      "instagram": "https://www.instagram.com/reel/DgiTdxrh1uD/",
+      "youtube": "https://www.youtube.com/watch?v=qB4johmm7JA"
+    }
   },
   "830-a-steinway-piano-stands-on-hen-s-legs": {
     "at": "2026-12-04T18:30:00Z",
     "zernio_id": "6b115326e108b999dc321ee5",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgiWmgZxWiq/"
+    }
   },
   "831-sydney-s-mint-began-as-a-rum-hospital": {
     "at": "2026-12-04T19:00:00Z",
@@ -11544,7 +11554,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1483705033924417",
+      "instagram": "https://www.instagram.com/reel/DgiaJpaC_Qg/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7715526138952568072"
+    }
   },
   "832-klimt-s-golden-frieze-hides-curtain-rings": {
     "at": "2026-12-04T19:30:00Z",
@@ -11552,14 +11568,23 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2195198154399284",
+      "instagram": "https://www.instagram.com/reel/DgiderIM4S5/"
+    }
   },
   "833-the-queen-s-gown-hides-a-shamrock": {
     "at": "2026-12-04T20:00:00Z",
     "zernio_id": "6b11b82f769bfbccc69854cf",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgihARJRW3q/"
+    }
   },
   "834-queen-victoria-s-golden-piano-has-monkeys": {
     "at": "2026-12-04T20:30:00Z",
@@ -11569,7 +11594,14 @@
       "instagram",
       "tiktok",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1768582274669951",
+      "instagram": "https://www.instagram.com/reel/DgikYmwTU-g/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7715549159041846549",
+      "youtube": "https://www.youtube.com/watch?v=UkDA6BSJPgo"
+    }
   },
   "835-bentley-was-rescued-by-diamond-money": {
     "at": "2026-12-04T21:00:00Z",
@@ -11577,7 +11609,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1862375445086810",
+      "instagram": "https://www.instagram.com/reel/Dgin8BfhODL/"
+    }
   },
   "836-hirst-s-diamond-skull-has-real-teeth": {
     "at": "2026-12-04T21:30:00Z",
@@ -11585,7 +11622,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=3546223762215466",
+      "instagram": "https://www.instagram.com/reel/DgirN3TuhQc/"
+    }
   },
   "837-the-gates-of-paradise-needed-lasers": {
     "at": "2026-12-04T22:00:00Z",
@@ -12674,6 +12716,13 @@
   "lesson-048-oval-cut": {
     "at": "2026-12-10T16:00:00Z",
     "zernio_id": "6b11e720f425cba5699d47d5",
+    "platforms": [
+      "youtube"
+    ]
+  },
+  "lesson-049-flush-setting": {
+    "at": "2026-12-11T16:00:00Z",
+    "zernio_id": "6b13383a58592cbfe2cb260c",
     "platforms": [
       "youtube"
     ]
