@@ -11157,7 +11157,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "partial",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1816057482985132",
+      "instagram": "https://www.instagram.com/reel/DggXzasS58-/",
+      "tiktok": "failed: You have created too many posts in the last 24 hours via the API. Please try posting directly in the TikTok app or wait before posting again."
+    }
   },
   "802-cinderella-s-castle-hides-real-gold": {
     "at": "2026-12-04T00:30:00Z",
@@ -11165,7 +11171,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1686135932886836",
+      "instagram": "https://www.instagram.com/reel/DggbAmQh6t7/"
+    }
   },
   "803-hello-kitty-began-on-a-coin-purse": {
     "at": "2026-12-04T01:00:00Z",
@@ -11173,7 +11184,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1624395862254020",
+      "instagram": "https://www.instagram.com/reel/DggeoOmBDZE/"
+    }
   },
   "804-spock-s-medallion-was-a-sales-plug": {
     "at": "2026-12-04T01:30:00Z",
@@ -11181,7 +11197,12 @@
     "platforms": [
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/Dggh5KqSPD8/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7715255284431686913"
+    }
   },
   "805-the-bachelor-s-jeweler-rarely-watches-it": {
     "at": "2026-12-04T02:00:00Z",
@@ -11189,7 +11210,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1026901627138019",
+      "instagram": "https://www.instagram.com/reel/DgglenqTkp-/"
+    }
   },
   "806-bulgari-s-famous-watch-began-as-a-gift": {
     "at": "2026-12-04T02:30:00Z",
@@ -11197,7 +11223,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1751827143194350",
+      "instagram": "https://www.instagram.com/reel/DggozOSRsi2/"
+    }
   },
   "807-elizabeth-s-coronation-hid-sandwiches": {
     "at": "2026-12-04T03:00:00Z",
@@ -11207,14 +11238,25 @@
       "instagram",
       "tiktok",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1698638028635919",
+      "instagram": "https://www.instagram.com/reel/Dggsd3nBlCJ/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7715279141506911509",
+      "youtube": "https://www.youtube.com/watch?v=aGDu6KvaHmY"
+    }
   },
   "808-fender-s-mary-kaye-strat-wasn-t-hers": {
     "at": "2026-12-04T03:30:00Z",
     "zernio_id": "6b10adebc8290d4898f9226b",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DggvtqqT5aF/"
+    }
   },
   "809-mozart-s-golden-cross-was-called-copper": {
     "at": "2026-12-04T08:00:00Z",
@@ -11557,6 +11599,79 @@
     "zernio_id": "6b1206b90964aa4c17bde525",
     "platforms": [
       "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "851-a-suitcase-hid-a-137-carat-diamond": {
+    "at": "2026-12-05T09:00:00Z",
+    "zernio_id": "6b124c95c34192e4f987bf11",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  "852-victoria-s-coin-crown-looked-ready-to-fall": {
+    "at": "2026-12-05T09:30:00Z",
+    "zernio_id": "6b124c9b01c2d57f5eb1c7f8",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "853-a-golf-ball-knocked-out-a-diamond": {
+    "at": "2026-12-05T10:00:00Z",
+    "zernio_id": "6b124c9f9792a7f381380245",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "854-the-oldest-crown-jewel-is-a-spoon": {
+    "at": "2026-12-05T10:30:00Z",
+    "zernio_id": "6b124ca201c2d57f5eb1c82c",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "youtube"
+    ]
+  },
+  "855-faberge-s-winter-egg-vanished-for-nineteen-years": {
+    "at": "2026-12-05T11:00:00Z",
+    "zernio_id": "6b124ca6c34192e4f987bf82",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  "856-an-olympic-crash-ended-in-a-sapphire": {
+    "at": "2026-12-05T11:30:00Z",
+    "zernio_id": "6b124caac34192e4f987bf9c",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "857-marilyn-s-diamond-watch-has-no-giver": {
+    "at": "2026-12-05T12:00:00Z",
+    "zernio_id": "6b124cae9792a7f38138027d",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "858-joan-collins-found-a-ring-in-liver": {
+    "at": "2026-12-05T12:30:00Z",
+    "zernio_id": "6b124cb201c2d57f5eb1c885",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "859-london-refused-the-king-s-gold-penny": {
+    "at": "2026-12-05T13:00:00Z",
+    "zernio_id": "6b124cb6c34192e4f987bfcc",
+    "platforms": [
       "instagram",
       "tiktok"
     ]
