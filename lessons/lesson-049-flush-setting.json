@@ -1,0 +1,152 @@
+{
+ "id": "lesson-049-flush-setting",
+ "series": "lesson",
+ "number": 49,
+ "title": "What a flush setting is",
+ "topic": "flush setting gypsy setting burnish setting stone level with metal no raised rim unlike bezel drill hole cut seat bur burnisher girdle protects stone smooth no snag less light quieter sparkle than prongs hard stones diamond sapphire ruby soft gems crack men's wedding bands everyday rings",
+ "music": "music-lesson-049.wav",
+ "hook": {
+  "text": "A flush setting sinks the stone.",
+  "gold": [
+   "flush",
+   "sinks"
+  ]
+ },
+ "end": {
+  "line": "Renders made with",
+  "handle": "HeyGema"
+ },
+ "lines": [
+  {
+   "text": "A flush setting sinks the stone.",
+   "scene": {
+    "kind": "photo",
+    "src": "matthew-front-white-render.webp",
+    "label": "Prongs hold a stone above the metal",
+    "focus": {
+     "x": 0.5,
+     "y": 0.3,
+     "k": 1.5
+    }
+   }
+  },
+  {
+   "text": "The top of the stone sits level with the surrounding metal.",
+   "scene": {
+    "kind": "title",
+    "text": "Level",
+    "sub": "With the metal"
+   }
+  },
+  {
+   "text": "It is also called a gypsy or burnish setting.",
+   "scene": {
+    "kind": "title",
+    "text": "Gypsy",
+    "sub": "Also called burnish"
+   }
+  },
+  {
+   "text": "Unlike a bezel, it has no raised rim around the stone.",
+   "scene": {
+    "kind": "title",
+    "text": "No rim",
+    "sub": "Unlike a bezel"
+   }
+  },
+  {
+   "text": "A setter drills a hole, then cuts a seat with a bur.",
+   "scene": {
+    "kind": "steps",
+    "label": "How it is set",
+    "items": [
+     "Drill",
+     "Seat",
+     "Drop in",
+     "Burnish"
+    ],
+    "active": 1
+   }
+  },
+  {
+   "text": "The stone drops in, and a burnisher pushes metal over the girdle.",
+   "scene": {
+    "kind": "steps",
+    "label": "How it is set",
+    "items": [
+     "Drill",
+     "Seat",
+     "Drop in",
+     "Burnish"
+    ],
+    "active": 3
+   }
+  },
+  {
+   "text": "Metal all around protects the stone, and the smooth top won't snag.",
+   "scene": {
+    "kind": "title",
+    "text": "Protected",
+    "sub": "Smooth, no snag"
+   }
+  },
+  {
+   "text": "The trade-off is less light and a quieter sparkle than prongs.",
+   "scene": {
+    "kind": "title",
+    "text": "Less light",
+    "sub": "Quieter sparkle"
+   }
+  },
+  {
+   "text": "It suits hard stones; soft gems can crack under the pressure.",
+   "scene": {
+    "kind": "title",
+    "text": "Hard stones",
+    "sub": "Soft gems can crack"
+   }
+  },
+  {
+   "text": "So flush means the stone sits in the metal, not on top.",
+   "scene": {
+    "kind": "title",
+    "text": "In, not on top",
+    "sub": "Flush"
+   }
+  },
+  {
+   "text": "A render lets a client see the setting before anything is made.",
+   "scene": {
+    "kind": "compare",
+    "before": "matthew-front-white-input.webp",
+    "after": "matthew-front-white-render.webp",
+    "beforeLabel": "3D file",
+    "afterLabel": "Render"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "Jewelry render basics: what a flush setting is",
+  "caption": "In a flush setting, also called a gypsy or burnish setting, the top of the stone sits level with the surrounding metal and there is no raised rim. The setter drills a hole, cuts a seat with a bur, drops the stone in and burnishes metal over its girdle. Metal all around protects the stone and the smooth top resists snagging, but less light reaches it than with prongs, and it suits hard stones. The renders in this video were made with HeyGema.",
+  "hashtags": [
+   "#jewelrymaking",
+   "#flushsetting",
+   "#stonesetting",
+   "#jewelrydesign",
+   "#jewelryrendering"
+  ]
+ },
+ "sources": [
+  "https://www.jckonline.com/magazine-article/flush-setting-diamonds/",
+  "https://www.cooksongold.com/blog/learn/how-to-gypsy-set-a-stone",
+  "https://www.ganoksin.com/article/basic-Gypsy-flush-mount-setting/",
+  "https://rapaport.com/?p=42049",
+  "https://www.langantiques.com/university/flush-mount/",
+  "https://www.ganoksin.com/article/flush-mount-diamond-setting/",
+  "https://en.wikipedia.org/wiki/Stonesetter",
+  "https://www.diamonds.pro/education/flush-settings",
+  "https://learningjewelry.com/rings/setting-and-styles/flush-setting",
+  "https://mikadodiamonds.com/blogs/featured-articles/bezel-vs-flush-setting",
+  "https://www.withclarity.com/pages/flush-setting-engagement-rings"
+ ]
+}
