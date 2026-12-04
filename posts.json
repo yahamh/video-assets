@@ -11264,7 +11264,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1850924376215018",
+      "instagram": "https://www.instagram.com/reel/DghOjTouNXu/"
+    }
   },
   "810-nordstrom-began-with-gold-rush-money": {
     "at": "2026-12-04T08:30:00Z",
@@ -11273,14 +11278,24 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1873793003888477",
+      "instagram": "https://www.instagram.com/reel/DghSAxzh7Tt/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7715363712583863570"
+    }
   },
   "811-nokia-s-luxury-phone-kept-rubies-inside": {
     "at": "2026-12-04T09:00:00Z",
     "zernio_id": "6b10adfaf9e8246df0f6688b",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DghVcNXyk1P/"
+    }
   },
   "812-nashville-s-athena-stood-white-till-2002": {
     "at": "2026-12-04T09:30:00Z",
@@ -11288,7 +11303,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1146541994427384",
+      "instagram": "https://www.instagram.com/reel/DghYysXopLX/"
+    }
   },
   "813-innsbruck-s-golden-roof-isn-t-solid-gold": {
     "at": "2026-12-04T10:00:00Z",
@@ -11297,7 +11317,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1543791654234484",
+      "instagram": "https://www.instagram.com/reel/DghcV9uhe87/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7715386763182722322"
+    }
   },
   "814-sears-began-with-watches-nobody-wanted": {
     "at": "2026-12-04T10:30:00Z",
@@ -11306,14 +11332,24 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1716930043436141",
+      "instagram": "https://www.instagram.com/reel/Dghfx_AMDvw/",
+      "youtube": "https://www.youtube.com/watch?v=sGCaNY2HQw8"
+    }
   },
   "815-the-queen-s-golden-coach-was-horrible": {
     "at": "2026-12-04T11:00:00Z",
     "zernio_id": "6b11056dfba58c249c0de624",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DghjRwphGr0/"
+    }
   },
   "816-venice-s-golden-altarpiece-hid-on-weekdays": {
     "at": "2026-12-04T11:30:00Z",
@@ -11672,6 +11708,80 @@
     "at": "2026-12-05T13:00:00Z",
     "zernio_id": "6b124cb6c34192e4f987bfcc",
     "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "860-kelce-s-super-bowl-ring-has-a-typo": {
+    "at": "2026-12-05T13:30:00Z",
+    "zernio_id": "6b12a2fcd95b932966dc422e",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "861-a-banana-box-hid-viking-gold": {
+    "at": "2026-12-05T14:00:00Z",
+    "zernio_id": "6b12a301bd5d88777d0e35b4",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "youtube"
+    ]
+  },
+  "862-the-world-cup-had-no-rings": {
+    "at": "2026-12-05T14:30:00Z",
+    "zernio_id": "6b12a307352c756f24076ad0",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "863-victoria-s-jubilee-brooch-swapped-pearls": {
+    "at": "2026-12-05T15:00:00Z",
+    "zernio_id": "6b12a30cd95b932966dc4279",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "864-sabalenka-hoped-her-diamond-distracts": {
+    "at": "2026-12-05T15:30:00Z",
+    "zernio_id": "6b12a3123eb8e657b6b13efb",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "865-england-s-gold-florin-vanished-within-months": {
+    "at": "2026-12-05T16:00:00Z",
+    "zernio_id": "6b12a317b699d859e27c09f2",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "866-the-celtics-ring-hides-parquet": {
+    "at": "2026-12-05T16:30:00Z",
+    "zernio_id": "6b12a31c3eb8e657b6b13f25",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  "867-queen-charlotte-wore-the-king-s-portrait": {
+    "at": "2026-12-05T17:00:00Z",
+    "zernio_id": "6b12a323d95b932966dc42ef",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "868-wimbledon-s-venus-dish-has-no-venus": {
+    "at": "2026-12-05T17:30:00Z",
+    "zernio_id": "6b12a329352c756f24076b70",
+    "platforms": [
+      "facebook",
       "instagram",
       "tiktok"
     ]
