@@ -1,0 +1,169 @@
+{
+  "id": "867-queen-charlotte-wore-the-king-s-portrait",
+  "number": 867,
+  "title": "Queen Charlotte wore the king's portrait",
+  "style": "gouache",
+  "topic": "queen charlotte george iii wedding 8 september 1761 ring miniature portrait ivory flat-cut diamond keeper ring papendiek dresser little finger george v queen mary edward vii 9 november 1909 royal collection",
+  "music": "music-867.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Queen Charlotte wore the king's portrait.",
+    "gold": [
+      "Charlotte",
+      "portrait."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Queen Charlotte wore the king's portrait.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "George III married Charlotte on 8 September 1761.",
+      "say": "George the Third married Charlotte on September eighth, seventeen sixty one.",
+      "scene": {
+        "kind": "real",
+        "src": "867-queen-charlotte-wore-the-king-s-portrait-0.jpg",
+        "fit": "card",
+        "label": "Queen Charlotte, 1761",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "On the wedding day, he gave her a suite of jewels.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A suite of jewels",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "One was a gold ring holding a tiny portrait of the king.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "metal": "yellow",
+        "label": "A portrait ring",
+        "stone": "diamond",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The ivory portrait sat under a large, flat-cut diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Under a flat diamond",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Her dresser noted it was meant for her little finger.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Meant for her little finger",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "A slim keeper ring was made to sit beside her wedding ring.",
+      "scene": {
+        "kind": "real",
+        "src": "867-queen-charlotte-wore-the-king-s-portrait-1.jpg",
+        "fit": "card",
+        "label": "Queen Charlotte, a portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Her dresser wrote that she never wore another ring on that finger.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "No other ring"
+      }
+    },
+    {
+      "text": "George V and Queen Mary later reacquired the portrait ring.",
+      "say": "George the Fifth and Queen Mary later reacquired the portrait ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Bought back",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "They gave it to Edward VII on his birthday, 9 November 1909.",
+      "say": "They gave it to Edward the Seventh on his birthday, November ninth, nineteen oh nine.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A birthday gift",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Queen Charlotte wore the king's portrait. George III married Charlotte on 8 September 1761. On the wedding day, he gave her a suite of jewels. One was a gold ring holding a tiny portrait of the king. The ivory portrait sat under a large, flat-cut diamond. Her dresser noted it was meant for her little finger. A slim keeper ring was made to sit beside her wedding ring. Her dresser wrote that she never wore another ring on that finger. George V and Queen Mary later reacquired the portrait ring. They gave it to Edward VII on his birthday, 9 November 1909.",
+    "hashtags": [
+      "#queencharlotte",
+      "#georgeiii",
+      "#royaljewels",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.rct.uk/collection/52211",
+    "https://www.rct.uk/collection/65429/queen-charlottes-keeper-ring",
+    "https://rct.uk/collection/exhibitions/gold/the-queens-gallery-palace-of-holyroodhouse/queen-charlottes-keeper-ring",
+    "https://www.thecourtjeweller.com/2023/04/georgian-royal-jewels-on-display-at-buckingham-palace.html",
+    "https://thediamondcollective.world/historic-diamonds/queen-charlotte-jewelry/",
+    "https://www.rct.uk/collection/stories/queen-charlotte"
+  ],
+  "images": [
+    {
+      "src": "867-queen-charlotte-wore-the-king-s-portrait-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Allan Ramsay",
+      "page": "https://commons.wikimedia.org/wiki/File:Allan_Ramsay_(1713-84)_-_Queen_Charlotte_(1744-1818)_-_RCIN_405308_-_Royal_Collection.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "867-queen-charlotte-wore-the-king-s-portrait-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Workshop of Allan Ramsay",
+      "page": "https://commons.wikimedia.org/wiki/File:Allan_Ramsay_(1713-1784)_(studio_of)_-_Queen_Charlotte_(1744%E2%80%931818)_-_HH1571_-_Imperial_College_Healthcare_Charity.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
