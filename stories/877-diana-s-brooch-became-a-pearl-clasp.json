@@ -1,0 +1,161 @@
+{
+  "id": "877-diana-s-brooch-became-a-pearl-clasp",
+  "number": 877,
+  "title": "Diana's brooch became a pearl clasp",
+  "style": "jewelbox",
+  "topic": "princess diana sapphire brooch queen mother wedding gift pearl choker clasp white house gala november 9 1985 john travolta dance victor edelstein midnight blue velvet gown met gala costume institute december 1996",
+  "music": "music-877.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Diana's brooch became a pearl clasp.",
+    "gold": [
+      "Diana's",
+      "clasp."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Diana's brooch became a pearl clasp.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "For her wedding, the Queen Mother gave Diana a sapphire brooch.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "metal": "yellow",
+        "label": "A sapphire brooch",
+        "stone": "sapphire",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "It holds a large sapphire in a double row of diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "A double row of diamonds",
+        "cut": "cushion"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "Diana was not much of a brooch person.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Not a brooch person",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "So the sapphire was mounted as the clasp of a pearl choker.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "metal": "platinum",
+        "label": "A pearl choker with a clasp",
+        "stone": "sapphire",
+        "cut": "oval"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "She wore it to a White House dinner on November 9, 1985.",
+      "say": "She wore it to a White House dinner on November ninth, nineteen eighty five.",
+      "scene": {
+        "kind": "real",
+        "src": "877-diana-s-brooch-became-a-pearl-clasp-0.jpg",
+        "fit": "card",
+        "label": "Charles and Diana, 1985",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That night she danced with John Travolta.",
+      "scene": {
+        "kind": "real",
+        "src": "877-diana-s-brooch-became-a-pearl-clasp-1.jpg",
+        "fit": "card",
+        "label": "Diana dancing with Travolta",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "She wore a midnight-blue velvet gown by Victor Edelstein.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A velvet gown"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "She wore the choker again to the Met gala in December 1996.",
+      "say": "She wore the choker again to the Met gala in December nineteen ninety six.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "The Met gala, 1996",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "Diana's brooch became a pearl clasp. For her wedding, the Queen Mother gave Diana a sapphire brooch. It holds a large sapphire in a double row of diamonds. Diana was not much of a brooch person. So the sapphire was mounted as the clasp of a pearl choker. She wore it to a White House dinner on November 9, 1985. That night she danced with John Travolta. She wore a midnight-blue velvet gown by Victor Edelstein. She wore the choker again to the Met gala in December 1996.",
+    "hashtags": [
+      "#princessdiana",
+      "#pearls",
+      "#royaljewels",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://thecourtjeweller.com/2020/12/princess-dianas-sapphire-and-pearl.html",
+    "https://www.thecourtjeweller.com/2021/11/the-night-princess-diana-wowed-at-the-white-house.html",
+    "https://jckonline.com/?p=12968",
+    "https://marieclaire.co.uk/fashion/princess-diana-sapphire-necklace-773584",
+    "https://en.wikipedia.org/wiki/Jewels_of_Diana,_Princess_of_Wales",
+    "https://en.wikipedia.org/wiki/Travolta_dress"
+  ],
+  "images": [
+    {
+      "src": "877-diana-s-brooch-became-a-pearl-clasp-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Series: Reagan White House Photographs, 1/20/1981 - 1/20/1989 Collection: White House Photographic Collection, 1/20/1981",
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_and_Diana_1985.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "877-diana-s-brooch-became-a-pearl-clasp-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "President (1981-1989 : Reagan). White House Photographic Office. 1981-1989",
+      "page": "https://commons.wikimedia.org/wiki/File:Princess_Diana_Dancing_with_John_Travolta_in_Cross_Hall_at_The_White_House_-_DPLA_-_3842af096c213b9aca61e06931ee8150.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "876-keats-s-engagement-ring-was-cheap",
+  "number": 876,
+  "title": "Keats's engagement ring was cheap",
+  "style": "gouache",
+  "topic": "john keats engagement ring fanny brawne garnet gold hoop openwork scrolls wentworth place hampstead october 1819 secret engagement cheap money troubles wore it daughter margaret niece frances ellis keats house",
+  "music": "music-876.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "pink",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Keats's engagement ring was cheap.",
+    "gold": [
+      "Keats's",
+      "cheap."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Keats's engagement ring was cheap.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In October 1819, Keats proposed to Fanny Brawne at his Hampstead home.",
+      "say": "In October eighteen nineteen, Keats proposed to Fanny Brawne at his Hampstead home.",
+      "scene": {
+        "kind": "real",
+        "src": "876-keats-s-engagement-ring-was-cheap-0.jpg",
+        "fit": "card",
+        "label": "John Keats, a miniature, 1819",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They kept it secret, because a poor poet seemed an unsuitable match.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "A secret engagement"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "He had little money, so the ring he gave her was cheap.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A ring that cost little",
+        "stones": 9
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "It is a gold hoop of scrolls set with a garnet.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "metal": "yellow",
+        "label": "A gold hoop with a garnet",
+        "stone": "ruby",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "She wore it for the rest of her life.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Worn for life",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It passed to her daughter Margaret, who never married.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Passed to her daughter",
+        "cut": "pear"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "Margaret left it to a niece, who gave it to Keats House.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Given to Keats House",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Keats House in Hampstead keeps it in a room for Fanny.",
+      "scene": {
+        "kind": "real",
+        "src": "876-keats-s-engagement-ring-was-cheap-1.jpg",
+        "fit": "card",
+        "label": "Keats House, Hampstead",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Keats's engagement ring was cheap. In October 1819, Keats proposed to Fanny Brawne at his Hampstead home. They kept it secret, because a poor poet seemed an unsuitable match. He had little money, so the ring he gave her was cheap. It is a gold hoop of scrolls set with a garnet. She wore it for the rest of her life. It passed to her daughter Margaret, who never married. Margaret left it to a niece, who gave it to Keats House. Keats House in Hampstead keeps it in a room for Fanny.",
+    "hashtags": [
+      "#johnkeats",
+      "#fannybrawne",
+      "#engagementring",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.euromanticism.org/the-engagement-ring-given-by-john-keats-to-fanny-brawne/",
+    "https://artsandculture.google.com/asset/engagement-ring-given-to-fanny-brawne-by-john-keats/WgErboEUl6ny_g",
+    "https://www.historic-uk.com/DestinationsUK/Keats-House/",
+    "https://en.wikipedia.org/wiki/Fanny_Brawne",
+    "https://www.thedailystar.net/star-literature/news/fanny-brawne-john-keats-bright-star-3154881",
+    "https://www.pressreader.com/uk/all-about-history/20180201/282832191540733"
+  ],
+  "images": [
+    {
+      "src": "876-keats-s-engagement-ring-was-cheap-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Joseph Severn",
+      "page": "https://commons.wikimedia.org/wiki/File:JohnKeats1819_hires.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "876-keats-s-engagement-ring-was-cheap-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Cj1340 ( talk )",
+      "page": "https://commons.wikimedia.org/wiki/File:Keats_House.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

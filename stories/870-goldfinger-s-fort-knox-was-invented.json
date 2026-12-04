@@ -1,0 +1,164 @@
+{
+  "id": "870-goldfinger-s-fort-knox-was-invented",
+  "number": 870,
+  "title": "Goldfinger's Fort Knox was invented",
+  "style": "gouache",
+  "topic": "goldfinger 1964 james bond film fort knox gold vault ken adam production designer set united states bullion depository gold ingots forty feet cathedral of gold united artists letters gold bar troy ounces",
+  "music": "music-870.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Goldfinger's Fort Knox was invented.",
+    "gold": [
+      "Fort",
+      "invented."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Goldfinger's Fort Knox was invented.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The Bond film Goldfinger ends in a huge Fort Knox gold vault.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A vault in a film",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "But the crew was not allowed inside the real one.",
+      "scene": {
+        "kind": "real",
+        "src": "870-goldfinger-s-fort-knox-was-invented-0.jpg",
+        "fit": "card",
+        "label": "The depository at Fort Knox",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Ken Adam saw it from outside, and a loudspeaker warned him off.",
+      "scene": {
+        "kind": "real",
+        "src": "870-goldfinger-s-fort-knox-was-invented-1.jpg",
+        "fit": "card",
+        "label": "A helicopter over Fort Knox",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So he copied the outside and invented the inside.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "The inside, invented",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "He built a cathedral of gold ingots behind iron bars.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "metal": "yellow",
+        "label": "A cathedral of gold ingots"
+      }
+    },
+    {
+      "text": "He stacked it about forty feet high.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "About forty feet high",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Later he admitted real gold could never be piled that high.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Too heavy to pile"
+      }
+    },
+    {
+      "text": "Angry letters reached the studio asking how a British crew got in.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Angry letters to the studio",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "A real Fort Knox bar holds 400 troy ounces of gold.",
+      "say": "A real Fort Knox bar holds four hundred troy ounces of gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Four hundred troy ounces",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Goldfinger's Fort Knox was invented. The Bond film Goldfinger ends in a huge Fort Knox gold vault. But the crew was not allowed inside the real one. Ken Adam saw it from outside, and a loudspeaker warned him off. So he copied the outside and invented the inside. He built a cathedral of gold ingots behind iron bars. He stacked it about forty feet high. Later he admitted real gold could never be piled that high. Angry letters reached the studio asking how a British crew got in. A real Fort Knox bar holds 400 troy ounces of gold.",
+    "hashtags": [
+      "#goldfinger",
+      "#jamesbond",
+      "#fortknox",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Goldfinger_(film)",
+    "https://www.bfi.org.uk/sight-and-sound/news/designing-dreams-nightmares-ken-adam-his-finest-sets",
+    "https://www.mentalfloss.com/entertainment/movies/goldfinger-james-bond-movie-facts",
+    "https://entertainment.time.com/2012/10/04/james-bond-declassified-50-things-you-didnt-know-about-007/slide/go-for-the-gold/",
+    "https://spymovienavigator.com/?p=25288",
+    "https://www.webofstories.com/play/53568",
+    "https://www.numismaticnews.net/archive/gold-all-there-when-ft-knox-opened-doors",
+    "https://www.usmint.gov/news/inside-the-mint/fort-knox-history"
+  ],
+  "images": [
+    {
+      "src": "870-goldfinger-s-fort-knox-was-invented-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Coffman",
+      "page": "https://commons.wikimedia.org/wiki/File:An_exterior_view_of_the_United_States_Gold_Bullion_Depository_at_the_United_States_Army_Armor_Center.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "870-goldfinger-s-fort-knox-was-invented-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Coffman",
+      "page": "https://commons.wikimedia.org/wiki/File:An_UH-1_Iroquois_helicopter_flies_over_the_US_Gold_Bullion_Depository.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

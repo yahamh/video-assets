@@ -1,0 +1,168 @@
+{
+  "id": "871-caesar-gave-venus-a-pearl-breastplate",
+  "number": 871,
+  "title": "Caesar gave Venus a pearl breastplate",
+  "style": "jewelbox",
+  "topic": "julius caesar pearl breastplate temple of venus genetrix rome british pearls pliny natural history suetonius tacitus agricola britain invasion 55 54 bc pearl fishing dedicated 26 september 46 bc",
+  "music": "music-871.wav",
+  "piece": {
+    "piece": "pearl",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Caesar gave Venus a pearl breastplate.",
+    "gold": [
+      "Venus",
+      "breastplate."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Caesar gave Venus a pearl breastplate.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Julius Caesar built a temple to Venus in Rome.",
+      "scene": {
+        "kind": "real",
+        "src": "871-caesar-gave-venus-a-pearl-breastplate-0.jpg",
+        "fit": "card",
+        "label": "Temple of Venus Genetrix",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It held a breastplate that Pliny says was made of British pearls.",
+      "scene": {
+        "kind": "piece",
+        "piece": "pearl",
+        "metal": "platinum",
+        "label": "A breastplate of pearls"
+      }
+    },
+    {
+      "text": "Pearl fishing in Britain was already old before the Romans came.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Pearl fishing in Britain",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Suetonius says people claimed he invaded Britain hoping for pearls.",
+      "say": "Sweh-TOE-nee-us says people claimed he invaded Britain hoping for pearls.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A rumor about pearls"
+      }
+    },
+    {
+      "text": "Caesar crossed to Britain twice in 55 and 54 BC.",
+      "say": "Caesar crossed to Britain twice in fifty five and fifty four BC.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Two crossings to Britain",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The historian Tacitus later said British pearls were poor in color.",
+      "say": "The historian TASS-ih-tus later said British pearls were poor in color.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Poor in color",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Some blamed the pearl gatherers for lacking skill.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Blamed on the gatherers",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Tacitus himself blamed the pearls, not Roman greed.",
+      "say": "TASS-ih-tus himself blamed the pearls, not Roman greed.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Blamed on the pearls",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Caesar dedicated the temple on 26 September, 46 BC.",
+      "say": "Caesar dedicated the temple on September twenty sixth, forty six BC.",
+      "scene": {
+        "kind": "real",
+        "src": "871-caesar-gave-venus-a-pearl-breastplate-1.jpg",
+        "fit": "card",
+        "label": "Julius Caesar, a bust",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Caesar gave Venus a pearl breastplate. Julius Caesar built a temple to Venus in Rome. It held a breastplate that Pliny says was made of British pearls. Pearl fishing in Britain was already old before the Romans came. Suetonius says people claimed he invaded Britain hoping for pearls. Caesar crossed to Britain twice in 55 and 54 BC. The historian Tacitus later said British pearls were poor in color. Some blamed the pearl gatherers for lacking skill. Tacitus himself blamed the pearls, not Roman greed. Caesar dedicated the temple on 26 September, 46 BC.",
+    "hashtags": [
+      "#juliuscaesar",
+      "#pearls",
+      "#ancientrome",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://peterburk.github.io/pliny/ChaptersHtml/9. Book IX. The Natural History Of Fishes./57. Chap. 57.-Remarkable Facts Connected With Pearls - Their Nature..html",
+    "https://lexundria.com/suet_jul/47/r",
+    "https://sacred-texts.com/cla/tac/ag01010.htm",
+    "https://medieval.ucdavis.edu/YORK.DURHAM/Agricola.html",
+    "https://penelope.uchicago.edu/encyclopaedia_romana/imperialfora/julius/venusgenetrix.html",
+    "https://en.wikipedia.org/wiki/Temple_of_Venus_Genetrix",
+    "https://en.wikipedia.org/wiki/Caesar's_invasion_of_Britain",
+    "https://www.historytoday.com/node/51282"
+  ],
+  "images": [
+    {
+      "src": "871-caesar-gave-venus-a-pearl-breastplate-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Jebulon",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Venus_Genitrix_Forum_Iulium_Rome.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "871-caesar-gave-venus-a-pearl-breastplate-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Wilfredo Rodríguez (Wilfredor)",
+      "page": "https://commons.wikimedia.org/wiki/File:Bust_of_Julius_Caesar.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

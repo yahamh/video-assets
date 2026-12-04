@@ -1,0 +1,169 @@
+{
+  "id": "874-the-queen-s-pearls-arrived-in-a-shell",
+  "number": 874,
+  "title": "The Queen's pearls arrived in a shell",
+  "style": "jewelbox",
+  "topic": "queen elizabeth ii bahrain pearl earrings wedding gift 1947 prince philip sheikh salman bin hamad al khalifa shell seven pearls two earring drops diamonds lent diana countess of wessex kate royal ascot 2017",
+  "music": "music-874.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "The Queen's pearls arrived in a shell.",
+    "gold": [
+      "Queen's",
+      "shell."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The Queen's pearls arrived in a shell.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In November 1947, Princess Elizabeth married Philip Mountbatten.",
+      "say": "In November nineteen forty seven, Princess Elizabeth married Philip Mountbatten.",
+      "scene": {
+        "kind": "real",
+        "src": "874-the-queen-s-pearls-arrived-in-a-shell-0.jpg",
+        "fit": "card",
+        "label": "The royal wedding, 1947",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Bahrain's ruler, Sheikh Salman bin Hamad Al Khalifa, sent a wedding gift.",
+      "scene": {
+        "kind": "real",
+        "src": "874-the-queen-s-pearls-arrived-in-a-shell-1.jpg",
+        "fit": "card",
+        "label": "The couple, before the wedding",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was a pearl shell holding seven pearls.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A shell of seven pearls",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Two of the seven pearls became earring drops.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "metal": "platinum",
+        "label": "Two pearls, two earrings",
+        "stone": "diamond",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "A cluster of small diamonds sits above each pearl.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Diamonds above each pearl",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The Queen lent them to Diana and the Countess of Wessex.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Lent within the family",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Kate first wore them in November 2016, on loan from the Queen.",
+      "say": "Kate first wore them in November twenty sixteen, on loan from the Queen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Kate's first time"
+      }
+    },
+    {
+      "text": "She wore them again at Royal Ascot in June 2017.",
+      "say": "She wore them again at Royal Ascot in June twenty seventeen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Royal Ascot, 2017",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Two earrings began as pearls in a Bahraini shell.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "From a shell to earrings"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The Queen's pearls arrived in a shell. In November 1947, Princess Elizabeth married Philip Mountbatten. Bahrain's ruler, Sheikh Salman bin Hamad Al Khalifa, sent a wedding gift. It was a pearl shell holding seven pearls. Two of the seven pearls became earring drops. A cluster of small diamonds sits above each pearl. The Queen lent them to Diana and the Countess of Wessex. Kate first wore them in November 2016, on loan from the Queen. She wore them again at Royal Ascot in June 2017. Two earrings began as pearls in a Bahraini shell.",
+    "hashtags": [
+      "#queenelizabeth",
+      "#pearls",
+      "#royaljewels",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.thecourtjeweller.com/2021/04/the-bahrain-pearl-drop-earrings.html",
+    "https://royalcentral.co.uk/?p=143912",
+    "https://www.thenationalnews.com/lifestyle/fashion/2022/11/15/every-time-kate-princess-of-wales-has-worn-bahraini-pearl-earrings-to-public-engagements",
+    "https://arabnews.com/node/2165326",
+    "https://en.wikipedia.org/wiki/Jewels_of_Elizabeth_II",
+    "https://www.agbi.com/articles/bahrain-pearl-industry-revival-given-a-royal-boost/",
+    "https://www.newsofbahrain.com/bahrain/79737.html"
+  ],
+  "images": [
+    {
+      "src": "874-the-queen-s-pearls-arrived-in-a-shell-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Associated Press",
+      "page": "https://commons.wikimedia.org/wiki/File:Princess_Elizabeth_and_Duke_of_Edinburgh_wedding_portrait.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "874-the-queen-s-pearls-arrived-in-a-shell-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Associated Press",
+      "page": "https://commons.wikimedia.org/wiki/File:Princess_Elizabeth_and_Philip_Mountbatten.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
