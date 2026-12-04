@@ -1,0 +1,168 @@
+{
+  "id": "859-london-refused-the-king-s-gold-penny",
+  "number": 859,
+  "title": "London refused the king's gold penny",
+  "style": "jewelbox",
+  "topic": "henry iii gold penny 1257 william of gloucester goldsmith north africa gold twenty pence proclaimed 16 august london mayor citizens objected november undervalued refuse swap back 1265 24 pence melted eight survive detectorist hemyock devon 2021 spink 2022",
+  "music": "music-859.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "London refused the king's gold penny.",
+    "gold": [
+      "London",
+      "penny."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "London refused the king's gold penny.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1257, King Henry the Third had a gold penny struck.",
+      "say": "In twelve fifty seven, King Henry the Third had a gold penny struck.",
+      "scene": {
+        "kind": "real",
+        "src": "859-london-refused-the-king-s-gold-penny-0.jpg",
+        "fit": "card",
+        "label": "The Hemyock gold penny",
+        "credit": "Photo: The Portable Antiquities Scheme, CC BY 2.0"
+      }
+    },
+    {
+      "text": "His goldsmith made it from North African gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Gold from North Africa",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "He ordered everyone to take it at twenty pence.",
+      "scene": {
+        "kind": "real",
+        "src": "859-london-refused-the-king-s-gold-penny-1.jpg",
+        "fit": "card",
+        "label": "Henry III, an old print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In November, London's mayor and citizens went to object.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "London objects",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The gold in each coin was worth more than twenty pence.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Worth more as gold",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "So the king let people refuse it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Refused",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "By 1265 its gold was worth 24 pence, so most were melted.",
+      "say": "By twelve sixty five its gold was worth twenty four pence, so most were melted.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Melted down",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Only eight coins are known to survive.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Eight known coins"
+      }
+    },
+    {
+      "text": "A detectorist found the eighth in a Devon field in 2021.",
+      "say": "A detectorist found the eighth in a Devon field in twenty twenty one.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A Devon field, 2021",
+        "stones": 9
+      }
+    }
+  ],
+  "post": {
+    "caption": "London refused the king's gold penny. In 1257, King Henry the Third had a gold penny struck. His goldsmith made it from North African gold. He ordered everyone to take it at twenty pence. In November, London's mayor and citizens went to object. The gold in each coin was worth more than twenty pence. So the king let people refuse it. By 1265 its gold was worth 24 pence, so most were melted. Only eight coins are known to survive. A detectorist found the eighth in a Devon field in 2021. Photo: The Portable Antiquities Scheme, CC BY 2.0.",
+    "hashtags": [
+      "#goldpenny",
+      "#henryiii",
+      "#medievalcoin",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gold_penny",
+    "https://fitzmuseum.cam.ac.uk/dept/coins/exhibitions/CoinOfTheMoment/HenryIIIgold",
+    "https://www.numismaticnews.net/world-coins/english-gold-penny-didnt-last-long",
+    "https://uk.news.yahoo.com/owe-kids-coin-found-detectorist-134258457.html",
+    "https://spink.com/media/view?id=582",
+    "https://www.kcl.ac.uk/news/new-analysis-reveals-origins-of-englands-earliest-coin"
+  ],
+  "images": [
+    {
+      "src": "859-london-refused-the-king-s-gold-penny-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "The Portable Antiquities Scheme",
+      "page": "https://commons.wikimedia.org/wiki/File:DEV-C34DA6_Medieval_coin,_gold_penny_of_Henry_III.jpg",
+      "credit": "Photo: The Portable Antiquities Scheme, CC BY 2.0"
+    },
+    {
+      "src": "859-london-refused-the-king-s-gold-penny-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Chapman",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Henry_III_(4670852).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

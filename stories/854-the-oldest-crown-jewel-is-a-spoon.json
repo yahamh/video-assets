@@ -1,0 +1,172 @@
+{
+  "id": "854-the-oldest-crown-jewel-is-a-spoon",
+  "number": 854,
+  "title": "The oldest Crown Jewel is a spoon",
+  "style": "deco",
+  "topic": "coronation spoon oldest crown jewel 12th century silver-gilt four pearls anoint sovereign holy oil 1349 antique form james i 1603 regalia broken up 1649 clement kynnersley yeoman of the wardrobe 16 shillings charles ii 1661 tower of london royal collection trust",
+  "music": "music-854.wav",
+  "piece": {
+    "piece": "pearl",
+    "tone": "white",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "The oldest Crown Jewel is a spoon.",
+    "gold": [
+      "oldest",
+      "spoon."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The oldest Crown Jewel is a spoon.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The Coronation Spoon dates from the 12th century.",
+      "say": "The Coronation Spoon dates from the twelfth century.",
+      "scene": {
+        "kind": "real",
+        "src": "854-the-oldest-crown-jewel-is-a-spoon-0.jpg",
+        "fit": "card",
+        "label": "The Crown Jewels, 1905",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It is silver-gilt, with four pearls beside its stem.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Silver-gilt and pearls",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "It was first recorded in 1349, as a spoon of antique form.",
+      "say": "It was first recorded in thirteen forty nine, as a spoon of antique form.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A spoon of antique form",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "It anoints the sovereign with holy oil, the most sacred moment.",
+      "scene": {
+        "kind": "real",
+        "src": "854-the-oldest-crown-jewel-is-a-spoon-1.jpg",
+        "fit": "card",
+        "label": "Coronation regalia, old print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was first used that way for James the First in 1603.",
+      "say": "It was first used that way for James the First in sixteen oh three.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Used since 1603",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "In 1649 most regalia was broken up, but the spoon was sold.",
+      "say": "In sixteen forty nine most regalia was broken up, but the spoon was sold.",
+      "scene": {
+        "kind": "title",
+        "text": "1649",
+        "sub": "The spoon was sold",
+        "piece": "pearl",
+        "tone": "white",
+        "metal": "yellow"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "Clement Kynnersley, a Yeoman of the Wardrobe, bought it for 16 shillings.",
+      "say": "Clement KIN-ers-lee, a Yeoman of the Wardrobe, bought it for sixteen shillings.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "A wardrobe yeoman's buy",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "He returned it to Charles the Second.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Returned to the king",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Small pearls were added to it for his 1661 coronation.",
+      "say": "Small pearls were added to it for his sixteen sixty one coronation.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Pearls added in 1661"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The oldest Crown Jewel is a spoon. The Coronation Spoon dates from the 12th century. It is silver-gilt, with four pearls beside its stem. It was first recorded in 1349, as a spoon of antique form. It anoints the sovereign with holy oil, the most sacred moment. It was first used that way for James the First in 1603. In 1649 most regalia was broken up, but the spoon was sold. Clement Kynnersley, a Yeoman of the Wardrobe, bought it for 16 shillings. He returned it to Charles the Second. Small pearls were added to it for his 1661 coronation.",
+    "hashtags": [
+      "#crownjewels",
+      "#coronation",
+      "#royalregalia",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://rct.uk/collection/31733",
+    "https://www.atlasobscura.com/articles/coronation-spoon-12th-century-england-crown-jewels",
+    "https://en.wikipedia.org/wiki/Crown_Jewels_of_the_United_Kingdom",
+    "https://www.hrp.org.uk/tower-of-london/history-and-stories/the-crown-jewels/",
+    "https://listverse.com/2018/02/04/10-things-you-didnt-know-about-the-british-crown-jewels/"
+  ],
+  "images": [
+    {
+      "src": "854-the-oldest-crown-jewel-is-a-spoon-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:1905-01-07_Front_Crown_Jewels.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "854-the-oldest-crown-jewel-is-a-spoon-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Thomas Kelly (publisher, active 1809-1871)",
+      "page": "https://commons.wikimedia.org/wiki/File:EnglishCoronationRegalia2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

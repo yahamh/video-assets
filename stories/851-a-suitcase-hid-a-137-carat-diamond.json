@@ -1,0 +1,180 @@
+{
+  "id": "851-a-suitcase-hid-a-137-carat-diamond",
+  "number": 851,
+  "title": "A suitcase hid a 137-carat diamond",
+  "style": "deco",
+  "topic": "florentine diamond habsburg empress zita suitcase quebec city october 1940 15 jewels bank vault 100 years 1922 marie antoinette pocket watch 137 carats light yellow double rose cut musee national des beaux-arts du quebec hidden treasure 4 september 2026 new york times november 2025",
+  "music": "music-851.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "yellow",
+    "cut": "cushion",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A suitcase hid a 137-carat diamond.",
+    "gold": [
+      "suitcase",
+      "diamond."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A suitcase hid a 137-carat diamond.",
+      "say": "A suitcase hid a one hundred thirty seven carat diamond.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Empress Zita of Austria reached Quebec in October 1940.",
+      "say": "Empress Zita of Austria reached Quebec in October nineteen forty.",
+      "scene": {
+        "kind": "real",
+        "src": "851-a-suitcase-hid-a-137-carat-diamond-0.jpg",
+        "fit": "card",
+        "label": "Empress Zita of Austria",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She carried the family jewels in one small suitcase.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "One small suitcase"
+      }
+    },
+    {
+      "text": "When she returned to Europe, she left 15 jewels in Quebec.",
+      "say": "When she returned to Europe, she left fifteen jewels in Quebec.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Fifteen jewels left behind",
+        "stones": 9
+      }
+    },
+    {
+      "text": "The family says they waited in a Quebec bank vault.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "A bank vault"
+      }
+    },
+    {
+      "text": "Zita wanted them hidden until 2022, the family says.",
+      "say": "Zita wanted them hidden until twenty twenty two, the family says.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Hidden until 2022",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The star is the Florentine Diamond, 137 carats of light yellow.",
+      "say": "The star is the Florentine Diamond, one hundred thirty seven carats of light yellow.",
+      "scene": {
+        "kind": "real",
+        "src": "851-a-suitcase-hid-a-137-carat-diamond-1.jpg",
+        "fit": "card",
+        "label": "Famous diamonds, an old print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Another jewel in the case was Marie Antoinette's pocket watch.",
+      "say": "Another jewel in the case was Marie Ahn-twa-NET's pocket watch.",
+      "scene": {
+        "kind": "real",
+        "src": "851-a-suitcase-hid-a-137-carat-diamond-2.jpg",
+        "fit": "card",
+        "label": "Marie Antoinette, 1787",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The family told the New York Times in November 2025.",
+      "say": "The family told the New York Times in November twenty twenty five.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "A tip to the Times",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "A Quebec museum first showed all 15 on 4 September 2026.",
+      "say": "A Quebec museum first showed all fifteen on September fourth, twenty twenty six.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Shown in Quebec City",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A suitcase hid a 137-carat diamond. Empress Zita of Austria reached Quebec in October 1940. She carried the family jewels in one small suitcase. When she returned to Europe, she left 15 jewels in Quebec. The family says they waited in a Quebec bank vault. Zita wanted them hidden until 2022, the family says. The star is the Florentine Diamond, 137 carats of light yellow. Another jewel in the case was Marie Antoinette's pocket watch. The family told the New York Times in November 2025. A Quebec museum first showed all 15 on 4 September 2026.",
+    "hashtags": [
+      "#florentinediamond",
+      "#habsburg",
+      "#empresszita",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.smithsonianmag.com/smart-news/this-florentine-diamond-was-thought-to-be-lost-to-history-its-actually-been-safely-tucked-away-in-a-canadian-bank-vault-all-along-180987665/",
+    "https://www.cp24.com/news/canada/2026/09/03/legendary-jewels-on-display-in-quebec-city-after-a-century-hidden-in-suitcase/",
+    "https://www.mnbaq.org/en/programming/exhibitions/hidden-treasure",
+    "https://www.quebec.ca/en/news/actualites/detail/world-premiere-historic-jewels-to-be-unveiled-to-the-public-at-the-musee-national-des-beaux-arts-du-quebec-72378",
+    "https://habsburgottoalapitvany.hu/en/habsburg-treasures-unveiled-in-quebec/",
+    "https://www.euronews.com/2025/11/06/habsburg-familys-florentine-diamond-found-in-bank-vault-after-a-century",
+    "https://en.wikipedia.org/wiki/Florentine_Diamond"
+  ],
+  "images": [
+    {
+      "src": "851-a-suitcase-hid-a-137-carat-diamond-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Franz Grainer",
+      "page": "https://commons.wikimedia.org/wiki/File:Zita02502u.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "851-a-suitcase-hid-a-137-carat-diamond-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "https://runeberg.org/nfbf/0177.html (color version)",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamanter,_N%C3%A5gra_stora_och_ryktbara_diamanter,_Nordisk_familjebok.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "851-a-suitcase-hid-a-137-carat-diamond-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Élisabeth Louise Vigée Le Brun",
+      "page": "https://commons.wikimedia.org/wiki/File:Louise_Elisabeth_Vig%C3%A9e-Lebrun_-_Marie-Antoinette_de_Lorraine-Habsbourg,_reine_de_France_et_ses_enfants_-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

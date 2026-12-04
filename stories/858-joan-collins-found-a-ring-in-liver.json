@@ -1,0 +1,159 @@
+{
+  "id": "858-joan-collins-found-a-ring-in-liver",
+  "number": 858,
+  "title": "Joan Collins found a ring in liver",
+  "style": "gouache",
+  "topic": "joan collins warren beatty engagement ring 1960 chopped liver tub new york apartment deli david webb yellow gold cultured pearl diamonds bombe mount never married the times interview april 2022 bonhams london jewels 27 april 2022 lot 147 jewelry is meant to be worn",
+  "music": "music-858.wav",
+  "piece": {
+    "piece": "pearl",
+    "tone": "white",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Joan Collins found a ring in liver.",
+    "gold": [
+      "ring",
+      "liver."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Joan Collins found a ring in liver.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Joan Collins says Warren Beatty hid her ring in chopped liver.",
+      "scene": {
+        "kind": "real",
+        "src": "858-joan-collins-found-a-ring-in-liver-0.jpg",
+        "fit": "card",
+        "label": "Joan Collins, 1952",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She told the story to The Times in April 2022.",
+      "say": "She told the story to The Times in April, twenty twenty two.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Told to The Times",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "In 1960, he brought deli food to her New York apartment.",
+      "say": "In nineteen sixty, he brought deli food to her New York apartment.",
+      "scene": {
+        "kind": "real",
+        "src": "858-joan-collins-found-a-ring-in-liver-1.jpg",
+        "fit": "card",
+        "label": "Joan Collins, 1958",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She found the ring while scooping out a spoonful.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A spoonful of liver"
+      }
+    },
+    {
+      "text": "David Webb made it: yellow gold with a pearl and diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A David Webb ring",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "They never married, and she sold the ring in 2022.",
+      "say": "They never married, and she sold the ring in twenty twenty two.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Sold in 2022",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Her reason was that jewelry is meant to be worn.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Meant to be worn",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Bonhams in London offered it on 27 April 2022 as Lot 147.",
+      "say": "Bonhams in London offered it on April twenty seventh, twenty twenty two, as Lot one forty seven.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Lot 147 in London",
+        "cut": "round"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Joan Collins found a ring in liver. Joan Collins says Warren Beatty hid her ring in chopped liver. She told the story to The Times in April 2022. In 1960, he brought deli food to her New York apartment. She found the ring while scooping out a spoonful. David Webb made it: yellow gold with a pearl and diamonds. They never married, and she sold the ring in 2022. Her reason was that jewelry is meant to be worn. Bonhams in London offered it on 27 April 2022 as Lot 147.",
+    "hashtags": [
+      "#joancollins",
+      "#warrenbeatty",
+      "#engagementring",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://uk.news.yahoo.com/warren-beatty-gave-joan-collins-123851798.html",
+    "https://www.jckonline.com/editorial-article/joan-collins-engagement-rings/",
+    "https://joancollinsarchive.blogspot.com/2022/04/auction-alert-bonhams-auction-april.html",
+    "https://joancollinsarchive.blogspot.com/2022/04/press-update-sunday-times-april-10th.html",
+    "https://nordot.app/886014850827059200",
+    "https://inkl.com/news/warren-beatty-gave-joan-collins-her-7-000-engagement-ring-in-a-tub-of-chopped-liver",
+    "https://katerinaperez.com/articles/bonhams-auction-london-jewels-jewellery-highlights-27-april"
+  ],
+  "images": [
+    {
+      "src": "858-joan-collins-found-a-ring-in-liver-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Universal",
+      "page": "https://commons.wikimedia.org/wiki/File:Joan_Collins_1952.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "858-joan-collins-found-a-ring-in-liver-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "29th Century Fox",
+      "page": "https://commons.wikimedia.org/wiki/File:Joan_Collins_Gregory_Peck_The_Bravados_1958.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

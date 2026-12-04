@@ -1,0 +1,169 @@
+{
+  "id": "853-a-golf-ball-knocked-out-a-diamond",
+  "number": 853,
+  "title": "A golf ball knocked out a diamond",
+  "style": "jewelbox",
+  "topic": "sergio garcia august 2014 wgc-bridgestone invitational firestone country club akron ohio third hole tee shot spectator ring diamond knocked out marshals found ball david feherty most expensive tee shot rory mcilroy second",
+  "music": "music-853.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A golf ball knocked out a diamond.",
+    "gold": [
+      "golf",
+      "diamond."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A golf ball knocked out a diamond.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In August 2014, Sergio Garcia played the final round in Akron, Ohio.",
+      "say": "In August twenty fourteen, Sergio Garcia played the final round in Akron, Ohio.",
+      "scene": {
+        "kind": "real",
+        "src": "853-a-golf-ball-knocked-out-a-diamond-0.jpg",
+        "fit": "card",
+        "label": "Sergio Garcia, 2014",
+        "credit": "Photo: Active Magazine, CC BY 2.0"
+      }
+    },
+    {
+      "text": "On the third hole, his tee shot drifted left.",
+      "scene": {
+        "kind": "real",
+        "src": "853-a-golf-ball-knocked-out-a-diamond-1.jpg",
+        "fit": "card",
+        "label": "A golf ball on a tee",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It hit a spectator's hand and knocked the diamond from her ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "A hit on the hand",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Marshals found the ball, but not the diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Lost in the grass"
+      }
+    },
+    {
+      "text": "Garcia apologized and signed a ball for her.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A signed ball",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "He asked a marshal for her details, to replace the ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "An offer to replace it",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Announcer David Feherty joked it was the most expensive tee shot.",
+      "say": "Announcer David FEH-her-tee joked it was the most expensive tee shot.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A joke from the booth",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The diamond turned up in the grass, so she kept her ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Found in the grass",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Garcia bogeyed the hole and finished second to Rory McIlroy.",
+      "say": "Garcia bogeyed the hole and finished second to Rory Mack-ill-roy.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Second place that week",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "A golf ball knocked out a diamond. In August 2014, Sergio Garcia played the final round in Akron, Ohio. On the third hole, his tee shot drifted left. It hit a spectator's hand and knocked the diamond from her ring. Marshals found the ball, but not the diamond. Garcia apologized and signed a ball for her. He asked a marshal for her details, to replace the ring. Announcer David Feherty joked it was the most expensive tee shot. The diamond turned up in the grass, so she kept her ring. Garcia bogeyed the hole and finished second to Rory McIlroy. Photo: Active Magazine, CC BY 2.0.",
+    "hashtags": [
+      "#sergiogarcia",
+      "#golf",
+      "#diamondring",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.golfchannel.com/news/article-golf-central-blog-video-garcias-tee-shot-knocks-diamond-womans-ring",
+    "https://www.foxnews.com/sports/diamond-in-the-rough-sergio-garcia-knocks-rock-off-spectators-ring-with-tee-shot.amp",
+    "https://www.golfdigest.com/story/sergio-garcia-knocked-a-diamon",
+    "https://www.today.com/news/fore-golfer-sergio-garcias-errant-drive-breaks-womans-engagement-ring-1d80015011",
+    "https://www.nbcsports.com/golf/news/wgc-bridgestone-invit-memorable-moments"
+  ],
+  "images": [
+    {
+      "src": "853-a-golf-ball-knocked-out-a-diamond-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Active Magazine",
+      "page": "https://commons.wikimedia.org/wiki/File:Players_Championship_-_2014_-_Sergio_Garc%C3%ADa_(14142216976).jpg",
+      "credit": "Photo: Active Magazine, CC BY 2.0"
+    },
+    {
+      "src": "853-a-golf-ball-knocked-out-a-diamond-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Stefanschenkon",
+      "page": "https://commons.wikimedia.org/wiki/File:Golf_ball_on_tee.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

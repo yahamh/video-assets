@@ -1,0 +1,172 @@
+{
+  "id": "852-victoria-s-coin-crown-looked-ready-to-fall",
+  "number": 852,
+  "title": "Victoria's coin crown looked ready to fall",
+  "style": "gouache",
+  "topic": "queen victoria jubilee head sovereign 1887 golden jubilee joseph edgar boehm small diamond crown 1870 widow's cap william wyon young head 1838 royal mint gold sovereign falling off j.e.b. thomas brock old head 1893 veiled head 1901",
+  "music": "music-852.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Victoria's coin crown looked ready to fall.",
+    "gold": [
+      "crown",
+      "fall."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Victoria's coin crown looked ready to fall.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "For her 1887 Golden Jubilee, the Mint made a new coin portrait.",
+      "say": "For her eighteen eighty seven Golden Jubilee, the Mint made a new coin portrait.",
+      "scene": {
+        "kind": "real",
+        "src": "852-victoria-s-coin-crown-looked-ready-to-fall-0.jpg",
+        "fit": "card",
+        "label": "A Jubilee Head sovereign",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It replaced a coin portrait made in 1838.",
+      "say": "It replaced a coin portrait made in eighteen thirty eight.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Replacing 1838's portrait",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "On it she wears her small diamond crown.",
+      "scene": {
+        "kind": "real",
+        "src": "852-victoria-s-coin-crown-looked-ready-to-fall-1.jpg",
+        "fit": "card",
+        "label": "The small crown, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She had it made in 1870 to sit over her widow's cap.",
+      "say": "She had it made in eighteen seventy to sit over her widow's cap.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "A crown made in 1870",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "People said the little crown looked ready to fall off.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Ready to fall off",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The public and collectors never warmed to the portrait.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Never a favorite",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The coins are signed J.E.B. under her shoulder.",
+      "say": "The coins are signed J, E, B, under her shoulder.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Signed J.E.B."
+      }
+    },
+    {
+      "text": "In 1893 the Mint replaced it with Thomas Brock's Old Head.",
+      "say": "In eighteen ninety three the Mint replaced it with Thomas Brock's Old Head.",
+      "scene": {
+        "kind": "title",
+        "text": "1893",
+        "sub": "The Old Head",
+        "piece": "band",
+        "metal": "yellow"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "The Old Head stayed on her coins until 1901.",
+      "say": "The Old Head stayed on her coins until nineteen oh one.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "On her coins to 1901",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "Victoria's coin crown looked ready to fall. For her 1887 Golden Jubilee, the Mint made a new coin portrait. It replaced a coin portrait made in 1838. On it she wears her small diamond crown. She had it made in 1870 to sit over her widow's cap. People said the little crown looked ready to fall off. The public and collectors never warmed to the portrait. The coins are signed J.E.B. under her shoulder. In 1893 the Mint replaced it with Thomas Brock's Old Head. The Old Head stayed on her coins until 1901.",
+    "hashtags": [
+      "#queenvictoria",
+      "#sovereign",
+      "#goldcoin",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jubilee_coinage",
+    "https://www.royalmint.com/stories/collect/historic-portraiture/victoria/",
+    "https://production.royalmint.com/stories/collect/queen-victorias-pioneering-jubilees/",
+    "https://www.chards.co.uk/blog/victoria-jubilee-head-portrait/97",
+    "https://www.royalmintmuseum.org.uk/journal/denominations/modern-sovereign/victoria",
+    "https://www.rct.uk/collection/stories/diamonds-in-the-royal-collection/queen-victorias-small-diamond-crown",
+    "https://en.wikipedia.org/wiki/Small_Diamond_Crown_of_Queen_Victoria",
+    "https://www.chards.co.uk/blog/victoria-old-head-portrait/98"
+  ],
+  "images": [
+    {
+      "src": "852-victoria-s-coin-crown-looked-ready-to-fall-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Joseph Edgar Boehm",
+      "page": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_%22Jubilee_Head%22_proof_sovereign_MET_DP100381.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "852-victoria-s-coin-crown-looked-ready-to-fall-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Joseph Edgar Boehm",
+      "page": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_%22Jubilee_Head%22_proof_sovereign_MET_DP100381_(cropped).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
