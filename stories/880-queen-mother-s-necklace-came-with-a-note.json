@@ -1,0 +1,159 @@
+{
+  "id": "880-queen-mother-s-necklace-came-with-a-note",
+  "number": 880,
+  "title": "Queen Mother's necklace came with a note",
+  "style": "jewelbox",
+  "topic": "queen mother amethyst necklace sautoir queen alexandra gift april 1923 lady elizabeth bowes-lyon wedding handwritten note heart-shaped amethyst diamonds buckingham palace camilla skyfall premiere 2012 princess of wales digger premiere leicester square 22 september 2026 103 years old",
+  "music": "music-880.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "amethyst",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Queen Mother's necklace came with a note.",
+    "gold": [
+      "Queen",
+      "note."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Queen Mother's necklace came with a note.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In April 1923, Queen Alexandra gave Lady Elizabeth Bowes-Lyon a necklace.",
+      "say": "In April nineteen twenty three, Queen Alexandra gave Lady Elizabeth Bowes-Lyon a necklace.",
+      "scene": {
+        "kind": "real",
+        "src": "880-queen-mother-s-necklace-came-with-a-note-0.jpg",
+        "fit": "card",
+        "label": "Queen Alexandra, 1905",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It came shortly before her wedding, with a handwritten note.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A handwritten note",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "It is a long chain of pearls and amethysts.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "metal": "yellow",
+        "label": "A long chain of pearls",
+        "stone": "amethyst",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "It was shown with the other wedding presents at Buckingham Palace.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Wedding presents",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "For decades after that, it was rarely seen in public.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Rarely seen"
+      }
+    },
+    {
+      "text": "In October 2012, Camilla wore a shortened version to the Skyfall premiere.",
+      "say": "In October twenty twelve, Camilla wore a shortened version to the Skyfall premiere.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A shortened version",
+        "stones": 9
+      }
+    },
+    {
+      "text": "On 22 September 2026, the Princess of Wales wore a longer version.",
+      "say": "On the twenty second of September twenty twenty six, the Princess of Wales wore a longer version.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A longer version"
+      }
+    },
+    {
+      "text": "She chose it for the world premiere of Digger in Leicester Square.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A premiere in Leicester Square",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "That night, the necklace was 103 years old.",
+      "say": "That night, the necklace was one hundred three years old.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "103 years old",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Queen Mother's necklace came with a note. In April 1923, Queen Alexandra gave Lady Elizabeth Bowes-Lyon a necklace. It came shortly before her wedding, with a handwritten note. It is a long chain of pearls and amethysts. It was shown with the other wedding presents at Buckingham Palace. For decades after that, it was rarely seen in public. In October 2012, Camilla wore a shortened version to the Skyfall premiere. On 22 September 2026, the Princess of Wales wore a longer version. She chose it for the world premiere of Digger in Leicester Square. That night, the necklace was 103 years old.",
+    "hashtags": [
+      "#queenmother",
+      "#royaljewels",
+      "#amethyst",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.thecourtjeweller.com/2021/02/the-queen-mothers-amethyst-sautoir.html",
+    "https://www.hola.com/us/royals/20260922924869/princess-kate-steps-out-103-year-old-royal-jewel-rarely-seen/",
+    "https://www.marieclaire.com/celebrity/royals/princess-kate-queen-mother-amethyst-necklace-different-kind-of-confidence/",
+    "https://gulfnews.com/entertainment/kate-middleton-spotted-at-tom-cruises-movie-diggers-london-premiere-in-103-year-old-necklace-1.500685372"
+  ],
+  "images": [
+    {
+      "src": "880-queen-mother-s-necklace-came-with-a-note-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "W. & D. Downey / J. Russell and Sons",
+      "page": "https://commons.wikimedia.org/wiki/File:Queen_Alexandra_(1844-1925).png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

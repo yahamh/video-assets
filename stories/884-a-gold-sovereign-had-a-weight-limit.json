@@ -1,0 +1,165 @@
+{
+  "id": "884-a-gold-sovereign-had-a-weight-limit",
+  "number": 884,
+  "title": "A gold sovereign had a weight limit",
+  "style": "deco",
+  "topic": "gold sovereign legal weight limit 1817 twenty shillings replaced guinea 123.27 grains 22-carat least current weight 122.5 grains coinage act 1870 unfit for circulation pocket scales balance gauge science museum sovereign case spring-loaded albert watch chain victorian",
+  "music": "music-884.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "topaz",
+    "cut": "emerald",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A gold sovereign had a weight limit.",
+    "gold": [
+      "sovereign",
+      "limit."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A gold sovereign had a weight limit.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1817, the 20-shilling gold sovereign replaced the guinea.",
+      "say": "In eighteen seventeen, the twenty shilling gold sovereign replaced the guinea.",
+      "scene": {
+        "kind": "real",
+        "src": "884-a-gold-sovereign-had-a-weight-limit-0.jpg",
+        "fit": "card",
+        "label": "A George III sovereign, 1817",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A new sovereign weighed 123.27 grains of 22-carat gold.",
+      "say": "A new sovereign weighed one hundred twenty three point two seven grains of twenty two carat gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "123.27 grains",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The law set a least current weight of 122.5 grains.",
+      "say": "The law set a least current weight of one hundred twenty two and a half grains.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "The least current weight",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Lose under one grain and a sovereign still counted as a pound.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Under one grain",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "So pocket scales for sovereigns went on sale almost at once.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Pocket scales",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "The Science Museum keeps folding brass balances that weigh and gauge them.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "A folding brass balance",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "For the coins themselves, Victorians made small sovereign cases.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "A sovereign case"
+      }
+    },
+    {
+      "text": "Each had a spring-loaded insert and a snap lid.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A spring and a snap lid",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Men carried one at the end of an Albert watch chain.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "An Albert watch chain"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A gold sovereign had a weight limit. In 1817, the 20-shilling gold sovereign replaced the guinea. A new sovereign weighed 123.27 grains of 22-carat gold. The law set a least current weight of 122.5 grains. Lose under one grain and a sovereign still counted as a pound. So pocket scales for sovereigns went on sale almost at once. The Science Museum keeps folding brass balances that weigh and gauge them. For the coins themselves, Victorians made small sovereign cases. Each had a spring-loaded insert and a snap lid. Men carried one at the end of an Albert watch chain.",
+    "hashtags": [
+      "#goldsovereign",
+      "#goldcoin",
+      "#victorian",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sovereign_(British_coin)",
+    "https://www.irishstatutebook.ie/1870/en/act/pub/0010/sched1.html",
+    "https://www.chards.co.uk/blog/technical-specification-of-a-gold-sovereign/181",
+    "https://www.natwestgroup.com/heritage/history-100/objects-by-theme/doing-business-openly-and-fairly/pocket-coin-scales-1820.html",
+    "https://collection.sciencemuseumgroup.org.uk/objects/co58037/combined-sovereign-balance-and-gauge-in-brass-to-fold-up-for-pocket",
+    "https://web.plymouth.gov.uk/costumeaccessories/notice50.html",
+    "https://collections.vam.ac.uk/item/O96748/sovereign-holder-unknown/",
+    "https://collections.museumsvictoria.com.au/items/372175",
+    "https://www.royalmint.com/stories/collect/the-history-of-britains-gold-coinage/"
+  ],
+  "images": [
+    {
+      "src": "884-a-gold-sovereign-had-a-weight-limit-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Benedetto Pistrucci / Royal Mint",
+      "page": "https://commons.wikimedia.org/wiki/File:George_III_sovereign_with_St._George_reverse_MET_DP100376.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

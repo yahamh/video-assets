@@ -1,0 +1,174 @@
+{
+  "id": "885-brazil-s-crown-recycled-old-diamonds",
+  "number": 885,
+  "title": "Brazil's crown recycled old diamonds",
+  "style": "gouache",
+  "topic": "imperial crown of brazil pedro ii coronation 18 july 1841 aged fifteen goldsmith carlos marin rio de janeiro ready 8 july 639 diamonds 77 pearls nearly two kilos reused diamonds crown of pedro i 1822 manuel inacio de loiola 2.689 kg imperial museum petropolis 1943",
+  "music": "music-885.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Brazil's crown recycled old diamonds.",
+    "gold": [
+      "Brazil's",
+      "recycled"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Brazil's crown recycled old diamonds.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Pedro II was crowned emperor of Brazil on 18 July 1841.",
+      "say": "Pedro the Second was crowned emperor of Brazil on the eighteenth of July, eighteen forty one.",
+      "scene": {
+        "kind": "real",
+        "src": "885-brazil-s-crown-recycled-old-diamonds-0.jpg",
+        "fit": "card",
+        "label": "Pedro II's imperial crown",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "At 15, he wore a crown made in Rio by Carlos Marin.",
+      "say": "At fifteen, he wore a crown made in Rio by Carlos Marin.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A crown made in Rio",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "The crown was ready on 8 July, ten days before the ceremony.",
+      "say": "The crown was ready on the eighth of July, ten days before the ceremony.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Ready ten days early",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "It holds 639 diamonds and 77 pearls.",
+      "say": "It holds six hundred thirty nine diamonds and seventy seven pearls.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "639 diamonds, 77 pearls",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It weighs nearly two kilos.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Nearly two kilos"
+      }
+    },
+    {
+      "text": "Marin reused the diamonds from the crown of Pedro's father, Pedro I.",
+      "say": "Marin reused the diamonds from the crown of Pedro's father, Pedro the First.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Stones from his father's crown",
+        "stones": 9
+      }
+    },
+    {
+      "text": "That older crown from 1822 was heavier, at about 2.7 kilos.",
+      "say": "That older crown from eighteen twenty two was heavier, at about two point seven kilos.",
+      "scene": {
+        "kind": "real",
+        "src": "885-brazil-s-crown-recycled-old-diamonds-1.jpg",
+        "fit": "card",
+        "label": "Pedro I's crown, as drawn",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So the son's crown was lighter and set with his father's stones.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Lighter, with old stones",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The younger emperor's crown is kept in the Imperial Museum in Petropolis.",
+      "say": "The younger emperor's crown is kept in the Imperial Museum in Pet-ROP-oh-lis.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Kept in Petropolis",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Brazil's crown recycled old diamonds. Pedro II was crowned emperor of Brazil on 18 July 1841. At 15, he wore a crown made in Rio by Carlos Marin. The crown was ready on 8 July, ten days before the ceremony. It holds 639 diamonds and 77 pearls. It weighs nearly two kilos. Marin reused the diamonds from the crown of Pedro's father, Pedro I. That older crown from 1822 was heavier, at about 2.7 kilos. So the son's crown was lighter and set with his father's stones. The younger emperor's crown is kept in the Imperial Museum in Petropolis.",
+    "hashtags": [
+      "#brazil",
+      "#imperialcrown",
+      "#royalcrown",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Imperial_Crown_of_Brazil",
+    "https://museuimperial.museus.gov.br/salatrajemajestatico-englishversion",
+    "https://dami.museuimperial.museus.gov.br/handle/acervo/10308",
+    "https://www.gazetadopovo.com.br/brasil/como-e-feita-seguranca-joias-da-coroa-brasileira/",
+    "https://skyjems.ca/pages/encyclopedia-imperial-crown-of-brazil",
+    "https://en.wikipedia.org/wiki/Crown_of_Pedro_I",
+    "https://en.wikipedia.org/wiki/Pedro_II_of_Brazil"
+  ],
+  "images": [
+    {
+      "src": "885-brazil-s-crown-recycled-old-diamonds-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Carlos Marin",
+      "page": "https://commons.wikimedia.org/wiki/File:Coroa_Imperial_do_Brasil.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "885-brazil-s-crown-recycled-old-diamonds-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Impire of Brazil/J B Debret",
+      "page": "https://commons.wikimedia.org/wiki/File:Imperial_Crown_Brazil_(Pedro_I_1822_-1831)_red.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

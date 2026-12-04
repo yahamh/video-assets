@@ -1,0 +1,175 @@
+{
+  "id": "886-the-melbourne-cup-has-three-handles",
+  "number": 886,
+  "title": "The Melbourne Cup has three handles",
+  "style": "jewelbox",
+  "topic": "melbourne cup loving cup three handles 18-carat gold first presented 1919 artilleryman james steeth goldsmith owner trainer jockey before 1916 cups from england first gold cup made in australia new cup every year winning owner keeps it replica oldest surviving cup 1866 silver gilt national museum of australia tour began 2003",
+  "music": "music-886.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "emerald",
+    "cut": "emerald",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "The Melbourne Cup has three handles.",
+    "gold": [
+      "Melbourne",
+      "handles."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The Melbourne Cup has three handles.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It is a loving cup in 18-carat gold.",
+      "say": "It is a loving cup in eighteen carat gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "18-carat gold",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The three-handled cup was first presented in 1919.",
+      "say": "The three-handled cup was first presented in nineteen nineteen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "First presented in 1919"
+      }
+    },
+    {
+      "text": "The first went to the people behind a horse named Artilleryman.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "The winner Artilleryman",
+        "stones": 9
+      }
+    },
+    {
+      "text": "A Melbourne goldsmith named James Steeth designed it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A Melbourne goldsmith"
+      }
+    },
+    {
+      "text": "The handles stand for the owner and the trainer and the jockey.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Owner, trainer, jockey",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "In 1916, the club had the first gold cup made in Australia.",
+      "say": "In nineteen sixteen, the club had the first gold cup made in Australia.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "The first made at home",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Each year's winning owner keeps a new cup.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "A new cup every year",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The trainer and jockey each get a smaller replica.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A smaller replica",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The oldest surviving Cup, made in London in 1866, is silver gilt.",
+      "say": "The oldest surviving Cup, made in London in eighteen sixty six, is silver gilt.",
+      "scene": {
+        "kind": "real",
+        "src": "886-the-melbourne-cup-has-three-handles-0.jpg",
+        "fit": "card",
+        "label": "The first Cup trophy, 1865",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Since 2003, the gold Cup has toured Australia and the world.",
+      "say": "Since two thousand three, the gold Cup has toured Australia and the world.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A Cup that tours",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "The Melbourne Cup has three handles. It is a loving cup in 18-carat gold. The three-handled cup was first presented in 1919. The first went to the people behind a horse named Artilleryman. A Melbourne goldsmith named James Steeth designed it. The handles stand for the owner and the trainer and the jockey. In 1916, the club had the first gold cup made in Australia. Each year's winning owner keeps a new cup. The trainer and jockey each get a smaller replica. The oldest surviving Cup, made in London in 1866, is silver gilt. Since 2003, the gold Cup has toured Australia and the world.",
+    "hashtags": [
+      "#melbournecup",
+      "#goldcup",
+      "#horseracing",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://cms.vrc.com.au/latest-news/the-magic-of-gold/",
+    "https://amp.cnn.com/cnn/2017/11/05/sport/melbourne-cup-trophy-horseracing",
+    "https://en.wikipedia.org/wiki/Melbourne_Cup",
+    "https://www.racingandsports.com/melbournecup/the-vrc-celebrates-100th-anniversary-of-the-three--NID-499896",
+    "https://www.nma.gov.au/av/flemington/melbourne-cup-trophy/",
+    "https://www.nma.gov.au/explore/collection/highlights/1866-melbourne-cup",
+    "https://www.vrc.com.au/latest-news/when-the-cup-comes-to-town/"
+  ],
+  "images": [
+    {
+      "src": "886-the-melbourne-cup-has-three-handles-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Batchelder & O'Neill",
+      "page": "https://commons.wikimedia.org/wiki/File:Nla.obj-138062289-1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
