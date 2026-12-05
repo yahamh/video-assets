@@ -11675,7 +11675,11 @@
     "zernio_id": "6b11b858aaba0d1035aa673b",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/Dgi5EXINsda/"
+    }
   },
   "841-rolls-royce-s-suv-borrowed-a-diamond-s-name": {
     "at": "2026-12-05T00:00:00Z",
@@ -11684,7 +11688,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "partial",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1139550655551538",
+      "instagram": "https://www.instagram.com/reel/Dgi8aJbh1t9/",
+      "tiktok": "failed: You have created too many posts in the last 24 hours via the API. Please try posting directly in the TikTok app or wait before posting again."
+    }
   },
   "842-the-dodgers-ring-holds-dirt": {
     "at": "2026-12-05T00:30:00Z",
@@ -11692,7 +11702,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1797461091340174",
+      "instagram": "https://www.instagram.com/reel/Dgi_3BbBiPn/"
+    }
   },
   "843-isaac-newton-fixed-the-guinea": {
     "at": "2026-12-05T01:00:00Z",
@@ -11700,7 +11715,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1699860758236184",
+      "instagram": "https://www.instagram.com/reel/DgjDYsnpwaV/"
+    }
   },
   "844-dali-s-ruby-lips-have-pearl-teeth": {
     "at": "2026-12-05T01:30:00Z",
@@ -11708,7 +11728,12 @@
     "platforms": [
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "partial",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgjGuZmBQ1N/",
+      "tiktok": "failed: You have created too many posts in the last 24 hours via the API. Please try posting directly in the TikTok app or wait before posting again. Posting to this account resumes after 2026-12-05T01:32:19.161Z."
+    }
   },
   "845-beyonce-wore-a-diamond-garden": {
     "at": "2026-12-05T02:00:00Z",
@@ -11716,7 +11741,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1708235167980466",
+      "instagram": "https://www.instagram.com/reel/DgjKQbQgui1/"
+    }
   },
   "846-a-royal-coach-has-diamond-handles": {
     "at": "2026-12-05T02:30:00Z",
@@ -11724,7 +11754,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1481414237270053",
+      "instagram": "https://www.instagram.com/reel/DgjNotDqBG4/"
+    }
   },
   "847-gretsch-plated-a-guitar-in-gold": {
     "at": "2026-12-05T03:00:00Z",
@@ -11734,14 +11769,25 @@
       "instagram",
       "tiktok",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2474689669730654",
+      "instagram": "https://www.instagram.com/reel/DgjRImionXP/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7715649725239807233",
+      "youtube": "https://www.youtube.com/watch?v=ClB_jbrE1Sg"
+    }
   },
   "848-a-king-s-family-tree-earned-diamonds": {
     "at": "2026-12-05T03:30:00Z",
     "zernio_id": "6b1206afbfe23bac06dc63af",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgjUgsXBY6N/"
+    }
   },
   "849-some-canadian-diamonds-carry-a-tiny-bear": {
     "at": "2026-12-05T08:00:00Z",
@@ -12051,6 +12097,80 @@
     "zernio_id": "6b135047b8f560d420df9aa5",
     "platforms": [
       "facebook",
+      "instagram"
+    ]
+  },
+  "887-tiffany-s-atlas-statue-is-made-of-wood": {
+    "at": "2026-12-06T03:00:00Z",
+    "zernio_id": "6b13a4b543d45af9651f678b",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok",
+      "youtube"
+    ]
+  },
+  "888-a-dog-wore-seth-meyers-s-engagement-ring": {
+    "at": "2026-12-06T03:30:00Z",
+    "zernio_id": "6b13a4baa9f94036f593956b",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  "889-a-diamond-rattles-inside-a-diamond": {
+    "at": "2026-12-06T08:00:00Z",
+    "zernio_id": "6b13a4bf89e14c35b24ead31",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "890-thailand-s-crown-weighs-sixteen-pounds": {
+    "at": "2026-12-06T08:30:00Z",
+    "zernio_id": "6b13a4c32fbc2a276689ea71",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "891-an-emoji-spoiled-cecily-strong-s-surprise": {
+    "at": "2026-12-06T09:00:00Z",
+    "zernio_id": "6b13a4c82fbc2a276689ea91",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  "892-faberge-s-orange-tree-egg-is-a-bay": {
+    "at": "2026-12-06T09:30:00Z",
+    "zernio_id": "6b13a4cd2fbc2a276689eaa7",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "893-elizabeth-i-called-england-her-husband": {
+    "at": "2026-12-06T10:00:00Z",
+    "zernio_id": "6b13a4d389e14c35b24ead59",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "894-a-vienna-gold-coin-weighed-1-000-ounces": {
+    "at": "2026-12-06T10:30:00Z",
+    "zernio_id": "6b13a4d92fbc2a276689eaed",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "youtube"
+    ]
+  },
+  "895-ireland-s-halloween-cake-hides-a-ring": {
+    "at": "2026-12-06T11:00:00Z",
+    "zernio_id": "6b13a4de2fbc2a276689eb07",
+    "platforms": [
       "instagram"
     ]
   },
