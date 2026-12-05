@@ -1,0 +1,177 @@
+{
+  "id": "908-tv-s-inventor-tried-making-diamonds-first",
+  "number": 908,
+  "title": "TV's inventor tried making diamonds first",
+  "style": "deco",
+  "topic": "john logie baird inventor of television young engineer clyde valley electrical power company rutherglen power station near glasgow make diamonds from carbon huge electricity h g wells the diamond maker carbon rod embedded in concrete iron pot bus bars cloud of smoke power cut no diamonds nearly lost his job balloon shoes glass razor shattered 26 january 1926 22 frith street soho royal institution television",
+  "music": "music-908.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "TV's inventor tried making diamonds first.",
+    "gold": [
+      "inventor",
+      "diamonds"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "TV's inventor tried making diamonds first.",
+      "say": "T V's inventor tried making diamonds first.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "As a young engineer, Baird worked at a power station near Glasgow.",
+      "say": "As a young engineer, Baird worked at a power station near Glasgow.",
+      "scene": {
+        "kind": "real",
+        "src": "908-tv-s-inventor-tried-making-diamonds-first-0.jpg",
+        "fit": "card",
+        "label": "John Logie Baird, 1917",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His big idea was to make real diamonds from carbon.",
+      "scene": {
+        "kind": "real",
+        "src": "908-tv-s-inventor-tried-making-diamonds-first-1.jpg",
+        "fit": "card",
+        "label": "A rough diamond crystal",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He set a carbon rod in concrete, inside a large iron pot.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A rod in concrete",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He wired the pot to the power station's own supply.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Wired to the supply"
+      }
+    },
+    {
+      "text": "The result was a cloud of smoke and a power cut.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Smoke and a power cut",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "No diamonds appeared, and he nearly lost his job.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "No diamonds",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "His balloon shoes burst, and his glass razor shattered.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Balloon shoes, glass razor",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Then, in January 1926, he showed working television in London.",
+      "say": "Then, in January nineteen twenty six, he showed working television in London.",
+      "scene": {
+        "kind": "real",
+        "src": "908-tv-s-inventor-tried-making-diamonds-first-2.jpg",
+        "fit": "card",
+        "label": "Baird and the dummy Stooky Bill",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The man who could not make a diamond made television.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Television instead",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "TV's inventor tried making diamonds first. As a young engineer, Baird worked at a power station near Glasgow. His big idea was to make real diamonds from carbon. He set a carbon rod in concrete, inside a large iron pot. He wired the pot to the power station's own supply. The result was a cloud of smoke and a power cut. No diamonds appeared, and he nearly lost his job. His balloon shoes burst, and his glass razor shattered. Then, in January 1926, he showed working television in London. The man who could not make a diamond made television.",
+    "hashtags": [
+      "#johnlogiebaird",
+      "#television",
+      "#diamonds",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://digital.nls.uk/scientists/biographies/john-logie-baird/discoveries.html",
+    "https://gracesguide.co.uk/John_Logie_Baird",
+    "https://en.wikipedia.org/wiki/John_Logie_Baird",
+    "https://www.bairdtelevision.com/innovation.html",
+    "https://scottishinventions.com/great-scots/john-logie-baird",
+    "https://www.tumblr.com/scotianostra/725531813305614336/on-13th-august-1888-john-logie-baird-inventor-of"
+  ],
+  "images": [
+    {
+      "src": "908-tv-s-inventor-tried-making-diamonds-first-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:John_Logie_Baird_in_1917.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "908-tv-s-inventor-tried-making-diamonds-first-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Smithsonian Institution",
+      "page": "https://commons.wikimedia.org/wiki/File:Colorado_Diamond_Crystal,_Freedom_Diamond,_Uncle_Sam_Diamond,_Canary_Diamond.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "908-tv-s-inventor-tried-making-diamonds-first-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Orrin Dunlap, Jr.",
+      "page": "https://commons.wikimedia.org/wiki/File:John_Logie_Baird_and_Stooky_Bill.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

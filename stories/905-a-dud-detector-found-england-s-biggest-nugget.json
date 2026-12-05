@@ -1,0 +1,167 @@
+{
+  "id": "905-a-dud-detector-found-england-s-biggest-nugget",
+  "number": 905,
+  "title": "A dud detector found England's biggest nugget",
+  "style": "deco",
+  "topic": "gold nugget shropshire hills much wenlock 64.8 grams detectorist rally may 2023 main detector failed old backup fading screen kaput drove three hours somerset an hour late twenty minutes signal five to six inches down size of a 50p coin largest gold nugget found in england nobody knows how the gold got there",
+  "music": "music-905.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "citrine",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A dud detector found England's biggest nugget.",
+    "gold": [
+      "dud",
+      "nugget."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A dud detector found England's biggest nugget.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In May 2023, about 50 detectorists met on farmland in Shropshire.",
+      "say": "In May twenty twenty three, about fifty detectorists met on farmland in Shropshire.",
+      "scene": {
+        "kind": "real",
+        "src": "905-a-dud-detector-found-england-s-biggest-nugget-0.jpg",
+        "fit": "card",
+        "label": "Native gold specimens in a case",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One hobbyist drove over three hours and arrived an hour late.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Three hours, an hour late",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "His main detector had failed, so he used an old backup.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "The old backup",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The backup's screen was fading, and he called it pretty much kaput.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Pretty much kaput",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "About 20 minutes in, the half dead machine gave a signal.",
+      "say": "About twenty minutes in, the half dead machine gave a signal.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "A signal at twenty minutes"
+      }
+    },
+    {
+      "text": "Five to six inches down lay a nugget weighing 64.8 grams.",
+      "say": "Five to six inches down lay a nugget weighing sixty four point eight grams.",
+      "scene": {
+        "kind": "real",
+        "src": "905-a-dud-detector-found-england-s-biggest-nugget-1.jpg",
+        "fit": "card",
+        "label": "A large gold nugget, Field Museum",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "It is about the size of a British 50 pence coin.",
+      "say": "It is about the size of a British fifty pence coin.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "The size of a 50p coin"
+      }
+    },
+    {
+      "text": "Specialists believe it is the largest gold nugget ever found in England.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "England's largest, believed",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Nobody knows how that gold got into a Shropshire field.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "How did it get there",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A dud detector found England's biggest nugget. In May 2023, about 50 detectorists met on farmland in Shropshire. One hobbyist drove over three hours and arrived an hour late. His main detector had failed, so he used an old backup. The backup's screen was fading, and he called it pretty much kaput. About 20 minutes in, the half dead machine gave a signal. Five to six inches down lay a nugget weighing 64.8 grams. It is about the size of a British 50 pence coin. Specialists believe it is the largest gold nugget ever found in England. Nobody knows how that gold got into a Shropshire field. Photo: James St. John, CC BY 2.0.",
+    "hashtags": [
+      "#goldnugget",
+      "#metaldetecting",
+      "#england",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.smithsonianmag.com/smart-news/amateur-treasure-hunter-unearths-englands-largest-gold-nugget-with-broken-metal-detector-180984041/",
+    "https://shropshirestar.com/news/local-hubs/bridgnorth/much-wenlock/2024/03/20/treasure-hunter-with-faulty-detector-strikes-gold-as-he-finds-30k-nugget-in-shropshire-hills",
+    "https://itv.com/news/westcountry/2024-03-21/man-discovers-the-largest-golden-nugget-ever-found-in-england",
+    "https://www.livescience.com/planet-earth/geology/largest-gold-nugget-ever-found-in-england-unearthed-with-faulty-metal-detector"
+  ],
+  "images": [
+    {
+      "src": "905-a-dud-detector-found-england-s-biggest-nugget-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Salwa Farwaneh Dameh",
+      "page": "https://commons.wikimedia.org/wiki/File:Native_gold_and_mineral_specimens_on_display_(2010).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "905-a-dud-detector-found-england-s-biggest-nugget-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Gold_nugget_(Australia)_4_(16848647509).jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    }
+  ]
+}

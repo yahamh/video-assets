@@ -1,0 +1,170 @@
+{
+  "id": "907-prometheus-wears-under-a-pound-of-gold",
+  "number": 907,
+  "title": "Prometheus wears under a pound of gold",
+  "style": "jewelbox",
+  "topic": "prometheus rockefeller center new york paul manship 1934 gilded bronze 18 feet 8 tons lifeguard new rochelle model gold leaf under a pound regilded autumn 2025 20,000 sheets lamb's wool ice water tree lighting december 3 sunken plaza skating rink",
+  "music": "music-907.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Prometheus wears under a pound of gold.",
+    "gold": [
+      "Prometheus",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Prometheus wears under a pound of gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Prometheus stands in front of the skating rink at Rockefeller Center.",
+      "scene": {
+        "kind": "real",
+        "src": "907-prometheus-wears-under-a-pound-of-gold-0.jpg",
+        "fit": "card",
+        "label": "Prometheus at Rockefeller Center",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Paul Manship made the 18 foot bronze statue in 1934.",
+      "say": "Paul Manship made the eighteen foot bronze statue in nineteen thirty four.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Paul Manship, 1934",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It weighs about eight tons and is covered in gold leaf.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Eight tons of bronze",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A lifeguard from New Rochelle posed for the figure.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "A lifeguard posed",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "In autumn 2025, crews stripped the old gold and gilded him again.",
+      "say": "In autumn twenty twenty five, crews stripped the old gold and gilded him again.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Gilded again, autumn 2025",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "They laid each leaf by hand and buffed it with lamb's wool.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Laid by hand",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He was ready for the Christmas tree lighting on December 3.",
+      "say": "He was ready for the Christmas tree lighting on December third.",
+      "scene": {
+        "kind": "real",
+        "src": "907-prometheus-wears-under-a-pound-of-gold-1.jpg",
+        "fit": "card",
+        "label": "The ice rink, Rockefeller Center",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Reports say the job took about 20,000 sheets of gold leaf.",
+      "say": "Reports say the job took about twenty thousand sheets of gold leaf.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "About 20,000 sheets",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "All that gold weighs just under a pound.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Just under a pound",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Prometheus wears under a pound of gold. Prometheus stands in front of the skating rink at Rockefeller Center. Paul Manship made the 18 foot bronze statue in 1934. It weighs about eight tons and is covered in gold leaf. A lifeguard from New Rochelle posed for the figure. In autumn 2025, crews stripped the old gold and gilded him again. They laid each leaf by hand and buffed it with lamb's wool. He was ready for the Christmas tree lighting on December 3. Reports say the job took about 20,000 sheets of gold leaf. All that gold weighs just under a pound.",
+    "hashtags": [
+      "#rockefellercenter",
+      "#prometheus",
+      "#goldleaf",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.rockefellercenter.com/magazine/arts-culture/prometheus-sculpture-story-rock-center/",
+    "https://en.wikipedia.org/wiki/Prometheus_(Manship)",
+    "https://www.untappedcities.com/atlas-prometheus-sculpture-rockefeller-center/",
+    "https://seppleaf.com/news",
+    "https://lauradiamonds.thejewelerblog.com/prometheus_makeover_at_rockefeller_plaza_requires_20_000_sheets_of_gold_leaf.html",
+    "https://www.newyorkwelcome.net/news/rockefeller-center-christmas-2025.htm",
+    "https://copper.org/consumers/arts/2018/december"
+  ],
+  "images": [
+    {
+      "src": "907-prometheus-wears-under-a-pound-of-gold-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Paul Manship",
+      "page": "https://commons.wikimedia.org/wiki/File:Prometheus_at_Rockefeller_Center_by_David_Shankbone.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "907-prometheus-wears-under-a-pound-of-gold-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Annanaïg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ice_skating_rink_-_Rockefeller_center.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

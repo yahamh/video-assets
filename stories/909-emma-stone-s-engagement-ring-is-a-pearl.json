@@ -1,0 +1,169 @@
+{
+  "id": "909-emma-stone-s-engagement-ring-is-a-pearl",
+  "number": 909,
+  "title": "Emma Stone's engagement ring is a pearl",
+  "style": "gouache",
+  "topic": "emma stone engagement ring pearl december 2019 instagram selfie center stone pearl not a diamond 8 millimeters untreated akoya yoshinobu kataoka tokyo designer 18 karat gold band sunken flower shaped halo small diamonds third of a carat never said why a pearl",
+  "music": "music-909.wav",
+  "piece": {
+    "piece": "pearl",
+    "tone": "white",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Emma Stone's engagement ring is a pearl.",
+    "gold": [
+      "Stone's",
+      "pearl."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Emma Stone's engagement ring is a pearl.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In December 2019, her fiance shared a selfie showing the ring.",
+      "say": "In December twenty nineteen, her fiance shared a selfie showing the ring.",
+      "scene": {
+        "kind": "real",
+        "src": "909-emma-stone-s-engagement-ring-is-a-pearl-0.jpg",
+        "fit": "card",
+        "label": "Emma Stone, Venice Film Festival",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its center stone is a pearl, not a diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A pearl, not a diamond",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The pearl is 8 millimeters wide and an untreated Akoya.",
+      "say": "The pearl is eight millimeters wide and an untreated Ah-KOY-ah.",
+      "scene": {
+        "kind": "real",
+        "src": "909-emma-stone-s-engagement-ring-is-a-pearl-1.jpg",
+        "fit": "card",
+        "label": "A pearl ring, France, 1850 to 1900",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The ring comes from the Tokyo designer Yoshinobu Kataoka.",
+      "say": "The ring comes from the Tokyo designer Yo-shee-no-boo Ka-ta-oh-ka.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A Tokyo designer",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The band is 18 karat gold, lined with tiny diamonds.",
+      "say": "The band is eighteen karat gold, lined with tiny diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "18 karat gold",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "A sunken, flower shaped halo of small diamonds surrounds the pearl.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "A flower of diamonds",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Together, those diamonds weigh about a third of a carat.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A third of a carat",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The couple has never said why they chose a pearl.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Why a pearl"
+      }
+    },
+    {
+      "text": "So the diamonds are the cast, and the pearl is the star.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "The pearl is the star",
+        "stones": 9
+      }
+    }
+  ],
+  "post": {
+    "caption": "Emma Stone's engagement ring is a pearl. In December 2019, her fiance shared a selfie showing the ring. Its center stone is a pearl, not a diamond. The pearl is 8 millimeters wide and an untreated Akoya. The ring comes from the Tokyo designer Yoshinobu Kataoka. The band is 18 karat gold, lined with tiny diamonds. A sunken, flower shaped halo of small diamonds surrounds the pearl. Together, those diamonds weigh about a third of a carat. The couple has never said why they chose a pearl. So the diamonds are the cast, and the pearl is the star.",
+    "hashtags": [
+      "#emmastone",
+      "#pearl",
+      "#engagementring",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://nationaljeweler.com/articles/7760-see-emma-stone-s-unique-pearl-engagement-ring",
+    "https://www.theknot.com/content/emma-stone-engagement-ring",
+    "https://uk.style.yahoo.com/emma-stone-engagement-ring-pearl-122100739.html",
+    "https://www.image.ie/style/16-of-the-most-unusual-celebrity-engagement-rings-383581",
+    "https://artistryingold.thejewelerblog.com/here_s_why_actress_emma_stone_s_pearl_engagement_ring_is_so_unconventional.html"
+  ],
+  "images": [
+    {
+      "src": "909-emma-stone-s-engagement-ring-is-a-pearl-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Sofia Luna Cabras",
+      "page": "https://commons.wikimedia.org/wiki/File:Emma_Stone_at_Venice_Film_Festival_for_%22Bugonia%22.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "909-emma-stone-s-engagement-ring-is-a-pearl-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown artist Unknown artist",
+      "page": "https://commons.wikimedia.org/wiki/File:Ring_(France),_1850%E2%80%931900_(CH_18325495).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
