@@ -1,0 +1,150 @@
+{
+ "id": "lesson-050-cushion-cut",
+ "series": "lesson",
+ "number": 50,
+ "title": "What a cushion cut is",
+ "topic": "cushion cut pillow cut square rounded corners old mine cut 1700s brazil india georgian victorian modern cushion early 1900s 58 facets chunky crushed ice cushion brilliant modified antique cushion halo solitaire three stone",
+ "music": "music-lesson-050.wav",
+ "hook": {
+  "text": "A cushion cut looks like a pillow.",
+  "gold": [
+   "cushion",
+   "pillow."
+  ]
+ },
+ "end": {
+  "line": "Renders made with",
+  "handle": "HeyGema"
+ },
+ "lines": [
+  {
+   "text": "A cushion cut looks like a pillow.",
+   "scene": {
+    "kind": "photo",
+    "src": "matthew-rose-render.webp",
+    "label": "A square stone in a solitaire",
+    "focus": {
+     "x": 0.5,
+     "y": 0.25,
+     "k": 1.6
+    }
+   }
+  },
+  {
+   "text": "It has a square or slightly rectangular outline with rounded corners.",
+   "scene": {
+    "kind": "title",
+    "text": "Soft corners",
+    "sub": "Square or slightly long"
+   }
+  },
+  {
+   "text": "Its ancestor is the old mine cut, from the 1700s.",
+   "say": "Its ancestor is the old mine cut, from the seventeen hundreds.",
+   "scene": {
+    "kind": "title",
+    "text": "1700s",
+    "sub": "The old mine cut"
+   }
+  },
+  {
+   "text": "That name comes from the old diamond mines of Brazil and India.",
+   "scene": {
+    "kind": "title",
+    "text": "Old mines",
+    "sub": "Brazil and India"
+   }
+  },
+  {
+   "text": "Cutters refined it in the early 1900s into the modern cushion.",
+   "say": "Cutters refined it in the early nineteen hundreds into the modern cushion.",
+   "scene": {
+    "kind": "title",
+    "text": "Early 1900s",
+    "sub": "The modern cushion"
+   }
+  },
+  {
+   "text": "A modern cushion has about 58 facets, and often more.",
+   "say": "A modern cushion has about fifty eight facets, and often more.",
+   "scene": {
+    "kind": "title",
+    "text": "About 58",
+    "sub": "Facets, often more"
+   }
+  },
+  {
+   "text": "A chunky cushion gives big, bold flashes of light.",
+   "scene": {
+    "kind": "title",
+    "text": "Chunky",
+    "sub": "Big, bold flashes"
+   }
+  },
+  {
+   "text": "A crushed ice cushion gives many tiny twinkles instead.",
+   "scene": {
+    "kind": "title",
+    "text": "Crushed ice",
+    "sub": "Many tiny twinkles"
+   }
+  },
+  {
+   "text": "Most cushion engagement rings are halos, solitaires or three-stone rings.",
+   "scene": {
+    "kind": "photo",
+    "src": "cad-render.webp",
+    "label": "A solitaire setting",
+    "focus": {
+     "x": 0.5,
+     "y": 0.2,
+     "k": 1.4
+    }
+   }
+  },
+  {
+   "text": "So a cushion is a soft-cornered square with two kinds of sparkle.",
+   "scene": {
+    "kind": "title",
+    "text": "Pillow of light",
+    "sub": "Chunky or crushed ice"
+   }
+  },
+  {
+   "text": "A render lets a client see the cut before anything is made.",
+   "scene": {
+    "kind": "compare",
+    "before": "matthew-rose-input.webp",
+    "after": "matthew-rose-render.webp",
+    "beforeLabel": "3D file",
+    "afterLabel": "Render"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "Jewelry render basics: what a cushion cut is",
+  "caption": "A cushion cut has a square or slightly rectangular outline with rounded corners, like a pillow. It descends from the old mine cut of the 1700s and was refined into the modern cushion in the early 1900s. A modern cushion has about 58 facets, and often more, and it comes in two looks: chunky, with big bold flashes, and crushed ice, with many tiny twinkles. The renders in this video were made with HeyGema.",
+  "hashtags": [
+   "#jewelrymaking",
+   "#cushioncut",
+   "#diamondcuts",
+   "#jewelrydesign",
+   "#jewelryrendering"
+  ]
+ },
+ "sources": [
+  "https://4cs.gia.edu/blog/cushion-cut-diamond-old-new-classic/",
+  "https://4cs.gia.edu/?p=8685",
+  "https://en.wikipedia.org/wiki/Diamond_cut",
+  "https://skyjems.ca/pages/encyclopedia-old-mine-cut",
+  "https://www.jckonline.com/magazine-article/replacing-diamonds-in-antique-and-estate-jewelry/",
+  "https://americangemsociety.org/celebrating-cushion-cut",
+  "https://www.gemsociety.org/article/history-cushion-cut-diamonds",
+  "https://www.gemsociety.org/article/cushion-cut-diamonds/",
+  "https://www.whiteflash.com/diamond-education/cushion-cut-diamonds",
+  "https://www.whiteflash.com/diamond-education/crushed-ice-diamonds/",
+  "https://www.sothebys.com/en/articles/luxury-buyers-guide-cushion-cut-diamond",
+  "https://www.bluenile.com/blog/diamonds-jewelry/what-is-a-cushion-cut-diamond",
+  "https://www.helzberg.com/blog/trends-traditions/everything-to-know-cushion-cut-diamonds-old-mine-cut-modern.html"
+ ]
+}
