@@ -1,0 +1,159 @@
+{
+  "id": "895-ireland-s-halloween-cake-hides-a-ring",
+  "number": 895,
+  "title": "Ireland's Halloween cake hides a ring",
+  "style": "jewelbox",
+  "topic": "barmbrack irish halloween fruit loaf hides ring marry within the year pea no wedding coin wealth rag poverty button stay single blindfold game three saucers bairin breac speckled loaf bakers dropped other charms food safety only the ring remains",
+  "music": "music-895.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "pink",
+    "cut": "cushion",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "Ireland's Halloween cake hides a ring.",
+    "gold": [
+      "Halloween",
+      "ring."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Ireland's Halloween cake hides a ring.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Barmbrack is an Irish fruit loaf eaten at Halloween.",
+      "scene": {
+        "kind": "real",
+        "src": "895-ireland-s-halloween-cake-hides-a-ring-0.jpg",
+        "fit": "card",
+        "label": "Barmbrack, a Halloween loaf",
+        "credit": "Photo: Sinead Davies, CC BY 4.0"
+      },
+      "hold": 0.8
+    },
+    {
+      "text": "Whoever found the ring was said to marry within the year.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A ring means a wedding",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "A pea in your slice meant no wedding that year.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "A pea means no wedding",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A coin promised wealth and a rag promised poverty.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A coin and a rag",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A button meant you would stay single.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "A button means single"
+      }
+    },
+    {
+      "text": "The Irish name is bairin breac, meaning speckled loaf.",
+      "say": "The Irish name is BAR-een BRACK, meaning speckled loaf.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A speckled loaf",
+        "stones": 9
+      }
+    },
+    {
+      "text": "A blindfold game used three saucers, and the ring's saucer meant marriage.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Three saucers, blindfolded"
+      }
+    },
+    {
+      "text": "Today, bakers have dropped the other charms from shop brack.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "The other charms are gone",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Food safety is the reason given, so only the ring remains.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Only the ring remains",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Ireland's Halloween cake hides a ring. Barmbrack is an Irish fruit loaf eaten at Halloween. Whoever found the ring was said to marry within the year. A pea in your slice meant no wedding that year. A coin promised wealth and a rag promised poverty. A button meant you would stay single. The Irish name is bairin breac, meaning speckled loaf. A blindfold game used three saucers, and the ring's saucer meant marriage. Today, bakers have dropped the other charms from shop brack. Food safety is the reason given, so only the ring remains. Photo: Sinead Davies, CC BY 4.0.",
+    "hashtags": [
+      "#barmbrack",
+      "#halloween",
+      "#irishtradition",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Barmbrack",
+    "https://www.irishtimes.com/life-and-style/food-and-drink/now-we-know-what-s-so-spooky-about-barmbrack-1.3267009",
+    "https://www.rte.ie/lifestyle/food/2025/1022/1539921-ring-pea-stick-rag-the-history-of-barmbracks-and-their-charms",
+    "https://www.farmersjournal.ie/folklore-barnbracks-charms-and-risque-blindfolding-788478",
+    "https://duchas.ie/en/cbes/4921824/4909486"
+  ],
+  "images": [
+    {
+      "src": "895-ireland-s-halloween-cake-hides-a-ring-0.jpg",
+      "license": "CC BY 4.0",
+      "cls": "by",
+      "artist": "Sinead Davies",
+      "page": "https://commons.wikimedia.org/wiki/File:Barmbrack_in_section.png",
+      "credit": "Photo: Sinead Davies, CC BY 4.0"
+    }
+  ]
+}

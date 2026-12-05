@@ -1,0 +1,153 @@
+{
+  "id": "888-a-dog-wore-seth-meyers-s-engagement-ring",
+  "number": 888,
+  "title": "A dog wore Seth Meyers's engagement ring",
+  "style": "gouache",
+  "topic": "seth meyers proposal engagement ring tied bow collar italian greyhound frisbee 2013 dated five years paris birthday trip prague passport seine girlfriend late home jimmy fallon august 2013 late night",
+  "music": "music-888.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "morganite",
+    "cut": "cushion",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "A dog wore Seth Meyers's engagement ring.",
+    "gold": [
+      "dog",
+      "ring."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A dog wore Seth Meyers's engagement ring.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Seth Meyers dated his future wife for about five years.",
+      "scene": {
+        "kind": "real",
+        "src": "888-a-dog-wore-seth-meyers-s-engagement-ring-0.jpg",
+        "fit": "card",
+        "label": "Seth Meyers on Late Night",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "For her birthday, he suggested Prague, and she chose Paris.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Prague or Paris",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Her friends had told her a Paris trip meant a proposal.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A trip that means a proposal",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He went without a ring, and his passport fell by the Seine.",
+      "scene": {
+        "kind": "real",
+        "src": "888-a-dog-wore-seth-meyers-s-engagement-ring-1.jpg",
+        "fit": "card",
+        "label": "The Pont des Arts, painted",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 2013, he tied the ring in a bow on Frisbee's collar.",
+      "say": "In twenty thirteen, he tied the ring in a bow on Frisbee's collar.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "metal": "yellow",
+        "label": "A ring tied in a bow",
+        "stone": "diamond",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Frisbee was their Italian greyhound, and his girlfriend was late home.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A late girlfriend",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "He waited with the dog and worried it might eat the ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A worried wait",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "She said yes, and he told Jimmy Fallon the story that August.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "He told it to Fallon",
+        "cut": "round"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A dog wore Seth Meyers's engagement ring. Seth Meyers dated his future wife for about five years. For her birthday, he suggested Prague, and she chose Paris. Her friends had told her a Paris trip meant a proposal. He went without a ring, and his passport fell by the Seine. In 2013, he tied the ring in a bow on Frisbee's collar. Frisbee was their Italian greyhound, and his girlfriend was late home. He waited with the dog and worried it might eat the ring. She said yes, and he told Jimmy Fallon the story that August.",
+    "hashtags": [
+      "#sethmeyers",
+      "#engagementring",
+      "#proposal",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://nbc.com/nbc-insider/seth-meyers-wife-alexi-ashe-proposal-story",
+    "https://uk.news.yahoo.com/seth-meyers-wife-alexi-ashe-020000063.html",
+    "https://scrapsfromtheloft.com/comedy/seth-meyers-lobby-baby-transcript/"
+  ],
+  "images": [
+    {
+      "src": "888-a-dog-wore-seth-meyers-s-engagement-ring-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "The White House",
+      "page": "https://commons.wikimedia.org/wiki/File:Joe_Biden_appears_on_Late_Night_With_Seth_Meyers_alongside_Amy_Poehler_(cropped).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "888-a-dog-wore-seth-meyers-s-engagement-ring-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Didier Descouens",
+      "page": "https://commons.wikimedia.org/wiki/File:Bemberg_Fondation_Toulouse_-_Paris,_le_pont_des_Arts_-_Stanislas_Lepine_-_(1878-1883)_Inv.2067_39.5x56.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

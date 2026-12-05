@@ -1,0 +1,170 @@
+{
+  "id": "887-tiffany-s-atlas-statue-is-made-of-wood",
+  "number": 887,
+  "title": "Tiffany's Atlas statue is made of wood",
+  "style": "deco",
+  "topic": "tiffany atlas statue wood fir painted weathered bronze nine feet tall henry frederick metzler ship figureheads carver master clock four feet across 550 broadway 1850s union square 37th street 1905 building no tiffany name 57th street 1940 fifth avenue landmark",
+  "music": "music-887.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "ruby",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Tiffany's Atlas statue is made of wood.",
+    "gold": [
+      "Atlas",
+      "wood."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Tiffany's Atlas statue is made of wood.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In the 1850s, Tiffany set a nine-foot Atlas above its store door.",
+      "say": "In the eighteen fifties, Tiffany set a nine foot Atlas above its store door.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A nine-foot Atlas"
+      }
+    },
+    {
+      "text": "He shoulders a clock about four feet across.",
+      "scene": {
+        "kind": "real",
+        "src": "887-tiffany-s-atlas-statue-is-made-of-wood-0.jpg",
+        "fit": "card",
+        "label": "Atlas at 727 Fifth Avenue",
+        "credit": "Photo: Meg Lessard, CC BY 2.0"
+      }
+    },
+    {
+      "text": "The statue was built to carry the store's master clock.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "The master clock",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Henry Frederick Metzler, a maker of ship figureheads, carved him.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "A ship figurehead carver",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The wood is fir, painted to look like weathered bronze.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Fir, painted as bronze",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "He moved with the store to Union Square, then 37th Street.",
+      "say": "He moved with the store to Union Square, then thirty seventh Street.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Union Square, then 37th St",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The 1905 building on 37th Street had no Tiffany name on it.",
+      "say": "The nineteen oh five building on thirty seventh Street had no Tiffany name on it.",
+      "scene": {
+        "kind": "real",
+        "src": "887-tiffany-s-atlas-statue-is-made-of-wood-1.jpg",
+        "fit": "card",
+        "label": "Tiffany & Co., 37th St, 1911",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Only Atlas and his clock marked the front.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Only Atlas marked the front",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Since 1940, he has stood over the door at 57th Street.",
+      "say": "Since nineteen forty, he has stood over the door at fifty seventh Street.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Since 1940",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Tiffany's Atlas statue is made of wood. In the 1850s, Tiffany set a nine-foot Atlas above its store door. He shoulders a clock about four feet across. The statue was built to carry the store's master clock. Henry Frederick Metzler, a maker of ship figureheads, carved him. The wood is fir, painted to look like weathered bronze. He moved with the store to Union Square, then 37th Street. The 1905 building on 37th Street had no Tiffany name on it. Only Atlas and his clock marked the front. Since 1940, he has stood over the door at 57th Street. Photo: Meg Lessard, CC BY 2.0.",
+    "hashtags": [
+      "#tiffany",
+      "#atlas",
+      "#newyorkcity",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://s-media.nyc.gov/agencies/lpc/lp/1624.pdf",
+    "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/78001886_text",
+    "https://press.tiffany.com/?p=6435",
+    "https://press.tiffany.com/the-collections/atlas/",
+    "https://en.wikipedia.org/wiki/Tiffany_%26_Co._Building",
+    "https://daytoninmanhattan.blogspot.com/2011/01/tiffany-cos-1853-atlas-clock.html?m=1",
+    "https://sohobroadway.org/?p=11973"
+  ],
+  "images": [
+    {
+      "src": "887-tiffany-s-atlas-statue-is-made-of-wood-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Meg Lessard",
+      "page": "https://commons.wikimedia.org/wiki/File:Clock_Tiffany_%26_Company_Building.jpg",
+      "credit": "Photo: Meg Lessard, CC BY 2.0"
+    },
+    {
+      "src": "887-tiffany-s-atlas-statue-is-made-of-wood-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Fifth_Avenue,_East_38th_St.,_East_37th_St,_New_York_1911.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

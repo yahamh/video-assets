@@ -1,0 +1,165 @@
+{
+  "id": "890-thailand-s-crown-weighs-sixteen-pounds",
+  "number": 890,
+  "title": "Thailand's crown weighs sixteen pounds",
+  "style": "deco",
+  "topic": "thailand great crown of victory phra maha phichai mongkut rama i gold red green enamel tiers spire 7.3 kilograms 16 pounds rama iv diamond added top king puts it on his own head chief brahmin presents burden of duty coronation regalia",
+  "music": "music-890.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Thailand's crown weighs sixteen pounds.",
+    "gold": [
+      "crown",
+      "sixteen"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Thailand's crown weighs sixteen pounds.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It is called the Great Crown of Victory.",
+      "scene": {
+        "kind": "real",
+        "src": "890-thailand-s-crown-weighs-sixteen-pounds-0.jpg",
+        "fit": "card",
+        "label": "Royal regalia of Thailand",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was made of gold in the reign of Rama I.",
+      "say": "It was made of gold in the reign of Rama the First.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Made under Rama the First",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "The gold is decorated with red and green enamel.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Red and green enamel",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "It rises in tiers like a tall cone, ending in a spire.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Tiers up to a spire",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The whole crown weighs 7.3 kilograms, about 16 pounds.",
+      "say": "The whole crown weighs seven point three kilograms, about sixteen pounds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "7.3 kilograms"
+      }
+    },
+    {
+      "text": "Rama IV added a large diamond to the plain gold top.",
+      "say": "Rama the Fourth added a large diamond to the plain gold top.",
+      "scene": {
+        "kind": "real",
+        "src": "890-thailand-s-crown-weighs-sixteen-pounds-1.jpg",
+        "fit": "card",
+        "label": "King Mongkut, 1865",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Since his reign, the king has put it on his own head.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "The king crowns himself"
+      }
+    },
+    {
+      "text": "The chief Brahmin presents it to him first.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Presented first",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The weight is meant to remind a king of his duty.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "The weight of duty",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Thailand's crown weighs sixteen pounds. It is called the Great Crown of Victory. It was made of gold in the reign of Rama I. The gold is decorated with red and green enamel. It rises in tiers like a tall cone, ending in a spire. The whole crown weighs 7.3 kilograms, about 16 pounds. Rama IV added a large diamond to the plain gold top. Since his reign, the king has put it on his own head. The chief Brahmin presents it to him first. The weight is meant to remind a king of his duty.",
+    "hashtags": [
+      "#thailand",
+      "#royalcrown",
+      "#coronation",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Great_Crown_of_Victory",
+    "https://en.tempo.co/amp/1201229/royal-instruments-for-thai-kings-coronation",
+    "https://bangkokpost.com/specials/royal-coronation/royal_regalia.php",
+    "https://thailex.info/THAILEX/THAILEXENG/lexicon/Great%20Crown%20of%20Victory.htm",
+    "https://bangkokpost.com/thailand/general/1645900/royal-regalia-items-to-be-presented-to-hm-the-king"
+  ],
+  "images": [
+    {
+      "src": "890-thailand-s-crown-weighs-sixteen-pounds-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Royal Society of Thailand",
+      "page": "https://commons.wikimedia.org/wiki/File:Regalia_of_Thailand.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "890-thailand-s-crown-weighs-sixteen-pounds-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Thomson (1837–1921)",
+      "page": "https://commons.wikimedia.org/wiki/File:King_Mongkut_in_Royal_Regalia_Photo_J_Thomson_1865.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
