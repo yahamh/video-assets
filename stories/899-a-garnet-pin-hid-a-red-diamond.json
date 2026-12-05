@@ -1,0 +1,165 @@
+{
+  "id": "899-a-garnet-pin-hid-a-red-diamond",
+  "number": 899,
+  "title": "A garnet pin hid a red diamond",
+  "style": "deco",
+  "topic": "deyoung red diamond smithsonian boston jeweler sydney deyoung old estate pin garnet assumed too good tested red diamond 5.03 carats modified round brilliant vault never offered for sale bequeathed national gem collection 1987 permanent display february 1988 third largest known red diamond",
+  "music": "music-899.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "ruby",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A garnet pin hid a red diamond.",
+    "gold": [
+      "garnet",
+      "diamond."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A garnet pin hid a red diamond.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Boston jeweler Sydney DeYoung bought an old estate pin around 1940.",
+      "say": "Boston jeweler Sydney DeYoung bought an old estate pin around nineteen forty.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "An old estate pin"
+      }
+    },
+    {
+      "text": "Everyone assumed its dark red stone was a garnet.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Everyone assumed garnet",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "DeYoung felt the stone was too good for the pin.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Too good for the pin",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "It turned out to be a red diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "It was a red diamond",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "It weighs 5.03 carats, with a modified round brilliant cut.",
+      "say": "It weighs five point oh three carats, with a modified round brilliant cut.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "5.03 carats",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "He took it from the pin and kept it in a vault.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Kept in a vault",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "He never offered it for sale, and left it to the Smithsonian.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Left to the Smithsonian"
+      }
+    },
+    {
+      "text": "It joined the National Gem Collection in 1987.",
+      "say": "It joined the National Gem Collection in nineteen eighty seven.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Joined the collection, 1987",
+        "stones": 9
+      }
+    },
+    {
+      "text": "It went on permanent display in February 1988.",
+      "say": "It went on permanent display in February nineteen eighty eight.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Permanent display, 1988"
+      }
+    },
+    {
+      "text": "It is the third largest known red diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Third largest red diamond",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A garnet pin hid a red diamond. Boston jeweler Sydney DeYoung bought an old estate pin around 1940. Everyone assumed its dark red stone was a garnet. DeYoung felt the stone was too good for the pin. It turned out to be a red diamond. It weighs 5.03 carats, with a modified round brilliant cut. He took it from the pin and kept it in a vault. He never offered it for sale, and left it to the Smithsonian. It joined the National Gem Collection in 1987. It went on permanent display in February 1988. It is the third largest known red diamond.",
+    "hashtags": [
+      "#deyoungred",
+      "#reddiamond",
+      "#smithsonian",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/DeYoung_Red_Diamond",
+    "https://naturalhistory.si.edu/explore/collections/geogallery/10002791",
+    "https://siarchives.si.edu/collections/siris_sic_2060",
+    "https://siarchives.si.edu/collections/siris_sic_9068",
+    "https://artsandculture.google.com/asset/deyoung-red-diamond/gwFHRqdMRnisvA?hl=en",
+    "https://www.barclaysjewelry.com/blogs/our-blog/birthstone-feature-scarf-pin-garnet-turns-out-to-be-priceless-red-diamond"
+  ],
+  "images": [],
+  "no_real_image": "no free picture of the DeYoung Red Diamond: the only photo on Wikimedia Commons is CC BY-SA, so the story uses drawn pieces only"
+}

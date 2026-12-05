@@ -1,0 +1,163 @@
+{
+  "id": "902-this-topaz-weighs-about-ten-pounds",
+  "number": 902,
+  "title": "This topaz weighs about ten pounds",
+  "style": "deco",
+  "topic": "american golden topaz smithsonian 22892 carats about ten pounds 172 facets river worn cobble minas gerais brazil 26 pounds leon agee two years heaviest faceted gem on record 1988 brazilian princess new york 1500 carats hall of gems may 1988",
+  "music": "music-902.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "topaz",
+    "cut": "emerald",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "This topaz weighs about ten pounds.",
+    "gold": [
+      "topaz",
+      "pounds."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This topaz weighs about ten pounds.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It is called the American Golden Topaz.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "The American Golden Topaz"
+      }
+    },
+    {
+      "text": "It weighs about 22,900 carats and has 172 facets.",
+      "say": "It weighs about twenty two thousand nine hundred carats and has one hundred seventy two facets.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "172 facets",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It was cut from a river worn cobble from Minas Gerais, Brazil.",
+      "say": "It was cut from a river worn cobble from MEE-nahs zheh-RYES, Brazil.",
+      "scene": {
+        "kind": "real",
+        "src": "902-this-topaz-weighs-about-ten-pounds-0.jpg",
+        "fit": "card",
+        "label": "Rough topaz crystals",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The rough stone weighed about 26 pounds.",
+      "say": "The rough stone weighed about twenty six pounds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Rough: about 26 pounds",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "A cutter named Leon Agee spent about two years on it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Two years of cutting",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "In 1988, it became the heaviest faceted gem on record.",
+      "say": "In nineteen eighty eight, it became the heaviest faceted gem on record.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Heaviest faceted gem, 1988",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It beat New York's Brazilian Princess topaz by over 1,500 carats.",
+      "say": "It beat New York's Brazilian Princess topaz by over fifteen hundred carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Over 1,500 carats more"
+      }
+    },
+    {
+      "text": "It was dedicated in the Smithsonian's Hall of Gems in May 1988.",
+      "say": "It was dedicated in the Smithsonian's Hall of Gems in May nineteen eighty eight.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "The Hall of Gems, 1988",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "It is kept in the Smithsonian's natural history museum in Washington.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Kept at the Smithsonian",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This topaz weighs about ten pounds. It is called the American Golden Topaz. It weighs about 22,900 carats and has 172 facets. It was cut from a river worn cobble from Minas Gerais, Brazil. The rough stone weighed about 26 pounds. A cutter named Leon Agee spent about two years on it. In 1988, it became the heaviest faceted gem on record. It beat New York's Brazilian Princess topaz by over 1,500 carats. It was dedicated in the Smithsonian's Hall of Gems in May 1988. It is kept in the Smithsonian's natural history museum in Washington.",
+    "hashtags": [
+      "#topaz",
+      "#smithsonian",
+      "#gemstone",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://naturalhistory.si.edu/explore/collections/geogallery/10002803",
+    "https://naturalhistory.si.edu/object/nmnhmineralsciences_1007281",
+    "https://en.wikipedia.org/wiki/American_Golden_Topaz",
+    "https://www.spokesman.com/stories/1997/mar/09/the-beast-a-cut-above-other-gems-record-topaz",
+    "https://gia.edu/gems-gemology/spring-1988-faceting-large-stones-gray"
+  ],
+  "images": [
+    {
+      "src": "902-this-topaz-weighs-about-ten-pounds-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Darla Sondrol",
+      "page": "https://commons.wikimedia.org/wiki/File:Topaz_(GeoDIL_number_-_2530).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "901-toronto-s-bank-towers-have-gold-windows",
+  "number": 901,
+  "title": "Toronto's bank towers have gold windows",
+  "style": "jewelbox",
+  "topic": "royal bank plaza toronto two office towers royal bank of canada 1976 1979 14000 windows glass colored with 24 karat gold 2500 ounces reported 71 kilograms meant to cut heating bills gold bronze glass sunlight wzmh",
+  "music": "music-901.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "emerald",
+    "cut": "emerald",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Toronto's bank towers have gold windows.",
+    "gold": [
+      "bank",
+      "gold"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Toronto's bank towers have gold windows.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Royal Bank Plaza is two office towers in downtown Toronto.",
+      "scene": {
+        "kind": "real",
+        "src": "901-toronto-s-bank-towers-have-gold-windows-0.jpg",
+        "fit": "card",
+        "label": "Royal Bank Plaza, Toronto",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They were built for the Royal Bank of Canada.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Built for a bank"
+      }
+    },
+    {
+      "text": "The north tower dates from 1976, the south tower from 1979.",
+      "say": "The north tower dates from nineteen seventy six, the south tower from nineteen seventy nine.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "1976 and 1979",
+        "stones": 9
+      }
+    },
+    {
+      "text": "The glass is colored with real 24 karat gold.",
+      "say": "The glass is colored with real twenty four karat gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Colored with 24 karat gold"
+      }
+    },
+    {
+      "text": "Together, the two towers have about 14,000 windows.",
+      "say": "Together, the two towers have about fourteen thousand windows.",
+      "scene": {
+        "kind": "real",
+        "src": "901-toronto-s-bank-towers-have-gold-windows-1.jpg",
+        "fit": "card",
+        "label": "The gold glass, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      },
+      "hold": 0.6
+    },
+    {
+      "text": "The gold was meant to help cut heating bills.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Meant to cut heating bills",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "In sunlight, the glass glows a gold bronze.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "A gold bronze glow",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Reports put the gold in all that glass at 2,500 ounces.",
+      "say": "Reports put the gold in all that glass at twenty five hundred ounces.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "A reported 2,500 ounces",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "That is about 71 kilograms of gold.",
+      "say": "That is about seventy one kilograms of gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "About 71 kilograms"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Toronto's bank towers have gold windows. Royal Bank Plaza is two office towers in downtown Toronto. They were built for the Royal Bank of Canada. The north tower dates from 1976, the south tower from 1979. The glass is colored with real 24 karat gold. Together, the two towers have about 14,000 windows. The gold was meant to help cut heating bills. In sunlight, the glass glows a gold bronze. Reports put the gold in all that glass at 2,500 ounces. That is about 71 kilograms of gold.",
+    "hashtags": [
+      "#toronto",
+      "#royalbankplaza",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Royal_Bank_Plaza",
+    "https://www.canadacool.com/location/toronto-gold-towers/",
+    "https://www.blogto.com/real-estate-toronto/2021/09/toronto-complex-sale-over-56-million-gold-built-its-windows/",
+    "https://thespaces.com/a-gold-clad-toronto-skyscraper-is-asking-for-1bn/",
+    "https://www.archiseek.com/?p=9406",
+    "https://www.shorpy.com/node/19534"
+  ],
+  "images": [
+    {
+      "src": "901-toronto-s-bank-towers-have-gold-windows-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Ibagli",
+      "page": "https://commons.wikimedia.org/wiki/File:Royal_Bank_Plaza_(1).JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "901-toronto-s-bank-towers-have-gold-windows-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Ibagli",
+      "page": "https://commons.wikimedia.org/wiki/File:Royal_Bank_Plaza_(2).JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
