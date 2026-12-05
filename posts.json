@@ -12064,14 +12064,24 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=992662770206518",
+      "instagram": "https://www.instagram.com/reel/Dgk4OrWBRQl/",
+      "youtube": "https://www.youtube.com/watch?v=jILdi1odT-c"
+    }
   },
   "870-goldfinger-s-fort-knox-was-invented": {
     "at": "2026-12-05T18:30:00Z",
     "zernio_id": "6b1301fa46b76fd3fa44dcdf",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/Dgk7bewh4XW/"
+    }
   },
   "871-caesar-gave-venus-a-pearl-breastplate": {
     "at": "2026-12-05T19:00:00Z",
@@ -12080,7 +12090,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1681789803601312",
+      "instagram": "https://www.instagram.com/reel/Dgk-8OKtgKH/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7715897179440811282"
+    }
   },
   "872-victoria-s-gold-coin-cast-her-as-una": {
     "at": "2026-12-05T19:30:00Z",
@@ -12088,14 +12104,23 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1144913661750621",
+      "instagram": "https://www.instagram.com/reel/DglCRx7BmJM/"
+    }
   },
   "873-the-panthers-ring-apologizes-to-no-one": {
     "at": "2026-12-05T20:00:00Z",
     "zernio_id": "6b13020c46b76fd3fa44dd5f",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DglF0d-hWxa/"
+    }
   },
   "874-the-queen-s-pearls-arrived-in-a-shell": {
     "at": "2026-12-05T20:30:00Z",
@@ -12105,7 +12130,14 @@
       "instagram",
       "tiktok",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1157698563784921",
+      "instagram": "https://www.instagram.com/reel/DglJK-TO0TV/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7715920237962759444",
+      "youtube": "https://www.youtube.com/watch?v=-v1CPWHthzk"
+    }
   },
   "875-sacagawea-s-gold-dollars-orbited-earth": {
     "at": "2026-12-05T21:00:00Z",
@@ -12113,7 +12145,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1701113168279798",
+      "instagram": "https://www.instagram.com/reel/DglMvpwuzE4/"
+    }
   },
   "876-keats-s-engagement-ring-was-cheap": {
     "at": "2026-12-05T21:30:00Z",
@@ -12121,7 +12158,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1739474704273373",
+      "instagram": "https://www.instagram.com/reel/DglQAwVipuF/"
+    }
   },
   "877-diana-s-brooch-became-a-pearl-clasp": {
     "at": "2026-12-05T22:00:00Z",
@@ -13187,6 +13229,13 @@
   "lesson-049-flush-setting": {
     "at": "2026-12-11T16:00:00Z",
     "zernio_id": "6b13383a58592cbfe2cb260c",
+    "platforms": [
+      "youtube"
+    ]
+  },
+  "lesson-050-cushion-cut": {
+    "at": "2026-12-12T16:00:00Z",
+    "zernio_id": "6b148c73abe61d1d0abf5388",
     "platforms": [
       "youtube"
     ]
