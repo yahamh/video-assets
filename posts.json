@@ -12171,7 +12171,12 @@
     "platforms": [
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "partial",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DglTmgtzCHf/",
+      "tiktok": "failed: You have created too many posts in the last 24 hours via the API. Please try posting directly in the TikTok app or wait before posting again."
+    }
   },
   "878-the-smithsonian-began-as-gold-sovereigns": {
     "at": "2026-12-05T22:30:00Z",
@@ -12179,7 +12184,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1684169066415595",
+      "instagram": "https://www.instagram.com/reel/DglW8ufBKuw/"
+    }
   },
   "879-augusta-s-lone-palm-won-a-ring": {
     "at": "2026-12-05T23:00:00Z",
@@ -12188,7 +12198,13 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1217477610936115",
+      "instagram": "https://www.instagram.com/reel/DglafG6pw2h/",
+      "youtube": "https://www.youtube.com/watch?v=nsuNaMojC6s"
+    }
   },
   "880-queen-mother-s-necklace-came-with-a-note": {
     "at": "2026-12-05T23:30:00Z",
@@ -12464,6 +12480,81 @@
     "at": "2026-12-06T20:00:00Z",
     "zernio_id": "6b14509441888bfc2c8e10f5",
     "platforms": [
+      "instagram"
+    ]
+  },
+  "914-nome-s-gold-was-free-on-the-beach": {
+    "at": "2026-12-06T20:30:00Z",
+    "zernio_id": "6b149eda10320d0d8c81a4f1",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok",
+      "youtube"
+    ]
+  },
+  "915-katy-perry-s-record-grill-was-only-borrowed": {
+    "at": "2026-12-06T21:00:00Z",
+    "zernio_id": "6b149edfca09b2e626a7c4da",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "916-catherine-the-great-owned-a-sleeping-lion": {
+    "at": "2026-12-06T21:30:00Z",
+    "zernio_id": "6b149ee613bacdefba6b6550",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "917-this-diamond-was-headed-for-industrial-chips": {
+    "at": "2026-12-06T22:00:00Z",
+    "zernio_id": "6b149eed917cbca2feeb3726",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "918-rolex-s-name-came-from-a-genie": {
+    "at": "2026-12-06T22:30:00Z",
+    "zernio_id": "6b149ef4ca09b2e626a7c53d",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "919-the-pope-s-golden-rose-holds-perfume": {
+    "at": "2026-12-06T23:00:00Z",
+    "zernio_id": "6b149efaca09b2e626a7c56c",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "youtube"
+    ]
+  },
+  "920-a-comet-gave-this-opal-its-name": {
+    "at": "2026-12-06T23:30:00Z",
+    "zernio_id": "6b149f00917cbca2feeb3766",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  "921-a-boxer-s-nickname-named-this-gold-city": {
+    "at": "2026-12-07T00:00:00Z",
+    "zernio_id": "6b149f07ca09b2e626a7c597",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "922-a-holiday-snorkel-found-a-record-pearl": {
+    "at": "2026-12-07T00:30:00Z",
+    "zernio_id": "6b149f0c95763ec185501cdc",
+    "platforms": [
+      "facebook",
       "instagram"
     ]
   },
