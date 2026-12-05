@@ -1,0 +1,166 @@
+{
+  "id": "921-a-boxer-s-nickname-named-this-gold-city",
+  "number": 921,
+  "title": "A boxer's nickname named this gold city",
+  "style": "gouache",
+  "topic": "bendigo victoria australia gold rush william abednego thompson prizefighter bendy abednego heavyweight champion of england 1839 sheep runs creek 1851 sandhurst 25 million ounces 1954 city 100,000",
+  "music": "music-921.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "citrine",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A boxer's nickname named this gold city.",
+    "gold": [
+      "boxer's",
+      "city."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A boxer's nickname named this gold city.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "English boxer William Thompson was nicknamed Bendigo, a twist on Abednego.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A boxer named Bendigo",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "He won the heavyweight championship of England in February 1839.",
+      "say": "He won the heavyweight championship of England in February eighteen thirty nine.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Champion of England"
+      }
+    },
+    {
+      "text": "The accepted story says a man on Australia's sheep runs borrowed it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A nickname travels",
+        "stones": 9
+      }
+    },
+    {
+      "text": "He fought like the English champion, so the name stuck.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "He fought like a champion"
+      }
+    },
+    {
+      "text": "The creek where he worked became known as Bendigo's Creek.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Bendigo's Creek",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "In 1851, gold was found on that creek.",
+      "say": "In eighteen fifty one, gold was found on that creek.",
+      "scene": {
+        "kind": "real",
+        "src": "921-a-boxer-s-nickname-named-this-gold-city-0.jpg",
+        "fit": "card",
+        "label": "Sketch map of the Bendigo goldfield",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The town that grew there was first called Sandhurst, then Bendigo.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Sandhurst, then Bendigo",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Between 1851 and 1954, it yielded about 25 million ounces of gold.",
+      "say": "Between eighteen fifty one and nineteen fifty four, it yielded about twenty five million ounces of gold.",
+      "scene": {
+        "kind": "real",
+        "src": "921-a-boxer-s-nickname-named-this-gold-city-1.jpg",
+        "fit": "card",
+        "label": "A gold nugget, 1850s engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a city of about 100,000 carries a boxer's nickname.",
+      "say": "So a city of about a hundred thousand carries a boxer's nickname.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A city and a nickname",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A boxer's nickname named this gold city. English boxer William Thompson was nicknamed Bendigo, a twist on Abednego. He won the heavyweight championship of England in February 1839. The accepted story says a man on Australia's sheep runs borrowed it. He fought like the English champion, so the name stuck. The creek where he worked became known as Bendigo's Creek. In 1851, gold was found on that creek. The town that grew there was first called Sandhurst, then Bendigo. Between 1851 and 1954, it yielded about 25 million ounces of gold. So a city of about 100,000 carries a boxer's nickname.",
+    "hashtags": [
+      "#bendigo",
+      "#goldrush",
+      "#australia",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bendigo",
+    "https://www.ebsco.com/research-starters/sports-and-leisure/bendigo-australia",
+    "https://en.wikipedia.org/wiki/William_Thompson_(boxer)",
+    "https://collections.museumsvictoria.com.au/articles/2316"
+  ],
+  "images": [
+    {
+      "src": "921-a-boxer-s-nickname-named-this-gold-city-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "William Sandbach",
+      "page": "https://commons.wikimedia.org/wiki/File:Golden_Square_at_the_end_of_1851.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "921-a-boxer-s-nickname-named-this-gold-city-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Samuel Sidney",
+      "page": "https://commons.wikimedia.org/wiki/File:A_nugget_of_gold.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

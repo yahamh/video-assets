@@ -1,0 +1,163 @@
+{
+  "id": "916-catherine-the-great-owned-a-sleeping-lion",
+  "number": 916,
+  "title": "Catherine the Great owned a sleeping lion",
+  "style": "jewelbox",
+  "topic": "sleeping lion pearl catherine the great lumpy baroque pearl 120 grams chinese waters 1700s dutch merchant batavia 1778 amsterdam auction st petersburg 1796 vanished jeweler family four generations 2018 auction the hague first in 240 years",
+  "music": "music-916.wav",
+  "piece": {
+    "piece": "pearl",
+    "tone": "cream",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Catherine the Great owned a sleeping lion.",
+    "gold": [
+      "Catherine",
+      "lion."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Catherine the Great owned a sleeping lion.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It is a pearl whose lumpy shape looks like a curled lion.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A lumpy baroque pearl",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It weighs about 120 grams and measures nearly 7 centimeters.",
+      "say": "It weighs about one hundred twenty grams and measures nearly seven centimeters.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "About 120 grams"
+      }
+    },
+    {
+      "text": "It formed in Chinese waters in the first half of the 1700s.",
+      "say": "It formed in Chinese waters in the first half of the seventeen hundreds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Formed in Chinese waters",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Around 1765, a Dutch merchant carried it to Batavia, now Jakarta.",
+      "say": "Around seventeen sixty five, a Dutch merchant carried it to Batavia, now Jakarta.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Carried to Batavia"
+      }
+    },
+    {
+      "text": "In 1778, a buyer in Amsterdam bought it for Catherine the Great.",
+      "say": "In seventeen seventy eight, a buyer in Amsterdam bought it for Catherine the Great.",
+      "scene": {
+        "kind": "real",
+        "src": "916-catherine-the-great-owned-a-sleeping-lion-0.jpg",
+        "fit": "card",
+        "label": "Catherine the Great, 1780s portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She kept it in her collection in St Petersburg.",
+      "say": "She kept it in her collection in Saint Petersburg.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Kept in St Petersburg",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "After her death in 1796, the pearl vanished.",
+      "say": "After her death in seventeen ninety six, the pearl vanished.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "It vanished",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "A Dutch jeweler's family later kept it for four generations.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Four generations",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "In 2018, it went to auction for the first time since 1778.",
+      "say": "In twenty eighteen, it went to auction for the first time since seventeen seventy eight.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "First auction in 240 years",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Catherine the Great owned a sleeping lion. It is a pearl whose lumpy shape looks like a curled lion. It weighs about 120 grams and measures nearly 7 centimeters. It formed in Chinese waters in the first half of the 1700s. Around 1765, a Dutch merchant carried it to Batavia, now Jakarta. In 1778, a buyer in Amsterdam bought it for Catherine the Great. She kept it in her collection in St Petersburg. After her death in 1796, the pearl vanished. A Dutch jeweler's family later kept it for four generations. In 2018, it went to auction for the first time since 1778.",
+    "hashtags": [
+      "#pearls",
+      "#catherinethegreat",
+      "#sleepinglion",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.smithsonianmag.com/smart-news/collector-pay-big-bucks-worlds-largest-freshwater-pearl-180969235/",
+    "https://www.dutchnews.nl/news/2018/05/worlds-largest-freshwater-pearl-auctioned-for-first-time-in-240-years",
+    "https://amp.cnn.com/cnn/style/article/worlds-largest-pearl-sleeping-lion-auction-netherlands",
+    "https://www.arabnews.com/node/1311446",
+    "https://www.scmp.com/news/world/europe/article/2148783/worlds-largest-freshwater-pearl-thought-originate-near-hong-kong",
+    "https://time.com/5298104/worlds-largest-pearl-freshwater-auction-hague/"
+  ],
+  "images": [
+    {
+      "src": "916-catherine-the-great-owned-a-sleeping-lion-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "After Alexander Roslin",
+      "page": "https://commons.wikimedia.org/wiki/File:Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

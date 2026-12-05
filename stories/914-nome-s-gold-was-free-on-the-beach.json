@@ -1,0 +1,169 @@
+{
+  "id": "914-nome-s-gold-was-free-on-the-beach",
+  "number": 914,
+  "title": "Nome's gold was free on the beach",
+  "style": "deco",
+  "topic": "nome alaska gold rush anvil creek 1898 three lucky swedes lindeberg lindblom brynteson 1899 beach sand gold pan no claim needed spade tent town 20,000 name mapmaker misread cape 110 tonnes",
+  "music": "music-914.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "citrine",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Nome's gold was free on the beach.",
+    "gold": [
+      "gold",
+      "free"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Nome's gold was free on the beach.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1898, three men found gold on Anvil Creek in Alaska.",
+      "say": "In eighteen ninety eight, three men found gold on Anvil Creek in Alaska.",
+      "scene": {
+        "kind": "real",
+        "src": "914-nome-s-gold-was-free-on-the-beach-0.jpg",
+        "fit": "card",
+        "label": "Anvil Creek, near Nome, 1902",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Only two of those Three Lucky Swedes were Swedish.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Two Swedes and a Norwegian",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The next year, gold turned up in the beach sand itself.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Gold in the sand",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The first beach gold was found with a plain pan.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Found with a pan",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Beach gold needed no claim, so anyone with a spade could dig.",
+      "scene": {
+        "kind": "real",
+        "src": "914-nome-s-gold-was-free-on-the-beach-1.jpg",
+        "fit": "card",
+        "label": "Prospectors on the beach, Nome, 1899",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "By 1900, up to 20,000 people had crowded into the tent town.",
+      "say": "By nineteen hundred, up to twenty thousand people had crowded into the tent town.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Up to 20,000 people",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "One story says its name came from a mapmaker's misread note.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A name from a typo",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Nome has since produced more than 110 tonnes of gold.",
+      "say": "Nome has since produced more than one hundred ten tonnes of gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "110 tonnes of gold"
+      }
+    },
+    {
+      "text": "It all began with a pan on a free beach.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A pan on a beach",
+        "stones": 9
+      }
+    }
+  ],
+  "post": {
+    "caption": "Nome's gold was free on the beach. In 1898, three men found gold on Anvil Creek in Alaska. Only two of those Three Lucky Swedes were Swedish. The next year, gold turned up in the beach sand itself. The first beach gold was found with a plain pan. Beach gold needed no claim, so anyone with a spade could dig. By 1900, up to 20,000 people had crowded into the tent town. One story says its name came from a mapmaker's misread note. Nome has since produced more than 110 tonnes of gold. It all began with a pan on a free beach.",
+    "hashtags": [
+      "#goldrush",
+      "#nomealaska",
+      "#goldpanning",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://gi.alaska.edu/alaska-science-forum/nome-gold-rush",
+    "https://en.wikipedia.org/wiki/Nome_Gold_Rush",
+    "https://www.lbma.org.uk/alchemist/issue-98/the-strangest-community-golden-cities-of-the-world-nome-alaska",
+    "https://ebsco.com/research-starters/history/history-nome-alaska",
+    "https://en.wikipedia.org/wiki/Nome,_Alaska"
+  ],
+  "images": [
+    {
+      "src": "914-nome-s-gold-was-free-on-the-beach-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Copyright C.H Graves 1902",
+      "page": "https://commons.wikimedia.org/wiki/File:Anvil-creek-1902.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "914-nome-s-gold-was-free-on-the-beach-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Arthur Clarence Pillsbury",
+      "page": "https://commons.wikimedia.org/wiki/File:Prospectors_on_beach_in_Nome,_Alaska,_October_3,_1899_-_DPLA_-_ea9ed2098eac26d4d8799fd004f560f6.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

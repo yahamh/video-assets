@@ -1,0 +1,165 @@
+{
+  "id": "920-a-comet-gave-this-opal-its-name",
+  "number": 920,
+  "title": "A comet gave this opal its name",
+  "style": "deco",
+  "topic": "halley's comet opal black opal lightning ridge new south wales lunatic hill syndicate leaning tree claim 20 metres 1,982.5 carats fist sized bar of fire guinness largest uncut black opal",
+  "music": "music-920.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "tanzanite",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A comet gave this opal its name.",
+    "gold": [
+      "comet",
+      "opal"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A comet gave this opal its name.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It is a black opal from Lightning Ridge in New South Wales.",
+      "scene": {
+        "kind": "real",
+        "src": "920-a-comet-gave-this-opal-its-name-0.jpg",
+        "fit": "card",
+        "label": "A Lightning Ridge opal (not this one)",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "A mining crew called the Lunatic Hill Syndicate found it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "The Lunatic Hill Syndicate",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "They found it as Halley's Comet returned, so it took the name.",
+      "scene": {
+        "kind": "real",
+        "src": "920-a-comet-gave-this-opal-its-name-1.jpg",
+        "fit": "card",
+        "label": "Halley's Comet, 1986 photo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was dug about 20 meters down, at the Leaning Tree Claim.",
+      "say": "It was dug about twenty meters down, at the Leaning Tree Claim.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "20 meters down",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It weighs nearly 2,000 carats, which is almost 14 ounces.",
+      "say": "It weighs nearly two thousand carats, which is almost fourteen ounces.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Nearly 2,000 carats"
+      }
+    },
+    {
+      "text": "It stands about four inches tall, roughly the size of a fist.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "About the size of a fist",
+        "stones": 9
+      }
+    },
+    {
+      "text": "A thick bar of bright fire runs through the black stone.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A bar of fire"
+      }
+    },
+    {
+      "text": "Guinness lists it as the largest uncut black opal in the world.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "The largest uncut black opal",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "So a comet lent its name to a stone of fire.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A comet's name",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A comet gave this opal its name. It is a black opal from Lightning Ridge in New South Wales. A mining crew called the Lunatic Hill Syndicate found it. They found it as Halley's Comet returned, so it took the name. It was dug about 20 meters down, at the Leaning Tree Claim. It weighs nearly 2,000 carats, which is almost 14 ounces. It stands about four inches tall, roughly the size of a fist. A thick bar of bright fire runs through the black stone. Guinness lists it as the largest uncut black opal in the world. So a comet lent its name to a stone of fire. Photo: James St. John, CC BY 2.0.",
+    "hashtags": [
+      "#opal",
+      "#blackopal",
+      "#halleyscomet",
+      "#jewelrystory",
+      "#gemstones"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Halley%27s_Comet_Opal",
+    "https://eragem.com/news/halleys-comet-opal/",
+    "https://altmanncherny.com.au/famous",
+    "https://www.paulfrasercollectibles.com/blogs/watches-jewellery/halleys-comet-black-opal-to-make-650-000-at-bonhams",
+    "https://archive.seattletimes.com/archive/19941229/1949644/fist-sized-opal-on-auction-block"
+  ],
+  "images": [
+    {
+      "src": "920-a-comet-gave-this-opal-its-name-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Precious_opal_(Lightning_Ridge,_New_South_Wales,_Australia)_3_(29801544831).jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "920-a-comet-gave-this-opal-its-name-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA/W. Liller",
+      "page": "https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

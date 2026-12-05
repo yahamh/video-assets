@@ -1,0 +1,169 @@
+{
+  "id": "919-the-pope-s-golden-rose-holds-perfume",
+  "number": 919,
+  "title": "The pope's golden rose holds perfume",
+  "style": "jewelbox",
+  "topic": "papal golden rose pope blesses gold rose laetare sunday rose sunday leo ix 1051 sixtus iv thorny branch musk balsam perfume cup sapphires rubies henry viii three roses empress eugenie 1856 grand duchess charlotte luxembourg 1956 last person shrines",
+  "music": "music-919.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "ruby",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "The pope's golden rose holds perfume.",
+    "gold": [
+      "golden",
+      "perfume."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The pope's golden rose holds perfume.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Each year, the pope blesses a rose made of gold.",
+      "scene": {
+        "kind": "real",
+        "src": "919-the-pope-s-golden-rose-holds-perfume-0.jpg",
+        "fit": "card",
+        "label": "A golden rose, Rome, about 1818",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "By 1051, Pope Leo IX already called the custom ancient.",
+      "say": "By ten fifty one, Pope Leo the Ninth already called the custom ancient.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "An ancient custom",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "By the late 1400s, it was a thorny branch of many roses.",
+      "say": "By the late fourteen hundreds, it was a thorny branch of many roses.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A branch of roses",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "One bloom held a small cup of musk and balsam.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Musk and balsam",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Roses were usually set with sapphires and rubies.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Sapphires and rubies",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Henry VIII received three golden roses, from three different popes.",
+      "say": "Henry the Eighth received three golden roses, from three different popes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Three roses for a king",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In 1856, Empress Eugénie of France received one too.",
+      "say": "In eighteen fifty six, Empress Eugenie of France received one too.",
+      "scene": {
+        "kind": "real",
+        "src": "919-the-pope-s-golden-rose-holds-perfume-1.jpg",
+        "fit": "card",
+        "label": "Empress Eugenie, 1855",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Grand Duchess Charlotte of Luxembourg was the last person to get one.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "The last person",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Since then, the rose goes to shrines, not to queens.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Now it goes to shrines"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The pope's golden rose holds perfume. Each year, the pope blesses a rose made of gold. By 1051, Pope Leo IX already called the custom ancient. By the late 1400s, it was a thorny branch of many roses. One bloom held a small cup of musk and balsam. Roses were usually set with sapphires and rubies. Henry VIII received three golden roses, from three different popes. In 1856, Empress Eugénie of France received one too. Grand Duchess Charlotte of Luxembourg was the last person to get one. Since then, the rose goes to shrines, not to queens.",
+    "hashtags": [
+      "#goldenrose",
+      "#pope",
+      "#gold",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://www.americamagazine.org/news/2026/10/06/golden-roses-papal-authority/",
+    "https://www.britannica.com/art/golden-rose",
+    "https://reaction.life/lost-history-the-popes-golden-roses",
+    "https://en.wikipedia.org/wiki/Golden_Rose",
+    "https://www.newadvent.org/cathen/06629a.htm"
+  ],
+  "images": [
+    {
+      "src": "919-the-pope-s-golden-rose-holds-perfume-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "MyName ( Gryffindor )",
+      "page": "https://commons.wikimedia.org/wiki/File:Weltliche_Schatzkammer_Wien_(129).JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "919-the-pope-s-golden-rose-holds-perfume-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Studio of Franz Xaver Winterhalter",
+      "page": "https://commons.wikimedia.org/wiki/File:Empress_Eugenie_by_Franz_Xaver_Winterhalter.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

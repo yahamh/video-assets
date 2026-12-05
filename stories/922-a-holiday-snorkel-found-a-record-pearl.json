@@ -1,0 +1,158 @@
+{
+  "id": "922-a-holiday-snorkel-found-a-record-pearl",
+  "number": 922,
+  "title": "A holiday snorkel found a record pearl",
+  "style": "jewelbox",
+  "topic": "abalone pearl record 718.5 carats mendocino california snorkel memorial day may 31 2010 three abalone horn shaped GIA 14 centimeters big pink 469 carats 1990 salt point guinness certified 2011",
+  "music": "music-922.wav",
+  "piece": {
+    "piece": "pearl",
+    "tone": "pink",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A holiday snorkel found a record pearl.",
+    "gold": [
+      "snorkel",
+      "pearl."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A holiday snorkel found a record pearl.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "On Memorial Day 2010, a man on holiday snorkeled off Mendocino, California.",
+      "say": "On Memorial Day twenty ten, a man on holiday snorkeled off Mendocino, California.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Mendocino, California"
+      }
+    },
+    {
+      "text": "He picked three abalone off the sea floor and pried one open.",
+      "scene": {
+        "kind": "real",
+        "src": "922-a-holiday-snorkel-found-a-record-pearl-0.jpg",
+        "fit": "card",
+        "label": "A red abalone, California",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Inside was a pearl rated by the GIA at 718.5 carats.",
+      "say": "Inside was a pearl rated by the G I A at seven hundred eighteen point five carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "718.5 carats",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It is about 14 centimeters long and shaped like a horn.",
+      "say": "It is about fourteen centimeters long and shaped like a horn.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Shaped like a horn",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The old record was 469 carats, from a pearl found in 1990.",
+      "say": "The old record was four hundred sixty nine carats, from a pearl found in nineteen ninety.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "The old record",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "His pearl beat it by about 249 carats.",
+      "say": "His pearl beat it by about two hundred forty nine carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "249 carats more",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Abalone are fairly common, but they rarely make pearls.",
+      "scene": {
+        "kind": "real",
+        "src": "922-a-holiday-snorkel-found-a-record-pearl-1.jpg",
+        "fit": "card",
+        "label": "Pearl formations in abalones, 1913",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One shell, pried open on a holiday, set a Guinness record.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A Guinness record",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "A holiday snorkel found a record pearl. On Memorial Day 2010, a man on holiday snorkeled off Mendocino, California. He picked three abalone off the sea floor and pried one open. Inside was a pearl rated by the GIA at 718.5 carats. It is about 14 centimeters long and shaped like a horn. The old record was 469 carats, from a pearl found in 1990. His pearl beat it by about 249 carats. Abalone are fairly common, but they rarely make pearls. One shell, pried open on a holiday, set a Guinness record.",
+    "hashtags": [
+      "#pearl",
+      "#abalone",
+      "#guinnessworldrecords",
+      "#jewelrystory",
+      "#gemstones"
+    ]
+  },
+  "sources": [
+    "https://www.guinnessworldrecords.com/world-records/largest-abalone-pearl",
+    "https://www.karipearls.com/718-carat-abalone-pearl.html",
+    "https://www.pearl-guide.com/threads/rare-pearl-could-make-guinness-book.4555",
+    "https://www.gemselect.com/other-info/abalone-pearls-rare-iridescent-treasures-of-the-sea.php",
+    "https://en.wikipedia.org/wiki/List_of_pearls_by_size"
+  ],
+  "images": [
+    {
+      "src": "922-a-holiday-snorkel-found-a-record-pearl-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Irene",
+      "page": "https://commons.wikimedia.org/wiki/File:Haliotis_rufescens1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "922-a-holiday-snorkel-found-a-record-pearl-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:PSM_V82_D549_Pearl_formations_in_abalones.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

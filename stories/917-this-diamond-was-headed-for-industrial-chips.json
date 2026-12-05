@@ -1,0 +1,157 @@
+{
+  "id": "917-this-diamond-was-headed-for-industrial-chips",
+  "number": 917,
+  "title": "This diamond was headed for industrial chips",
+  "style": "deco",
+  "topic": "koi diamond rough diamond congo 60 carats industrial grade low grade chips anonymous cutter saw koi fish 32 carat pear shaped GIA color specialist koi perseverance good fortune legend waterfall golden dragon",
+  "music": "music-917.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "diamond",
+    "cut": "pear",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "This diamond was headed for industrial chips.",
+    "gold": [
+      "diamond",
+      "chips."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This diamond was headed for industrial chips.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It began as a rough diamond from the Congo.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A rough diamond"
+      }
+    },
+    {
+      "text": "The rough stone weighed more than 60 carats.",
+      "say": "The rough stone weighed more than sixty carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "More than 60 carats",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It was industrial grade, meant to be cut into low grade chips.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Industrial grade",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Then an anonymous cutter saw a koi fish inside the stone.",
+      "scene": {
+        "kind": "real",
+        "src": "917-this-diamond-was-headed-for-industrial-chips-0.jpg",
+        "fit": "card",
+        "label": "Koi in a pond (not the diamond)",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The result is a pear shaped diamond of 32 carats.",
+      "say": "The result is a pear shaped diamond of thirty two carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "A 32 carat pear",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The GIA graded it, and a color specialist helped classify it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Graded by the GIA",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Koi stand for perseverance and good fortune.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Perseverance and fortune"
+      }
+    },
+    {
+      "text": "Legend says a koi that climbs a waterfall becomes a golden dragon.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A koi becomes a dragon",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "So a stone meant for industrial chips became a koi.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "From chips to a koi",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This diamond was headed for industrial chips. It began as a rough diamond from the Congo. The rough stone weighed more than 60 carats. It was industrial grade, meant to be cut into low grade chips. Then an anonymous cutter saw a koi fish inside the stone. The result is a pear shaped diamond of 32 carats. The GIA graded it, and a color specialist helped classify it. Koi stand for perseverance and good fortune. Legend says a koi that climbs a waterfall becomes a golden dragon. So a stone meant for industrial chips became a koi.",
+    "hashtags": [
+      "#diamond",
+      "#koidiamond",
+      "#roughdiamond",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://luxuriousmagazine.com/inspired-by-legend-born-of-passion-the-koi-becomes-a-diamond",
+    "https://eragem.com/news/the-koi-diamond/",
+    "https://www.royalcoster.com/blog/royal-coster-welcomes-baby-koi-diamond"
+  ],
+  "images": [
+    {
+      "src": "917-this-diamond-was-headed-for-industrial-chips-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Photos of Japan",
+      "page": "https://commons.wikimedia.org/wiki/File:Ritsurin_Koi_9.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
