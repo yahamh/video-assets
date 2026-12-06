@@ -11398,7 +11398,12 @@
     "platforms": [
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "partial",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/Dghw-KnhMU4/",
+      "tiktok": "failed: TikTok was still processing this post 48 hours after upload, so we stopped waiting. Check your TikTok profile before retrying: it may still appear there."
+    }
   },
   "820-pitfall-s-top-treasure-was-a-diamond-ring": {
     "at": "2026-12-04T13:30:00Z",
@@ -12439,7 +12444,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1184537300929626",
+      "instagram": "https://www.instagram.com/reel/Dgmzso9An14/"
+    }
   },
   "898-a-golden-statue-set-milan-s-height-limit": {
     "at": "2026-12-06T12:30:00Z",
@@ -12447,7 +12457,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2157787548180413",
+      "instagram": "https://www.instagram.com/reel/Dgm3BqHNF2t/"
+    }
   },
   "899-a-garnet-pin-hid-a-red-diamond": {
     "at": "2026-12-06T13:00:00Z",
@@ -12455,7 +12470,12 @@
     "platforms": [
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/Dgm6mNRKgxf/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7716175644794637576"
+    }
   },
   "900-taylor-swift-s-ring-began-with-a-video": {
     "at": "2026-12-06T13:30:00Z",
@@ -12463,7 +12483,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1041607295645104",
+      "instagram": "https://www.instagram.com/reel/Dgm92aYzCqL/"
+    }
   },
   "901-toronto-s-bank-towers-have-gold-windows": {
     "at": "2026-12-06T14:00:00Z",
@@ -12472,7 +12497,13 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1171615668656895",
+      "instagram": "https://www.instagram.com/reel/DgnBdaEBPPO/",
+      "youtube": "https://www.youtube.com/watch?v=kia1AKkifas"
+    }
   },
   "902-this-topaz-weighs-about-ten-pounds": {
     "at": "2026-12-06T14:30:00Z",
@@ -12480,7 +12511,12 @@
     "platforms": [
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgnEuaLKQzQ/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7716198462693461266"
+    }
   },
   "903-a-gold-nugget-was-labeled-dinosaur-bones": {
     "at": "2026-12-06T15:00:00Z",
@@ -12488,7 +12524,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1656110652684515",
+      "instagram": "https://www.instagram.com/reel/DgnIZakvLEv/"
+    }
   },
   "904-mahomes-got-a-ring-then-gave-one": {
     "at": "2026-12-06T15:30:00Z",
@@ -12496,7 +12537,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1502078471986066",
+      "instagram": "https://www.instagram.com/reel/DgnLu3yoEto/"
+    }
   },
   "905-a-dud-detector-found-england-s-biggest-nugget": {
     "at": "2026-12-06T16:00:00Z",
@@ -12505,14 +12551,24 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1605649501320939",
+      "instagram": "https://www.instagram.com/reel/DgnPN-jAnlF/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7716222092169104658"
+    }
   },
   "906-chrissy-teigen-s-ring-hid-under-arugula": {
     "at": "2026-12-06T16:30:00Z",
     "zernio_id": "6b14506d9854f320b810f0d6",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgnSiFkvuvV/"
+    }
   },
   "907-prometheus-wears-under-a-pound-of-gold": {
     "at": "2026-12-06T17:00:00Z",
@@ -12520,7 +12576,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2402211463884951",
+      "instagram": "https://www.instagram.com/reel/DgnWBB2yJ5i/"
+    }
   },
   "908-tv-s-inventor-tried-making-diamonds-first": {
     "at": "2026-12-06T17:30:00Z",
@@ -12791,6 +12852,81 @@
     "platforms": [
       "facebook",
       "instagram"
+    ]
+  },
+  "941-this-ring-hides-a-scoreboard": {
+    "at": "2026-12-07T14:00:00Z",
+    "zernio_id": "6b159ac434d914c4d2a65f71",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "youtube"
+    ]
+  },
+  "942-selena-gomez-s-ring-came-with-spare-diamonds": {
+    "at": "2026-12-07T14:30:00Z",
+    "zernio_id": "6b159ac947d9b715b312c8ae",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "943-this-christmas-star-holds-three-million-crystals": {
+    "at": "2026-12-07T15:00:00Z",
+    "zernio_id": "6b159acef897ea882c2b9435",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "944-wonder-woman-s-bracelets-began-as-jewelry": {
+    "at": "2026-12-07T15:30:00Z",
+    "zernio_id": "6b159ad3f897ea882c2b945b",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "945-this-diamond-is-a-whole-star": {
+    "at": "2026-12-07T16:00:00Z",
+    "zernio_id": "6b159adaff770458ec489c6b",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "946-legend-says-three-spoons-bought-this-diamond": {
+    "at": "2026-12-07T16:30:00Z",
+    "zernio_id": "6b159adeff770458ec489c7c",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  "947-cher-wore-a-sapphire-doorstop": {
+    "at": "2026-12-07T17:00:00Z",
+    "zernio_id": "6b159ae23401ca02e934420b",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "948-they-cut-this-diamond-in-public": {
+    "at": "2026-12-07T17:30:00Z",
+    "zernio_id": "6b159ae7f65aed3dadbd8c40",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "949-a-sapphire-named-for-a-later-husband": {
+    "at": "2026-12-07T18:00:00Z",
+    "zernio_id": "6b159aecff770458ec489cca",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "youtube"
     ]
   },
   "ft-prongs-solitaire": {
@@ -13522,7 +13658,11 @@
     "zernio_id": "6b0cb68a060e9122ce905fa6",
     "platforms": [
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "youtube": "https://www.youtube.com/watch?v=TEgfbtmCmRc"
+    }
   },
   "lesson-045-diamond-fluorescence": {
     "at": "2026-12-07T16:00:00Z",
