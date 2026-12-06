@@ -12590,7 +12590,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1681539150435918",
+      "instagram": "https://www.instagram.com/reel/DgnZXTGynT7/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7716244946377919745"
+    }
   },
   "909-emma-stone-s-engagement-ring-is-a-pearl": {
     "at": "2026-12-06T18:00:00Z",
@@ -12599,14 +12605,24 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1985648405743742",
+      "instagram": "https://www.instagram.com/reel/Dgnc9kFhdpa/",
+      "youtube": "https://www.youtube.com/watch?v=asRxtaLzCpk"
+    }
   },
   "910-australia-poured-a-half-tonne-gold-bar": {
     "at": "2026-12-06T18:30:00Z",
     "zernio_id": "6b145084b64adaa97d72f7ee",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgngPYhOHOB/"
+    }
   },
   "911-c-sar-crushed-gold-jewelry-like-cars": {
     "at": "2026-12-06T19:00:00Z",
@@ -12615,7 +12631,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "partial",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1719171456575906",
+      "instagram": "https://www.instagram.com/reel/Dgnj09YBARx/",
+      "tiktok": "failed: You have created too many posts in the last 24 hours via the API. Please try posting directly in the TikTok app or wait before posting again."
+    }
   },
   "912-a-tourist-dug-up-a-dinosaur-era-pearl": {
     "at": "2026-12-06T19:30:00Z",
@@ -12623,14 +12645,23 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1487021236905068",
+      "instagram": "https://www.instagram.com/reel/DgnnGXHh80n/"
+    }
   },
   "913-nikki-reed-s-rings-began-as-old-computers": {
     "at": "2026-12-06T20:00:00Z",
     "zernio_id": "6b14509441888bfc2c8e10f5",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgnqtfABiHj/"
+    }
   },
   "914-nome-s-gold-was-free-on-the-beach": {
     "at": "2026-12-06T20:30:00Z",
@@ -12640,7 +12671,14 @@
       "instagram",
       "tiktok",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1851094202963982",
+      "instagram": "https://www.instagram.com/reel/Dgnt60izpDF/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7716291228609957141",
+      "youtube": "https://www.youtube.com/watch?v=U5WqBM9Stes"
+    }
   },
   "915-katy-perry-s-record-grill-was-only-borrowed": {
     "at": "2026-12-06T21:00:00Z",
@@ -12648,7 +12686,20 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "partial",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1709485120794696",
+      "instagram": "failed: Instagram's publishing limit for this account was reached (Instagram caps posts published through its API in a rolling 24 hours). Check the remaining quota with GET /v1/accounts/{accountId}/instagram/publishing-limit and post again once it frees up. It used 50 of the 50 posts Instagram allow"
+    },
+    "retry": {
+      "at": "2026-12-07T21:10:00Z",
+      "zernio_id": "6b15d9b64f0f18db4d823c5d",
+      "platforms": [
+        "instagram"
+      ],
+      "tries": 1
+    }
   },
   "916-catherine-the-great-owned-a-sleeping-lion": {
     "at": "2026-12-06T21:30:00Z",
@@ -12656,7 +12707,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1635417011109642",
+      "instagram": "https://www.instagram.com/reel/Dgn02nZo3c0/"
+    }
   },
   "917-this-diamond-was-headed-for-industrial-chips": {
     "at": "2026-12-06T22:00:00Z",
@@ -13702,6 +13758,13 @@
   "lesson-050-cushion-cut": {
     "at": "2026-12-12T16:00:00Z",
     "zernio_id": "6b148c73abe61d1d0abf5388",
+    "platforms": [
+      "youtube"
+    ]
+  },
+  "lesson-051-princess-cut": {
+    "at": "2026-12-13T16:00:00Z",
+    "zernio_id": "6b15d9c5e0a04a9ee1605165",
     "platforms": [
       "youtube"
     ]
