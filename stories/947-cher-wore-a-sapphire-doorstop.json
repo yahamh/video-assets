@@ -1,0 +1,176 @@
+{
+  "id": "947-cher-wore-a-sapphire-doorstop",
+  "number": 947,
+  "title": "Cher wore a sapphire doorstop",
+  "style": "deco",
+  "topic": "black star of queensland 733 carat black star sapphire cher 1971 sonny and cher comedy hour kazanjian los angeles doorstop thirties australia six pointed star white gold 35 diamonds",
+  "music": "music-947.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Cher wore a sapphire doorstop.",
+    "gold": [
+      "sapphire",
+      "doorstop."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Cher wore a sapphire doorstop.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In the 1930s, a boy in Queensland found a heavy black stone.",
+      "say": "In the nineteen thirties, a boy in Queensland found a heavy black stone.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Queensland, the 1930s",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "His father, a miner, thought it was a black crystal.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "A miner's black crystal",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The family used it as a doorstop for about ten years.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "A doorstop for ten years",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Rough, it weighed over 1,100 carats.",
+      "say": "Rough, it weighed over eleven hundred carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Over 1,100 carats rough",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Los Angeles jeweler Harry Kazanjian bought it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Harry Kazanjian, Los Angeles",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "He spent two months turning it into a six pointed star.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "Two months on a star",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The finished star sapphire weighs 733 carats.",
+      "say": "The finished star sapphire weighs seven hundred thirty three carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "733 carats",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "More than a third of the stone was cut away.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A third cut away",
+        "stones": 9
+      }
+    },
+    {
+      "text": "It was set in white gold, ringed by 35 diamonds.",
+      "say": "It was set in white gold, ringed by thirty five diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "White gold, 35 diamonds",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "In 1971, Cher wore it on The Sonny and Cher Comedy Hour.",
+      "say": "In nineteen seventy one, Cher wore it on The Sonny and Cher Comedy Hour.",
+      "scene": {
+        "kind": "real",
+        "src": "947-cher-wore-a-sapphire-doorstop-0.jpg",
+        "fit": "card",
+        "label": "Sonny and Cher on stage, 1971",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Cher wore a sapphire doorstop. In the 1930s, a boy in Queensland found a heavy black stone. His father, a miner, thought it was a black crystal. The family used it as a doorstop for about ten years. Rough, it weighed over 1,100 carats. Los Angeles jeweler Harry Kazanjian bought it. He spent two months turning it into a six pointed star. The finished star sapphire weighs 733 carats. More than a third of the stone was cut away. It was set in white gold, ringed by 35 diamonds. In 1971, Cher wore it on The Sonny and Cher Comedy Hour.",
+    "hashtags": [
+      "#cher",
+      "#starsapphire",
+      "#blackstarofqueensland",
+      "#jewelrystory",
+      "#celebrityjewelry"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Black_Star_of_Queensland",
+    "https://www.rom.on.ca/news-release/black-star-sapphire-queensland",
+    "https://www.slq.qld.gov.au/blog/gem-stories",
+    "https://www.abc.net.au/news/2022-12-22/famous-australian-sapphires-richardson-collection-gemfields/101788816",
+    "https://www.kazanjian.com/pages/prominent-pieces"
+  ],
+  "images": [
+    {
+      "src": "947-cher-wore-a-sapphire-doorstop-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Kapp Records",
+      "page": "https://commons.wikimedia.org/wiki/File:Sonny_and_Cher_live_1971.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

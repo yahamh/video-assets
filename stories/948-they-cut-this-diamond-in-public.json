@@ -1,0 +1,167 @@
+{
+  "id": "948-they-cut-this-diamond-in-public",
+  "number": 948,
+  "title": "They cut this diamond in public",
+  "style": "gouache",
+  "topic": "esperanza diamond crater of diamonds state park arkansas june 2015 8.52 carats vacationer niece north little rock september 2015 saskatchewan cutter triolette 147 facets 4.6 carats d color internally flawless",
+  "music": "music-948.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "peridot",
+    "cut": "cushion",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "They cut this diamond in public.",
+    "gold": [
+      "cut",
+      "in",
+      "public."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "They cut this diamond in public.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "At Arkansas's Crater of Diamonds State Park, visitors keep what they find.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Crater of Diamonds, Arkansas"
+      }
+    },
+    {
+      "text": "In June 2015, a vacationer found an 8.52 carat diamond there.",
+      "say": "In June twenty fifteen, a vacationer found an eight point five two carat diamond there.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "June 2015, 8.52 carats",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "She named it Esperanza, Spanish for hope, after her niece.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "rose",
+        "label": "Esperanza means hope",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "That September, the public watched it cut in North Little Rock.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "September, North Little Rock"
+      }
+    },
+    {
+      "text": "A master cutter from Saskatchewan worked on it for about a week.",
+      "scene": {
+        "kind": "real",
+        "src": "948-they-cut-this-diamond-in-public-0.jpg",
+        "fit": "card",
+        "label": "Diamond cutters at work (not them)",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He shaped it into a triolette with 147 facets.",
+      "say": "He shaped it into a triolette with one hundred forty seven facets.",
+      "scene": {
+        "kind": "real",
+        "src": "948-they-cut-this-diamond-in-public-1.jpg",
+        "fit": "card",
+        "label": "An Asscher cut diamond (not this one)",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Nearly half the stone was lost, leaving about 4.6 carats.",
+      "say": "Nearly half the stone was lost, leaving about four point six carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Nearly half lost",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It graded D color and internally flawless.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "rose",
+        "label": "D color, internally flawless"
+      }
+    },
+    {
+      "text": "A diamond found in dirt was cut with the public watching.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Cut with the public watching",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "They cut this diamond in public. At Arkansas's Crater of Diamonds State Park, visitors keep what they find. In June 2015, a vacationer found an 8.52 carat diamond there. She named it Esperanza, Spanish for hope, after her niece. That September, the public watched it cut in North Little Rock. A master cutter from Saskatchewan worked on it for about a week. He shaped it into a triolette with 147 facets. Nearly half the stone was lost, leaving about 4.6 carats. It graded D color and internally flawless. A diamond found in dirt was cut with the public watching.",
+    "hashtags": [
+      "#diamond",
+      "#arkansas",
+      "#esperanza",
+      "#jewelrystory",
+      "#diamonds"
+    ]
+  },
+  "sources": [
+    "https://www.arkansasonline.com/news/2015/sep/22/muddy-stone-to-dazzling-star-20150922/",
+    "https://globalnews.ca/news/2230842/canada-based-master-diamond-cutter-crafts-esperenza-gemstone",
+    "https://www.whiteflash.com/blog/the-esperanza-all-american-diamond/",
+    "https://www.arkansas.com/state-parks/explore/parks/crater-of-diamonds-state-park",
+    "https://en.wikipedia.org/wiki/Crater_of_Diamonds_State_Park"
+  ],
+  "images": [
+    {
+      "src": "948-they-cut-this-diamond-in-public-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Nationaal Archief",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamantslijperij,_Bestanddeelnr_901-0305.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "948-they-cut-this-diamond-in-public-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "AmberLocket",
+      "page": "https://commons.wikimedia.org/wiki/File:Asscher_cut_diamond_7.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

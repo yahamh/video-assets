@@ -1,0 +1,176 @@
+{
+  "id": "945-this-diamond-is-a-whole-star",
+  "number": 945,
+  "title": "This diamond is a whole star",
+  "style": "gouache",
+  "topic": "lucy bpm 37093 white dwarf crystallized carbon diamond star centaurus 50 light years february 2004 harvard smithsonian travis metcalfe lucy in the sky with diamonds beatles ten billion trillion trillion carats",
+  "music": "music-945.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "topaz",
+    "cut": "emerald",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "This diamond is a whole star.",
+    "gold": [
+      "whole",
+      "star."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This diamond is a whole star.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In February 2004, astronomers announced a star's core had become a diamond.",
+      "say": "In February twenty oh four, astronomers announced a star's core had become a diamond.",
+      "scene": {
+        "kind": "real",
+        "src": "945-this-diamond-is-a-whole-star-0.jpg",
+        "fit": "card",
+        "label": "Ancient white dwarf stars, Hubble",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It sits in Centaurus, about 50 light years away.",
+      "say": "It sits in Centaurus, about fifty light years away.",
+      "scene": {
+        "kind": "real",
+        "src": "945-this-diamond-is-a-whole-star-1.jpg",
+        "fit": "card",
+        "label": "Centaurus, in Bayer's atlas, 1603",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "This white dwarf is the hot core a burned out star left.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A white dwarf",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Its inside is mostly carbon, and it has crystallized.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "Mostly carbon, crystallized",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Astronomers read its pulsations, like seismographs read the Earth.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Read like a seismograph",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "They named it Lucy, after a Beatles song.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Named Lucy"
+      }
+    },
+    {
+      "text": "The song is Lucy in the Sky with Diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "The Beatles song",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The 2004 estimate was ten billion trillion trillion carats.",
+      "say": "The twenty oh four estimate was ten billion trillion trillion carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Ten billion trillion trillion carats"
+      }
+    },
+    {
+      "text": "Astronomer Travis Metcalfe had a joke about grading it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Travis Metcalfe's joke",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "You would need a jeweler's loupe the size of the Sun.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "rose",
+        "label": "A loupe the size of the Sun"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This diamond is a whole star. In February 2004, astronomers announced a star's core had become a diamond. It sits in Centaurus, about 50 light years away. This white dwarf is the hot core a burned out star left. Its inside is mostly carbon, and it has crystallized. Astronomers read its pulsations, like seismographs read the Earth. They named it Lucy, after a Beatles song. The song is Lucy in the Sky with Diamonds. The 2004 estimate was ten billion trillion trillion carats. Astronomer Travis Metcalfe had a joke about grading it. You would need a jeweler's loupe the size of the Sun.",
+    "hashtags": [
+      "#diamond",
+      "#whitedwarf",
+      "#lucy",
+      "#jewelrystory",
+      "#space"
+    ]
+  },
+  "sources": [
+    "https://www.guinnessworldrecords.com/world-records/largest-diamond-in-the-universe",
+    "https://www.nbcnews.com/id/wbna4298003",
+    "https://www.sciencedaily.com/releases/2004/02/040214080728.htm",
+    "https://en.wikipedia.org/wiki/BPM_37093",
+    "https://en.wikipedia.org/wiki/White_dwarf"
+  ],
+  "images": [
+    {
+      "src": "945-this-diamond-is-a-whole-star-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA and H. Richer (University of British Columbia)",
+      "page": "https://commons.wikimedia.org/wiki/File:Close_Up_of_Ancient,_White_Dwarf_Stars_in_the_Milky_Way_Galaxy_(2002-10-1178).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "945-this-diamond-is-a-whole-star-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Johann Bayer",
+      "page": "https://commons.wikimedia.org/wiki/File:Uranometria_Centaurus.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

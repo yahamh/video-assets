@@ -1,0 +1,182 @@
+{
+  "id": "946-legend-says-three-spoons-bought-this-diamond",
+  "number": 946,
+  "title": "Legend says three spoons bought this diamond",
+  "style": "jewelbox",
+  "topic": "spoonmaker's diamond kasikci topkapi palace imperial treasury istanbul 86 carats 49 brilliants double row full moon among stars legend three spoons poor man jeweler glass spoonmaker nobody knows how it reached the palace",
+  "music": "music-946.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "diamond",
+    "cut": "round",
+    "petals": 8,
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Legend says three spoons bought this diamond.",
+    "gold": [
+      "three",
+      "spoons"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Legend says three spoons bought this diamond.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It hangs in the Imperial Treasury at Topkapi Palace in Istanbul.",
+      "scene": {
+        "kind": "real",
+        "src": "946-legend-says-three-spoons-bought-this-diamond-0.jpg",
+        "fit": "card",
+        "label": "The Imperial Treasury, Topkapi Palace",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The diamond weighs 86 carats.",
+      "say": "The diamond weighs eighty six carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Eighty-six carats",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It is called the fourth-largest diamond of its kind.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "The fourth-largest of its kind",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A double row of 49 smaller brilliants rings it.",
+      "say": "A double row of forty nine smaller brilliants rings it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "Forty-nine brilliants in a double row",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Together they look like a full moon among stars.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "A full moon among stars",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Legend says a poor man found a shiny stone in Istanbul.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Legend: a poor man's find",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "A jeweler called it glass and gave him three spoons.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "A jeweler said it was glass",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Another legend says the finder was a spoonmaker.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Or the finder was a spoonmaker",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Guides tell several different stories about how it arrived.",
+      "scene": {
+        "kind": "real",
+        "src": "946-legend-says-three-spoons-bought-this-diamond-1.jpg",
+        "fit": "card",
+        "label": "Topkapi Palace, drawn long ago",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Nobody knows for sure how it reached the palace.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "Nobody knows how it arrived",
+        "stones": 9
+      }
+    }
+  ],
+  "post": {
+    "caption": "Legend says three spoons bought this diamond. It hangs in the Imperial Treasury at Topkapi Palace in Istanbul. The diamond weighs 86 carats. It is called the fourth-largest diamond of its kind. A double row of 49 smaller brilliants rings it. Together they look like a full moon among stars. Legend says a poor man found a shiny stone in Istanbul. A jeweler called it glass and gave him three spoons. Another legend says the finder was a spoonmaker. Guides tell several different stories about how it arrived. Nobody knows for sure how it reached the palace.",
+    "hashtags": [
+      "#diamond",
+      "#topkapi",
+      "#istanbul",
+      "#jewelrystory",
+      "#legend"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Spoonmaker%27s_Diamond",
+    "https://www.atlasobscura.com/places/the-spoonmakers-diamond",
+    "https://www.ee.bilkent.edu.tr/~history/Ext/Spoondia.htm",
+    "https://hurriyetdailynews.com/spoonmakers-diamond-not-stolen-missing-or-replaced-official-173745",
+    "https://oldbazaar.atu.com.tr/?p=2406",
+    "https://grandsirkeci.com/articles/a-dazzling-fortune-the-spoonmakers-diamond"
+  ],
+  "images": [
+    {
+      "src": "946-legend-says-three-spoons-bought-this-diamond-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Gryffindor",
+      "page": "https://commons.wikimedia.org/wiki/File:Imperial_Treasury_Topkapi_58.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "946-legend-says-three-spoons-bought-this-diamond-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Lewis Vulliamy",
+      "page": "https://commons.wikimedia.org/wiki/File:Lewis_Vulliamy_-_Topkapi_Palace,_Istanbul_-_B1975.2.739_-_Yale_Center_for_British_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

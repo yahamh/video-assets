@@ -1,0 +1,168 @@
+{
+  "id": "944-wonder-woman-s-bracelets-began-as-jewelry",
+  "number": 944,
+  "title": "Wonder Woman's bracelets began as jewelry",
+  "style": "deco",
+  "topic": "wonder woman bracelets william moulton marston olive byrne all star comics 1941 charles moulton silver bracelets deflect bullets amazonium 1952 bronze feminum lynda carter 1975",
+  "music": "music-944.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "amethyst",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Wonder Woman's bracelets began as jewelry.",
+    "gold": [
+      "as",
+      "jewelry."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Wonder Woman's bracelets began as jewelry.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "She first appeared in All Star Comics in the fall of 1941.",
+      "say": "She first appeared in All Star Comics in the fall of nineteen forty one.",
+      "scene": {
+        "kind": "real",
+        "src": "944-wonder-woman-s-bracelets-began-as-jewelry-0.jpg",
+        "fit": "card",
+        "label": "Lynda Carter as Wonder Woman",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Her creator, William Moulton Marston, wrote as Charles Moulton.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "All Star Comics, 1941"
+      }
+    },
+    {
+      "text": "He said bracelets his assistant Olive Byrne wore inspired hers.",
+      "scene": {
+        "kind": "real",
+        "src": "944-wonder-woman-s-bracelets-began-as-jewelry-1.jpg",
+        "fit": "card",
+        "label": "William Moulton Marston, student",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She wore wide bracelets on both wrists instead of a ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Olive Byrne's bracelets",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "In the comics, Diana's silver bracelets deflect bullets.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "Silver cuffs that deflect bullets",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "In 1952, they became Amazonium, the hardest metal known.",
+      "say": "In nineteen fifty two, they became Amazonium, the hardest metal known.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Amazonium, 1952",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Before that, they were just bronze.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Bronze before that",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "In the 1975 TV show, Lynda Carter's bracelets were made of feminum.",
+      "say": "In the nineteen seventy five TV show, Lynda Carter's bracelets were made of feminum.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "Feminum, 1975",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Real bracelets became a hero's armor.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A hero's armor",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "Wonder Woman's bracelets began as jewelry. She first appeared in All Star Comics in the fall of 1941. Her creator, William Moulton Marston, wrote as Charles Moulton. He said bracelets his assistant Olive Byrne wore inspired hers. She wore wide bracelets on both wrists instead of a ring. In the comics, Diana's silver bracelets deflect bullets. In 1952, they became Amazonium, the hardest metal known. Before that, they were just bronze. In the 1975 TV show, Lynda Carter's bracelets were made of feminum. Real bracelets became a hero's armor.",
+    "hashtags": [
+      "#wonderwoman",
+      "#lyndacarter",
+      "#bracelets",
+      "#jewelrystory",
+      "#superhero"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wonder_Woman%27s_bracelets",
+    "https://en.wikipedia.org/wiki/Olive_Byrne",
+    "https://wellcomecollection.org/stories/wonder-womans-wonder-women",
+    "https://www.history.com/articles/wonder-woman-origins",
+    "https://screenrant.com/wonder-woman-bracelets-of-submission-facts-trivia-history/"
+  ],
+  "images": [
+    {
+      "src": "944-wonder-woman-s-bracelets-began-as-jewelry-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "ABC Television",
+      "page": "https://commons.wikimedia.org/wiki/File:Lynda_Carter_Wonder_Woman.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "944-wonder-woman-s-bracelets-began-as-jewelry-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:William_Moulton_Marston_-_Malden_High_School.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
