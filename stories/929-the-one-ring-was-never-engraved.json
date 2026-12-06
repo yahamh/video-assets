@@ -1,0 +1,167 @@
+{
+  "id": "929-the-one-ring-was-never-engraved",
+  "number": 929,
+  "title": "The One Ring was never engraved",
+  "style": "deco",
+  "topic": "the one ring lord of the rings jens hansen nelson new zealand peter jackson fifteen prototypes forty versions eight inch giant ring 18-karat gold plain band no engraving elvish script computer film prop",
+  "music": "music-929.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "The One Ring was never engraved.",
+    "gold": [
+      "never",
+      "engraved."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The One Ring was never engraved.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Jens Hansen, a jeweler in Nelson, New Zealand, made the film's rings.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Jens Hansen, Nelson"
+      }
+    },
+    {
+      "text": "Peter Jackson's art team asked him to design the One Ring.",
+      "scene": {
+        "kind": "real",
+        "src": "929-the-one-ring-was-never-engraved-0.jpg",
+        "fit": "card",
+        "label": "Hobbiton, the film set, New Zealand",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He submitted 15 prototypes, and the film's design came from them.",
+      "say": "He submitted fifteen prototypes, and the film's design came from them.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "rose",
+        "label": "Fifteen prototypes",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "About forty versions followed, from tiny hobbit rings to a giant one.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "About forty versions",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The giant was eight inches across and spun in the opening scene.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Eight inches across",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The main prop was real 18-karat yellow gold.",
+      "say": "The main prop was real eighteen karat yellow gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "rose",
+        "label": "Real 18-karat gold",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Yet it was a plain band with no engraving at all.",
+      "scene": {
+        "kind": "real",
+        "src": "929-the-one-ring-was-never-engraved-1.jpg",
+        "fit": "card",
+        "label": "A plain gold band (not the prop)",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The glowing Elvish script on screen was added by computer.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Script added by computer",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Those glowing letters never touched the actual metal.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "Never on the metal",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "The One Ring was never engraved. Jens Hansen, a jeweler in Nelson, New Zealand, made the film's rings. Peter Jackson's art team asked him to design the One Ring. He submitted 15 prototypes, and the film's design came from them. About forty versions followed, from tiny hobbit rings to a giant one. The giant was eight inches across and spun in the opening scene. The main prop was real 18-karat yellow gold. Yet it was a plain band with no engraving at all. The glowing Elvish script on screen was added by computer. Those glowing letters never touched the actual metal.",
+    "hashtags": [
+      "#theonering",
+      "#lordoftherings",
+      "#filmjewelry",
+      "#jewelrystory",
+      "#gold"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jens_Hoyer_Hansen",
+    "https://www.nzherald.co.nz/business/greatest-nz-stories-son-carries-on-legacy-of-precious-one-ring/MPU6AVKJZSEJVKMLY3YBMEOBCI",
+    "https://www.jenshansen.com/pages/lord-of-the-rings-rings",
+    "https://www.jenshansen.com/blogs/article/original-lotr-ring-vs-replica",
+    "https://www.atlasobscura.com/places/jens-hansen-jewellery-workshop",
+    "https://www.cbr.com/lord-of-the-rings-one-ring-special-effects-explained/"
+  ],
+  "images": [
+    {
+      "src": "929-the-one-ring-was-never-engraved-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Andres Iga",
+      "page": "https://commons.wikimedia.org/wiki/File:Hobbiton_Movie_Set,_Matamata.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "929-the-one-ring-was-never-engraved-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "A Minty Penguin",
+      "page": "https://commons.wikimedia.org/wiki/File:Gold_wedding_ring.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

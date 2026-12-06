@@ -1,0 +1,158 @@
+{
+  "id": "926-chopard-put-loose-diamonds-inside-a-watch",
+  "number": 926,
+  "title": "Chopard put loose diamonds inside a watch",
+  "style": "deco",
+  "topic": "chopard happy diamonds 1976 ronald kurowski black forest waterfall moving diamonds sapphire crystals gold mount spinning top golden rose baden-baden contest basel 1977 10,000 first year",
+  "music": "music-926.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Chopard put loose diamonds inside a watch.",
+    "gold": [
+      "loose",
+      "diamonds"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Chopard put loose diamonds inside a watch.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1976, designer Ronald Kurowski watched sunlight on a Black Forest waterfall.",
+      "say": "In nineteen seventy six, designer Ronald Kurowski watched sunlight on a Black Forest waterfall.",
+      "scene": {
+        "kind": "real",
+        "src": "926-chopard-put-loose-diamonds-inside-a-watch-0.jpg",
+        "fit": "card",
+        "label": "A Black Forest waterfall (not his)",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He wanted diamonds that moved freely between two sapphire crystals.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Two sapphire crystals",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Diamonds are harder than the dial, so loose ones could scratch it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "Harder than the dial",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Each diamond sits in a tiny gold mount, like a spinning top.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A tiny gold mount",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Tap the case and the diamonds spin.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Tap and they spin"
+      }
+    },
+    {
+      "text": "It was a one-off for a Baden-Baden jewelry contest, and it won.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "A Baden-Baden contest",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Jewelers then ordered it, so Chopard made a collection called Happy Diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Happy Diamonds",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "More than 10,000 sold in the first year.",
+      "say": "More than ten thousand sold in the first year.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Ten thousand in a year"
+      }
+    },
+    {
+      "text": "A contest entry that was never meant to sell became Chopard's signature.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "Never meant to sell",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Chopard put loose diamonds inside a watch. In 1976, designer Ronald Kurowski watched sunlight on a Black Forest waterfall. He wanted diamonds that moved freely between two sapphire crystals. Diamonds are harder than the dial, so loose ones could scratch it. Each diamond sits in a tiny gold mount, like a spinning top. Tap the case and the diamonds spin. It was a one-off for a Baden-Baden jewelry contest, and it won. Jewelers then ordered it, so Chopard made a collection called Happy Diamonds. More than 10,000 sold in the first year. A contest entry that was never meant to sell became Chopard's signature.",
+    "hashtags": [
+      "#chopard",
+      "#happydiamonds",
+      "#watchhistory",
+      "#jewelrystory",
+      "#diamonds"
+    ]
+  },
+  "sources": [
+    "https://en.worldtempus.com/article/watch-knowledge/origins-happy-diamonds-chopard-chopard-79696.html",
+    "https://revolutionwatch.com/chopard-happy-diamonds-heritage/",
+    "https://therake.com/stories/shiny-happy-diamonds",
+    "https://www.watchprosite.com/digest/chopard-happy-diamonds-mens-watch-history-guide/"
+  ],
+  "images": [
+    {
+      "src": "926-chopard-put-loose-diamonds-inside-a-watch-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Hecmon",
+      "page": "https://commons.wikimedia.org/wiki/File:Triberg_Wasserfalle.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

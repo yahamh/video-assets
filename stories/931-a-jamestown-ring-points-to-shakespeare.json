@@ -1,0 +1,167 @@
+{
+  "id": "931-a-jamestown-ring-points-to-shakespeare",
+  "number": 931,
+  "title": "A Jamestown ring points to Shakespeare",
+  "style": "jewelbox",
+  "topic": "jamestown strachey ring brass signet ring 1996 eagle crest william strachey sea venture bermuda 1609 shakespeare the tempest historic jamestowne secretary 1610 trash pit",
+  "music": "music-931.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "topaz",
+    "cut": "emerald",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A Jamestown ring points to Shakespeare.",
+    "gold": [
+      "ring",
+      "Shakespeare."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A Jamestown ring points to Shakespeare.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1996, archaeologists found a brass ring in Jamestown's trash.",
+      "say": "In nineteen ninety six, archaeologists found a brass ring in Jamestown's trash.",
+      "scene": {
+        "kind": "real",
+        "src": "931-a-jamestown-ring-points-to-shakespeare-0.jpg",
+        "fit": "card",
+        "label": "Virginia on John Smith's 1624 map",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The signet ring shows an eagle with a cross on its chest.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A brass signet ring",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "That eagle was the crest of the Strachey family.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "The Strachey crest"
+      }
+    },
+    {
+      "text": "So the ring probably belonged to a colonist named William Strachey.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "rose",
+        "label": "William Strachey",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He was a London poet who sailed for Jamestown in 1609.",
+      "say": "He was a London poet who sailed for Jamestown in sixteen oh nine.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "A poet sails, 1609",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "His ship, the Sea Venture, wrecked on reefs off Bermuda.",
+      "scene": {
+        "kind": "real",
+        "src": "931-a-jamestown-ring-points-to-shakespeare-1.jpg",
+        "fit": "card",
+        "label": "The Sea Venture runs aground, 1609",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He reached Jamestown in 1610 and became its secretary.",
+      "say": "He reached Jamestown in sixteen ten and became its secretary.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Jamestown, 1610",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "His account of the wreck is believed to have inspired The Tempest.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "rose",
+        "label": "The Tempest",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "A brass ring from a trash pit may link Jamestown to Shakespeare.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Jamestown to Shakespeare",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A Jamestown ring points to Shakespeare. In 1996, archaeologists found a brass ring in Jamestown's trash. The signet ring shows an eagle with a cross on its chest. That eagle was the crest of the Strachey family. So the ring probably belonged to a colonist named William Strachey. He was a London poet who sailed for Jamestown in 1609. His ship, the Sea Venture, wrecked on reefs off Bermuda. He reached Jamestown in 1610 and became its secretary. His account of the wreck is believed to have inspired The Tempest. A brass ring from a trash pit may link Jamestown to Shakespeare.",
+    "hashtags": [
+      "#jamestown",
+      "#shakespeare",
+      "#signetring",
+      "#jewelrystory",
+      "#jewelryhistory"
+    ]
+  },
+  "sources": [
+    "https://historicjamestowne.org/collections/artifacts/stracheys-ring/",
+    "https://historicjamestowne.org/history/william-strachey/",
+    "https://www.deseret.com/1997/2/1/19292628/researchers-find-ring-of-jamestown-colonist/",
+    "https://en.wikipedia.org/wiki/Sea_Venture"
+  ],
+  "images": [
+    {
+      "src": "931-a-jamestown-ring-points-to-shakespeare-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Smith / Robert Vaughan",
+      "page": "https://commons.wikimedia.org/wiki/File:Adventures_of_Captain_John_Smith_in_Virginia_1624.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "931-a-jamestown-ring-points-to-shakespeare-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Somers_runs_his_ship_on_shore_of_Bermuda,_1609.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

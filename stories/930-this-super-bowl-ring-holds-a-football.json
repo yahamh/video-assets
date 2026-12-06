@@ -1,0 +1,168 @@
+{
+  "id": "930-this-super-bowl-ring-holds-a-football",
+  "number": 930,
+  "title": "This Super Bowl ring holds a football",
+  "style": "gouache",
+  "topic": "seattle seahawks super bowl lx championship ring jason of beverly hills football piece pendant fifty diamonds twelve feathers lumen field arches world champions 29-13 patriots june 2026",
+  "music": "music-930.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "peridot",
+    "cut": "cushion",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "This Super Bowl ring holds a football.",
+    "gold": [
+      "ring",
+      "football."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This Super Bowl ring holds a football.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Seattle's ring hides a piece of a football used during the season.",
+      "scene": {
+        "kind": "real",
+        "src": "930-this-super-bowl-ring-holds-a-football-0.jpg",
+        "fit": "card",
+        "label": "Seahawks' stadium, now Lumen Field",
+        "credit": "Photo: Dave Sizer, CC BY 2.0"
+      }
+    },
+    {
+      "text": "The top comes off and turns the ring into a pendant.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A ring that opens",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Inside is a 50 for the team's 50th season.",
+      "say": "Inside is a fifty for the team's fiftieth season.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A fifty inside",
+        "stones": 9
+      }
+    },
+    {
+      "text": "50 white diamonds surround the center logo.",
+      "say": "Fifty white diamonds surround the center logo.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "Fifty white diamonds",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Two Lombardi Trophies stand for the franchise's two titles.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Two Lombardi Trophies"
+      }
+    },
+    {
+      "text": "Twelve feathers at the base honor the fans, known as the 12s.",
+      "say": "Twelve feathers at the base honor the fans, known as the twelves.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Twelve feathers",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Press a button and the stadium arches pop out, spelling World Champions.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "rose",
+        "label": "The arches pop out",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It marks Seattle's 29-13 win over the Patriots in February.",
+      "say": "It marks Seattle's twenty nine to thirteen win over the Patriots in February.",
+      "scene": {
+        "kind": "real",
+        "src": "930-this-super-bowl-ring-holds-a-football-1.jpg",
+        "fit": "card",
+        "label": "Seahawks parade, Super Bowl LX",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The team says it's the biggest NFL championship ring ever made.",
+      "say": "The team says it's the biggest N F L championship ring ever made.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "The biggest NFL ring"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This Super Bowl ring holds a football. Seattle's ring hides a piece of a football used during the season. The top comes off and turns the ring into a pendant. Inside is a 50 for the team's 50th season. 50 white diamonds surround the center logo. Two Lombardi Trophies stand for the franchise's two titles. Twelve feathers at the base honor the fans, known as the 12s. Press a button and the stadium arches pop out, spelling World Champions. It marks Seattle's 29-13 win over the Patriots in February. The team says it's the biggest NFL championship ring ever made. Photo: Dave Sizer, CC BY 2.0.",
+    "hashtags": [
+      "#seahawks",
+      "#superbowl",
+      "#championshipring",
+      "#jewelrystory",
+      "#nfl"
+    ]
+  },
+  "sources": [
+    "https://www.cbssports.com/nfl/news/seahawks-super-bowl-lx-rings-features-design-hidden-details/",
+    "https://www.seahawks.com/news/seattle-seahawks-unveil-super-bowl-lx-championship-ring-created-by-renowned-jeweler-jason-of-beverly-hills",
+    "https://www.nfl.com/_amp/seahawks-adorned-with-super-bowl-lx-championship-rings",
+    "https://www.fox13seattle.com/sports/seahawks-unveil-super-bowl-lx-rings",
+    "https://www.thescore.com/nfl/news/3552867/seahawks-reveal-super-bowl-lx-rings"
+  ],
+  "images": [
+    {
+      "src": "930-this-super-bowl-ring-holds-a-football-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Dave Sizer",
+      "page": "https://commons.wikimedia.org/wiki/File:CenturyLink_Field,_Super_Bowl_parade.jpg",
+      "credit": "Photo: Dave Sizer, CC BY 2.0"
+    },
+    {
+      "src": "930-this-super-bowl-ring-holds-a-football-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Washington National Guard",
+      "page": "https://commons.wikimedia.org/wiki/File:Jarran_Reed_at_Super_Bowl_LX_Victory_Parade_(cropped).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
