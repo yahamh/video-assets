@@ -1,0 +1,168 @@
+{
+  "id": "934-a-racing-watch-timed-apollo-13",
+  "number": 934,
+  "title": "A racing watch timed Apollo 13",
+  "style": "jewelbox",
+  "topic": "omega speedmaster 1957 racing watch nasa 1964 tests chronographs three brands only one passed buzz aldrin 1969 moon first watch worn apollo 13 april 1970 oxygen tank jack swigert 14 second engine burn",
+  "music": "music-934.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "sapphire",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A racing watch timed Apollo 13.",
+    "gold": [
+      "Apollo",
+      "13."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A racing watch timed Apollo 13.",
+      "say": "A racing watch timed Apollo thirteen.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Omega made the Speedmaster in 1957 for race car drivers.",
+      "say": "Omega made the Speedmaster in nineteen fifty seven for race car drivers.",
+      "scene": {
+        "kind": "real",
+        "src": "934-a-racing-watch-timed-apollo-13-0.jpg",
+        "fit": "card",
+        "label": "An Omega Speedmaster Professional",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1964, NASA put chronographs from three brands through brutal tests.",
+      "say": "In nineteen sixty four, NASA put chronographs from three brands through brutal tests.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "NASA's brutal tests, 1964",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "They baked each watch, then froze it, then shook it hard.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Baked, frozen, shaken",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Only the Speedmaster passed every test.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "Only the Speedmaster passed"
+      }
+    },
+    {
+      "text": "In 1969, Buzz Aldrin wore his on the Moon.",
+      "say": "In nineteen sixty nine, Buzz Aldrin wore his on the Moon.",
+      "scene": {
+        "kind": "real",
+        "src": "934-a-racing-watch-timed-apollo-13-1.jpg",
+        "fit": "card",
+        "label": "Buzz Aldrin on the Moon, 1969",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was the first watch worn there.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "The first watch worn there",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "In April 1970, Apollo 13 lost an oxygen tank.",
+      "say": "In April nineteen seventy, Apollo thirteen lost an oxygen tank.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Apollo 13, April 1970"
+      }
+    },
+    {
+      "text": "Astronaut Jack Swigert timed a 14-second engine burn on his Speedmaster.",
+      "say": "Astronaut Jack Swigert timed a fourteen second engine burn on his Speedmaster.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "rose",
+        "label": "A 14 second engine burn",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "A watch made for race car drivers helped bring that crew home.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "A racing watch, a safe return",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "A racing watch timed Apollo 13. Omega made the Speedmaster in 1957 for race car drivers. In 1964, NASA put chronographs from three brands through brutal tests. They baked each watch, then froze it, then shook it hard. Only the Speedmaster passed every test. In 1969, Buzz Aldrin wore his on the Moon. It was the first watch worn there. In April 1970, Apollo 13 lost an oxygen tank. Astronaut Jack Swigert timed a 14-second engine burn on his Speedmaster. A watch made for race car drivers helped bring that crew home.",
+    "hashtags": [
+      "#omega",
+      "#speedmaster",
+      "#apollo13",
+      "#jewelrystory",
+      "#watchhistory"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Omega_Speedmaster",
+    "https://www.t3.com/au/features/omega-speedmaster-moonwatch-moon-landing",
+    "https://www.catawiki.com/stories/5737-how-the-omega-speedmaster-won-the-space-race",
+    "https://www.smithsonianmag.com/air-space-magazine/space-timekeepers-180957295/"
+  ],
+  "images": [
+    {
+      "src": "934-a-racing-watch-timed-apollo-13-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Torsten Bolten",
+      "page": "https://commons.wikimedia.org/wiki/File:OMEGA-Speedmaster-Professional-Front.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "934-a-racing-watch-timed-apollo-13-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Neil A. Armstrong",
+      "page": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

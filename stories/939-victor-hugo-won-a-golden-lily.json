@@ -1,0 +1,176 @@
+{
+  "id": "939-victor-hugo-won-a-golden-lily",
+  "number": 939,
+  "title": "Victor Hugo won a golden lily",
+  "style": "gouache",
+  "topic": "victor hugo golden lily lys d'or jeux floraux floral games toulouse poetry contest 1323 1324 violet of gold silver flowers louis xiv academy 1694 seven hundredth year 2023 forty members",
+  "music": "music-939.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "amethyst",
+    "cut": "round",
+    "petals": 8,
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Victor Hugo won a golden lily.",
+    "gold": [
+      "golden",
+      "lily."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Victor Hugo won a golden lily.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It was the prize in a poetry contest in Toulouse, France.",
+      "scene": {
+        "kind": "real",
+        "src": "939-victor-hugo-won-a-golden-lily-0.jpg",
+        "fit": "card",
+        "label": "Victor Hugo, 1876",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The contest is called the Jeux floraux, or Floral Games.",
+      "say": "The contest is called the Jeux floraux, or Floral Games.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "The Floral Games, Toulouse",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Seven men founded it in 1323.",
+      "say": "Seven men founded it in thirteen twenty three.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Seven founders, 1323",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The first contest was held in May 1324.",
+      "say": "The first contest was held in May thirteen twenty four.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "rose",
+        "label": "The first contest, May 1324",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The first prize was a violet made of gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "A violet made of gold",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Later prizes were flowers of gold or silver.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Gold and silver flowers",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Louis XIV made the contest an academy in 1694.",
+      "say": "Louis the fourteenth made the contest an academy in sixteen ninety four.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "rose",
+        "label": "An academy, 1694",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "In 2023, it celebrated its seven hundredth year.",
+      "say": "In twenty twenty three, it celebrated its seven hundredth year.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Seven hundred years, 2023",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Today the academy has forty members.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Forty members today",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Seven centuries on, poets in Toulouse still compete for gold flowers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "Poets still compete"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Victor Hugo won a golden lily. It was the prize in a poetry contest in Toulouse, France. The contest is called the Jeux floraux, or Floral Games. Seven men founded it in 1323. The first contest was held in May 1324. The first prize was a violet made of gold. Later prizes were flowers of gold or silver. Louis XIV made the contest an academy in 1694. In 2023, it celebrated its seven hundredth year. Today the academy has forty members. Seven centuries on, poets in Toulouse still compete for gold flowers.",
+    "hashtags": [
+      "#victorhugo",
+      "#toulouse",
+      "#goldenflower",
+      "#jewelrystory",
+      "#gold"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Acad%C3%A9mie_des_Jeux_floraux",
+    "https://en.wikipedia.org/wiki/Floral_Games",
+    "https://fr.wikipedia.org/wiki/Académie_des_Jeux_floraux",
+    "https://www.culture.gouv.fr/Media/Les-jeux-floraux-de-Toulouse-et-leur-fete-des-fleurs",
+    "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/jeux-floraux-academie-des",
+    "https://www.herodote.net/3_mai_1324-evenement-13240503.php"
+  ],
+  "images": [
+    {
+      "src": "939-victor-hugo-won-a-golden-lily-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Étienne Carjat",
+      "page": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_Étienne_Carjat_1876_-_full.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

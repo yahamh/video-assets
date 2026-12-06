@@ -1,0 +1,177 @@
+{
+  "id": "932-a-jeweler-redrew-the-olympic-medal",
+  "number": 932,
+  "title": "A jeweler redrew the Olympic medal",
+  "style": "deco",
+  "topic": "elena votsi olympic gold medal redesign 2003 ioc contest athens 2004 nike panathenaic stadium 1896 amsterdam 1928 hydra greek jewelry designer beijing jade ring host city back",
+  "music": "music-932.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "ruby",
+    "cut": "round",
+    "petals": 8,
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A jeweler redrew the Olympic medal.",
+    "gold": [
+      "Olympic",
+      "medal."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A jeweler redrew the Olympic medal.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Elena Votsi is a Greek jewelry designer born on Hydra.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Elena Votsi, born on Hydra",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In 2003, the IOC held a contest to redesign its Summer medal.",
+      "say": "In two thousand three, the I O C held a contest to redesign its Summer medal.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "A 2003 IOC contest"
+      }
+    },
+    {
+      "text": "The front had not changed since the 1928 Amsterdam Games.",
+      "say": "The front had not changed since the nineteen twenty eight Amsterdam Games.",
+      "scene": {
+        "kind": "real",
+        "src": "932-a-jeweler-redrew-the-olympic-medal-0.jpg",
+        "fit": "card",
+        "label": "The old medal, Berlin 1936",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Her front shows the goddess Nike arriving at the Panathenaic Stadium.",
+      "scene": {
+        "kind": "real",
+        "src": "932-a-jeweler-redrew-the-olympic-medal-1.jpg",
+        "fit": "card",
+        "label": "Panathenaic Stadium, Athens",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That stadium hosted the first modern Games in 1896.",
+      "say": "That stadium hosted the first modern Games in eighteen ninety six.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "The first modern Games, 1896",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Her Nike stands, where the old medal showed her seated.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Nike stands, not seated"
+      }
+    },
+    {
+      "text": "The IOC has kept her front for every Summer Games since.",
+      "say": "The I O C has kept her front for every Summer Games since.",
+      "scene": {
+        "kind": "real",
+        "src": "932-a-jeweler-redrew-the-olympic-medal-2.jpg",
+        "fit": "card",
+        "label": "A London 2012 gold medal",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Each host city designs the back, like Beijing's jade ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Beijing's jade ring",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "So every Summer medal still wears a jeweler's Nike.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "A jeweler's Nike",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "A jeweler redrew the Olympic medal. Elena Votsi is a Greek jewelry designer born on Hydra. In 2003, the IOC held a contest to redesign its Summer medal. The front had not changed since the 1928 Amsterdam Games. Her front shows the goddess Nike arriving at the Panathenaic Stadium. That stadium hosted the first modern Games in 1896. Her Nike stands, where the old medal showed her seated. The IOC has kept her front for every Summer Games since. Each host city designs the back, like Beijing's jade ring. So every Summer medal still wears a jeweler's Nike.",
+    "hashtags": [
+      "#olympics",
+      "#goldmedal",
+      "#elenavotsi",
+      "#jewelrystory",
+      "#olympicmedal"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Elena_Votsi",
+    "https://en.wikipedia.org/wiki/Olympic_medal",
+    "https://en.protothema.gr/2024/08/06/elena-votsi-who-is-the-designer-of-the-olympic-medal/",
+    "https://www.yahoo.com/style/this-story-behind-the-olympic-1492805117198390.html",
+    "https://olympics.com/en/olympic-games/athens-2004/medal-design",
+    "https://www.rca.ac.uk/news-and-events/news/elena-votsi/"
+  ],
+  "images": [
+    {
+      "src": "932-a-jeweler-redrew-the-olympic-medal-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Grant Zahajko Auctions",
+      "page": "https://commons.wikimedia.org/wiki/File:Olympic_Gold_Medal_1936.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "932-a-jeweler-redrew-the-olympic-medal-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Jebulon",
+      "page": "https://commons.wikimedia.org/wiki/File:Panathenaic_stadium_Athens_Greece.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "932-a-jeweler-redrew-the-olympic-medal-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "carlinmack",
+      "page": "https://commons.wikimedia.org/wiki/File:2012_Olympic_Gold_Medal.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

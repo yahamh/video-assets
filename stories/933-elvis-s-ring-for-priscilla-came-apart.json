@@ -1,0 +1,170 @@
+{
+  "id": "933-elvis-s-ring-for-priscilla-came-apart",
+  "number": 933,
+  "title": "Elvis's ring for Priscilla came apart",
+  "style": "gouache",
+  "topic": "elvis presley priscilla engagement ring 3.5 carat center diamond twenty detachable diamonds christmas 1966 harry levitch memphis jeweler aladdin hotel las vegas wedding 1967 platinum band 24 diamonds eight baguettes",
+  "music": "music-933.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Elvis's ring for Priscilla came apart.",
+    "gold": [
+      "came",
+      "apart."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Elvis's ring for Priscilla came apart.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Elvis gave her a ring with a 3.5 carat center diamond.",
+      "say": "Elvis gave her a ring with a three and a half carat center diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A 3.5 carat center diamond",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Twenty smaller diamonds circled it, and they were detachable.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Twenty detachable diamonds",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "He proposed at Christmas time in 1966.",
+      "say": "He proposed at Christmas time in nineteen sixty six.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "Christmas, 1966",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "A Memphis jeweler named Harry Levitch supplied the ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Harry Levitch, Memphis",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "They married at the Aladdin hotel in Las Vegas in 1967.",
+      "say": "They married at the Aladdin hotel in Las Vegas in nineteen sixty seven.",
+      "scene": {
+        "kind": "real",
+        "src": "933-elvis-s-ring-for-priscilla-came-apart-0.jpg",
+        "fit": "card",
+        "label": "Elvis and Priscilla's wedding, 1967",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Elvis's own band was platinum, set with 24 diamonds.",
+      "say": "Elvis's own band was platinum, set with twenty four diamonds.",
+      "scene": {
+        "kind": "real",
+        "src": "933-elvis-s-ring-for-priscilla-came-apart-1.jpg",
+        "fit": "card",
+        "label": "The rings go on, 1967",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Eight baguette diamonds ran down the middle of his band.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Eight baguette diamonds",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Her ring split into pieces she could wear on their own.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "A ring that splits",
+        "stones": 9
+      }
+    },
+    {
+      "text": "So one engagement ring was really a set of rings.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A set of rings",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Elvis's ring for Priscilla came apart. Elvis gave her a ring with a 3.5 carat center diamond. Twenty smaller diamonds circled it, and they were detachable. He proposed at Christmas time in 1966. A Memphis jeweler named Harry Levitch supplied the ring. They married at the Aladdin hotel in Las Vegas in 1967. Elvis's own band was platinum, set with 24 diamonds. Eight baguette diamonds ran down the middle of his band. Her ring split into pieces she could wear on their own. So one engagement ring was really a set of rings.",
+    "hashtags": [
+      "#elvis",
+      "#priscillapresley",
+      "#engagementring",
+      "#jewelrystory",
+      "#celebrityjewelry"
+    ]
+  },
+  "sources": [
+    "https://www.aol.com/articles/story-behind-priscilla-presley-engagement-130000537.html",
+    "https://thediamondcollective.world/culture-and-style/priscilla-presley-jewelry/",
+    "https://hellomagazine.com/brides/550173/priscilla-presley-reflects-beautiful-memories-elvis-presley-marks-57th-wedding-anniversary",
+    "https://blog.acsilver.co.uk/?p=36845",
+    "https://elvisinfonet.com/weddingband.html"
+  ],
+  "images": [
+    {
+      "src": "933-elvis-s-ring-for-priscilla-came-apart-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Globe Photos",
+      "page": "https://commons.wikimedia.org/wiki/File:Elvis_and_Priscilla's_wedding_1967.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "933-elvis-s-ring-for-priscilla-came-apart-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "United Press International (UPI)",
+      "page": "https://commons.wikimedia.org/wiki/File:Elvis_and_Priscilla_Presley_wedding.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

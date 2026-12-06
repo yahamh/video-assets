@@ -1,0 +1,164 @@
+{
+  "id": "936-they-found-this-diamond-pitching-horseshoes",
+  "number": 936,
+  "title": "They found this diamond pitching horseshoes",
+  "style": "gouache",
+  "topic": "jones horseshoe diamond 1928 peterstown west virginia father and son pitching horseshoes shiny stone quartz cigar box shed fourteen years virginia tech geologist 34 carats alluvial new river largest north america",
+  "music": "music-936.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "aquamarine",
+    "cut": "pear",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "They found this diamond pitching horseshoes.",
+    "gold": [
+      "pitching",
+      "horseshoes."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "They found this diamond pitching horseshoes.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A father and son pitched horseshoes in Peterstown, West Virginia, in 1928.",
+      "say": "A father and son pitched horseshoes in Peterstown, West Virginia, in nineteen twenty eight.",
+      "scene": {
+        "kind": "real",
+        "src": "936-they-found-this-diamond-pitching-horseshoes-0.jpg",
+        "fit": "card",
+        "label": "Peterstown House, West Virginia",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They noticed a shiny stone and took it for quartz.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "A shiny stone, taken for quartz",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "It sat in a cigar box in a shed for fourteen years.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A cigar box in a shed"
+      }
+    },
+    {
+      "text": "Then a geologist at Virginia Tech said it was a diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A Virginia Tech geologist",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "It weighs about 34 and a half carats.",
+      "say": "It weighs about thirty four and a half carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "rose",
+        "label": "About 34 and a half carats",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It is an alluvial diamond, one that water carried to that spot.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Carried there by water"
+      }
+    },
+    {
+      "text": "Nobody knows where it began, but the professor guessed the New River.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "The professor's guess: New River",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It is described as the largest alluvial diamond found in North America.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "North America's largest alluvial"
+      }
+    },
+    {
+      "text": "The biggest one in North America turned up in a yard game.",
+      "scene": {
+        "kind": "real",
+        "src": "936-they-found-this-diamond-pitching-horseshoes-1.jpg",
+        "fit": "card",
+        "label": "Pitching horseshoes, 1918 (not them)",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "They found this diamond pitching horseshoes. A father and son pitched horseshoes in Peterstown, West Virginia, in 1928. They noticed a shiny stone and took it for quartz. It sat in a cigar box in a shed for fourteen years. Then a geologist at Virginia Tech said it was a diamond. It weighs about 34 and a half carats. It is an alluvial diamond, one that water carried to that spot. Nobody knows where it began, but the professor guessed the New River. It is described as the largest alluvial diamond found in North America. The biggest one in North America turned up in a yard game.",
+    "hashtags": [
+      "#diamond",
+      "#horseshoe",
+      "#westvirginia",
+      "#jewelrystory",
+      "#diamonds"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jones_Diamond",
+    "https://www.hmdb.org/m.asp?m=98871",
+    "https://wvencyclopedia.org/entries/1011",
+    "https://www.theclio.com/entry/12741",
+    "https://www.appalachianhistory.net/2018/05/i-wish-theyd-threw-it-in-new-river.html"
+  ],
+  "images": [
+    {
+      "src": "936-they-found-this-diamond-pitching-horseshoes-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Nyttend",
+      "page": "https://commons.wikimedia.org/wiki/File:Peterstown_House.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "936-they-found-this-diamond-pitching-horseshoes-1.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "UA Archives | Upper Arlington History",
+      "page": "https://commons.wikimedia.org/wiki/File:Horseshoe_Pitching,_1918_(4390591968).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

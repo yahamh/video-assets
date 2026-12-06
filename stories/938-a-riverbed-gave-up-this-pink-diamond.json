@@ -1,0 +1,160 @@
+{
+  "id": "938-a-riverbed-gave-up-this-pink-diamond",
+  "number": 938,
+  "title": "A riverbed gave up this pink diamond",
+  "style": "deco",
+  "topic": "lulo rose pink diamond angola 2022 lucapa 170 carat largest in 300 years alluvial riverbed fifth largest at the mine two biggest diamonds in angola 400 people one in 10000 diamonds is pink",
+  "music": "music-938.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "pink",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A riverbed gave up this pink diamond.",
+    "gold": [
+      "pink",
+      "diamond."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A riverbed gave up this pink diamond.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 2022, Angola's Lulo mine produced a 170 carat pink diamond.",
+      "say": "In twenty twenty two, Angola's Lulo mine produced a one hundred seventy carat pink diamond.",
+      "scene": {
+        "kind": "real",
+        "src": "938-a-riverbed-gave-up-this-pink-diamond-0.jpg",
+        "fit": "card",
+        "label": "Catoca mine, Angola (not Lulo)",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Lulo is an alluvial mine, so its diamonds come from a riverbed.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A riverbed mine",
+        "stones": 9
+      }
+    },
+    {
+      "text": "The Australian company Lucapa announced it on its website.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "Lucapa's announcement",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The company said it is the largest pink diamond in 300 years.",
+      "say": "The company said it is the largest pink diamond in three hundred years.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Largest pink in 300 years, it said"
+      }
+    },
+    {
+      "text": "It is the fifth largest diamond ever found at that mine.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Fifth largest at the mine",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The mine has also produced the two biggest diamonds found in Angola.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "rose",
+        "label": "Angola's two biggest diamonds",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Its owners named it the Lulo Rose.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "The Lulo Rose"
+      }
+    },
+    {
+      "text": "About 400 people work at the mine.",
+      "say": "About four hundred people work at the mine.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "About 400 people at the mine",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The company's CEO said only one in 10,000 diamonds is pink.",
+      "say": "The company's C E O said only one in ten thousand diamonds is pink.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "rose",
+        "label": "One in ten thousand is pink"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A riverbed gave up this pink diamond. In 2022, Angola's Lulo mine produced a 170 carat pink diamond. Lulo is an alluvial mine, so its diamonds come from a riverbed. The Australian company Lucapa announced it on its website. The company said it is the largest pink diamond in 300 years. It is the fifth largest diamond ever found at that mine. The mine has also produced the two biggest diamonds found in Angola. Its owners named it the Lulo Rose. About 400 people work at the mine. The company's CEO said only one in 10,000 diamonds is pink.",
+    "hashtags": [
+      "#pinkdiamond",
+      "#lulorose",
+      "#angola",
+      "#jewelrystory",
+      "#diamonds"
+    ]
+  },
+  "sources": [
+    "https://www.nbcnews.com/news/world/big-pink-diamond-discovered-angola-largest-300-years-rcna40395",
+    "https://www.aljazeera.com/news/2022/7/28/pink-diamond-found-in-angola-largest-in-300-years-company-says",
+    "https://www.cbsnews.com/amp/news/pink-diamond-lola-rose-found-angola",
+    "https://www.miningweekly.com/article/lucapa-says-its-170-ct-lulo-rose-the-largest-pink-diamond-to-be-recovered-in-300-years-2022-07-27",
+    "https://nationaljeweler.com/articles/11502-lucapa-sells-170-carat-pink-diamond-unearthed-this-summer",
+    "https://www.artistryingold.ca/blogs/news/170-carat-lulo-rose-finds-a-new-owner-but-its-selling-price-remains-a-mystery"
+  ],
+  "images": [
+    {
+      "src": "938-a-riverbed-gave-up-this-pink-diamond-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA image created by Jesse Allen, using data provided courtesy of NASA/GSFC/METI/ERSDAC/JAROS, and the U.S./Japan ASTER",
+      "page": "https://commons.wikimedia.org/wiki/File:Catoca_Diamond_Mine-Angola_2001.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
