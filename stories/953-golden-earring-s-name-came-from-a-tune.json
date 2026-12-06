@@ -1,0 +1,170 @@
+{
+  "id": "953-golden-earring-s-name-came-from-a-tune",
+  "number": 953,
+  "title": "Golden Earring's name came from a tune",
+  "style": "deco",
+  "topic": "golden earring dutch rock band the hague tornados the hunters golden earrings instrumental 1947 film marlene dietrich peggy lee radar love number 13 name came from a tune",
+  "music": "music-953.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "morganite",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Golden Earring's name came from a tune.",
+    "gold": [
+      "from",
+      "a",
+      "tune."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Golden Earring's name came from a tune.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Golden Earring is a Dutch rock band from The Hague.",
+      "scene": {
+        "kind": "real",
+        "src": "953-golden-earring-s-name-came-from-a-tune-0.jpg",
+        "fit": "card",
+        "label": "Golden Earrings, 1969",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They started in the early 1960s under another name.",
+      "say": "They started in the early nineteen sixties under another name.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Started in the early 1960s",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Another group already had that name.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "A name already taken",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "So they borrowed Golden Earrings, a tune by Britain's the Hunters.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "A tune by the Hunters",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Golden Earrings was also a 1947 Marlene Dietrich film.",
+      "say": "Golden Earrings was also a nineteen forty seven Marlene Dietrich film.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A 1947 Dietrich film, too",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Its title song was a hit for Peggy Lee.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A hit for Peggy Lee",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Today the band is known as Golden Earring.",
+      "scene": {
+        "kind": "real",
+        "src": "953-golden-earring-s-name-came-from-a-tune-1.jpg",
+        "fit": "card",
+        "label": "Golden Earring, 1989",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Their song Radar Love reached number 13 in the United States.",
+      "say": "Their song Radar Love reached number thirteen in the United States.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "Radar Love hit number 13",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "A piece of jewelry gave a rock band its name.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A band named for jewelry"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Golden Earring's name came from a tune. Golden Earring is a Dutch rock band from The Hague. They started in the early 1960s under another name. Another group already had that name. So they borrowed Golden Earrings, a tune by Britain's the Hunters. Golden Earrings was also a 1947 Marlene Dietrich film. Its title song was a hit for Peggy Lee. Today the band is known as Golden Earring. Their song Radar Love reached number 13 in the United States. A piece of jewelry gave a rock band its name.",
+    "hashtags": [
+      "#goldenearring",
+      "#radarlove",
+      "#rockband",
+      "#jewelrystory",
+      "#earrings"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Golden_Earring",
+    "https://golden-earring.nl/biography?lang=en",
+    "https://americansongwriter.com/behind-the-band-name-golden-earring",
+    "https://en.wikipedia.org/wiki/Golden_Earrings",
+    "https://www.tcm.com/articles/88168/golden-earrings",
+    "https://en.wikipedia.org/wiki/Golden_Earrings_(song)"
+  ],
+  "images": [
+    {
+      "src": "953-golden-earring-s-name-came-from-a-tune-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Bert Verhoeff for Anefo",
+      "page": "https://commons.wikimedia.org/wiki/File:Nederlandse_popgroep_no._1_,_de_Golden_Earrings_,_mag_niet_naar_de_Verenigde_Sta,_Bestanddeelnr_922-3341.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "953-golden-earring-s-name-came-from-a-tune-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rob Bogaerts for Anefo",
+      "page": "https://commons.wikimedia.org/wiki/File:George_Kooymans_(l)_en_Barry_Hay_van_de_band_Golden_Earring,_Bestanddeelnr_934-4537.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

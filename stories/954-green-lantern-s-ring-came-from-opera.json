@@ -1,0 +1,168 @@
+{
+  "id": "954-green-lantern-s-ring-came-from-opera",
+  "number": 954,
+  "title": "Green Lantern's ring came from opera",
+  "style": "gouache",
+  "topic": "green lantern ring martin nodell richard wagner ring cycle opera alan scott 1940 railway trainman lantern green meteor ancient china lamp maker comic book dc",
+  "music": "music-954.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "emerald",
+    "cut": "emerald",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Green Lantern's ring came from opera.",
+    "gold": [
+      "from",
+      "opera."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Green Lantern's ring came from opera.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Artist Martin Nodell created the comic hero Green Lantern.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Artist Martin Nodell",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "He said Wagner's operas inspired the ring.",
+      "scene": {
+        "kind": "real",
+        "src": "954-green-lantern-s-ring-came-from-opera-0.jpg",
+        "fit": "card",
+        "label": "Composer Richard Wagner",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In those operas, a ring passes from owner to owner.",
+      "scene": {
+        "kind": "real",
+        "src": "954-green-lantern-s-ring-came-from-opera-1.jpg",
+        "fit": "card",
+        "label": "Arthur Rackham's Ring art",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The lantern came from a railway trainman's green lantern, he said.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A trainman's green lantern",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In the first story, a green meteor fell in ancient China.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "A green meteor, ancient China"
+      }
+    },
+    {
+      "text": "A lamp maker shaped its metal into a lamp.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Its metal became a lamp",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Alan Scott, a railroad engineer, made a ring from that metal.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Alan Scott's ring"
+      }
+    },
+    {
+      "text": "In the comic, that ring made him a hero named Green Lantern.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "rose",
+        "label": "Alan Scott, Green Lantern",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "So a comic book ring began with an opera ring.",
+      "scene": {
+        "kind": "real",
+        "src": "954-green-lantern-s-ring-came-from-opera-2.jpg",
+        "fit": "card",
+        "label": "More Ring art by Rackham",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Green Lantern's ring came from opera. Artist Martin Nodell created the comic hero Green Lantern. He said Wagner's operas inspired the ring. In those operas, a ring passes from owner to owner. The lantern came from a railway trainman's green lantern, he said. In the first story, a green meteor fell in ancient China. A lamp maker shaped its metal into a lamp. Alan Scott, a railroad engineer, made a ring from that metal. In the comic, that ring made him a hero named Green Lantern. So a comic book ring began with an opera ring.",
+    "hashtags": [
+      "#greenlantern",
+      "#dccomics",
+      "#wagner",
+      "#jewelrystory",
+      "#comics"
+    ]
+  },
+  "sources": [
+    "https://twomorrows.com/alterego/articles/05nodell.html",
+    "https://en.wikipedia.org/wiki/Alan_Scott",
+    "https://looper.com/168075/the-untold-truth-of-green-lanterns-power-ring"
+  ],
+  "images": [
+    {
+      "src": "954-green-lantern-s-ring-came-from-opera-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Franz Hanfstaengl",
+      "page": "https://commons.wikimedia.org/wiki/File:RichardWagner.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "954-green-lantern-s-ring-came-from-opera-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Richard Wagner",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Rhinegold_&_The_Valkyrie-Rackham-075.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "954-green-lantern-s-ring-came-from-opera-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Richard Wagner",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Rhinegold_&_The_Valkyrie-Rackham-121.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

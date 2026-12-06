@@ -1,0 +1,161 @@
+{
+  "id": "958-he-bought-a-wedding-ring-by-accident",
+  "number": 958,
+  "title": "He bought a wedding ring by accident",
+  "style": "jewelbox",
+  "topic": "jackson white tell me lies call her daddy podcast alex cooper cartier wedding ring girlfriend by accident other fingers",
+  "music": "music-958.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "He bought a wedding ring by accident.",
+    "gold": [
+      "by",
+      "accident."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "He bought a wedding ring by accident.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Actor Jackson White told this story on Call Her Daddy.",
+      "scene": {
+        "kind": "real",
+        "src": "958-he-bought-a-wedding-ring-by-accident-0.jpg",
+        "fit": "card",
+        "label": "A Cartier shop in Monaco",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The host asked for the best gift he ever gave his girlfriend.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "The best gift he ever gave",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "He said he bought her a little Cartier ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A little Cartier ring",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Then he admitted it came from Cartier's wedding ring line.",
+      "scene": {
+        "kind": "real",
+        "src": "958-he-bought-a-wedding-ring-by-accident-1.jpg",
+        "fit": "card",
+        "label": "A gold wedding band (not his)",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He had not known that when he bought it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "He did not know"
+      }
+    },
+    {
+      "text": "The host said, so she thought you were proposing.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "She thought it was a proposal",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "He said she knew exactly what it was.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "She knew exactly what it was",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "He says it is a great ring anyway, no matter the finger.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "A great ring, any finger"
+      }
+    },
+    {
+      "text": "So they just wear it on other fingers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Worn on other fingers",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "He bought a wedding ring by accident. Actor Jackson White told this story on Call Her Daddy. The host asked for the best gift he ever gave his girlfriend. He said he bought her a little Cartier ring. Then he admitted it came from Cartier's wedding ring line. He had not known that when he bought it. The host said, so she thought you were proposing. He said she knew exactly what it was. He says it is a great ring anyway, no matter the finger. So they just wear it on other fingers.",
+    "hashtags": [
+      "#jacksonwhite",
+      "#cartier",
+      "#weddingring",
+      "#jewelrystory",
+      "#tellmelies"
+    ]
+  },
+  "sources": [
+    "https://singjupost.com/call-her-daddy-w-jackson-white-on-toxicity-and-tell-me-lies-transcript/",
+    "https://podscripts.co/podcasts/call-her-daddy/jackson-white-toxicity-and-tell-me-lies",
+    "https://www.aol.com/articles/tell-lies-star-jackson-white-161938589.html"
+  ],
+  "images": [
+    {
+      "src": "958-he-bought-a-wedding-ring-by-accident-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Benoît Prieur",
+      "page": "https://commons.wikimedia.org/wiki/File:Boutique_Cartier_à_Monaco_(Avenue_des_Beaux-Arts).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "958-he-bought-a-wedding-ring-by-accident-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "A Minty Penguin",
+      "page": "https://commons.wikimedia.org/wiki/File:Gold_wedding_ring.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

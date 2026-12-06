@@ -1,0 +1,165 @@
+{
+  "id": "956-a-diamond-named-for-america-s-birthday",
+  "number": 956,
+  "title": "A diamond named for America's birthday",
+  "style": "deco",
+  "topic": "star of independence diamond harry winston 1976 bicentennial 204 carats rough 75 carats pear shaped d flawless v shaped necklace pendant 50th anniversary america 250",
+  "music": "music-956.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "diamond",
+    "cut": "pear",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A diamond named for America's birthday.",
+    "gold": [
+      "America's",
+      "birthday."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A diamond named for America's birthday.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1976, the United States turned two hundred years old.",
+      "say": "In nineteen seventy six, the United States turned two hundred years old.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "1976: a 200th birthday",
+        "stones": 9
+      }
+    },
+    {
+      "text": "To mark the birthday, jeweler Harry Winston cut a diamond.",
+      "scene": {
+        "kind": "real",
+        "src": "956-a-diamond-named-for-america-s-birthday-0.jpg",
+        "fit": "card",
+        "label": "A Harry Winston shop, Germany",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He cut it from a rough stone of about 204 carats.",
+      "say": "He cut it from a rough stone of about two hundred four carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Rough: about 204 carats",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The finished gem is pear shaped and about 75 carats.",
+      "say": "The finished gem is pear shaped and about seventy five carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "About 75 carats"
+      }
+    },
+    {
+      "text": "It is graded D color and flawless.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "D color, flawless",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "He named it the Star of Independence.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "The Star of Independence",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "He set it as a pendant on a V shaped necklace.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "A V shaped necklace"
+      }
+    },
+    {
+      "text": "The necklace itself carries dozens of smaller diamonds.",
+      "scene": {
+        "kind": "real",
+        "src": "956-a-diamond-named-for-america-s-birthday-1.jpg",
+        "fit": "card",
+        "label": "Hope Diamond (not the Star)",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Fifty years on, the name still marks that birthday.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Fifty years on",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A diamond named for America's birthday. In 1976, the United States turned two hundred years old. To mark the birthday, jeweler Harry Winston cut a diamond. He cut it from a rough stone of about 204 carats. The finished gem is pear shaped and about 75 carats. It is graded D color and flawless. He named it the Star of Independence. He set it as a pendant on a V shaped necklace. The necklace itself carries dozens of smaller diamonds. Fifty years on, the name still marks that birthday.",
+    "hashtags": [
+      "#diamond",
+      "#harrywinston",
+      "#bicentennial",
+      "#jewelrystory",
+      "#america250"
+    ]
+  },
+  "sources": [
+    "https://www.gia.edu/doc/Harry-Winston-A-Story-Told-in-Diamonds.pdf",
+    "https://gem-a.com/gem-hub/famous-diamonds-harry-winston/",
+    "https://www.si.edu/exhibitions/star-independence-diamond-necklace:event-exhib-5693",
+    "https://siarchives.si.edu/collections/siris_sic_1352"
+  ],
+  "images": [
+    {
+      "src": "956-a-diamond-named-for-america-s-birthday-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Kürschner ( talk ) 16:34, 16 January 2026 (UTC)",
+      "page": "https://commons.wikimedia.org/wiki/File:Harry_Winston,_Königsallee,_Düsseldorf,_Januar_2026.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "956-a-diamond-named-for-america-s-birthday-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Hope_Diamond_-_SIA.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

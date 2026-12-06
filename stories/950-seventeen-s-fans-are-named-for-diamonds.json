@@ -1,0 +1,166 @@
+{
+  "id": "950-seventeen-s-fans-are-named-for-diamonds",
+  "number": 950,
+  "title": "Seventeen's fans are named for diamonds",
+  "style": "deco",
+  "topic": "seventeen k-pop group fan club carat 17 carat debut february 2016 concert rose quartz serenity pledis diamond unit higher value fans named for diamonds",
+  "music": "music-950.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "diamond",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Seventeen's fans are named for diamonds.",
+    "gold": [
+      "named",
+      "for",
+      "diamonds."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Seventeen's fans are named for diamonds.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Seventeen is a K-pop group, and its fan club is called Carat.",
+      "say": "Seventeen is a K pop group, and its fan club is called Carat.",
+      "scene": {
+        "kind": "real",
+        "src": "950-seventeen-s-fans-are-named-for-diamonds-0.jpg",
+        "fit": "card",
+        "label": "Seventeen, a K-pop group",
+        "credit": "Photo: Seventeen, CC BY 3.0"
+      }
+    },
+    {
+      "text": "A carat is the unit that measures a diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A carat measures a diamond",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The group's debut release was called 17 Carat.",
+      "say": "The group's debut release was called Seventeen Carat.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Debut release: 17 Carat"
+      }
+    },
+    {
+      "text": "They announced the fan name at a concert in February 2016.",
+      "say": "They announced the fan name at a concert in February twenty sixteen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "Fan name, February 2016",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The idea is that a higher carat means a higher value.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Higher carat, higher value"
+      }
+    },
+    {
+      "text": "Each new fan adds value and helps the group shine.",
+      "scene": {
+        "kind": "real",
+        "src": "950-seventeen-s-fans-are-named-for-diamonds-1.jpg",
+        "fit": "card",
+        "label": "Seventeen, 2024 press event",
+        "credit": "Photo: Seventeen, CC BY 3.0"
+      }
+    },
+    {
+      "text": "So the members compare their fans to precious diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Fans as precious diamonds",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Their official fan colors are Rose Quartz and Serenity.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "Rose Quartz and Serenity",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A fan club got a diamond word for its name.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A diamond word for fans",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Seventeen's fans are named for diamonds. Seventeen is a K-pop group, and its fan club is called Carat. A carat is the unit that measures a diamond. The group's debut release was called 17 Carat. They announced the fan name at a concert in February 2016. The idea is that a higher carat means a higher value. Each new fan adds value and helps the group shine. So the members compare their fans to precious diamonds. Their official fan colors are Rose Quartz and Serenity. A fan club got a diamond word for its name. Photo: Seventeen, CC BY 3.0.",
+    "hashtags": [
+      "#seventeen",
+      "#kpop",
+      "#carat",
+      "#jewelrystory",
+      "#diamond"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Seventeen_(South_Korean_band)",
+    "https://www.koreajoongangdaily.com/entertainment/who-is-seventeen/12765928",
+    "https://www.tatlerasia.com/culture/entertainment/seventeen-trivia-about-the-k-pop-group",
+    "https://www.soompi.com/article/903833wpp/seventeen-announces-official-fan-club-colors-500th-day-since-debut"
+  ],
+  "images": [
+    {
+      "src": "950-seventeen-s-fans-are-named-for-diamonds-0.jpg",
+      "license": "CC BY 3.0",
+      "cls": "by",
+      "artist": "Seventeen",
+      "page": "https://commons.wikimedia.org/wiki/File:Seventeen_Carat_Renewal_2022.png",
+      "credit": "Photo: Seventeen, CC BY 3.0"
+    },
+    {
+      "src": "950-seventeen-s-fans-are-named-for-diamonds-1.jpg",
+      "license": "CC BY 3.0",
+      "cls": "by",
+      "artist": "Seventeen",
+      "page": "https://commons.wikimedia.org/wiki/File:Seventeen_17_Is_Right_Here_Press.jpg",
+      "credit": "Photo: Seventeen, CC BY 3.0"
+    }
+  ]
+}

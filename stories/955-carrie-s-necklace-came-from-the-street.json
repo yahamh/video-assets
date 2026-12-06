@@ -1,0 +1,175 @@
+{
+  "id": "955-carrie-s-necklace-came-from-the-street",
+  "number": 955,
+  "title": "Carrie's necklace came from the street",
+  "style": "jewelbox",
+  "topic": "carrie bradshaw nameplate necklace sex and the city sarah jessica parker patricia field costume designer gold chain teenage girls 1980s street new york",
+  "music": "music-955.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "ruby",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Carrie's necklace came from the street.",
+    "gold": [
+      "the",
+      "street."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Carrie's necklace came from the street.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In Sex and the City, Carrie wears a thin gold chain.",
+      "scene": {
+        "kind": "real",
+        "src": "955-carrie-s-necklace-came-from-the-street-0.jpg",
+        "fit": "card",
+        "label": "Sarah Jessica Parker, 2022",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It spells her name on a small gold plate.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Her name on a gold plate",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "That style is called a nameplate necklace.",
+      "scene": {
+        "kind": "real",
+        "src": "955-carrie-s-necklace-came-from-the-street-1.jpg",
+        "fit": "card",
+        "label": "Nameplate necklaces (not hers)",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Teenage girls wore them in the 1980s, long before the show.",
+      "say": "Teenage girls wore them in the nineteen eighties, long before the show.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Teens wore them in the 1980s",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Costume designer Patricia Field says she saw neighborhood kids wearing them.",
+      "scene": {
+        "kind": "real",
+        "src": "955-carrie-s-necklace-came-from-the-street-2.jpg",
+        "fit": "card",
+        "label": "New York City, 1994",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She showed the idea to Sarah Jessica Parker.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "rose",
+        "label": "Patricia Field's idea",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Field says Parker liked it and made it happen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Field says Parker liked it",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The show then helped bring the look back into style.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "The look came back",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A gold name from the street became a TV classic.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "rose",
+        "label": "From the street to TV",
+        "cut": "round"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Carrie's necklace came from the street. In Sex and the City, Carrie wears a thin gold chain. It spells her name on a small gold plate. That style is called a nameplate necklace. Teenage girls wore them in the 1980s, long before the show. Costume designer Patricia Field says she saw neighborhood kids wearing them. She showed the idea to Sarah Jessica Parker. Field says Parker liked it and made it happen. The show then helped bring the look back into style. A gold name from the street became a TV classic.",
+    "hashtags": [
+      "#carriebradshaw",
+      "#sexandthecity",
+      "#nameplate",
+      "#jewelrystory",
+      "#gold"
+    ]
+  },
+  "sources": [
+    "https://content.time.com/time/magazine/article/0,9171,998605,00.html",
+    "https://en.wikipedia.org/wiki/Nameplate_necklace",
+    "https://www.bustle.com/style/carrie-bradshaw-signature-accessories-sex-and-the-city",
+    "https://www.yahoo.com/lifestyle/patricia-field-explains-origin-carrie-132458575.html",
+    "https://www.inverse.com/input/style/nameplate-jewelry-gold-silver-vintage-name-necklace-bracelet-trend-history-carrie-bradshaw-ghetto-gold"
+  ],
+  "images": [
+    {
+      "src": "955-carrie-s-necklace-came-from-the-street-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Library of Congress Life",
+      "page": "https://commons.wikimedia.org/wiki/File:Sarah_Jessica_Parker_2022.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "955-carrie-s-necklace-came-from-the-street-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Sallyboy's Knowledge",
+      "page": "https://commons.wikimedia.org/wiki/File:Gold_nameplate_necklaces.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "955-carrie-s-necklace-came-from-the-street-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rob Hooft",
+      "page": "https://commons.wikimedia.org/wiki/File:WTC_Observation_Deck_picture_New_York_8.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

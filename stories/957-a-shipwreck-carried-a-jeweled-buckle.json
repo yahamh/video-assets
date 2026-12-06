@@ -1,0 +1,175 @@
+{
+  "id": "957-a-shipwreck-carried-a-jeweled-buckle",
+  "number": 957,
+  "title": "A shipwreck carried a jeweled buckle",
+  "style": "gouache",
+  "topic": "mljet shipwreck byzantine croatia adriatic gold buckle gems pearls signet ring emperor 600 grams gold 2014 divers entourage most gold mediterranean wreck",
+  "music": "music-957.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "amethyst",
+    "cut": "round",
+    "petals": 8,
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A shipwreck carried a jeweled buckle.",
+    "gold": [
+      "jeweled",
+      "buckle."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A shipwreck carried a jeweled buckle.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Off the Croatian island of Mljet, a wreck lies in the Adriatic.",
+      "scene": {
+        "kind": "real",
+        "src": "957-a-shipwreck-carried-a-jeweled-buckle-0.jpg",
+        "fit": "card",
+        "label": "The island of Mljet, Croatia",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It sailed in the 700s, in the Byzantine age.",
+      "say": "It sailed in the seven hundreds, in the Byzantine age.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Sailed in the 700s"
+      }
+    },
+    {
+      "text": "Divers found it in 2014 and have dug it since.",
+      "say": "Divers found it in twenty fourteen and have dug it since.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Found by divers in 2014",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Inside lay a gold buckle set with gems and pearls.",
+      "scene": {
+        "kind": "real",
+        "src": "957-a-shipwreck-carried-a-jeweled-buckle-1.jpg",
+        "fit": "card",
+        "label": "Byzantine buckle (not this one)",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "There was also a gold signet ring showing an emperor.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "A gold signet ring",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In all, over 600 grams of gold came up.",
+      "say": "In all, over six hundred grams of gold came up.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Over 600 grams of gold",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Researchers call it the most gold ever found on a Mediterranean wreck.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "A Mediterranean gold record",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "They think a rich passenger sailed with an entourage.",
+      "scene": {
+        "kind": "real",
+        "src": "957-a-shipwreck-carried-a-jeweled-buckle-2.jpg",
+        "fit": "card",
+        "label": "Byzantine gold in a museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Nobody knows who he was.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "An unknown traveler",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "A shipwreck carried a jeweled buckle. Off the Croatian island of Mljet, a wreck lies in the Adriatic. It sailed in the 700s, in the Byzantine age. Divers found it in 2014 and have dug it since. Inside lay a gold buckle set with gems and pearls. There was also a gold signet ring showing an emperor. In all, over 600 grams of gold came up. Researchers call it the most gold ever found on a Mediterranean wreck. They think a rich passenger sailed with an entourage. Nobody knows who he was.",
+    "hashtags": [
+      "#shipwreck",
+      "#byzantine",
+      "#croatia",
+      "#jewelrystory",
+      "#gold"
+    ]
+  },
+  "sources": [
+    "https://archaeology.org/news/2026/07/24/byzantine-shipwreck-near-croatia-studied/",
+    "https://www.nationalgeographic.com/history/article/byzantine-medieval-shipwreck-croatia",
+    "https://www.foxnews.com/travel/ancient-shipwreck-gives-up-dazzling-treasures-after-1300-years-underwater",
+    "https://www.jewellermagazine.com/Article/15461/Ancient-jewellery-found-in-shipwreck-stuns-researchers"
+  ],
+  "images": [
+    {
+      "src": "957-a-shipwreck-carried-a-jeweled-buckle-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Neoneo13",
+      "page": "https://commons.wikimedia.org/wiki/File:Great_Lake,_Island_of_Mljet,_Croatia.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "957-a-shipwreck-carried-a-jeweled-buckle-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Byzantine Empire ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Byzantine_-_Belt_Buckle_-_Walters_57545.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "957-a-shipwreck-carried-a-jeweled-buckle-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Gary Todd from Xinzheng, China",
+      "page": "https://commons.wikimedia.org/wiki/File:Roman_&_Byzantine_Greece_Gold_&_Silver_Jewelry_&_Belt_Buckles,_3rd-13th_Cent._AD_(28372869162).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
