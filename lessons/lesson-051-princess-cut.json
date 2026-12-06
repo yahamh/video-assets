@@ -1,0 +1,152 @@
+{
+ "id": "lesson-051-princess-cut",
+ "series": "lesson",
+ "number": 51,
+ "title": "What a princess cut is",
+ "topic": "princess cut square modified brilliant inverted pyramid pavilion chevron facets 57 76 facets around 1980 modern version weight retention rough crystal sharp corners chip v prongs solitaire",
+ "music": "music-lesson-051.wav",
+ "hook": {
+  "text": "A princess cut hides a pyramid.",
+  "gold": [
+   "princess",
+   "pyramid."
+  ]
+ },
+ "end": {
+  "line": "Renders made with",
+  "handle": "HeyGema"
+ },
+ "lines": [
+  {
+   "text": "A princess cut hides a pyramid.",
+   "scene": {
+    "kind": "photo",
+    "src": "matthew-front-white-render.webp",
+    "label": "A solitaire from the front",
+    "focus": {
+     "x": 0.5,
+     "y": 0.3,
+     "k": 1.6
+    }
+   }
+  },
+  {
+   "text": "From above, it's a square, or slightly rectangular.",
+   "scene": {
+    "kind": "title",
+    "text": "Square",
+    "sub": "Or slightly long"
+   }
+  },
+  {
+   "text": "Labs call it a square modified brilliant.",
+   "scene": {
+    "kind": "title",
+    "text": "Modified brilliant",
+    "sub": "Its lab name"
+   }
+  },
+  {
+   "text": "Below the edge, its sides slope like an upside-down pyramid.",
+   "scene": {
+    "kind": "title",
+    "text": "Upside-down pyramid",
+    "sub": "Four sloped sides"
+   }
+  },
+  {
+   "text": "V-shaped chevron facets run down those sloped sides.",
+   "scene": {
+    "kind": "title",
+    "text": "Chevrons",
+    "sub": "V-shaped facets"
+   }
+  },
+  {
+   "text": "Depending on the style, it has about 57 to 76 facets.",
+   "say": "Depending on the style, it has about fifty seven to seventy six facets.",
+   "scene": {
+    "kind": "title",
+    "text": "57 to 76",
+    "sub": "Facets, by style"
+   }
+  },
+  {
+   "text": "Cutters settled on the modern version around 1980.",
+   "say": "Cutters settled on the modern version around nineteen eighty.",
+   "scene": {
+    "kind": "title",
+    "text": "Around 1980",
+    "sub": "The modern version"
+   }
+  },
+  {
+   "text": "It can keep more of the rough crystal than a round diamond.",
+   "scene": {
+    "kind": "title",
+    "text": "More of the rough",
+    "sub": "Than a round diamond"
+   }
+  },
+  {
+   "text": "Its four sharp corners can chip.",
+   "scene": {
+    "kind": "title",
+    "text": "Sharp corners",
+    "sub": "They can chip"
+   }
+  },
+  {
+   "text": "A prong over each corner, often V-shaped, protects it.",
+   "scene": {
+    "kind": "photo",
+    "src": "cad-render.webp",
+    "label": "A solitaire setting",
+    "focus": {
+     "x": 0.5,
+     "y": 0.2,
+     "k": 1.4
+    }
+   }
+  },
+  {
+   "text": "So a princess cut is a square on top, a pyramid below.",
+   "scene": {
+    "kind": "title",
+    "text": "Square above",
+    "sub": "Pyramid below"
+   }
+  },
+  {
+   "text": "A render lets a client see those prongs before anything is made.",
+   "scene": {
+    "kind": "compare",
+    "before": "matthew-front-white-input.webp",
+    "after": "matthew-front-white-render.webp",
+    "beforeLabel": "3D file",
+    "afterLabel": "Render"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "Jewelry render basics: what a princess cut is",
+  "caption": "A princess cut is a square, or slightly rectangular, diamond that labs call a square modified brilliant. Below its edge the sides slope like an upside-down pyramid, with V-shaped chevron facets, and depending on the style it has about 57 to 76 facets. The modern version dates to around 1980, it can keep more of the rough crystal than a round diamond, and its four sharp corners can chip, so a prong over each corner protects them. The renders in this video were made with HeyGema.",
+  "hashtags": [
+   "#jewelrymaking",
+   "#princesscut",
+   "#diamondcuts",
+   "#jewelrydesign",
+   "#jewelryrendering"
+  ]
+ },
+ "sources": [
+  "https://4cs.gia.edu/en-us/blog/select-princess-cut-diamond/",
+  "https://en.wikipedia.org/wiki/Princess_cut",
+  "https://www.jewellermagazine.com/Article/263/Hip-to-be-square-the-princess-cut",
+  "https://skyjems.ca/pages/encyclopedia-princess-cut",
+  "https://rarecarat.com/education/shape/the-princess-cut",
+  "https://michaelgabriels.com/pages/princess-cut-diamond-guide",
+  "https://www.77diamonds.com/princess-cut-diamonds.html",
+  "https://rapaport.com/magazine-article/variation-on-a-theme/"
+ ]
+}
