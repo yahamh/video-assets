@@ -1,0 +1,170 @@
+{
+  "id": "975-paris-hilton-s-ring-hides-her-initial",
+  "number": 975,
+  "title": "Paris Hilton's ring hides her initial",
+  "style": "gouache",
+  "topic": "paris hilton engagement ring jean dousset great great grandson louis cartier grand palais paris glass roof named the paris hidden letter p sapphire radio show february 2021",
+  "music": "music-975.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Paris Hilton's ring hides her initial.",
+    "gold": [
+      "hides",
+      "her",
+      "initial."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Paris Hilton's ring hides her initial.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Her engagement ring was designed with a jeweler named Jean Dousset.",
+      "scene": {
+        "kind": "real",
+        "src": "975-paris-hilton-s-ring-hides-her-initial-0.jpg",
+        "fit": "card",
+        "label": "Paris Hilton, 2021",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Dousset is the great great grandson of Louis Cartier.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A Cartier descendant",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The Grand Palais in Paris inspired the design.",
+      "scene": {
+        "kind": "real",
+        "src": "975-paris-hilton-s-ring-hides-her-initial-1.jpg",
+        "fit": "card",
+        "label": "The Grand Palais, 1900",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She even named the ring The Paris.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "The ring is named Paris",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Inside it sits a letter P with a sapphire.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "A hidden P inside"
+      }
+    },
+    {
+      "text": "Hilton described that P on a radio show in February 2021.",
+      "say": "Hilton described that P on a radio show in February twenty twenty one.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A radio show, 2021",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Her fiance proposed that same month.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Proposed that month",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "So the family name Cartier met the city of Paris.",
+      "scene": {
+        "kind": "real",
+        "src": "975-paris-hilton-s-ring-hides-her-initial-2.jpg",
+        "fit": "card",
+        "label": "A Cartier ad, 1914",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Her ring is named Paris, and it hides a P.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "A ring named Paris",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Paris Hilton's ring hides her initial. Her engagement ring was designed with a jeweler named Jean Dousset. Dousset is the great great grandson of Louis Cartier. The Grand Palais in Paris inspired the design. She even named the ring The Paris. Inside it sits a letter P with a sapphire. Hilton described that P on a radio show in February 2021. Her fiance proposed that same month. So the family name Cartier met the city of Paris. Her ring is named Paris, and it hides a P.",
+    "hashtags": [
+      "#parishilton",
+      "#cartier",
+      "#engagementring",
+      "#jewelrystory",
+      "#grandpalais"
+    ]
+  },
+  "sources": [
+    "https://www.yahoo.com/entertainment/paris-hilton-reveals-inspiration-behind-214911174.html",
+    "https://www.bravotv.com/the-daily-dish/paris-hilton-engagement-ring",
+    "https://jeandousset.com/blog/paris-hilton-engagement-ring-how-jean-dousset-dream-ring"
+  ],
+  "images": [
+    {
+      "src": "975-paris-hilton-s-ring-hides-her-initial-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Office of Senator Mitt Romney",
+      "page": "https://commons.wikimedia.org/wiki/File:2021_Paris_Hilton_(cropped)01.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "975-paris-hilton-s-ring-hides-her-initial-1.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Brooklyn Museum",
+      "page": "https://commons.wikimedia.org/wiki/File:Paris_Exposition_Grand_Palais,_sculpture_display,_Paris,_France,_1900.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "975-paris-hilton-s-ring-hides-her-initial-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "George Barbier",
+      "page": "https://commons.wikimedia.org/wiki/File:‘Lady_with_Panther’_by_George_Barbier_for_Cartier,_1914.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

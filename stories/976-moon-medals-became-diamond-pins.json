@@ -1,0 +1,182 @@
+{
+  "id": "976-moon-medals-became-diamond-pins",
+  "number": 976,
+  "title": "Moon medals became diamond pins",
+  "style": "jewelbox",
+  "topic": "apollo moon medals robbins medallions personal preference kit flown medals turned into pins single diamond set in face apollo 12 apollo 17 alan bean gene cernan sotheby's rr auction collectspace",
+  "music": "music-976.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Moon medals became diamond pins.",
+    "gold": [
+      "became",
+      "diamond",
+      "pins."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Moon medals became diamond pins.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Apollo astronauts carried small medals in personal kits.",
+      "scene": {
+        "kind": "real",
+        "src": "976-moon-medals-became-diamond-pins-0.jpg",
+        "fit": "card",
+        "label": "An Apollo 11 flown medal",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A company called Robbins struck those medals in silver.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Medals made by Robbins"
+      }
+    },
+    {
+      "text": "After the flights, some were turned into pins.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Medals become pins",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Auction houses list flown pins from Apollo 12 and Apollo 17.",
+      "say": "Auction houses list flown pins from Apollo twelve and Apollo seventeen.",
+      "scene": {
+        "kind": "real",
+        "src": "976-moon-medals-became-diamond-pins-1.jpg",
+        "fit": "card",
+        "label": "Apollo 12 medal (no diamond)",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Each one has a single diamond set in its face.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "One stone in the face",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Alan Bean walked on the Moon with Apollo 12 in 1969.",
+      "say": "Alan Bean walked on the Moon with Apollo twelve in nineteen sixty nine.",
+      "scene": {
+        "kind": "real",
+        "src": "976-moon-medals-became-diamond-pins-2.jpg",
+        "fit": "card",
+        "label": "Alan Bean, NASA portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Gene Cernan walked there with Apollo 17 in 1972.",
+      "say": "Gene Cernan walked there with Apollo seventeen in nineteen seventy two.",
+      "scene": {
+        "kind": "real",
+        "src": "976-moon-medals-became-diamond-pins-3.jpg",
+        "fit": "card",
+        "label": "Gene Cernan, NASA portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Many astronauts gave their flown keepsakes to family.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "A keepsake for family",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "So a medal flown to the Moon ended up with a diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A Moon medal, a diamond",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "Moon medals became diamond pins. Apollo astronauts carried small medals in personal kits. A company called Robbins struck those medals in silver. After the flights, some were turned into pins. Auction houses list flown pins from Apollo 12 and Apollo 17. Each one has a single diamond set in its face. Alan Bean walked on the Moon with Apollo 12 in 1969. Gene Cernan walked there with Apollo 17 in 1972. Many astronauts gave their flown keepsakes to family. So a medal flown to the Moon ended up with a diamond.",
+    "hashtags": [
+      "#apollo",
+      "#moon",
+      "#nasa",
+      "#jewelrystory",
+      "#diamond"
+    ]
+  },
+  "sources": [
+    "https://sothebys.com/en/articles/why-medallions-are-quintessential-space-collectibles",
+    "https://www.rrauction.com/PastAuctionItem/3256247",
+    "https://www.collectspace.com/news/news-071725a-neil-armstrong-apollo-11-ppk-manifests.html"
+  ],
+  "images": [
+    {
+      "src": "976-moon-medals-became-diamond-pins-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Struck by Robbins Company for NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:Apollo_11_Flown_Silver_Robbins_Medallion_(SN-416).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "976-moon-medals-became-diamond-pins-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Struck by Robbins Company for NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:Apollo_12_Flown_Silver_Robbins_Medallion_(SN-1).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "976-moon-medals-became-diamond-pins-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA / Johnson Space Center (NASA-JSC)",
+      "page": "https://commons.wikimedia.org/wiki/File:Alan_Bean_NASA_portrait_(S69-38859).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "976-moon-medals-became-diamond-pins-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:Astronaut_Eugene_A._Cernan.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
