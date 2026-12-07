@@ -1,0 +1,187 @@
+{
+  "id": "996-this-silent-film-s-gold-was-colored-in",
+  "number": 996,
+  "title": "This silent film's gold was colored in",
+  "style": "gouache",
+  "topic": "greed 1924 silent film erich von stroheim frank norris mcteague gold objects tinted yellow handschiegl stencil giant gold tooth death valley location 1999 four hour reconstruction 650 stills",
+  "music": "music-996.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "yellow",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "This silent film's gold was colored in.",
+    "gold": [
+      "gold",
+      "was",
+      "colored",
+      "in."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This silent film's gold was colored in.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Greed came out in 1924 as a black and white film.",
+      "say": "Greed came out in nineteen twenty four as a black and white film.",
+      "scene": {
+        "kind": "real",
+        "src": "996-this-silent-film-s-gold-was-colored-in-0.jpg",
+        "fit": "card",
+        "label": "The 1924 poster",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Erich von Stroheim directed it from a novel by Frank Norris.",
+      "say": "Erik von Stro hime directed it from a novel by Frank Norris.",
+      "scene": {
+        "kind": "real",
+        "src": "996-this-silent-film-s-gold-was-colored-in-1.jpg",
+        "fit": "card",
+        "label": "Erich von Stroheim",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The story is full of gold, from coins to teeth.",
+      "scene": {
+        "kind": "real",
+        "src": "996-this-silent-film-s-gold-was-colored-in-2.jpg",
+        "fit": "card",
+        "label": "Gold coins, not the film's",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In early prints, gold objects were tinted yellow.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Tinted yellow",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The giant gold tooth was the best known example.",
+      "scene": {
+        "kind": "real",
+        "src": "996-this-silent-film-s-gold-was-colored-in-3.jpg",
+        "fit": "card",
+        "label": "A gold tooth, not the film's",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Much of it was shot on location, even in Death Valley.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Shot on location"
+      }
+    },
+    {
+      "text": "The longest version of the film is now lost.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "The longest cut is lost",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "In 1999, a four hour version was rebuilt using 650 stills.",
+      "say": "In nineteen ninety nine, a four hour version was rebuilt using six hundred fifty stills.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "A rebuilt four hour cut"
+      }
+    },
+    {
+      "text": "Gold still shines in a black and white film.",
+      "scene": {
+        "kind": "real",
+        "src": "996-this-silent-film-s-gold-was-colored-in-4.jpg",
+        "fit": "card",
+        "label": "Gold coins, still shining",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This silent film's gold was colored in. Greed came out in 1924 as a black and white film. Erich von Stroheim directed it from a novel by Frank Norris. The story is full of gold, from coins to teeth. In early prints, gold objects were tinted yellow. The giant gold tooth was the best known example. Much of it was shot on location, even in Death Valley. The longest version of the film is now lost. In 1999, a four hour version was rebuilt using 650 stills. Gold still shines in a black and white film.",
+    "hashtags": [
+      "#greed",
+      "#silentfilm",
+      "#vonstroheim",
+      "#jewelrystory",
+      "#gold"
+    ]
+  },
+  "sources": [
+    "https://filmsite.org/gree.html",
+    "https://www.tcm.com/articles/78137/greed",
+    "https://en.wikipedia.org/wiki/Greed_(1924_film)"
+  ],
+  "images": [
+    {
+      "src": "996-this-silent-film-s-gold-was-colored-in-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Greed_1924_poster.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "996-this-silent-film-s-gold-was-colored-in-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Uncredited.",
+      "page": "https://commons.wikimedia.org/wiki/File:Erich_von_Stroheim.lowrey.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "996-this-silent-film-s-gold-was-colored-in-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Snd3054",
+      "page": "https://commons.wikimedia.org/wiki/File:Branch_Mint_Sovereigns.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "996-this-silent-film-s-gold-was-colored-in-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Tooth_pendant_set_in_gold_MET_DP257488-9515289.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "996-this-silent-film-s-gold-was-colored-in-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Anonimski",
+      "page": "https://commons.wikimedia.org/wiki/File:Two_20kr_gold_coins.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
