@@ -1,17 +1,92 @@
-{"queries": [
- {"key": "r77-pamela", "commons": ["Pamela Anderson", "Pamela Anderson Oscars", "Pamela Anderson 2025", "Pandora lab-grown diamond", "lab grown diamond"], "max": 10},
- {"key": "r77-badbunny", "commons": ["Bad Bunny", "Bad Bunny 2025 concert", "Super Bowl LX halftime", "Levi's Stadium", "diamond earring"], "max": 10},
- {"key": "r77-blunt", "commons": ["Emily Blunt", "Emily Blunt 2025", "Met Gala red carpet", "Mikimoto pearl necklace", "pearl strand necklace"], "max": 10},
- {"key": "r77-fanning", "commons": ["Elle Fanning", "Elle Fanning Cannes", "Golden Globes red carpet", "Cartier necklace", "sapphire necklace"], "max": 10},
- {"key": "r77-teyana", "commons": ["Teyana Taylor", "Teyana Taylor 2025", "Academy Awards red carpet", "Tiffany & Co. store", "convertible necklace ring"], "max": 10},
- {"key": "r77-shakira", "commons": ["Shakira", "Shakira concert", "Shakira 2025", "World Cup final halftime show", "MetLife Stadium"], "max": 10},
- {"key": "r77-zendaya", "commons": ["Zendaya", "Zendaya 2025", "Miley Cyrus", "East-West ring diamond", "diamond ring on side"], "max": 10},
- {"key": "r77-botswana", "commons": ["Karowe diamond mine", "Botswana diamond", "Gaborone", "Lucara Diamond", "large rough diamond"], "max": 10},
- {"key": "r77-viking", "commons": ["Viking gold arm ring", "Viking jewellery", "Viking hoard gold", "Rold Skov", "Denmark forest road"], "max": 10},
- {"key": "r77-jem", "commons": ["Jem and the Holograms", "Jem toy doll 1985", "80s cartoon earrings", "star earrings", "Hasbro doll 1980s"], "max": 10},
- {"key": "r77-sonic", "commons": ["Sonic the Hedgehog", "Sega Genesis", "Sonic Team Yuji Naka", "gold ring coin", "Sega 1991"], "max": 10},
- {"key": "r77-zelda", "commons": ["The Legend of Zelda", "Shigeru Miyamoto", "rupee gem", "Nintendo 64", "gemstone green emerald"], "max": 10},
- {"key": "r77-moana", "commons": ["Moana film", "Polynesian navigation", "Pounamu greenstone", "Hawaii island Pacific", "green jade heart pendant"], "max": 10},
- {"key": "r77-glen", "commons": ["Glen Campbell", "Glen Campbell 1970s", "Rhinestone Cowboy", "Webb Tulsa", "rhinestone jacket"], "max": 10},
- {"key": "r77-carbonado", "commons": ["Carbonado diamond", "Black diamond carbonado", "Brazil diamond", "Bahia Brazil", "black diamond ring"], "max": 10}
-]}
+{
+ "queries": [
+  {
+   "key": "r77-paris",
+   "commons": [
+    "Paris Hilton",
+    "Paris Hilton 2021",
+    "Louis Cartier",
+    "Grand Palais Paris glass roof",
+    "emerald cut diamond ring"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r77-groban",
+   "commons": [
+    "Josh Groban",
+    "Josh Groban 2025",
+    "Sleeping Beauty Castle Disneyland",
+    "Snow White wishing well Disneyland",
+    "marquise diamond ring"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r77-kuzma",
+   "commons": [
+    "Kyle Kuzma",
+    "Winnie Harlow",
+    "Winnie Harlow 2025",
+    "oval diamond ring baguette",
+    "Turks and Caicos"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r77-seymour",
+   "commons": [
+    "Jane Seymour actress",
+    "Jane Seymour 2024",
+    "toi et moi ring",
+    "vintage diamond cluster ring",
+    "Dr. Quinn Medicine Woman"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r77-dove",
+   "commons": [
+    "Dove Cameron",
+    "Damiano David",
+    "Måneskin",
+    "rose gold ring engraved",
+    "Italian jeweler workshop"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r77-berry",
+   "commons": [
+    "Halle Berry",
+    "Halle Berry USS Kearsarge",
+    "vintage sapphire ring 1940s",
+    "The Tonight Show Starring Jimmy Fallon",
+    "Jimmy Fallon"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r77-rita",
+   "commons": [
+    "Rita Ora",
+    "Rita Ora 2023",
+    "Taika Waititi",
+    "emerald ring diamond halo",
+    "emerald gemstone"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r77-leonidas",
+   "commons": [
+    "Leônidas da Silva",
+    "Leônidas 1938 World Cup",
+    "Brazil national football team 1938",
+    "Diamante Negro chocolate",
+    "bicycle kick"
+   ],
+   "max": 10
+  }
+ ]
+}
