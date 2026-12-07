@@ -1,0 +1,200 @@
+{
+  "id": "995-josephine-baker-s-cheetah-wore-diamonds",
+  "number": 995,
+  "title": "Josephine Baker's cheetah wore diamonds",
+  "style": "deco",
+  "topic": "josephine baker pet cheetah chiquita diamond studded collar leash paris 1925 banana skirt orchestra pit",
+  "music": "music-995.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Josephine Baker's cheetah wore diamonds.",
+    "gold": [
+      "cheetah",
+      "wore",
+      "diamonds."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Josephine Baker's cheetah wore diamonds.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1925, Baker sailed to Paris to dance at a famous theater.",
+      "say": "In nineteen twenty five, Baker sailed to Paris to dance at a famous theater.",
+      "scene": {
+        "kind": "real",
+        "src": "995-josephine-baker-s-cheetah-wore-diamonds-0.jpg",
+        "fit": "card",
+        "label": "Josephine Baker, 1920s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Soon she danced on a Paris stage in a skirt of bananas.",
+      "scene": {
+        "kind": "real",
+        "src": "995-josephine-baker-s-cheetah-wore-diamonds-1.jpg",
+        "fit": "card",
+        "label": "A Baker poster, Paris",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She also kept a pet cheetah named Chiquita.",
+      "scene": {
+        "kind": "real",
+        "src": "995-josephine-baker-s-cheetah-wore-diamonds-2.jpg",
+        "fit": "card",
+        "label": "A cheetah, not Chiquita",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Chiquita wore a collar studded with diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A jeweled collar"
+      }
+    },
+    {
+      "text": "Baker walked her on a leash through Paris streets.",
+      "scene": {
+        "kind": "real",
+        "src": "995-josephine-baker-s-cheetah-wore-diamonds-3.jpg",
+        "fit": "card",
+        "label": "Leashed cheetah, not hers",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The cheetah often joined Baker on stage.",
+      "scene": {
+        "kind": "real",
+        "src": "995-josephine-baker-s-cheetah-wore-diamonds-4.jpg",
+        "fit": "card",
+        "label": "Josephine Baker, 1929",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Sometimes she escaped into the orchestra pit.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Into the orchestra pit",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Few pets in Paris wore anything so grand.",
+      "scene": {
+        "kind": "real",
+        "src": "995-josephine-baker-s-cheetah-wore-diamonds-5.jpg",
+        "fit": "card",
+        "label": "Place de l'Opera, 1920s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A diamond collar suited the glamour of the nineteen twenties.",
+      "scene": {
+        "kind": "real",
+        "src": "995-josephine-baker-s-cheetah-wore-diamonds-6.jpg",
+        "fit": "card",
+        "label": "Baker in Amsterdam",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Josephine Baker's cheetah wore diamonds. In 1925, Baker sailed to Paris to dance at a famous theater. Soon she danced on a Paris stage in a skirt of bananas. She also kept a pet cheetah named Chiquita. Chiquita wore a collar studded with diamonds. Baker walked her on a leash through Paris streets. The cheetah often joined Baker on stage. Sometimes she escaped into the orchestra pit. Few pets in Paris wore anything so grand. A diamond collar suited the glamour of the nineteen twenties.",
+    "hashtags": [
+      "#josephinebaker",
+      "#paris",
+      "#diamonds",
+      "#jewelrystory",
+      "#1920s"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Josephine_Baker",
+    "https://francetoday.com/learn/history/in-the-footsteps-of-josephine-baker/",
+    "https://historycollection.com/these-18-icons-kept-atypical-animals-as-pets/4/",
+    "https://blog.oup.com/?p=68151"
+  ],
+  "images": [
+    {
+      "src": "995-josephine-baker-s-cheetah-wore-diamonds-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Lucien Waléry",
+      "page": "https://commons.wikimedia.org/wiki/File:A_portrait_of_Josephine_Baker.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "995-josephine-baker-s-cheetah-wore-diamonds-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jean Chassaing",
+      "page": "https://commons.wikimedia.org/wiki/File:Joséphine_Baker_par_Jean_Chassaing.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "995-josephine-baker-s-cheetah-wore-diamonds-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "HAV0Xunderscore",
+      "page": "https://commons.wikimedia.org/wiki/File:Rozi_the_Cheetah_at_the_Cincinnati_Zoo.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "995-josephine-baker-s-cheetah-wore-diamonds-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Anefo",
+      "page": "https://commons.wikimedia.org/wiki/File:Cheetah-jachtluipaard_op_doorreis_van_Afrika_naar_Londen_op_Schiphol._De_cheetah,_Bestanddeelnr_912-3057.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "995-josephine-baker-s-cheetah-wore-diamonds-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Joséphine_Baker,_Los_Sports,_1929-10-18_(345).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "995-josephine-baker-s-cheetah-wore-diamonds-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Richard Courtney, 1904 -1990. Born in 1904 in Melbourne, and educated at the Working Men's College (now RMIT), graduated",
+      "page": "https://commons.wikimedia.org/wiki/File:Richard_Courtney,_Paris_-_La_Place_de_l'Opéra_2,_1920s.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "995-josephine-baker-s-cheetah-wore-diamonds-6.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Daan Noske / Anefo",
+      "page": "https://commons.wikimedia.org/wiki/File:Josephine_Baker_in_Amsterdam,_Bestanddeelnr_906-3499.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

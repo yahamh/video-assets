@@ -1,0 +1,164 @@
+{
+  "id": "991-her-engagement-ring-looks-like-tudor-england",
+  "number": 991,
+  "title": "Her engagement ring looks like Tudor England",
+  "style": "jewelbox",
+  "topic": "alexa chung engagement ring tom sturridge october 2026 table cut diamond flat top tudor style antique vintage table cuts date 1300s 1400 first deliberate diamond cuts tudor portraits",
+  "music": "music-991.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Her engagement ring looks like Tudor England.",
+    "gold": [
+      "looks",
+      "like",
+      "Tudor",
+      "England."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Her engagement ring looks like Tudor England.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Alexa Chung showed her new engagement ring to a magazine in October.",
+      "scene": {
+        "kind": "real",
+        "src": "991-her-engagement-ring-looks-like-tudor-england-0.jpg",
+        "fit": "card",
+        "label": "Alexa Chung",
+        "credit": "Photo: LGEPR, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Tom Sturridge gave it to her, knowing she loves vintage.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A gift for a vintage fan",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It is a table cut diamond, which is flat on top.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "A flat topped diamond",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Table cuts go back to the 1300s and 1400.",
+      "say": "Table cuts go back to the thirteen hundreds and fourteen hundred.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "Cuts from the 1300s",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "They were among the first deliberate diamond cuts.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Among the first cuts",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Chung says rings like hers appear in old Tudor portraits.",
+      "scene": {
+        "kind": "real",
+        "src": "991-her-engagement-ring-looks-like-tudor-england-1.jpg",
+        "fit": "card",
+        "label": "A Tudor court portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A cut from the Middle Ages is back on a modern hand.",
+      "scene": {
+        "kind": "real",
+        "src": "991-her-engagement-ring-looks-like-tudor-england-2.jpg",
+        "fit": "card",
+        "label": "A Tudor queen's portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "An old cut became a new engagement ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "An old cut, a new ring",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Her engagement ring looks like Tudor England. Alexa Chung showed her new engagement ring to a magazine in October. Tom Sturridge gave it to her, knowing she loves vintage. It is a table cut diamond, which is flat on top. Table cuts go back to the 1300s and 1400. They were among the first deliberate diamond cuts. Chung says rings like hers appear in old Tudor portraits. A cut from the Middle Ages is back on a modern hand. An old cut became a new engagement ring. Photo: LGEPR, CC BY 2.0.",
+    "hashtags": [
+      "#alexachung",
+      "#engagementring",
+      "#tablecut",
+      "#jewelrystory",
+      "#diamond"
+    ]
+  },
+  "sources": [
+    "https://www.rova.nz/articles/alexa-chung-confirms-engagement-to-tom-sturridge",
+    "https://www.cheatsheet.com/news/psychic-suggestion-alexa-chungs-spooky-engagement-ring-from-tom-sturridge-may-actually-haunted.html/",
+    "https://www.pragnell.co.uk/guides/jewellery/diamond-cutting-through-time",
+    "https://thediamondcollective.world/historic-diamonds/table-cut-diamond/"
+  ],
+  "images": [
+    {
+      "src": "991-her-engagement-ring-looks-like-tudor-england-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "LGEPR",
+      "page": "https://commons.wikimedia.org/wiki/File:Alexa_Chung.jpg",
+      "credit": "Photo: LGEPR, CC BY 2.0"
+    },
+    {
+      "src": "991-her-engagement-ring-looks-like-tudor-england-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Hans Holbein the Younger",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Ann_Bolen_(4674041).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "991-her-engagement-ring-looks-like-tudor-england-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Hans Holbein the Younger",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Q._Anne_Boleyn_(4674042).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

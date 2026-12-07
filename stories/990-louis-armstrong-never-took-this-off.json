@@ -1,0 +1,192 @@
+{
+  "id": "990-louis-armstrong-never-took-this-off",
+  "number": 990,
+  "title": "Louis Armstrong never took this off",
+  "style": "gouache",
+  "topic": "louis armstrong gold star of david pendant gift from friends who owned a jewelry shop los angeles never took it off karnofsky family new orleans hauled coal first cornet pawnshop window called them his jewish family memoir",
+  "music": "music-990.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "yellow",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Louis Armstrong never took this off.",
+    "gold": [
+      "took",
+      "this",
+      "off."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Louis Armstrong never took this off.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It was a small gold Star of David.",
+      "scene": {
+        "kind": "real",
+        "src": "990-louis-armstrong-never-took-this-off-0.jpg",
+        "fit": "card",
+        "label": "A gold pendant (not his)",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Friends who ran a Los Angeles jewelry shop gave it to him.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A gift from friends",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "He said he never took it off.",
+      "scene": {
+        "kind": "real",
+        "src": "990-louis-armstrong-never-took-this-off-1.jpg",
+        "fit": "card",
+        "label": "Louis Armstrong, portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "As a boy in New Orleans, he worked for a local family.",
+      "scene": {
+        "kind": "real",
+        "src": "990-louis-armstrong-never-took-this-off-2.jpg",
+        "fit": "card",
+        "label": "A New Orleans milk cart",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He hauled coal with them and ate at their table.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Dinner at their table"
+      }
+    },
+    {
+      "text": "They helped him buy his first cornet from a shop window.",
+      "scene": {
+        "kind": "real",
+        "src": "990-louis-armstrong-never-took-this-off-3.jpg",
+        "fit": "card",
+        "label": "A New Orleans street, 1900s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He called them his Jewish family and wrote about them.",
+      "scene": {
+        "kind": "real",
+        "src": "990-louis-armstrong-never-took-this-off-4.jpg",
+        "fit": "card",
+        "label": "Armstrong in 1970",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The star was his way of remembering their kindness.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "Worn to remember them",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "A small gold star carried a big thank you.",
+      "scene": {
+        "kind": "real",
+        "src": "990-louis-armstrong-never-took-this-off-5.jpg",
+        "fit": "card",
+        "label": "In a Voice of America studio",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Louis Armstrong never took this off. It was a small gold Star of David. Friends who ran a Los Angeles jewelry shop gave it to him. He said he never took it off. As a boy in New Orleans, he worked for a local family. He hauled coal with them and ate at their table. They helped him buy his first cornet from a shop window. He called them his Jewish family and wrote about them. The star was his way of remembering their kindness. A small gold star carried a big thank you.",
+    "hashtags": [
+      "#louisarmstrong",
+      "#satchmo",
+      "#jazz",
+      "#jewelrystory",
+      "#gold"
+    ]
+  },
+  "sources": [
+    "https://blog.nli.org.il/en/louis_armstrong_star_of_david",
+    "https://stljewishlight.org/arts-entertainment/did-you-know-louis-armstong-wore-star-of-david",
+    "https://64parishes.org/satchmo-jewish-family",
+    "https://www.jta.org/jewniverse/2016/the-jews-who-adopted-louis-armstrong"
+  ],
+  "images": [
+    {
+      "src": "990-louis-armstrong-never-took-this-off-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Gold_Necklace_with_Pendant_Cross_MET_sf17-190-1659s1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "990-louis-armstrong-never-took-this-off-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Herman Hiller",
+      "page": "https://commons.wikimedia.org/wiki/File:Louis_Armstrong2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "990-louis-armstrong-never-took-this-off-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unnamed photographer for Detroit Publishing Co.",
+      "page": "https://commons.wikimedia.org/wiki/File:New_Orleans_Milk_Cart_Esplanade_Ave.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "990-louis-armstrong-never-took-this-off-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unnamed photographer for Detroit Publishing Company",
+      "page": "https://commons.wikimedia.org/wiki/File:Carondelet_Street_at_Canal_1900s_NOLA.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "990-louis-armstrong-never-took-this-off-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Eddie Adams",
+      "page": "https://commons.wikimedia.org/wiki/File:Louis_Armstrong_in_hotel_September_1970.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "990-louis-armstrong-never-took-this-off-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Voice of America",
+      "page": "https://commons.wikimedia.org/wiki/File:Louis_Armstrong_(Satchmo)_in_Willis_Conover's_studio.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
