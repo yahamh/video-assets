@@ -1,0 +1,170 @@
+{
+  "id": "967-jane-seymour-s-ring-has-two-settings",
+  "number": 967,
+  "title": "Jane Seymour's ring has two settings",
+  "style": "jewelbox",
+  "topic": "jane seymour engaged valentine's day 2026 announced june two settings side by side ring not a solitaire equally together past lives leading up to us",
+  "music": "music-967.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "pink",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Jane Seymour's ring has two settings.",
+    "gold": [
+      "two",
+      "settings."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Jane Seymour's ring has two settings.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Actress Jane Seymour got engaged on Valentine's Day in 2026.",
+      "say": "Actress Jane Seymour got engaged on Valentine's Day in twenty twenty six.",
+      "scene": {
+        "kind": "real",
+        "src": "967-jane-seymour-s-ring-has-two-settings-0.jpg",
+        "fit": "card",
+        "label": "Jane Seymour in 1988",
+        "credit": "Photo: Alan Light, CC BY 2.0"
+      }
+    },
+    {
+      "text": "She shared the news that June and described her unique ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Announced in June 2026"
+      }
+    },
+    {
+      "text": "Her ring is not the usual single stone in a solitaire.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Not the usual solitaire",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It holds two settings, set side by side.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "Two settings, side by side",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Seymour says the two settings mean they are equally together.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Equally together",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "She added that they are still connected to their past.",
+      "scene": {
+        "kind": "real",
+        "src": "967-jane-seymour-s-ring-has-two-settings-1.jpg",
+        "fit": "card",
+        "label": "Jane Seymour in 1994",
+        "credit": "Photo: Alan Light, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Her partner called it our past lives each leading up to us.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Our past lives, leading to us",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "So each setting carries a past, and together they make one ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "Each setting holds a past",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Two settings, side by side, tell one shared story.",
+      "scene": {
+        "kind": "real",
+        "src": "967-jane-seymour-s-ring-has-two-settings-2.jpg",
+        "fit": "card",
+        "label": "Jane Seymour, Emmys 1994",
+        "credit": "Photo: Alan Light, CC BY 2.0"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Jane Seymour's ring has two settings. Actress Jane Seymour got engaged on Valentine's Day in 2026. She shared the news that June and described her unique ring. Her ring is not the usual single stone in a solitaire. It holds two settings, set side by side. Seymour says the two settings mean they are equally together. She added that they are still connected to their past. Her partner called it our past lives each leading up to us. So each setting carries a past, and together they make one ring. Two settings, side by side, tell one shared story. Photo: Alan Light, CC BY 2.0.",
+    "hashtags": [
+      "#janeseymour",
+      "#engagement",
+      "#engagementring",
+      "#jewelrystory",
+      "#actress"
+    ]
+  },
+  "sources": [
+    "https://www.hellomagazine.com/brides/907113/jane-seymour-75-fiance-john-zambetti-is-the-one-reveals-engagement/",
+    "https://www.glam.com/2195698/sweet-story-behind-jane-seymour-unique-engagement-ring/"
+  ],
+  "images": [
+    {
+      "src": "967-jane-seymour-s-ring-has-two-settings-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Alan Light",
+      "page": "https://commons.wikimedia.org/wiki/File:Jane_Seymour_(2091662465).jpg",
+      "credit": "Photo: Alan Light, CC BY 2.0"
+    },
+    {
+      "src": "967-jane-seymour-s-ring-has-two-settings-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Alan Light",
+      "page": "https://commons.wikimedia.org/wiki/File:Jane_Seymour_(2077259274).jpg",
+      "credit": "Photo: Alan Light, CC BY 2.0"
+    },
+    {
+      "src": "967-jane-seymour-s-ring-has-two-settings-2.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Alan Light",
+      "page": "https://commons.wikimedia.org/wiki/File:Jane_Seymour_(251544710).jpg",
+      "credit": "Photo: Alan Light, CC BY 2.0"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "959-bad-bunny-wore-a-football-diamond",
+  "number": 959,
+  "title": "Bad Bunny wore a football diamond",
+  "style": "deco",
+  "topic": "bad bunny super bowl lx halftime 2026 one diamond earring left ear honey colored marquise cut football inspired marvin douglas desert diamond levi's stadium",
+  "music": "music-959.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "yellow",
+    "cut": "marquise",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Bad Bunny wore a football diamond.",
+    "gold": [
+      "football",
+      "diamond."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Bad Bunny wore a football diamond.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "At the Super Bowl halftime show in 2026, he wore one earring.",
+      "say": "At the Super Bowl halftime show in twenty twenty six, he wore one earring.",
+      "scene": {
+        "kind": "real",
+        "src": "959-bad-bunny-wore-a-football-diamond-0.jpg",
+        "fit": "card",
+        "label": "Bad Bunny in concert",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was a single diamond stud in his left ear.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A single diamond stud",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The stone is a honey colored marquise cut.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "A honey colored stone"
+      }
+    },
+    {
+      "text": "A marquise is pointed at both ends.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "A marquise cut",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Designer Marvin Douglas was inspired by a football.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Inspired by a football"
+      }
+    },
+    {
+      "text": "The brown yellow shade is called a Desert Diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "A Desert Diamond",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "So at football's biggest game, he wore a football inspired diamond.",
+      "scene": {
+        "kind": "real",
+        "src": "959-bad-bunny-wore-a-football-diamond-1.jpg",
+        "fit": "card",
+        "label": "Levi's Stadium in 2012",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It sparkled in one ear for all to see.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "One earring, one ear",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A tiny football glittered at halftime.",
+      "scene": {
+        "kind": "real",
+        "src": "959-bad-bunny-wore-a-football-diamond-2.jpg",
+        "fit": "card",
+        "label": "A Bad Bunny concert stage",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Bad Bunny wore a football diamond. At the Super Bowl halftime show in 2026, he wore one earring. It was a single diamond stud in his left ear. The stone is a honey colored marquise cut. A marquise is pointed at both ends. Designer Marvin Douglas was inspired by a football. The brown yellow shade is called a Desert Diamond. So at football's biggest game, he wore a football inspired diamond. It sparkled in one ear for all to see. A tiny football glittered at halftime.",
+    "hashtags": [
+      "#badbunny",
+      "#superbowl",
+      "#diamond",
+      "#jewelrystory",
+      "#earring"
+    ]
+  },
+  "sources": [
+    "https://nationaljeweler.com/articles/14686-bad-bunny-wears-football-shaped-desert-diamond-for-halftime-performance",
+    "https://www.jckonline.com/editorial-article/watches-jewels-super-bowl-lx/"
+  ],
+  "images": [
+    {
+      "src": "959-bad-bunny-wore-a-football-diamond-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Comecoquito",
+      "page": "https://commons.wikimedia.org/wiki/File:Bad_Bunny_Performs.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "959-bad-bunny-wore-a-football-diamond-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Pedro Xing",
+      "page": "https://commons.wikimedia.org/wiki/File:Santa_Clara_Stadium_construction_2189.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "959-bad-bunny-wore-a-football-diamond-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Comecoquito",
+      "page": "https://commons.wikimedia.org/wiki/File:Casita_Stage_at_the_No_Me_Quiero_Ir_De_Aqui_Residency.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "960-teyana-taylor-s-necklace-turns-into-a-ring",
+  "number": 960,
+  "title": "Teyana Taylor's necklace turns into a ring",
+  "style": "gouache",
+  "topic": "teyana taylor 2026 oscars tiffany platinum necklace high jewelry emerald cut diamond over 18 carats nearly a thousand diamonds round baguette center stone comes off worn as a ring",
+  "music": "music-960.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "diamond",
+    "cut": "emerald",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Teyana Taylor's necklace turns into a ring.",
+    "gold": [
+      "turns",
+      "into",
+      "a",
+      "ring."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Teyana Taylor's necklace turns into a ring.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "At the 2026 Oscars, Teyana Taylor wore a Tiffany necklace.",
+      "say": "At the twenty twenty six Oscars, Teyana Taylor wore a Tiffany necklace.",
+      "scene": {
+        "kind": "real",
+        "src": "960-teyana-taylor-s-necklace-turns-into-a-ring-0.jpg",
+        "fit": "card",
+        "label": "Teyana Taylor, 2023",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It is platinum, from Tiffany's high jewelry collection.",
+      "scene": {
+        "kind": "real",
+        "src": "960-teyana-taylor-s-necklace-turns-into-a-ring-1.jpg",
+        "fit": "card",
+        "label": "A Tiffany shop in Shenzhen",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The center is one emerald cut diamond of over 18 carats.",
+      "say": "The center is one emerald cut diamond of over eighteen carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Over 18 carats, emerald cut",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Nearly a thousand smaller diamonds surround that center.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "Nearly a thousand diamonds",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Some are round brilliants, and some are long baguettes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Round and baguette stones",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The big center stone can come off.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "The center stone lifts off",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Then it can be worn as a ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "Then worn as a ring",
+        "stones": 9
+      }
+    },
+    {
+      "text": "So one red carpet necklace can turn into a ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A necklace, then a ring",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "That makes it fine jewelry that works two ways.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Fine jewelry, two ways"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Teyana Taylor's necklace turns into a ring. At the 2026 Oscars, Teyana Taylor wore a Tiffany necklace. It is platinum, from Tiffany's high jewelry collection. The center is one emerald cut diamond of over 18 carats. Nearly a thousand smaller diamonds surround that center. Some are round brilliants, and some are long baguettes. The big center stone can come off. Then it can be worn as a ring. So one red carpet necklace can turn into a ring. That makes it fine jewelry that works two ways.",
+    "hashtags": [
+      "#teyanataylor",
+      "#oscars",
+      "#tiffany",
+      "#jewelrystory",
+      "#diamond"
+    ]
+  },
+  "sources": [
+    "https://galeriemagazine.com/top-oscars-jewelry-moments-2026/",
+    "https://vogue.sg/2026-oscars-jewellery/",
+    "https://www.jckonline.com/editorial-article/2026-oscars-jewelry-looks/"
+  ],
+  "images": [
+    {
+      "src": "960-teyana-taylor-s-necklace-turns-into-a-ring-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "VOA",
+      "page": "https://commons.wikimedia.org/wiki/File:Teyana_Taylor_(2).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "960-teyana-taylor-s-necklace-turns-into-a-ring-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "TWS LUOK Mingaowpuo",
+      "page": "https://commons.wikimedia.org/wiki/File:SZ_深圳_Shenzhen_南山區_Nanshan_深圳灣_Shenzhen_Bay_MixC_mall_Zone_A_shop_Tiffany_&_Co_Store_May_2026_N13P_01.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

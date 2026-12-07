@@ -1,0 +1,166 @@
+{
+  "id": "963-zendaya-s-diamond-lies-on-its-side",
+  "number": 963,
+  "title": "Zendaya's diamond lies on its side",
+  "style": "gouache",
+  "topic": "zendaya tom holland ring jessica mccormack 2025 golden globes east west diamond set sideways miley cyrus jacquie aiche cushion cut yellow gold trend 2026",
+  "music": "music-963.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "morganite",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Zendaya's diamond lies on its side.",
+    "gold": [
+      "lies",
+      "on",
+      "its",
+      "side."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Zendaya's diamond lies on its side.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The style is called east west, with the stone across the finger.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "East west: set sideways",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Zendaya's ring from Tom Holland showed it at the 2025 Golden Globes.",
+      "say": "Zendaya's ring from Tom Holland showed it at the twenty twenty five Golden Globes.",
+      "scene": {
+        "kind": "real",
+        "src": "963-zendaya-s-diamond-lies-on-its-side-0.jpg",
+        "fit": "card",
+        "label": "Zendaya, 2018",
+        "credit": "Photo: MTV International, CC BY 3.0"
+      }
+    },
+    {
+      "text": "London jeweler Jessica McCormack made it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "By Jessica McCormack",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Miley Cyrus has a sideways diamond too.",
+      "scene": {
+        "kind": "real",
+        "src": "963-zendaya-s-diamond-lies-on-its-side-1.jpg",
+        "fit": "card",
+        "label": "Miley Cyrus, 2019",
+        "credit": "Photo: Raphael Pour-Hashemi, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Hers is a custom ring by Jacquie Aiche, in yellow gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "A custom Jacquie Aiche ring",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The stone is a cushion cut.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A cushion cut diamond"
+      }
+    },
+    {
+      "text": "Fans first spotted it in early December 2025.",
+      "say": "Fans first spotted it in early December twenty twenty five.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Seen in December 2025",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Jewelers call east west a trend to watch in 2026.",
+      "say": "Jewelers call east west a trend to watch in twenty twenty six.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "rose",
+        "label": "A trend to watch in 2026",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A diamond lying down is suddenly the ring to wear.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "A diamond lying down"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Zendaya's diamond lies on its side. The style is called east west, with the stone across the finger. Zendaya's ring from Tom Holland showed it at the 2025 Golden Globes. London jeweler Jessica McCormack made it. Miley Cyrus has a sideways diamond too. Hers is a custom ring by Jacquie Aiche, in yellow gold. The stone is a cushion cut. Fans first spotted it in early December 2025. Jewelers call east west a trend to watch in 2026. A diamond lying down is suddenly the ring to wear. Photo: MTV International, CC BY 3.0. Photo: Raphael Pour-Hashemi, CC BY 2.0.",
+    "hashtags": [
+      "#zendaya",
+      "#mileycyrus",
+      "#engagementring",
+      "#jewelrystory",
+      "#eastwest"
+    ]
+  },
+  "sources": [
+    "https://www.hola.com/us/celebrities/20260407894210/zendaya-bridal-ring-stack-wedding-trend-2026/",
+    "https://www.marieclaire.com/fashion/celebrity-style/miley-cyrus-diamond-engagement-ring-bombe-trend",
+    "https://nationaljeweler.com/articles/14498-miley-cyrus-debuts-edgy-engagement-ring"
+  ],
+  "images": [
+    {
+      "src": "963-zendaya-s-diamond-lies-on-its-side-0.jpg",
+      "license": "CC BY 3.0",
+      "cls": "by",
+      "artist": "MTV International",
+      "page": "https://commons.wikimedia.org/wiki/File:Zendaya_promoting_Smallfoot_for_MTV_international.png",
+      "credit": "Photo: MTV International, CC BY 3.0"
+    },
+    {
+      "src": "963-zendaya-s-diamond-lies-on-its-side-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Raphael Pour-Hashemi",
+      "page": "https://commons.wikimedia.org/wiki/File:Miley_Cyrus_Primavera19_-226_(48986293772)_(cropped).jpg",
+      "credit": "Photo: Raphael Pour-Hashemi, CC BY 2.0"
+    }
+  ]
+}
