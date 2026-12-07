@@ -1,0 +1,182 @@
+{
+  "id": "980-brazil-s-black-diamond-got-a-chocolate-bar",
+  "number": 980,
+  "title": "Brazil's Black Diamond got a chocolate bar",
+  "style": "deco",
+  "topic": "leonidas da silva black diamond diamante negro 1938 world cup france top scorer seven goals chocolate bar named after him still sold bicycle kick",
+  "music": "music-980.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Brazil's Black Diamond got a chocolate bar.",
+    "gold": [
+      "Black",
+      "Diamond"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Brazil's Black Diamond got a chocolate bar.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Leonidas da Silva was a Brazilian football star.",
+      "scene": {
+        "kind": "real",
+        "src": "980-brazil-s-black-diamond-got-a-chocolate-bar-0.jpg",
+        "fit": "card",
+        "label": "Leonidas, 1946 magazine",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "At the 1938 World Cup in France, he was nicknamed Black Diamond.",
+      "say": "At the nineteen thirty eight World Cup in France, he was nicknamed Black Diamond.",
+      "scene": {
+        "kind": "real",
+        "src": "980-brazil-s-black-diamond-got-a-chocolate-bar-1.jpg",
+        "fit": "card",
+        "label": "Brazil v Poland, 1938",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In Portuguese, that is Diamante Negro.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Diamante Negro"
+      }
+    },
+    {
+      "text": "He finished as the tournament's top scorer, with seven goals.",
+      "scene": {
+        "kind": "real",
+        "src": "980-brazil-s-black-diamond-got-a-chocolate-bar-2.jpg",
+        "fit": "card",
+        "label": "A 1938 World Cup match",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A chocolate bar was named Diamante Negro after him.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A chocolate named for him",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "That chocolate bar is still sold today.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "rose",
+        "label": "Still sold today"
+      }
+    },
+    {
+      "text": "He is also credited with the bicycle kick, among others.",
+      "scene": {
+        "kind": "real",
+        "src": "980-brazil-s-black-diamond-got-a-chocolate-bar-3.jpg",
+        "fit": "card",
+        "label": "Leonidas memorial, Brazil",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In a bicycle kick, the ball flies over the kicker's own head.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "A kick over the head",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "His diamond name outlived his playing career.",
+      "scene": {
+        "kind": "real",
+        "src": "980-brazil-s-black-diamond-got-a-chocolate-bar-4.jpg",
+        "fit": "card",
+        "label": "Carbonado, a black diamond",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Brazil's Black Diamond got a chocolate bar. Leonidas da Silva was a Brazilian football star. At the 1938 World Cup in France, he was nicknamed Black Diamond. In Portuguese, that is Diamante Negro. He finished as the tournament's top scorer, with seven goals. A chocolate bar was named Diamante Negro after him. That chocolate bar is still sold today. He is also credited with the bicycle kick, among others. In a bicycle kick, the ball flies over the kicker's own head. His diamond name outlived his playing career.",
+    "hashtags": [
+      "#leonidas",
+      "#brazil",
+      "#worldcup",
+      "#jewelrystory",
+      "#diamond"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Le%C3%B4nidas_(footballer,_born_1913)",
+    "https://www.si.com/soccer/2018/02/16/world-cup-countdown-18-weeks-go-pre-war-pele-bicycle-kick-king-leonidas"
+  ],
+  "images": [
+    {
+      "src": "980-brazil-s-black-diamond-got-a-chocolate-bar-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Leônidas_y_Heleno,_Estadio,_1946-02-16_(144).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "980-brazil-s-black-diamond-got-a-chocolate-bar-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Brazil_v_Poland_WC_1938_(3).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "980-brazil-s-black-diamond-got-a-chocolate-bar-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Brazil_v_Poland_WC_1938_(7).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "980-brazil-s-black-diamond-got-a-chocolate-bar-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Tales.ebner",
+      "page": "https://commons.wikimedia.org/wiki/File:Memorial_-_leonidas_da_silva_-_01.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "980-brazil-s-black-diamond-got-a-chocolate-bar-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Cyril cawa",
+      "page": "https://commons.wikimedia.org/wiki/File:Luster_of_carbonado_diamond.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

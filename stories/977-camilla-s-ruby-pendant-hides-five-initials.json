@@ -1,0 +1,183 @@
+{
+  "id": "977-camilla-s-ruby-pendant-hides-five-initials",
+  "number": 977,
+  "title": "Camilla's ruby pendant hides five initials",
+  "style": "deco",
+  "topic": "queen camilla wimbledon july 8 2026 custom gold pendant ruby birthstone five engraved initials of her five grandchildren layered over chunkier gold chain",
+  "music": "music-977.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "ruby",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Camilla's ruby pendant hides five initials.",
+    "gold": [
+      "five",
+      "initials."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Camilla's ruby pendant hides five initials.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Queen Camilla went to Wimbledon on July 8, 2026.",
+      "say": "Queen Camilla went to Wimbledon on July eighth, twenty twenty six.",
+      "scene": {
+        "kind": "real",
+        "src": "977-camilla-s-ruby-pendant-hides-five-initials-0.jpg",
+        "fit": "card",
+        "label": "Wimbledon Centre Court",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She wore a small gold pendant with a ruby at its center.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Small and gold",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Ruby is the birthstone for July, the month she was born.",
+      "scene": {
+        "kind": "real",
+        "src": "977-camilla-s-ruby-pendant-hides-five-initials-1.jpg",
+        "fit": "card",
+        "label": "A rough ruby (not hers)",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Around the ruby, five letters are engraved.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "Five engraved letters"
+      }
+    },
+    {
+      "text": "They are the first initials of her five grandchildren.",
+      "scene": {
+        "kind": "real",
+        "src": "977-camilla-s-ruby-pendant-hides-five-initials-2.jpg",
+        "fit": "card",
+        "label": "Queen Camilla, 2019",
+        "credit": "Photo: Mark Tantrum, CC BY 4.0"
+      }
+    },
+    {
+      "text": "The pendant was custom made, and no jeweler has been named.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "A custom piece",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "She layered it over a chunkier gold chain.",
+      "scene": {
+        "kind": "real",
+        "src": "977-camilla-s-ruby-pendant-hides-five-initials-3.jpg",
+        "fit": "card",
+        "label": "A ruby pendant (not hers)",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The crowd watched tennis while her family rested near her heart.",
+      "scene": {
+        "kind": "real",
+        "src": "977-camilla-s-ruby-pendant-hides-five-initials-4.jpg",
+        "fit": "card",
+        "label": "Doubles at Wimbledon",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So five grandchildren traveled with her to Wimbledon.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Family near her heart"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Camilla's ruby pendant hides five initials. Queen Camilla went to Wimbledon on July 8, 2026. She wore a small gold pendant with a ruby at its center. Ruby is the birthstone for July, the month she was born. Around the ruby, five letters are engraved. They are the first initials of her five grandchildren. The pendant was custom made, and no jeweler has been named. She layered it over a chunkier gold chain. The crowd watched tennis while her family rested near her heart. So five grandchildren traveled with her to Wimbledon. Photo: Mark Tantrum, CC BY 4.0.",
+    "hashtags": [
+      "#queencamilla",
+      "#wimbledon",
+      "#ruby",
+      "#jewelrystory",
+      "#royaljewels"
+    ]
+  },
+  "sources": [
+    "https://www.jckonline.com/editorial-article/queen-camilla-wimbledon-jewelry/",
+    "https://www.hola.com/us/royals/20260708911791/queen-camilla-wimbledon-outfit-heartfelt-detail/",
+    "https://www.aol.com/articles/queen-camilla-ruby-necklace-sweet-125924165.html"
+  ],
+  "images": [
+    {
+      "src": "977-camilla-s-ruby-pendant-hides-five-initials-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Clavecin",
+      "page": "https://commons.wikimedia.org/wiki/File:Centre_Court_Open_Roof.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "977-camilla-s-ruby-pendant-hides-five-initials-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Bluecloud9",
+      "page": "https://commons.wikimedia.org/wiki/File:Ruby_in_granite.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "977-camilla-s-ruby-pendant-hides-five-initials-2.jpg",
+      "license": "CC BY 4.0",
+      "cls": "by",
+      "artist": "Mark Tantrum",
+      "page": "https://commons.wikimedia.org/wiki/File:Queen_Camilla_in_Aotearoa_2019.jpg",
+      "credit": "Photo: Mark Tantrum, CC BY 4.0"
+    },
+    {
+      "src": "977-camilla-s-ruby-pendant-hides-five-initials-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Vassil",
+      "page": "https://commons.wikimedia.org/wiki/File:Victoria_and_Albert_Museum_Jewellery_11042019_Pendant_Pelican_in_her_piety_16th_century_3031.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "977-camilla-s-ruby-pendant-hides-five-initials-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Clavecin",
+      "page": "https://commons.wikimedia.org/wiki/File:Doubles_Knock-Up_Centre_Court.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

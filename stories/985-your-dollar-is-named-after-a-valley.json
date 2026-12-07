@@ -1,0 +1,177 @@
+{
+  "id": "985-your-dollar-is-named-after-a-valley",
+  "number": 985,
+  "title": "Your dollar is named after a valley",
+  "style": "jewelbox",
+  "topic": "dollar named after joachimsthal valley bohemia silver mine count schlick thaler daler spanish piece of eight 1792 united states dollar",
+  "music": "music-985.wav",
+  "piece": {
+    "piece": "bracelet",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Your dollar is named after a valley.",
+    "gold": [
+      "a",
+      "valley."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Your dollar is named after a valley.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In the early 1500s, a rich silver mine opened in Bohemia.",
+      "say": "In the early fifteen hundreds, a rich silver mine opened in Bohemia.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A Bohemian silver mine",
+        "stones": 9
+      }
+    },
+    {
+      "text": "The town was Joachimsthal, meaning Joachim's valley.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Joachim's valley",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "A local count minted big silver coins there.",
+      "scene": {
+        "kind": "real",
+        "src": "985-your-dollar-is-named-after-a-valley-0.jpg",
+        "fit": "card",
+        "label": "A silver thaler, 1568",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "People called them Joachimsthalers, then just thalers.",
+      "scene": {
+        "kind": "real",
+        "src": "985-your-dollar-is-named-after-a-valley-1.jpg",
+        "fit": "card",
+        "label": "A Hanover thaler, 1847",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Other languages bent the word into daler, then dollar.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Thaler became dollar",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "English colonists called Spain's silver pieces of eight dollars.",
+      "scene": {
+        "kind": "real",
+        "src": "985-your-dollar-is-named-after-a-valley-2.jpg",
+        "fit": "card",
+        "label": "A Spanish pillar dollar",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1792, the young United States chose dollar for its money.",
+      "say": "In seventeen ninety two, the young United States chose dollar for its money.",
+      "scene": {
+        "kind": "real",
+        "src": "985-your-dollar-is-named-after-a-valley-3.jpg",
+        "fit": "card",
+        "label": "A Continental note, 1776",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So the word traveled from a Bohemian valley to America.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "rose",
+        "label": "A valley to America",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A silver valley's souvenir sits in your wallet.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Silver in your wallet"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Your dollar is named after a valley. In the early 1500s, a rich silver mine opened in Bohemia. The town was Joachimsthal, meaning Joachim's valley. A local count minted big silver coins there. People called them Joachimsthalers, then just thalers. Other languages bent the word into daler, then dollar. English colonists called Spain's silver pieces of eight dollars. In 1792, the young United States chose dollar for its money. So the word traveled from a Bohemian valley to America. A silver valley's souvenir sits in your wallet.",
+    "hashtags": [
+      "#dollar",
+      "#silver",
+      "#coins",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.merriam-webster.com/wordplay/why-do-we-call-it-a-dollar",
+    "https://www.britannica.com/money/dollar",
+    "https://www.etymonline.com/word/thaler",
+    "https://www.dictionary.com/e/dollar-joachimsthaler-origin/"
+  ],
+  "images": [
+    {
+      "src": "985-your-dollar-is-named-after-a-valley-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Windrain",
+      "page": "https://commons.wikimedia.org/wiki/File:1_thaler_August_of_Sachsen_1568.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "985-your-dollar-is-named-after-a-valley-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "VuBrain",
+      "page": "https://commons.wikimedia.org/wiki/File:1_Thaler_Ernst_August_of_Hannover_-_1847_A.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "985-your-dollar-is-named-after-a-valley-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Kingdom of Spain (for Mexico) (coin), Heritage Auctions (image)",
+      "page": "https://commons.wikimedia.org/wiki/File:Mexico_Carlos_III_Pillar_Dollar_of_8_Reales_1771.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "985-your-dollar-is-named-after-a-valley-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Hispalois",
+      "page": "https://commons.wikimedia.org/wiki/File:Spanish_dollar_1776.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
