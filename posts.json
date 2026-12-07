@@ -12687,10 +12687,10 @@
       "facebook",
       "instagram"
     ],
-    "status": "partial",
+    "status": "published",
     "out": {
       "facebook": "https://www.facebook.com/watch/?v=1709485120794696",
-      "instagram": "failed: Instagram's publishing limit for this account was reached (Instagram caps posts published through its API in a rolling 24 hours). Check the remaining quota with GET /v1/accounts/{accountId}/instagram/publishing-limit and post again once it frees up. It used 50 of the 50 posts Instagram allow"
+      "instagram": "https://www.instagram.com/reel/DgqXQbghj7j/"
     },
     "retry": {
       "at": "2026-12-07T21:10:00Z",
@@ -12698,7 +12698,8 @@
       "platforms": [
         "instagram"
       ],
-      "tries": 1
+      "tries": 1,
+      "status": "published"
     }
   },
   "916-catherine-the-great-owned-a-sleeping-lion": {
@@ -13134,7 +13135,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1205574855748226",
+      "instagram": "https://www.instagram.com/reel/Dgp-IfnCZ-K/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7716615953680715028"
+    }
   },
   "949-a-sapphire-named-for-a-later-husband": {
     "at": "2026-12-07T18:00:00Z",
@@ -13143,14 +13150,24 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1013806604580267",
+      "instagram": "https://www.instagram.com/reel/DgqBx7hAEb4/",
+      "youtube": "https://www.youtube.com/watch?v=eXc3UmUG0NU"
+    }
   },
   "950-seventeen-s-fans-are-named-for-diamonds": {
     "at": "2026-12-07T18:30:00Z",
     "zernio_id": "6b15f110f07641f8d774aa4c",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgqFB7NiDZe/"
+    }
   },
   "951-the-astros-won-then-got-gold-teeth": {
     "at": "2026-12-07T19:00:00Z",
@@ -13159,7 +13176,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=4282680011863791",
+      "instagram": "https://www.instagram.com/reel/DgqIkghvQFu/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7716639471147502868"
+    }
   },
   "952-his-oscars-brooch-sat-behind-his-neck": {
     "at": "2026-12-07T19:30:00Z",
@@ -13167,14 +13190,23 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1422660169664562",
+      "instagram": "https://www.instagram.com/reel/DgqL2JKJMO_/"
+    }
   },
   "953-golden-earring-s-name-came-from-a-tune": {
     "at": "2026-12-07T20:00:00Z",
     "zernio_id": "6b15f11bec9daa0c401c7e4f",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgqPYaPgVeX/"
+    }
   },
   "954-green-lantern-s-ring-came-from-opera": {
     "at": "2026-12-07T20:30:00Z",
@@ -13184,7 +13216,14 @@
       "instagram",
       "tiktok",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1829873441470080",
+      "instagram": "https://www.instagram.com/reel/DgqSvCZqkcU/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7716662328447585556",
+      "youtube": "https://www.youtube.com/watch?v=I5YQdFlBoA0"
+    }
   },
   "955-carrie-s-necklace-came-from-the-street": {
     "at": "2026-12-07T21:00:00Z",
@@ -13192,7 +13231,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1624449258985496",
+      "instagram": "https://www.instagram.com/reel/DgqWQzcAQ3Z/"
+    }
   },
   "956-a-diamond-named-for-america-s-birthday": {
     "at": "2026-12-07T21:30:00Z",
@@ -13200,7 +13244,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1674839034052867",
+      "instagram": "https://www.instagram.com/reel/DgqZmGdIGgp/"
+    }
   },
   "957-a-shipwreck-carried-a-jeweled-buckle": {
     "at": "2026-12-07T22:00:00Z",
@@ -14231,6 +14280,13 @@
   "lesson-051-princess-cut": {
     "at": "2026-12-13T16:00:00Z",
     "zernio_id": "6b15d9c5e0a04a9ee1605165",
+    "platforms": [
+      "youtube"
+    ]
+  },
+  "lesson-052-asscher-cut": {
+    "at": "2026-12-14T16:00:00Z",
+    "zernio_id": "6b172c0abec1015e722cef71",
     "platforms": [
       "youtube"
     ]
