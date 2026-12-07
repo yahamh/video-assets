@@ -1,0 +1,163 @@
+{
+ "id": "lesson-052-asscher-cut",
+ "series": "lesson",
+ "number": 52,
+ "title": "What an Asscher cut is",
+ "topic": "asscher cut square step cut cropped corners joseph asscher patented 1902 58 facets high crown small table hall of mirrors art deco 1920s 1930s royal asscher 74 facets 16 more vs2 clarity",
+ "music": "music-lesson-052.wav",
+ "hook": {
+  "text": "Asscher cuts hide a hall of mirrors.",
+  "gold": [
+   "Asscher",
+   "mirrors."
+  ]
+ },
+ "end": {
+  "line": "Renders made with",
+  "handle": "HeyGema"
+ },
+ "lines": [
+  {
+   "text": "Asscher cuts hide a hall of mirrors.",
+   "scene": {
+    "kind": "photo",
+    "src": "mix585-render-top.webp",
+    "label": "A step cut, here an emerald cut",
+    "focus": {
+     "x": 0.5,
+     "y": 0.48,
+     "k": 1.3
+    }
+   }
+  },
+  {
+   "text": "Joseph Asscher patented the original cut in 1902.",
+   "say": "Joseph Asscher patented the original cut in nineteen oh two.",
+   "scene": {
+    "kind": "title",
+    "text": "1902",
+    "sub": "Patented by Joseph Asscher"
+   }
+  },
+  {
+   "text": "From above, it's a square with its corners cut off.",
+   "scene": {
+    "kind": "title",
+    "text": "Square",
+    "sub": "Corners cut off"
+   }
+  },
+  {
+   "text": "Its facets run in flat rows, like steps on a staircase.",
+   "scene": {
+    "kind": "photo",
+    "src": "mix585-render-top.webp",
+    "label": "Step cut",
+    "focus": {
+     "x": 0.5,
+     "y": 0.45,
+     "k": 2.2
+    }
+   }
+  },
+  {
+   "text": "The original has about 58 facets.",
+   "say": "The original has about fifty eight facets.",
+   "scene": {
+    "kind": "title",
+    "text": "About 58",
+    "sub": "Facets, the original"
+   }
+  },
+  {
+   "text": "It has a high crown and a small table.",
+   "scene": {
+    "kind": "title",
+    "text": "High crown",
+    "sub": "Small table"
+   }
+  },
+  {
+   "text": "Many describe its look as a hall of mirrors.",
+   "scene": {
+    "kind": "photo",
+    "src": "mix585-render-three-quarter.webp",
+    "label": "A step cut's flashes",
+    "focus": {
+     "x": 0.57,
+     "y": 0.16,
+     "k": 2.2
+    }
+   }
+  },
+  {
+   "text": "It was very popular in the 1920s and 1930s.",
+   "say": "It was very popular in the nineteen twenties and nineteen thirties.",
+   "scene": {
+    "kind": "title",
+    "text": "1920s and 1930s",
+    "sub": "Its popular years"
+   }
+  },
+  {
+   "text": "About a century later, the Royal Asscher added 16 facets, making 74.",
+   "say": "About a century later, the Royal Asscher added sixteen facets, making seventy four.",
+   "scene": {
+    "kind": "title",
+    "text": "74 facets",
+    "sub": "The Royal Asscher"
+   }
+  },
+  {
+   "text": "Jewelers often suggest VS2 clarity or better for an Asscher.",
+   "say": "Jewelers often suggest V S two clarity or better for an Asscher.",
+   "scene": {
+    "kind": "photo",
+    "src": "mix585-render-front.webp",
+    "label": "Clarity",
+    "focus": {
+     "x": 0.5,
+     "y": 0.12,
+     "k": 2.2
+    }
+   }
+  },
+  {
+   "text": "So an Asscher cut is a stepped square, a hall of mirrors.",
+   "scene": {
+    "kind": "title",
+    "text": "Square of steps",
+    "sub": "A hall of mirrors"
+   }
+  },
+  {
+   "text": "A render lets a client see those steps before anything is made.",
+   "scene": {
+    "kind": "compare",
+    "before": "mix585-front-input.webp",
+    "after": "mix585-front-render.webp",
+    "beforeLabel": "3D file",
+    "afterLabel": "Render"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "Jewelry render basics: what an Asscher cut is",
+  "caption": "An Asscher cut is a square diamond with its corners cut off, patented by Joseph Asscher in 1902. Its facets run in flat rows like steps, the original has about 58 of them, and it has a high crown and a small table that many describe as a hall of mirrors. It was very popular in the 1920s and 1930s, the Royal Asscher added 16 facets about a century later, and jewelers often suggest VS2 clarity or better. The renders in this video were made with HeyGema.",
+  "hashtags": [
+   "#jewelrymaking",
+   "#asschercut",
+   "#diamondcuts",
+   "#jewelrydesign",
+   "#jewelryrendering"
+  ]
+ },
+ "sources": [
+  "https://4cs.gia.edu/?p=1060",
+  "https://en.wikipedia.org/wiki/Asscher_cut",
+  "https://rapaport.com/jewelry/square-dance-inside-the-asscher-cut/",
+  "https://www.jckonline.com/magazine-article/the-rise-of-the-house-of-asscher/",
+  "https://www.gemsociety.org/article/history-asscher-cut-diamonds/",
+  "https://www.77diamonds.com/asscher-cut-diamonds.html"
+ ]
+}
