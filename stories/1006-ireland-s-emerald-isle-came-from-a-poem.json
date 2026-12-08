@@ -1,0 +1,160 @@
+{
+  "id": "1006-ireland-s-emerald-isle-came-from-a-poem",
+  "number": 1006,
+  "title": "Ireland's Emerald Isle came from a poem",
+  "style": "jewelbox",
+  "topic": "ireland emerald isle nickname william drennan belfast physician poet poem when erin first rose 1795 first printed use green landscapes",
+  "music": "music-1006.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "emerald",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Ireland's Emerald Isle came from a poem.",
+    "gold": [
+      "from",
+      "a",
+      "poem."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Ireland's Emerald Isle came from a poem.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Ireland's best known nickname is the Emerald Isle.",
+      "scene": {
+        "kind": "real",
+        "src": "1006-ireland-s-emerald-isle-came-from-a-poem-0.jpg",
+        "fit": "card",
+        "label": "Ireland from space, NASA",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The phrase is credited to a Belfast doctor named William Drennan.",
+      "scene": {
+        "kind": "real",
+        "src": "1006-ireland-s-emerald-isle-came-from-a-poem-1.jpg",
+        "fit": "card",
+        "label": "William Drennan, portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He was a physician, and he was also a poet.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A doctor and a poet"
+      }
+    },
+    {
+      "text": "In 1795, he published a poem, When Erin First Rose.",
+      "say": "In seventeen ninety five, he published a poem, When Erin First Rose.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A poem in 1795",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "It was the first printed use of the phrase.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "rose",
+        "label": "First time in print",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "One stanza of the poem ends with the words Emerald Isle.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "A stanza about the isle"
+      }
+    },
+    {
+      "text": "Ireland's green landscapes make the nickname easy to understand.",
+      "scene": {
+        "kind": "real",
+        "src": "1006-ireland-s-emerald-isle-came-from-a-poem-2.jpg",
+        "fit": "card",
+        "label": "Ireland and Britain, 2002",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A poem from 1795 still names the whole island.",
+      "say": "A poem from seventeen ninety five still names the whole island.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "A name that lasted",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Ireland's Emerald Isle came from a poem. Ireland's best known nickname is the Emerald Isle. The phrase is credited to a Belfast doctor named William Drennan. He was a physician, and he was also a poet. In 1795, he published a poem, When Erin First Rose. It was the first printed use of the phrase. One stanza of the poem ends with the words Emerald Isle. Ireland's green landscapes make the nickname easy to understand. A poem from 1795 still names the whole island.",
+    "hashtags": [
+      "#emeraldisle",
+      "#ireland",
+      "#emerald",
+      "#jewelrystory",
+      "#poetry"
+    ]
+  },
+  "sources": [
+    "https://www.mentalfloss.com/history/ireland-emerald-isle-history",
+    "https://www.irishcentral.com/roots/history/ireland-emerald-isle",
+    "https://www.irishtimes.com/opinion/star-of-the-emerald-isle-an-irishman-s-diary-on-william-drennan-1.4160503"
+  ],
+  "images": [
+    {
+      "src": "1006-ireland-s-emerald-isle-came-from-a-poem-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:Ireland_from_space_edit.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1006-ireland-s-emerald-isle-came-from-a-poem-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Robert Home",
+      "page": "https://commons.wikimedia.org/wiki/File:William_Drennan_(1b).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1006-ireland-s-emerald-isle-came-from-a-poem-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jacques Descloitres, MODIS Land Rapid Response Team, NASA/GSFC",
+      "page": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_Great_Britain_and_Northern_Ireland_in_April_2002.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
