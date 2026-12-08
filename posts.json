@@ -13883,7 +13883,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2096010384388660",
+      "instagram": "https://www.instagram.com/reel/Dgsi7sshlZH/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7716987001140038964"
+    }
   },
   "989-a-pope-wrote-a-wedding-ring-play": {
     "at": "2026-12-08T18:00:00Z",
@@ -13892,14 +13898,24 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1882015939819181",
+      "instagram": "https://www.instagram.com/reel/DgsmuP3iT9K/",
+      "youtube": "https://www.youtube.com/watch?v=Mvp8BlXFr6E"
+    }
   },
   "990-louis-armstrong-never-took-this-off": {
     "at": "2026-12-08T18:30:00Z",
     "zernio_id": "6b1740ab0de002eec53728d9",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgspzzqIhSq/"
+    }
   },
   "991-her-engagement-ring-looks-like-tudor-england": {
     "at": "2026-12-08T19:00:00Z",
@@ -13908,7 +13924,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2224066321482460",
+      "instagram": "https://www.instagram.com/reel/DgstVMyBJve/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7717010482330160404"
+    }
   },
   "992-a-hawaiian-queen-started-a-bracelet-trend": {
     "at": "2026-12-08T19:30:00Z",
@@ -13916,14 +13938,23 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1652318056910882",
+      "instagram": "https://www.instagram.com/reel/Dgswp4ztP9J/"
+    }
   },
   "993-daisy-s-pearls-came-from-a-wastebasket": {
     "at": "2026-12-08T20:00:00Z",
     "zernio_id": "6b1740b9f8632a1375ac8387",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/Dgs0PwXhWw3/"
+    }
   },
   "994-ellington-s-cufflinks-held-a-song": {
     "at": "2026-12-08T20:30:00Z",
@@ -13933,7 +13964,14 @@
       "instagram",
       "tiktok",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1522473099737610",
+      "instagram": "https://www.instagram.com/reel/Dgs3gY2ML3B/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7717033225205320961",
+      "youtube": "https://www.youtube.com/watch?v=6mTGZZZruPw"
+    }
   },
   "995-josephine-baker-s-cheetah-wore-diamonds": {
     "at": "2026-12-08T21:00:00Z",
@@ -13941,7 +13979,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1182759377442659",
+      "instagram": "https://www.instagram.com/reel/Dgs7JZhyE89/"
+    }
   },
   "996-this-silent-film-s-gold-was-colored-in": {
     "at": "2026-12-08T21:30:00Z",
@@ -13949,7 +13992,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "partial",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1770983193963265",
+      "instagram": "failed: Instagram couldn't process this video. Re-export it as MP4 (H.264 video, AAC audio) and try again."
+    }
   },
   "997-fans-crowned-babe-ruth-in-silver": {
     "at": "2026-12-08T22:00:00Z",
@@ -14771,6 +14819,13 @@
   "lesson-052-asscher-cut": {
     "at": "2026-12-14T16:00:00Z",
     "zernio_id": "6b172c0abec1015e722cef71",
+    "platforms": [
+      "youtube"
+    ]
+  },
+  "lesson-053-trillion-cut": {
+    "at": "2026-12-15T16:00:00Z",
+    "zernio_id": "6b187ec56ef79b36c8633d9c",
     "platforms": [
       "youtube"
     ]
