@@ -1,0 +1,183 @@
+{
+  "id": "1010-midas-washed-in-a-real-gold-river",
+  "number": 1010,
+  "title": "Midas washed in a real gold river",
+  "style": "deco",
+  "topic": "midas washed away golden touch in the river pactolus real river western turkey gold dust lydian kings first coins croesus gold stater first gold coin legend",
+  "music": "music-1010.wav",
+  "piece": {
+    "piece": "brooch",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Midas washed in a real gold river.",
+    "gold": [
+      "real",
+      "gold",
+      "river."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Midas washed in a real gold river.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The legend says King Midas washed away his golden touch.",
+      "scene": {
+        "kind": "real",
+        "src": "1010-midas-washed-in-a-real-gold-river-0.jpg",
+        "fit": "card",
+        "label": "Midas washing, by Poussin",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He did it in a river called the Pactolus.",
+      "scene": {
+        "kind": "real",
+        "src": "1010-midas-washed-in-a-real-gold-river-1.jpg",
+        "fit": "card",
+        "label": "Midas, by Manfredi",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That river is real, and it flows through western Turkey today.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A real river in Turkey",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Its sands carried real gold dust.",
+      "scene": {
+        "kind": "real",
+        "src": "1010-midas-washed-in-a-real-gold-river-2.jpg",
+        "fit": "card",
+        "label": "Panning for gold, Alaska",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The legend explains why the river looked golden.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A river that looked golden",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Lydian kings used that gold to strike some of the first coins.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "Some of the first coins"
+      }
+    },
+    {
+      "text": "One was Croesus, and we still say rich as Croesus.",
+      "scene": {
+        "kind": "real",
+        "src": "1010-midas-washed-in-a-real-gold-river-3.jpg",
+        "fit": "card",
+        "label": "Croesus, in an old drawing",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His gold stater is often called the first gold coin.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "The first gold coin",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "A golden legend about a river that really was golden.",
+      "scene": {
+        "kind": "real",
+        "src": "1010-midas-washed-in-a-real-gold-river-4.jpg",
+        "fit": "card",
+        "label": "Gold panning, about 1888",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Midas washed in a real gold river. The legend says King Midas washed away his golden touch. He did it in a river called the Pactolus. That river is real, and it flows through western Turkey today. Its sands carried real gold dust. The legend explains why the river looked golden. Lydian kings used that gold to strike some of the first coins. One was Croesus, and we still say rich as Croesus. His gold stater is often called the first gold coin. A golden legend about a river that really was golden.",
+    "hashtags": [
+      "#midas",
+      "#gold",
+      "#greekmyth",
+      "#jewelrystory",
+      "#croesus"
+    ]
+  },
+  "sources": [
+    "https://www.livius.org/articles/place/pactolus/",
+    "https://en.wikipedia.org/wiki/Pactolus",
+    "https://penn.museum/documents/publications/expedition/57-3/myth-of-midas-golden-touch.pdf",
+    "https://www.lbma.org.uk/wonders-of-gold/items/croesus-stater"
+  ],
+  "images": [
+    {
+      "src": "1010-midas-washed-in-a-real-gold-river-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Nicolas Poussin",
+      "page": "https://commons.wikimedia.org/wiki/File:Midas_Washing_at_the_Source_of_the_Pactolus_MET_DP123854.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1010-midas-washed-in-a-real-gold-river-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bartolomeo Manfredi",
+      "page": "https://commons.wikimedia.org/wiki/File:Midas_Washing_at_the_Source_of_the_Pactolus_by_Bartolomeo_Manfredi,_c._1617-19.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1010-midas-washed-in-a-real-gold-river-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "BLM Alaska",
+      "page": "https://commons.wikimedia.org/wiki/File:Gold_panning_on_Jack_Wade_Creek_(24785190007).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1010-midas-washed-in-a-real-gold-river-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Edwin A. Morrow",
+      "page": "https://commons.wikimedia.org/wiki/File:Croesus_of_Lydia_led_before_Cyrus_the_Great_on_the_capture_of_Sardis,_c._546_BC_(E._A._Morrow).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1010-midas-washed-in-a-real-gold-river-4.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "State Library of Queensland, Australia",
+      "page": "https://commons.wikimedia.org/wiki/File:Panning_for_gold_on_the_banks_of_the_Mulgrave_River,_Queensland,_ca._1888_(7464842870).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

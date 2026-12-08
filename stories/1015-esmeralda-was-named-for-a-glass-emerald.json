@@ -1,0 +1,185 @@
+{
+  "id": "1015-esmeralda-was-named-for-a-glass-emerald",
+  "number": 1015,
+  "title": "Esmeralda was named for a glass emerald",
+  "style": "jewelbox",
+  "topic": "esmeralda named for a glass emerald victor hugo notre dame de paris march 1831 street dancer small amulet large piece of green glass imitation emerald a poet asks why she has that name perhaps because of this spanish portuguese word for emerald",
+  "music": "music-1015.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "emerald",
+    "cut": "emerald",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Esmeralda was named for a glass emerald.",
+    "gold": [
+      "glass",
+      "emerald."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Esmeralda was named for a glass emerald.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Victor Hugo's novel came out in Paris in March 1831.",
+      "say": "Victor Hugo's novel came out in Paris in March eighteen thirty one.",
+      "scene": {
+        "kind": "real",
+        "src": "1015-esmeralda-was-named-for-a-glass-emerald-0.jpg",
+        "fit": "card",
+        "label": "Victor Hugo, 1876",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Esmeralda is the Spanish and Portuguese word for emerald.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Esmeralda means emerald",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "In the book, a young street dancer wears a small amulet.",
+      "scene": {
+        "kind": "real",
+        "src": "1015-esmeralda-was-named-for-a-glass-emerald-1.jpg",
+        "fit": "card",
+        "label": "A street dancer, 1923 film",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its centerpiece is a large piece of green glass.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A large piece of green glass",
+        "stones": 9
+      }
+    },
+    {
+      "text": "The glass is made to imitate an emerald.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "Made to imitate a gem",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "A poet asks the dancer why she has that name.",
+      "scene": {
+        "kind": "real",
+        "src": "1015-esmeralda-was-named-for-a-glass-emerald-2.jpg",
+        "fit": "card",
+        "label": "Maureen O'Hara, 1939 film",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She answers, perhaps it is because of this.",
+      "scene": {
+        "kind": "real",
+        "src": "1015-esmeralda-was-named-for-a-glass-emerald-3.jpg",
+        "fit": "card",
+        "label": "Esmeralda in the 1939 film",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So her name came from a fake gem.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A name from a fake gem"
+      }
+    },
+    {
+      "text": "A piece of green glass named a famous heroine.",
+      "scene": {
+        "kind": "real",
+        "src": "1015-esmeralda-was-named-for-a-glass-emerald-4.jpg",
+        "fit": "card",
+        "label": "Maureen O'Hara as Esmeralda",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Esmeralda was named for a glass emerald. Victor Hugo's novel came out in Paris in March 1831. Esmeralda is the Spanish and Portuguese word for emerald. In the book, a young street dancer wears a small amulet. Its centerpiece is a large piece of green glass. The glass is made to imitate an emerald. A poet asks the dancer why she has that name. She answers, perhaps it is because of this. So her name came from a fake gem. A piece of green glass named a famous heroine.",
+    "hashtags": [
+      "#esmeralda",
+      "#victorhugo",
+      "#emerald",
+      "#jewelrystory",
+      "#hunchbackofnotredame"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Esmeralda_(The_Hunchback_of_Notre-Dame)",
+    "https://etc.usf.edu/lit2go/107/the-hunchback-of-notre-dame/1890/book-second-chapter-7/",
+    "https://www.behindthename.com/name/esmeralda",
+    "https://en.wikipedia.org/wiki/Esmeralda_(given_name)"
+  ],
+  "images": [
+    {
+      "src": "1015-esmeralda-was-named-for-a-glass-emerald-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Étienne Carjat",
+      "page": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_Étienne_Carjat_1876_-_full.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1015-esmeralda-was-named-for-a-glass-emerald-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Universal Pictures",
+      "page": "https://commons.wikimedia.org/wiki/File:Hunchback_of_Notre_Dame.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1015-esmeralda-was-named-for-a-glass-emerald-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "RKO",
+      "page": "https://commons.wikimedia.org/wiki/File:Hunchback_of_Notre_Dame_Maureen_1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1015-esmeralda-was-named-for-a-glass-emerald-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "RKO",
+      "page": "https://commons.wikimedia.org/wiki/File:Maureen_O'Hara_as_Esmerelda_2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1015-esmeralda-was-named-for-a-glass-emerald-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "RKO",
+      "page": "https://commons.wikimedia.org/wiki/File:Maureen_O'Hara_Esmerelda_1939.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

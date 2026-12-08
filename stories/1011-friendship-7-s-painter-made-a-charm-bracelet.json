@@ -1,0 +1,175 @@
+{
+  "id": "1011-friendship-7-s-painter-made-a-charm-bracelet",
+  "number": 1011,
+  "title": "Friendship 7's painter made a charm bracelet",
+  "style": "gouache",
+  "topic": "friendship 7 painter charm bracelet john glenn capsule name painted by hand nasa artist climbed launch tower february 1962 birthday aurora 7 sigma 7 mercury missions bracelet smithsonian air and space museum",
+  "music": "music-1011.wav",
+  "piece": {
+    "piece": "bracelet",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Friendship 7's painter made a charm bracelet.",
+    "gold": [
+      "charm",
+      "bracelet."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Friendship 7's painter made a charm bracelet.",
+      "say": "Friendship seven's painter made a charm bracelet.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In February 1962, John Glenn's capsule needed its name painted.",
+      "say": "In February nineteen sixty two, John Glenn's capsule needed its name painted.",
+      "scene": {
+        "kind": "real",
+        "src": "1011-friendship-7-s-painter-made-a-charm-bracelet-0.jpg",
+        "fit": "card",
+        "label": "John Glenn and Friendship 7",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Glenn wanted the name in script, painted by hand.",
+      "scene": {
+        "kind": "real",
+        "src": "1011-friendship-7-s-painter-made-a-charm-bracelet-1.jpg",
+        "fit": "card",
+        "label": "Glenn enters the capsule",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a NASA artist climbed the launch pad tower to do it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Up the launch tower",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The flight, on February 20, 1962, fell on her birthday.",
+      "say": "The flight, on February twentieth, nineteen sixty two, fell on her birthday.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Launch day was her birthday",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "She also painted the names of Aurora 7 and Sigma 7.",
+      "say": "She also painted the names of Aurora seven and Sigma seven.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "Two more capsule names",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Later she made herself a charm bracelet of those flights.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "A keepsake of those flights",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Its charms honor the Mercury missions she had lettered.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "A charm for each mission",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Today that bracelet belongs to the Smithsonian's Air and Space Museum.",
+      "scene": {
+        "kind": "real",
+        "src": "1011-friendship-7-s-painter-made-a-charm-bracelet-2.jpg",
+        "fit": "card",
+        "label": "Glenn's camera from the flight",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A hand painted name became charms on a wrist.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "A name turned into charms",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "Friendship 7's painter made a charm bracelet. In February 1962, John Glenn's capsule needed its name painted. Glenn wanted the name in script, painted by hand. So a NASA artist climbed the launch pad tower to do it. The flight, on February 20, 1962, fell on her birthday. She also painted the names of Aurora 7 and Sigma 7. Later she made herself a charm bracelet of those flights. Its charms honor the Mercury missions she had lettered. Today that bracelet belongs to the Smithsonian's Air and Space Museum. A hand painted name became charms on a wrist.",
+    "hashtags": [
+      "#johnglenn",
+      "#friendship7",
+      "#nasa",
+      "#jewelrystory",
+      "#mercury"
+    ]
+  },
+  "sources": [
+    "https://www.nasa.gov/image-feature/artist-cecelia-bibby",
+    "https://www.space.com/1535-adventures-cece-bibby-launch-pad.html",
+    "https://www.collectspace.com/news/news-080705a.html",
+    "https://www.si.edu/object/bracelet-charm-project-mercury%3Anasm_A20030001000"
+  ],
+  "images": [
+    {
+      "src": "1011-friendship-7-s-painter-made-a-charm-bracelet-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:John_Glenn_in_front_of_the_Friendship_7.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1011-friendship-7-s-painter-made-a-charm-bracelet-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:John_Glenn_enters_his_Friendship_7_capsule_-_GPN-2006-000027.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1011-friendship-7-s-painter-made-a-charm-bracelet-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Ansco, Minolta",
+      "page": "https://commons.wikimedia.org/wiki/File:Camera,_Ansco,_35mm,_Glenn,_Friendship_7_-_DPLA_-_2bf8281f767d5107ac2ce2cae7a8cb85_(page_7).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": "1014-the-oldest-dated-printed-book-is-diamond",
+  "number": 1014,
+  "title": "The oldest dated printed book is Diamond",
+  "style": "gouache",
+  "topic": "diamond sutra oldest dated printed book china 868 full title the diamond that cuts through illusion wang jie free distribution for his parents sealed cave library dunhuang found 1900 british library",
+  "music": "music-1014.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "The oldest dated printed book is Diamond.",
+    "gold": [
+      "Diamond."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The oldest dated printed book is Diamond.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The Diamond Sutra was printed in China in 868.",
+      "say": "The Diamond Sutra was printed in China in eight sixty eight.",
+      "scene": {
+        "kind": "real",
+        "src": "1014-the-oldest-dated-printed-book-is-diamond-0.jpg",
+        "fit": "card",
+        "label": "The Diamond Sutra, 868",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its full title means The Diamond That Cuts Through Illusion.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "A title about a diamond",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "A man named Wang Jie paid to have it printed.",
+      "scene": {
+        "kind": "real",
+        "src": "1014-the-oldest-dated-printed-book-is-diamond-1.jpg",
+        "fit": "card",
+        "label": "A detail of the scroll",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He had copies given away free, on behalf of his parents.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "Free copies for his parents",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "For centuries it sat in a sealed cave library at Dunhuang.",
+      "scene": {
+        "kind": "real",
+        "src": "1014-the-oldest-dated-printed-book-is-diamond-2.jpg",
+        "fit": "card",
+        "label": "A painting at the Mogao Caves",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1900, a monk found the sealed cave.",
+      "say": "In nineteen hundred, a monk found the sealed cave.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A monk finds the cave",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Today the scroll is kept at the British Library in London.",
+      "scene": {
+        "kind": "real",
+        "src": "1014-the-oldest-dated-printed-book-is-diamond-3.jpg",
+        "fit": "card",
+        "label": "The scroll, now in London",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A diamond in the title, and wisdom in the book.",
+      "scene": {
+        "kind": "real",
+        "src": "1014-the-oldest-dated-printed-book-is-diamond-4.jpg",
+        "fit": "card",
+        "label": "The frontispiece, retouched",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The oldest dated printed book is Diamond. The Diamond Sutra was printed in China in 868. Its full title means The Diamond That Cuts Through Illusion. A man named Wang Jie paid to have it printed. He had copies given away free, on behalf of his parents. For centuries it sat in a sealed cave library at Dunhuang. In 1900, a monk found the sealed cave. Today the scroll is kept at the British Library in London. A diamond in the title, and wisdom in the book.",
+    "hashtags": [
+      "#diamondsutra",
+      "#diamond",
+      "#oldestbook",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.smithsonianmag.com/smart-news/Five-things-to-know-about-diamond-sutra-worlds-oldest-dated-printed-book-180959052/",
+    "https://idp.bl.uk/exhibition/buddhism-on-the-silk-roads/articles/buddhism-on-the-ground/buddhist-texts-the-diamond-sutra",
+    "https://www.cabinet.ox.ac.uk/worlds-earliest-dated-printed-book-diamond-sutra-868-ce",
+    "https://en.wikipedia.org/wiki/Diamond_Sutra"
+  ],
+  "images": [
+    {
+      "src": "1014-the-oldest-dated-printed-book-is-diamond-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "International Dunhuang Project",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_sutra.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1014-the-oldest-dated-printed-book-is-diamond-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "British Library",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_Sutra_excerpt.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1014-the-oldest-dated-printed-book-is-diamond-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown painter, Mid-Tang Dynasty, 618 to 907 AD",
+      "page": "https://commons.wikimedia.org/wiki/File:Mogao_Caves,_cave_159_musicians.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1014-the-oldest-dated-printed-book-is-diamond-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "International Dunhuang Project",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_sutra_(cropped).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1014-the-oldest-dated-printed-book-is-diamond-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Zhao Ming An",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_Sutra_Rev_12-12-24.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

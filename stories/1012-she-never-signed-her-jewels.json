@@ -1,0 +1,173 @@
+{
+  "id": "1012-she-never-signed-her-jewels",
+  "number": 1012,
+  "title": "She never signed her jewels",
+  "style": "jewelbox",
+  "topic": "gwyneth paltrow 2026 actor awards vintage belperron turquoise earrings black enamel about 1930 suzanne belperron never signed a piece my style is my signature duchess of windsor",
+  "music": "music-1012.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "aquamarine",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "She never signed her jewels.",
+    "gold": [
+      "never",
+      "signed"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "She never signed her jewels.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "At the 2026 Actor Awards, Gwyneth Paltrow wore vintage earrings.",
+      "say": "At the twenty twenty six Actor Awards, Gwyneth Paltrow wore vintage earrings.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Vintage earrings, 2026",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "They are domed turquoise cabochons set on black enamel.",
+      "scene": {
+        "kind": "real",
+        "src": "1012-she-never-signed-her-jewels-0.jpg",
+        "fit": "card",
+        "label": "Polished turquoise stones",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The design dates back to about 1930.",
+      "say": "The design dates back to about nineteen thirty.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A design from about 1930",
+        "stones": 9
+      }
+    },
+    {
+      "text": "They are by Suzanne Belperron, a Paris jeweler of that era.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "A jeweler in Paris",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Belperron never signed even a single piece of her work.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "No signature on any piece"
+      }
+    },
+    {
+      "text": "Her answer was that her style was her signature.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Her style was her signature",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Her clients included the Duchess of Windsor in the 1930s.",
+      "say": "Her clients included the Duchess of Windsor in the nineteen thirties.",
+      "scene": {
+        "kind": "real",
+        "src": "1012-she-never-signed-her-jewels-1.jpg",
+        "fit": "card",
+        "label": "The Duchess of Windsor",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Collectors today still know her pieces by style alone.",
+      "scene": {
+        "kind": "real",
+        "src": "1012-she-never-signed-her-jewels-2.jpg",
+        "fit": "card",
+        "label": "Turquoise, cut and polished",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "No name was on the jewel, only her style.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "rose",
+        "label": "No name, only a style",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "She never signed her jewels. At the 2026 Actor Awards, Gwyneth Paltrow wore vintage earrings. They are domed turquoise cabochons set on black enamel. The design dates back to about 1930. They are by Suzanne Belperron, a Paris jeweler of that era. Belperron never signed even a single piece of her work. Her answer was that her style was her signature. Her clients included the Duchess of Windsor in the 1930s. Collectors today still know her pieces by style alone. No name was on the jewel, only her style.",
+    "hashtags": [
+      "#gwynethpaltrow",
+      "#belperron",
+      "#turquoise",
+      "#jewelrystory",
+      "#vintagejewelry"
+    ]
+  },
+  "sources": [
+    "https://instoremag.com/gwyneth-paltrow-forgoes-diamonds-for-stunning-vintage-belperron-earrings/",
+    "https://www.jckonline.com/editorial-article/actor-awards-2026-jewelry",
+    "https://en.wikipedia.org/wiki/Suzanne_Belperron",
+    "https://collections.vam.ac.uk/item/O142189"
+  ],
+  "images": [
+    {
+      "src": "1012-she-never-signed-her-jewels-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Sonia Sevilla",
+      "page": "https://commons.wikimedia.org/wiki/File:Turquoise_of_Nishapur_-_village_of_Ma'dan_38.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1012-she-never-signed-her-jewels-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Attributed to Angelo Laviosa / Formerly attributed to Vincenzo Laviosa",
+      "page": "https://commons.wikimedia.org/wiki/File:Vincenzo_Laviosa_-_Duke_and_Duchess_of_Windsor_-_Google_Art_Project_(cropped).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1012-she-never-signed-her-jewels-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Sonia Sevilla",
+      "page": "https://commons.wikimedia.org/wiki/File:Turquoise_of_Nishapur_-_village_of_Ma'dan_28.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
