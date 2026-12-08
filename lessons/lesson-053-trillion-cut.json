@@ -1,0 +1,155 @@
+{
+ "id": "lesson-053-trillion-cut",
+ "series": "lesson",
+ "number": 53,
+ "title": "What a trillion cut is",
+ "topic": "trillion cut trilliant triangular brilliant cut three equal sides straight or curved 31 to 50 facets early 1960s new york side stones center stone sharp corners chip v prongs bezel shallow depth looks larger for its weight",
+ "music": "music-lesson-053.wav",
+ "hook": {
+  "text": "A trillion cut is a triangle.",
+  "gold": [
+   "trillion",
+   "triangle."
+  ]
+ },
+ "end": {
+  "line": "Renders made with",
+  "handle": "HeyGema"
+ },
+ "lines": [
+  {
+   "text": "A trillion cut is a triangle.",
+   "scene": {
+    "kind": "photo",
+    "src": "bridal-render.webp",
+    "label": "A brilliant cut, here a round",
+    "focus": {
+     "x": 0.53,
+     "y": 0.28,
+     "k": 1.5
+    }
+   }
+  },
+  {
+   "text": "It has three equal sides, straight or gently curved.",
+   "scene": {
+    "kind": "title",
+    "text": "3 equal sides",
+    "sub": "Straight or curved"
+   }
+  },
+  {
+   "text": "It's a brilliant cut, usually with 31 to 50 facets.",
+   "say": "It's a brilliant cut, usually with thirty one to fifty facets.",
+   "scene": {
+    "kind": "title",
+    "text": "31 to 50",
+    "sub": "Facets"
+   }
+  },
+  {
+   "text": "The modern trillion appeared in New York in the early 1960s.",
+   "say": "The modern trillion appeared in New York in the early nineteen sixties.",
+   "scene": {
+    "kind": "title",
+    "text": "Early 1960s",
+    "sub": "New York"
+   }
+  },
+  {
+   "text": "Jewelers call it a trillion or a trilliant.",
+   "scene": {
+    "kind": "title",
+    "text": "Trillion or trilliant",
+    "sub": "Same cut"
+   }
+  },
+  {
+   "text": "Straight sided ones often sit beside a larger center stone.",
+   "scene": {
+    "kind": "photo",
+    "src": "bridal-render.webp",
+    "label": "Side stones, here marquise and round",
+    "focus": {
+     "x": 0.4,
+     "y": 0.55,
+     "k": 1.9
+    }
+   }
+  },
+  {
+   "text": "Curved ones can also stand alone as a center stone.",
+   "scene": {
+    "kind": "title",
+    "text": "Center or side",
+    "sub": "Curved ones do both"
+   }
+  },
+  {
+   "text": "Its three corners are sharp, so they can chip.",
+   "scene": {
+    "kind": "photo",
+    "src": "pendant-pear-render.webp",
+    "label": "A pointed stone, here a pear",
+    "focus": {
+     "x": 0.47,
+     "y": 0.45,
+     "k": 2.2
+    }
+   }
+  },
+  {
+   "text": "So jewelers protect them with V prongs or a bezel.",
+   "scene": {
+    "kind": "title",
+    "text": "V prongs or bezel",
+    "sub": "Protect the corners"
+   }
+  },
+  {
+   "text": "Its shallow depth often makes it look larger for its weight.",
+   "scene": {
+    "kind": "title",
+    "text": "Looks larger",
+    "sub": "For its carat weight"
+   }
+  },
+  {
+   "text": "So a trillion cut is a brilliant triangle with sharp corners.",
+   "scene": {
+    "kind": "title",
+    "text": "Brilliant triangle",
+    "sub": "Sharp corners"
+   }
+  },
+  {
+   "text": "A render lets a client see those corners before anything is made.",
+   "scene": {
+    "kind": "compare",
+    "before": "pendant-pear-input.webp",
+    "after": "pendant-pear-render.webp",
+    "beforeLabel": "3D file",
+    "afterLabel": "Render"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "Jewelry render basics: what a trillion cut is",
+  "caption": "A trillion cut is a triangular brilliant cut with three equal sides, straight or gently curved, and usually 31 to 50 facets. The modern version appeared in New York in the early 1960s, and jewelers call it a trillion or a trilliant. Straight sided ones often sit beside a larger center stone, curved ones can stand alone, and the three sharp corners are protected with V prongs or a bezel. Its shallow depth often makes it look larger for its weight. The renders in this video were made with HeyGema.",
+  "hashtags": [
+   "#jewelrymaking",
+   "#trillioncut",
+   "#diamondcuts",
+   "#jewelrydesign",
+   "#jewelryrendering"
+  ]
+ },
+ "sources": [
+  "https://4cs.gia.edu/?p=3242",
+  "https://en.wikipedia.org/wiki/Trilliant_cut",
+  "https://www.77diamonds.com/trillion-cut-diamonds.html",
+  "https://www.pricescope.com/wiki/diamonds/trillion-cut-diamond",
+  "https://www.gemsociety.org/article/trillion-cut-diamond",
+  "https://www.borsheims.com/blog/trillion-cut-diamonds/"
+ ]
+}
