@@ -1,0 +1,180 @@
+{
+  "id": "1025-a-pope-was-crowned-with-paper",
+  "number": 1025,
+  "title": "A pope was crowned with paper",
+  "style": "deco",
+  "topic": "pope pius vii papier mache tiara venice 1800 old tiaras gone local families gave jewels crowned anyway paul vi laid tiara on altar 1964 gave it to the poor national shrine washington",
+  "music": "music-1025.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A pope was crowned with paper.",
+    "gold": [
+      "pope",
+      "paper."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A pope was crowned with paper.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Old papal tiaras were made of gold and jewels.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Gold and jewels, once",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "In 1800, Pope Pius VII was elected in Venice.",
+      "say": "In eighteen hundred, Pope Pius the Seventh was elected in Venice.",
+      "scene": {
+        "kind": "real",
+        "src": "1025-a-pope-was-crowned-with-paper-0.jpg",
+        "fit": "card",
+        "label": "Pope Pius VII, by David",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "By then, the old tiaras from the Vatican were gone.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "The old tiaras were gone"
+      }
+    },
+    {
+      "text": "So Venice made him a new one from papier mâché.",
+      "say": "So Venice made him a new one from papier mashay.",
+      "scene": {
+        "kind": "real",
+        "src": "1025-a-pope-was-crowned-with-paper-1.jpg",
+        "fit": "card",
+        "label": "Pius VII, by Lawrence",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Local families gave jewels to decorate it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "Jewels from local families",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "He was crowned in the paper tiara anyway.",
+      "scene": {
+        "kind": "real",
+        "src": "1025-a-pope-was-crowned-with-paper-2.jpg",
+        "fit": "card",
+        "label": "A chair used by Pius VII",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1964, Pope Paul gave his tiara to the poor.",
+      "say": "In nineteen sixty four, Pope Paul gave his tiara to the poor.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Paul VI gives it away",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It is now on display at the National Shrine in Washington.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "On show in Washington"
+      }
+    },
+    {
+      "text": "One pope crowned in paper, another gave his crown away.",
+      "scene": {
+        "kind": "real",
+        "src": "1025-a-pope-was-crowned-with-paper-3.jpg",
+        "fit": "card",
+        "label": "Pius VII, an old print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A pope was crowned with paper. Old papal tiaras were made of gold and jewels. In 1800, Pope Pius VII was elected in Venice. By then, the old tiaras from the Vatican were gone. So Venice made him a new one from papier mâché. Local families gave jewels to decorate it. He was crowned in the paper tiara anyway. In 1964, Pope Paul gave his tiara to the poor. It is now on display at the National Shrine in Washington. One pope crowned in paper, another gave his crown away.",
+    "hashtags": [
+      "#pope",
+      "#tiara",
+      "#crown",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.liturgicalartsjournal.com/2023/05/the-tiaras-of-popes-papier-mache-tiara.html",
+    "https://www.italyonthisday.com/search/label/Papier-mache%20crown",
+    "https://www.nationalshrine.org/blog/a-moment-in-history-the-papal-tiara-at-the-basilica/",
+    "https://aleteia.org/2018/08/19/the-day-the-pope-who-gave-up-his-papal-tiara-to-feed-the-poor/",
+    "https://www.thecollector.com/history-papal-tiara/"
+  ],
+  "images": [
+    {
+      "src": "1025-a-pope-was-crowned-with-paper-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jacques-Louis David",
+      "page": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_018.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1025-a-pope-was-crowned-with-paper-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Thomas Lawrence",
+      "page": "https://commons.wikimedia.org/wiki/File:Sir_Thomas_Lawrence_-_Pope_Pius_VII_(1742-1823)_-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1025-a-pope-was-crowned-with-paper-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Jebulon",
+      "page": "https://commons.wikimedia.org/wiki/File:Sedia_gestatoria_pope_Pius_VII.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1025-a-pope-was-crowned-with-paper-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rijksmuseum",
+      "page": "https://commons.wikimedia.org/wiki/File:Portret_van_paus_Pius_VII_Pius_sept._pont._max._(titel_op_object),_RP-P-1908-860.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

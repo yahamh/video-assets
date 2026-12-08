@@ -1,0 +1,165 @@
+{
+  "id": "1017-your-selfie-started-on-silver",
+  "number": 1017,
+  "title": "Your selfie started on silver",
+  "style": "gouache",
+  "topic": "robert cornelius first selfie 1839 philadelphia daguerreotype plate silver plated metal family lamp chandelier shop silver plating inscription on the back the first light picture ever taken library of congress earliest surviving american portrait photograph",
+  "music": "music-1017.wav",
+  "piece": {
+    "piece": "bracelet",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Your selfie started on silver.",
+    "gold": [
+      "selfie",
+      "silver."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Your selfie started on silver.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1839, Robert Cornelius took a portrait of himself.",
+      "say": "In eighteen thirty nine, Robert Cornelius took a portrait of himself.",
+      "scene": {
+        "kind": "real",
+        "src": "1017-your-selfie-started-on-silver-0.jpg",
+        "fit": "card",
+        "label": "Robert Cornelius, 1839",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He worked in his family's lamp and chandelier shop in Philadelphia.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A lamp and chandelier shop",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The family specialized in coating metal with a thin layer of silver.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Metal coated in silver"
+      }
+    },
+    {
+      "text": "A daguerreotype picture forms on a plate of silver plated metal.",
+      "scene": {
+        "kind": "real",
+        "src": "1017-your-selfie-started-on-silver-1.jpg",
+        "fit": "card",
+        "label": "An early daguerreotype",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He made his portraits on exactly that kind of silver plate.",
+      "scene": {
+        "kind": "real",
+        "src": "1017-your-selfie-started-on-silver-2.jpg",
+        "fit": "card",
+        "label": "A Cornelius portrait, 1839",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "On the back, he wrote the first light picture ever taken.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "A note on the back",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It is believed to be the earliest surviving American portrait photograph.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "An early American portrait",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Long before phones, a selfie was a plate of silver.",
+      "scene": {
+        "kind": "real",
+        "src": "1017-your-selfie-started-on-silver-3.jpg",
+        "fit": "card",
+        "label": "His portrait, in an old book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Your selfie started on silver. In 1839, Robert Cornelius took a portrait of himself. He worked in his family's lamp and chandelier shop in Philadelphia. The family specialized in coating metal with a thin layer of silver. A daguerreotype picture forms on a plate of silver plated metal. He made his portraits on exactly that kind of silver plate. On the back, he wrote the first light picture ever taken. It is believed to be the earliest surviving American portrait photograph. Long before phones, a selfie was a plate of silver.",
+    "hashtags": [
+      "#robertcornelius",
+      "#selfie",
+      "#silver",
+      "#jewelrystory",
+      "#photography"
+    ]
+  },
+  "sources": [
+    "https://www.loc.gov/resource/cph.3f04912",
+    "https://www.historynet.com/robert-cornelius-selfie/",
+    "https://www.smithsonianmag.com/smart-news/this-is-the-first-selfie-ever-180948114/",
+    "https://www.loc.gov/exhibitions/images-from-americas-library/about-this-exhibition/icons/robert-cornelius-self-portrait-1839/"
+  ],
+  "images": [
+    {
+      "src": "1017-your-selfie-started-on-silver-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Robert Cornelius",
+      "page": "https://commons.wikimedia.org/wiki/File:1839_Self-portrait_by_Robert_Cornelius.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1017-your-selfie-started-on-silver-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown, possibly Martin Hans Boye (1812 - 1909)",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Martin_Hans_Boyè_during_experiments.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1017-your-selfie-started-on-silver-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Robert Cornelius",
+      "page": "https://commons.wikimedia.org/wiki/File:Paul_Goddard_By_Robert_Cornelius_1839.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1017-your-selfie-started-on-silver-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rijksmuseum",
+      "page": "https://commons.wikimedia.org/wiki/File:Fotoreproductie_van_een_foto,_voorstellende_een_zelfportret_van_Robert_Cornelius_Eines_der_ersten_photographischen_Porträte_(titel_op_object),_RP-F-2001-7-509-28.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

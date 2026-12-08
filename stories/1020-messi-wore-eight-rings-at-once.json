@@ -1,0 +1,173 @@
+{
+  "id": "1020-messi-wore-eight-rings-at-once",
+  "number": 1020,
+  "title": "Messi wore eight rings at once",
+  "style": "gouache",
+  "topic": "lionel messi eighth ballon d'or october 2023 adidas eight gold rings one for each win goat ring 91 goals three stars world cup posed wearing all eight bill russell championship rings photo eleven titles eight in a row boston celtics",
+  "music": "music-1020.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Messi wore eight rings at once.",
+    "gold": [
+      "eight",
+      "rings"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Messi wore eight rings at once.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In October 2023, Lionel Messi won his eighth Ballon d'Or.",
+      "say": "In October twenty twenty three, Lionel Messi won his eighth Ballon d'Or.",
+      "scene": {
+        "kind": "real",
+        "src": "1020-messi-wore-eight-rings-at-once-0.jpg",
+        "fit": "card",
+        "label": "Messi in Barcelona colours",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His sponsor, adidas, gave him eight gold rings, one for each win.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A gift from adidas",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "One ring spells out GOAT, short for greatest of all time.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "One ring spells GOAT",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Another marks 91 goals in one calendar year.",
+      "say": "Another marks ninety one goals in one calendar year.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "rose",
+        "label": "Ninety one goals in a year"
+      }
+    },
+    {
+      "text": "The last ring carries three stars, for Argentina's World Cup win.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Three stars on the last ring",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Then adidas had him pose with all eight on his fingers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "All eight on his fingers",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The pose copies a photo of Bill Russell and his championship rings.",
+      "scene": {
+        "kind": "real",
+        "src": "1020-messi-wore-eight-rings-at-once-1.jpg",
+        "fit": "card",
+        "label": "Bill Russell, Celtics",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Russell won eleven titles with Boston, eight of them in a row.",
+      "scene": {
+        "kind": "real",
+        "src": "1020-messi-wore-eight-rings-at-once-2.jpg",
+        "fit": "card",
+        "label": "Russell and Wilt Chamberlain",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a soccer star borrowed a basketball star's ring photo.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "A borrowed pose",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Messi wore eight rings at once. In October 2023, Lionel Messi won his eighth Ballon d'Or. His sponsor, adidas, gave him eight gold rings, one for each win. One ring spells out GOAT, short for greatest of all time. Another marks 91 goals in one calendar year. The last ring carries three stars, for Argentina's World Cup win. Then adidas had him pose with all eight on his fingers. The pose copies a photo of Bill Russell and his championship rings. Russell won eleven titles with Boston, eight of them in a row. So a soccer star borrowed a basketball star's ring photo.",
+    "hashtags": [
+      "#lionelmessi",
+      "#ballondor",
+      "#rings",
+      "#jewelrystory",
+      "#soccer"
+    ]
+  },
+  "sources": [
+    "https://www.goal.com/en-ke/news/lionel-messi-nba-royalty-inter-miami-superstar-adidas-recreate-iconic-bill-russell-rings-photo-eighth-ballon-d-or/blt2af54fe97d3b49a2",
+    "https://nesn.com/2023/10/lionel-messi-off-base-in-tribute-ad-to-celtics-legend-bill-russell",
+    "https://the18.com/en/soccer-news/adidas-lionel-messi-rings-photo-is-one-of-the-best-in-sports-history/133051",
+    "https://www.soccerbible.com/news/2023/10/messi-receives-eight-rings-to-commemorate-his-eight-ballon-dors/",
+    "https://www.nba.com/history/legends/profiles/bill-russell",
+    "https://www.biography.com/athletes/bill-russell"
+  ],
+  "images": [
+    {
+      "src": "1020-messi-wore-eight-rings-at-once-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Addesolen",
+      "page": "https://commons.wikimedia.org/wiki/File:Lionel_Messi_at_Bernabeu.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1020-messi-wore-eight-rings-at-once-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Bill_russell_dribbling.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1020-messi-wore-eight-rings-at-once-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Wilt_Chamberlain_Bill_Russell.jpg : New York World-Telegram and the Sun staff photographer derivative work: Sportingn ( ",
+      "page": "https://commons.wikimedia.org/wiki/File:Wilt_Chamberlain_Bill_Russell_2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

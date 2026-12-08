@@ -1,0 +1,176 @@
+{
+  "id": "1019-klimt-s-father-engraved-gold",
+  "number": 1019,
+  "title": "Klimt's father engraved gold",
+  "style": "deco",
+  "topic": "gustav klimt father gold engraver vienna craftsmen family 1903 venice ravenna medieval gold mosaics real gold leaf wafer thin the kiss fine silver flakes belvedere museum gold more than decoration",
+  "music": "music-1019.wav",
+  "piece": {
+    "piece": "brooch",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Klimt's father engraved gold.",
+    "gold": [
+      "engraved",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Klimt's father engraved gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Gustav Klimt grew up in Vienna in a family of craftsmen.",
+      "scene": {
+        "kind": "real",
+        "src": "1019-klimt-s-father-engraved-gold-0.jpg",
+        "fit": "card",
+        "label": "Gustav Klimt",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His father earned his living as a gold engraver.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A gold engraver's son",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "In 1903, Klimt traveled to Venice and Ravenna in Italy.",
+      "say": "In nineteen oh three, Klimt traveled to Venice and Ravenna in Italy.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Venice and Ravenna, 1903",
+        "stones": 9
+      }
+    },
+    {
+      "text": "There he saw medieval mosaics made with real gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "Medieval gold mosaics",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Soon his own paintings began to glitter.",
+      "scene": {
+        "kind": "real",
+        "src": "1019-klimt-s-father-engraved-gold-1.jpg",
+        "fit": "card",
+        "label": "Hope II, about 1908",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Klimt laid wafer thin sheets of real gold leaf onto the canvas.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Real gold leaf"
+      }
+    },
+    {
+      "text": "On The Kiss, he added fine flakes of silver too.",
+      "scene": {
+        "kind": "real",
+        "src": "1019-klimt-s-father-engraved-gold-2.jpg",
+        "fit": "card",
+        "label": "The Kiss, about 1908",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The Kiss still hangs in the Belvedere museum in Vienna.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "The Belvedere, Vienna",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "For Klimt, gold was more than just decoration.",
+      "scene": {
+        "kind": "real",
+        "src": "1019-klimt-s-father-engraved-gold-3.jpg",
+        "fit": "card",
+        "label": "Klimt, drawn by Schiele",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Klimt's father engraved gold. Gustav Klimt grew up in Vienna in a family of craftsmen. His father earned his living as a gold engraver. In 1903, Klimt traveled to Venice and Ravenna in Italy. There he saw medieval mosaics made with real gold. Soon his own paintings began to glitter. Klimt laid wafer thin sheets of real gold leaf onto the canvas. On The Kiss, he added fine flakes of silver too. The Kiss still hangs in the Belvedere museum in Vienna. For Klimt, gold was more than just decoration.",
+    "hashtags": [
+      "#gustavklimt",
+      "#thekiss",
+      "#gold",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://www.belvedere.at/en/stories/who-was-gustav-klimt",
+    "https://artsandculture.google.com/exhibit/the-kiss/hwISmESPplFKJQ",
+    "https://news.artnet.com/art-world/gustav-klimt-gold-2543498",
+    "https://www.belvedere.at/en/stories/why-did-gustav-klimt-use-gold"
+  ],
+  "images": [
+    {
+      "src": "1019-klimt-s-father-engraved-gold-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Josef Anton Trčka",
+      "page": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_2012_Pressefoto09.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1019-klimt-s-father-engraved-gold-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Gustav Klimt",
+      "page": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Hope,_II_-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1019-klimt-s-father-engraved-gold-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Gustav Klimt",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1019-klimt-s-father-engraved-gold-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Egon Schiele",
+      "page": "https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Gustav_Klimt_im_blauen_Malerkittel_-_1913.jpeg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "1021-a-bible-was-written-in-silver",
+  "number": 1021,
+  "title": "A Bible was written in silver",
+  "style": "jewelbox",
+  "topic": "codex argenteus silver bible purple parchment silver and gold ink gospels probably copied ravenna around 525 gothic translation bishop wulfila more than half pages survive 1669 uppsala university library sweden",
+  "music": "music-1021.wav",
+  "piece": {
+    "piece": "necklace",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A Bible was written in silver.",
+    "gold": [
+      "written",
+      "silver."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A Bible was written in silver.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "About fifteen hundred years ago, the Gospels were copied onto purple parchment.",
+      "scene": {
+        "kind": "real",
+        "src": "1021-a-bible-was-written-in-silver-0.jpg",
+        "fit": "card",
+        "label": "A page of the Silver Bible",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The letters were written in silver and gold ink.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Silver and gold ink",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "It is called the Codex Argenteus, which means the Silver Bible.",
+      "scene": {
+        "kind": "real",
+        "src": "1021-a-bible-was-written-in-silver-1.jpg",
+        "fit": "card",
+        "label": "A printed edition, 1665",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was probably copied in Ravenna around the year 525.",
+      "say": "It was probably copied in Ravenna around the year five twenty five.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Probably copied in Ravenna",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The words are older, a Gothic translation by Bishop Wulfila.",
+      "scene": {
+        "kind": "real",
+        "src": "1021-a-bible-was-written-in-silver-2.jpg",
+        "fit": "card",
+        "label": "A facsimile of its text",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "More than half of its pages survive today.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "More than half survives",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Since 1669 it has belonged to Uppsala University in Sweden.",
+      "say": "Since sixteen sixty nine it has belonged to Uppsala University in Sweden.",
+      "scene": {
+        "kind": "real",
+        "src": "1021-a-bible-was-written-in-silver-3.jpg",
+        "fit": "card",
+        "label": "Carolina Rediviva, old print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Today it rests behind glass in Uppsala's library.",
+      "scene": {
+        "kind": "real",
+        "src": "1021-a-bible-was-written-in-silver-4.jpg",
+        "fit": "card",
+        "label": "Carolina Rediviva lobby, 1964",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So the Silver Bible really was written in silver.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A Bible in silver ink",
+        "cut": "round"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A Bible was written in silver. About fifteen hundred years ago, the Gospels were copied onto purple parchment. The letters were written in silver and gold ink. It is called the Codex Argenteus, which means the Silver Bible. It was probably copied in Ravenna around the year 525. The words are older, a Gothic translation by Bishop Wulfila. More than half of its pages survive today. Since 1669 it has belonged to Uppsala University in Sweden. Today it rests behind glass in Uppsala's library. So the Silver Bible really was written in silver.",
+    "hashtags": [
+      "#codexargenteus",
+      "#silverbible",
+      "#silver",
+      "#jewelrystory",
+      "#manuscript"
+    ]
+  },
+  "sources": [
+    "https://www.uu.se/en/library/visit-and-contact/exhibitions/codex-argenteus/the-history-of-codex-argenteus",
+    "https://www.britannica.com/topic/Codex-Argenteus",
+    "https://atlasobscura.com/articles/silver-purple-bible-codex-mysterious-centuries"
+  ],
+  "images": [
+    {
+      "src": "1021-a-bible-was-written-in-silver-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Uppsala University Library",
+      "page": "https://commons.wikimedia.org/wiki/File:Codex_Argenteus_page.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1021-a-bible-was-written-in-silver-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "François Junius",
+      "page": "https://commons.wikimedia.org/wiki/File:François_Junius_Quatuor_Evangeliorum_Versiones_perantiquae_duae,_Gothica_scil._&_Anglo-Saxonica_1665_p_9.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1021-a-bible-was-written-in-silver-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Franciscus Junius",
+      "page": "https://commons.wikimedia.org/wiki/File:Junius,_facsimile_of_Cod._Argenteus,_Mark_1,1-7.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1021-a-bible-was-written-in-silver-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Johan Way",
+      "page": "https://commons.wikimedia.org/wiki/File:Johan_Way_-_Bondkyrkan,_Odinslund,_Carolina_rediviva_och_Gustavianum._Motiv_från_Uppsala_-_NMH_A_122-1976_-_Nationalmuseum.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1021-a-bible-was-written-in-silver-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Carolina_Rediviva_-_Carta_Marina_(1964).png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

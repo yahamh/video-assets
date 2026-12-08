@@ -1,0 +1,175 @@
+{
+  "id": "1022-japan-mends-broken-bowls-with-gold",
+  "number": 1022,
+  "title": "Japan mends broken bowls with gold",
+  "style": "deco",
+  "topic": "kintsugi japan mends broken bowls with gold lacquer powdered gold tree sap urushi legend shogun ashikaga yoshimasa chinese bowl staples seam of gold historians origin unknown repaired bowl",
+  "music": "music-1022.wav",
+  "piece": {
+    "piece": "bracelet",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Japan mends broken bowls with gold.",
+    "gold": [
+      "bowls",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Japan mends broken bowls with gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Cracks in a tea bowl are filled with lacquer and powdered gold.",
+      "scene": {
+        "kind": "real",
+        "src": "1022-japan-mends-broken-bowls-with-gold-0.jpg",
+        "fit": "card",
+        "label": "A bowl with gold repairs",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The craft is called kintsugi, and the lacquer comes from tree sap.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Kintsugi, from tree sap",
+        "stones": 9
+      }
+    },
+    {
+      "text": "A legend says it began with the shogun Ashikaga Yoshimasa.",
+      "scene": {
+        "kind": "real",
+        "src": "1022-japan-mends-broken-bowls-with-gold-1.jpg",
+        "fit": "card",
+        "label": "Ashikaga Yoshimasa",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "When his favorite bowl broke, he sent it to China for repair.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Sent to China for repair",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "It came back held together with ugly metal staples.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "Ugly metal staples",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "He disliked the look, so Japanese craftsmen searched for something lovelier.",
+      "scene": {
+        "kind": "real",
+        "src": "1022-japan-mends-broken-bowls-with-gold-2.jpg",
+        "fit": "card",
+        "label": "A statue of Yoshimasa",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Their answer was a seam of gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A seam of gold",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Historians say the true origin of the craft is unknown.",
+      "scene": {
+        "kind": "real",
+        "src": "1022-japan-mends-broken-bowls-with-gold-3.jpg",
+        "fit": "card",
+        "label": "Fujimura explains kintsugi",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Either way, a repaired bowl was a bowl somebody loved.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "A bowl somebody loved"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Japan mends broken bowls with gold. Cracks in a tea bowl are filled with lacquer and powdered gold. The craft is called kintsugi, and the lacquer comes from tree sap. A legend says it began with the shogun Ashikaga Yoshimasa. When his favorite bowl broke, he sent it to China for repair. It came back held together with ugly metal staples. He disliked the look, so Japanese craftsmen searched for something lovelier. Their answer was a seam of gold. Historians say the true origin of the craft is unknown. Either way, a repaired bowl was a bowl somebody loved.",
+    "hashtags": [
+      "#kintsugi",
+      "#japan",
+      "#gold",
+      "#jewelrystory",
+      "#craft"
+    ]
+  },
+  "sources": [
+    "https://www.britannica.com/print/article/2218890",
+    "https://noma.org/?p=65375",
+    "https://www.artsy.net/article/artsy-editorial-centuries-old-japanese-tradition-mending-broken-ceramics-gold",
+    "https://si.edu/newsdesk/snapshot/beauty-broken-objects"
+  ],
+  "images": [
+    {
+      "src": "1022-japan-mends-broken-bowls-with-gold-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Tea_bowl,_Korea,_Joseon_dynasty,_16th_century_AD,_Mishima-hakeme_type,_buncheong_ware,_stoneware_with_white_engobe_and_translucent,_greenish-gray_glaze,_gold_lacquer_-_Ethnological_Museum,_Berlin_-_DSC02061.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1022-japan-mends-broken-bowls-with-gold-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Attributed to Tosa Mitsunobu",
+      "page": "https://commons.wikimedia.org/wiki/File:Ashikaga_Yoshimasa.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1022-japan-mends-broken-bowls-with-gold-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Publishd by Historiographical Institute The University of Tokyo ( 東京大学史料編纂所 )",
+      "page": "https://commons.wikimedia.org/wiki/File:Ashikaga_Yoshimasa_statue.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1022-japan-mends-broken-bowls-with-gold-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "ARC Forum",
+      "page": "https://commons.wikimedia.org/wiki/File:Makoto_Fujimara_explains_Kintsugi_ceramic_art_during_a_speech,_in_London,_November_2023.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

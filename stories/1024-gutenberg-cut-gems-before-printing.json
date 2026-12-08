@@ -1,0 +1,180 @@
+{
+  "id": "1024-gutenberg-cut-gems-before-printing",
+  "number": 1024,
+  "title": "Gutenberg cut gems before printing",
+  "style": "jewelbox",
+  "topic": "johannes gutenberg bible 1455 youth metalworking gem cutting strasbourg taught wealthy townsman polish gemstones mirrors for pilgrims holy relics pilgrimage plan went wrong secret project metal type printing",
+  "music": "music-1024.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "amethyst",
+    "cut": "cushion",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Gutenberg cut gems before printing.",
+    "gold": [
+      "cut",
+      "gems"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Gutenberg cut gems before printing.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Gutenberg is famous for printing a Bible around 1455.",
+      "say": "Gutenberg is famous for printing a Bible around fourteen fifty five.",
+      "scene": {
+        "kind": "real",
+        "src": "1024-gutenberg-cut-gems-before-printing-0.jpg",
+        "fit": "card",
+        "label": "A Gutenberg Bible, Paris",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In his younger years, he worked with metal and gems instead.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Metal and gems first",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "In Strasbourg, he taught a wealthy townsman to cut and polish gemstones.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "Teaching gem cutting",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "He also planned to sell little mirrors to pilgrims.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Mirrors for pilgrims",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Pilgrims would hold them up to catch the glow of holy relics.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Light from holy relics",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "The pilgrimage plan went wrong, and the money never came in.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "A plan that went wrong",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Then came a secret project, thought to be printing with metal type.",
+      "scene": {
+        "kind": "real",
+        "src": "1024-gutenberg-cut-gems-before-printing-1.jpg",
+        "fit": "card",
+        "label": "A US stamp for Gutenberg",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His path ran from metalworking and gem cutting to printing.",
+      "scene": {
+        "kind": "real",
+        "src": "1024-gutenberg-cut-gems-before-printing-2.jpg",
+        "fit": "card",
+        "label": "A Gutenberg Bible, New York",
+        "credit": "Photo: Joshua Keller, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Gem cutting came first, and the famous Bible came later.",
+      "scene": {
+        "kind": "real",
+        "src": "1024-gutenberg-cut-gems-before-printing-3.jpg",
+        "fit": "card",
+        "label": "A page of the Bible",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Gutenberg cut gems before printing. Gutenberg is famous for printing a Bible around 1455. In his younger years, he worked with metal and gems instead. In Strasbourg, he taught a wealthy townsman to cut and polish gemstones. He also planned to sell little mirrors to pilgrims. Pilgrims would hold them up to catch the glow of holy relics. The pilgrimage plan went wrong, and the money never came in. Then came a secret project, thought to be printing with metal type. His path ran from metalworking and gem cutting to printing. Gem cutting came first, and the famous Bible came later. Photo: Joshua Keller, CC BY 2.0.",
+    "hashtags": [
+      "#gutenberg",
+      "#gems",
+      "#printing",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.themorgan.org/collections/works/gutenberg/who-was-gutenberg",
+    "https://blogs.loc.gov/international-collections/2023/10/man-behind-the-bible-johannes-gutenbergs-life-of-adventure-and-art-loclr-blogint/",
+    "https://mainz.de/en/microsite/gutenberg/zeit/gutenberg_mainz",
+    "https://www.worldhistory.org/Johannes_Gutenberg/"
+  ],
+  "images": [
+    {
+      "src": "1024-gutenberg-cut-gems-before-printing-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Zythème",
+      "page": "https://commons.wikimedia.org/wiki/File:Bible_de_Gutenberg,_copie_de_la_BNF_Res_A71-(2).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1024-gutenberg-cut-gems-before-printing-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "US Post Office -- US Bureau of Engraving and Printing",
+      "page": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_1952_anniversary_issue.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1024-gutenberg-cut-gems-before-printing-2.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Joshua Keller",
+      "page": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_New_York_Public_Library,_USA._Pic_01.jpg",
+      "credit": "Photo: Joshua Keller, CC BY 2.0"
+    },
+    {
+      "src": "1024-gutenberg-cut-gems-before-printing-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Original by Johannes Gutenberg (printer), Scan by Jossi",
+      "page": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible_B42_Genesis.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
