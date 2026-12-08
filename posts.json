@@ -1966,6 +1966,14 @@
       "youtube"
     ]
   },
+  "1036-this-charm-hides-a-photograph": {
+    "at": "2026-12-09T21:00:00Z",
+    "zernio_id": "6b18936bde4f8742637a80c2",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
   "104-miners-threw-away-montanas-sapphires": {
     "at": "2026-11-13T00:30:00Z",
     "zernio_id": "6af1494cf0d84f39cc9b8bd0",
@@ -14107,7 +14115,13 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2242736383027932",
+      "instagram": "https://www.instagram.com/reel/DgtJBWIBvqA/",
+      "youtube": "https://www.youtube.com/watch?v=ce2nbRVFH-s"
+    }
   },
   "ft-prongs-solitaire": {
     "at": "2026-10-31T14:10:00Z",
