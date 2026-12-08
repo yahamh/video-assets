@@ -1,0 +1,176 @@
+{
+  "id": "1000-sinatra-s-ring-arrived-in-champagne",
+  "number": 1000,
+  "title": "Sinatra's ring arrived in champagne",
+  "style": "jewelbox",
+  "topic": "frank sinatra barbara engagement ring tossed big diamonds on a bed pick the one you want over twenty carats dropped into her glass of champagne sothebys auction",
+  "music": "music-1000.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "emerald",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Sinatra's ring arrived in champagne.",
+    "gold": [
+      "in",
+      "champagne."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Sinatra's ring arrived in champagne.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Frank Sinatra did not just hand her a ring in a box.",
+      "scene": {
+        "kind": "real",
+        "src": "1000-sinatra-s-ring-arrived-in-champagne-0.jpg",
+        "fit": "card",
+        "label": "Frank Sinatra, 1947",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Instead, he tossed big diamonds onto a bed.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Diamonds on a bed",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Then he told Barbara to pick the one she wanted.",
+      "scene": {
+        "kind": "real",
+        "src": "1000-sinatra-s-ring-arrived-in-champagne-1.jpg",
+        "fit": "card",
+        "label": "Sinatra, rehearsing, c. 1947",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The stone she chose weighed more than twenty carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A stone over twenty carats",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It was then set as a ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Set as a ring"
+      }
+    },
+    {
+      "text": "Frank dropped the finished ring into her glass of champagne.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "Into the champagne",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "That is how the finished ring reached her.",
+      "scene": {
+        "kind": "real",
+        "src": "1000-sinatra-s-ring-arrived-in-champagne-2.jpg",
+        "fit": "card",
+        "label": "Frank Sinatra, 1940s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Years later, Sotheby's sold the ring at auction along with its story.",
+      "scene": {
+        "kind": "real",
+        "src": "1000-sinatra-s-ring-arrived-in-champagne-3.jpg",
+        "fit": "card",
+        "label": "Sinatra with an orchestra",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A glass of bubbly became the jewelry box.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "A glass as a jewelry box"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Sinatra's ring arrived in champagne. Frank Sinatra did not just hand her a ring in a box. Instead, he tossed big diamonds onto a bed. Then he told Barbara to pick the one she wanted. The stone she chose weighed more than twenty carats. It was then set as a ring. Frank dropped the finished ring into her glass of champagne. That is how the finished ring reached her. Years later, Sotheby's sold the ring at auction along with its story. A glass of bubbly became the jewelry box.",
+    "hashtags": [
+      "#franksinatra",
+      "#engagementring",
+      "#diamond",
+      "#jewelrystory",
+      "#champagne"
+    ]
+  },
+  "sources": [
+    "https://rapaport.com/news/sothebys-to-sell-sinatras-21ct-diamond/",
+    "https://www.cbsnews.com/news/frank-sinatra-sothebys-auction-engagement-ring-fetches-nearly-1-7-million",
+    "https://www.sothebys.com/en/articles/luck-be-a-lady-barbara-sinatras-life-with-frank",
+    "https://theadventurine.com/bridal/engagement-rings/barbara-sinatras-engagement-ring-is-giant"
+  ],
+  "images": [
+    {
+      "src": "1000-sinatra-s-ring-arrived-in-champagne-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "William P. Gottlieb",
+      "page": "https://commons.wikimedia.org/wiki/File:Frank_Sinatra_by_Gottlieb_c1947.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1000-sinatra-s-ring-arrived-in-champagne-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "The Library of Congress",
+      "page": "https://commons.wikimedia.org/wiki/File:(Portrait_of_Frank_Sinatra_and_Axel_Stordahl,_Liederkrantz_Hall,_New_York,_N.Y.,_ca._1947)_(LOC)_(4843758568).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1000-sinatra-s-ring-arrived-in-champagne-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "The Library of Congress",
+      "page": "https://commons.wikimedia.org/wiki/File:(Portrait_of_Frank_Sinatra,_Liederkrantz_Hall,_New_York,_N.Y.,_ca._1947)_(LOC)_(5105163886).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1000-sinatra-s-ring-arrived-in-champagne-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "The Library of Congress",
+      "page": "https://commons.wikimedia.org/wiki/File:(Portrait_of_Frank_Sinatra_and_Axel_Stordahl,_Liederkrantz_Hall,_New_York,_N.Y.,_ca._1947)_(LOC)_(5148789904).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

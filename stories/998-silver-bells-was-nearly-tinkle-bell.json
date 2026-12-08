@@ -1,0 +1,172 @@
+{
+  "id": "998-silver-bells-was-nearly-tinkle-bell",
+  "number": 998,
+  "title": "Silver Bells was nearly Tinkle Bell",
+  "style": "deco",
+  "topic": "silver bells christmas song nearly called tinkle bell livingston and evans paramount the lemon drop kid bob hope 1951 bing crosby carol richards 1950 desk bell",
+  "music": "music-998.wav",
+  "piece": {
+    "piece": "earrings",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Silver Bells was nearly Tinkle Bell.",
+    "gold": [
+      "Tinkle",
+      "Bell."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Silver Bells was nearly Tinkle Bell.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Two songwriters got a Christmas job from Paramount Pictures.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "A Christmas assignment",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The movie was The Lemon Drop Kid, starring Bob Hope.",
+      "scene": {
+        "kind": "real",
+        "src": "998-silver-bells-was-nearly-tinkle-bell-0.jpg",
+        "fit": "card",
+        "label": "Bob Hope, 1978",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Jay Livingston and Ray Evans wrote the song for it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Two songwriters at a desk",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Evans said a little bell on their desk inspired it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "A little desk bell",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "They called the song Tinkle Bell.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "The first title",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "One songwriter's wife objected to the word tinkle.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A wife objected",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "They kept the music and changed the lyrics.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "New words, same tune",
+        "stones": 9
+      }
+    },
+    {
+      "text": "It became Silver Bells, first recorded by Bing Crosby in 1950.",
+      "say": "It became Silver Bells, first recorded by Bing Crosby in nineteen fifty.",
+      "scene": {
+        "kind": "real",
+        "src": "998-silver-bells-was-nearly-tinkle-bell-1.jpg",
+        "fit": "card",
+        "label": "Bing Crosby, CBS Radio",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Bob Hope sings it in the 1951 film.",
+      "say": "Bob Hope sings it in the nineteen fifty one film.",
+      "scene": {
+        "kind": "real",
+        "src": "998-silver-bells-was-nearly-tinkle-bell-2.jpg",
+        "fit": "card",
+        "label": "Bob Hope, 1984",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Silver Bells was nearly Tinkle Bell. Two songwriters got a Christmas job from Paramount Pictures. The movie was The Lemon Drop Kid, starring Bob Hope. Jay Livingston and Ray Evans wrote the song for it. Evans said a little bell on their desk inspired it. They called the song Tinkle Bell. One songwriter's wife objected to the word tinkle. They kept the music and changed the lyrics. It became Silver Bells, first recorded by Bing Crosby in 1950. Bob Hope sings it in the 1951 film.",
+    "hashtags": [
+      "#silverbells",
+      "#bobhope",
+      "#christmassongs",
+      "#jewelrystory",
+      "#bingcrosby"
+    ]
+  },
+  "sources": [
+    "https://blogs.loc.gov/nls-music-notes/2022/12/silver-bells/",
+    "https://www.npr.org/transcripts/5068947",
+    "https://en.wikipedia.org/wiki/Silver_Bells"
+  ],
+  "images": [
+    {
+      "src": "998-silver-bells-was-nearly-tinkle-bell-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Trikosko, Marion S.",
+      "page": "https://commons.wikimedia.org/wiki/File:Bob_Hope,_1978.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "998-silver-bells-was-nearly-tinkle-bell-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "CBS Radio",
+      "page": "https://commons.wikimedia.org/wiki/File:Bing_Crosby_1951.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "998-silver-bells-was-nearly-tinkle-bell-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "unknown, Released to public",
+      "page": "https://commons.wikimedia.org/wiki/File:Bob_Hope_in_1984.JPEG",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

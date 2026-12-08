@@ -1,0 +1,173 @@
+{
+  "id": "1002-golden-gloves-began-as-a-gold-charm",
+  "number": 1002,
+  "title": "Golden Gloves began as a gold charm",
+  "style": "gouache",
+  "topic": "golden gloves boxing tournament began as a gold charm shaped like a boxing glove arch ward chicago tribune new york daily news 1927 joe louis cassius clay sugar ray robinson",
+  "music": "music-1002.wav",
+  "piece": {
+    "piece": "necklace",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Golden Gloves began as a gold charm.",
+    "gold": [
+      "a",
+      "gold",
+      "charm."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Golden Gloves began as a gold charm.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A Chicago Tribune sports editor named Arch Ward dreamed it up.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "A newspaper's big idea",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "In 1927, the New York Daily News ran a tournament.",
+      "say": "In nineteen twenty seven, the New York Daily News ran a tournament.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "A New York tournament",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Winners received a tiny gold charm shaped like a boxing glove.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A tiny gold glove charm",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "That little gold glove gave the tournament its name.",
+      "scene": {
+        "kind": "real",
+        "src": "1002-golden-gloves-began-as-a-gold-charm-0.jpg",
+        "fit": "card",
+        "label": "Joe Louis, portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Joe Louis and Cassius Clay both won Golden Gloves titles.",
+      "scene": {
+        "kind": "real",
+        "src": "1002-golden-gloves-began-as-a-gold-charm-1.jpg",
+        "fit": "card",
+        "label": "Joe Louis, the 1930s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Cassius Clay later changed his name to Muhammad Ali.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "rose",
+        "label": "A champion's new name",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Sugar Ray Robinson won a Golden Gloves title too.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Another champion",
+        "stones": 9
+      }
+    },
+    {
+      "text": "The contest started in the 1920s and still runs today.",
+      "say": "The contest started in the nineteen twenties and still runs today.",
+      "scene": {
+        "kind": "real",
+        "src": "1002-golden-gloves-began-as-a-gold-charm-2.jpg",
+        "fit": "card",
+        "label": "Joe Louis, 1946",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A tiny piece of gold started a boxing tradition.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A gold charm, a tradition",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Golden Gloves began as a gold charm. A Chicago Tribune sports editor named Arch Ward dreamed it up. In 1927, the New York Daily News ran a tournament. Winners received a tiny gold charm shaped like a boxing glove. That little gold glove gave the tournament its name. Joe Louis and Cassius Clay both won Golden Gloves titles. Cassius Clay later changed his name to Muhammad Ali. Sugar Ray Robinson won a Golden Gloves title too. The contest started in the 1920s and still runs today. A tiny piece of gold started a boxing tradition.",
+    "hashtags": [
+      "#goldengloves",
+      "#boxing",
+      "#muhammadali",
+      "#jewelrystory",
+      "#gold"
+    ]
+  },
+  "sources": [
+    "https://www.britannica.com/sports/Golden-Gloves",
+    "https://chicagogoldengloves.org/?p=28",
+    "https://barrypopik.com/blog/golden_gloves_boxing",
+    "https://boxingnewsonline.net/the-rise-and-fall-of-the-golden-gloves/"
+  ],
+  "images": [
+    {
+      "src": "1002-golden-gloves-began-as-a-gold-charm-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Carl Van Vechten",
+      "page": "https://commons.wikimedia.org/wiki/File:Joe_Louis_by_van_Vechten.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1002-golden-gloves-began-as-a-gold-charm-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Ivan Busatt",
+      "page": "https://commons.wikimedia.org/wiki/File:Joe_Louis_cph.3b09981.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1002-golden-gloves-began-as-a-gold-charm-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown",
+      "page": "https://commons.wikimedia.org/wiki/File:Joe_Louis_1946.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

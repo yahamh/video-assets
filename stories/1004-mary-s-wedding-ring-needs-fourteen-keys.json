@@ -1,0 +1,172 @@
+{
+  "id": "1004-mary-s-wedding-ring-needs-fourteen-keys",
+  "number": 1004,
+  "title": "Mary's wedding ring needs fourteen keys",
+  "style": "deco",
+  "topic": "holy ring of perugia joseph gave mary tradition two safes fourteen keys chalcedony quartz cathedral san lorenzo perugino raphael marriage of the virgin",
+  "music": "music-1004.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "aquamarine",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Mary's wedding ring needs fourteen keys.",
+    "gold": [
+      "fourteen",
+      "keys."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Mary's wedding ring needs fourteen keys.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In Perugia, Italy, a small ring sits behind two locked safes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "A ring behind two safes"
+      }
+    },
+    {
+      "text": "It takes fourteen keys to open them.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Fourteen keys",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Church and city leaders each hold some of the keys.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "Keys held by many hands",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Tradition says it is the ring Joseph gave Mary.",
+      "scene": {
+        "kind": "real",
+        "src": "1004-mary-s-wedding-ring-needs-fourteen-keys-0.jpg",
+        "fit": "card",
+        "label": "Raphael's Marriage, detail",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Gem testing calls the stone chalcedony, a kind of quartz.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Chalcedony, a quartz",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It hangs high above the altar, behind curtains.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "High above the altar",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Only a couple of days a year does it come down.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "A few days a year",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Perugino painted the wedding for that chapel, with the ring on show.",
+      "scene": {
+        "kind": "real",
+        "src": "1004-mary-s-wedding-ring-needs-fourteen-keys-1.jpg",
+        "fit": "card",
+        "label": "Perugino's wedding scene",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Raphael's famous 1504 painting was inspired by Perugino's.",
+      "say": "Raphael's famous fifteen oh four painting was inspired by Perugino's.",
+      "scene": {
+        "kind": "real",
+        "src": "1004-mary-s-wedding-ring-needs-fourteen-keys-2.jpg",
+        "fit": "card",
+        "label": "Raphael's painting, 1504",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Mary's wedding ring needs fourteen keys. In Perugia, Italy, a small ring sits behind two locked safes. It takes fourteen keys to open them. Church and city leaders each hold some of the keys. Tradition says it is the ring Joseph gave Mary. Gem testing calls the stone chalcedony, a kind of quartz. It hangs high above the altar, behind curtains. Only a couple of days a year does it come down. Perugino painted the wedding for that chapel, with the ring on show. Raphael's famous 1504 painting was inspired by Perugino's.",
+    "hashtags": [
+      "#holyring",
+      "#perugia",
+      "#weddingring",
+      "#jewelrystory",
+      "#raphael"
+    ]
+  },
+  "sources": [
+    "https://www.ncregister.com/features/holy-ring-the-wedding-band-of-the-blessed-virgin-mary",
+    "https://www.romereports.com/en/?p=42821",
+    "https://www.umbriatourism.it/-/la-vicenda-del-santo-anello-event",
+    "https://en.wikipedia.org/wiki/Marriage_of_the_Virgin_(Raphael)"
+  ],
+  "images": [
+    {
+      "src": "1004-mary-s-wedding-ring-needs-fourteen-keys-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Raphael",
+      "page": "https://commons.wikimedia.org/wiki/File:Marriage_Raphael_detail.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1004-mary-s-wedding-ring-needs-fourteen-keys-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Pietro Perugino",
+      "page": "https://commons.wikimedia.org/wiki/File:Pietro_Perugino_-_Marriage_of_the_Virgin_-_WGA17301.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1004-mary-s-wedding-ring-needs-fourteen-keys-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Raphael",
+      "page": "https://commons.wikimedia.org/wiki/File:Raffaello_-_Spozalizio_-_Web_Gallery_of_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

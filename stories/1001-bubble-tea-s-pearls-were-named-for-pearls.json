@@ -1,0 +1,193 @@
+{
+  "id": "1001-bubble-tea-s-pearls-were-named-for-pearls",
+  "number": 1001,
+  "title": "Bubble tea's pearls were named for pearls",
+  "style": "deco",
+  "topic": "bubble tea pearl milk tea taiwan 1980s two shops claim invention tapioca starch sugar night market snack named for pearly translucent look of the tapioca",
+  "music": "music-1001.wav",
+  "piece": {
+    "piece": "strand",
+    "tone": "white",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Bubble tea's pearls were named for pearls.",
+    "gold": [
+      "named",
+      "for",
+      "pearls."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Bubble tea's pearls were named for pearls.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Bubble tea began in Taiwan in the 1980s.",
+      "say": "Bubble tea began in Taiwan in the nineteen eighties.",
+      "scene": {
+        "kind": "real",
+        "src": "1001-bubble-tea-s-pearls-were-named-for-pearls-0.jpg",
+        "fit": "card",
+        "label": "Taipei street signs",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Two tea shops both say they invented it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Two shops, one claim",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The chewy balls are made of tapioca starch and sugar.",
+      "scene": {
+        "kind": "real",
+        "src": "1001-bubble-tea-s-pearls-were-named-for-pearls-1.jpg",
+        "fit": "card",
+        "label": "Tapioca pearls in a cup",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They were already a sweet snack at Taiwan's night markets.",
+      "scene": {
+        "kind": "real",
+        "src": "1001-bubble-tea-s-pearls-were-named-for-pearls-2.jpg",
+        "fit": "card",
+        "label": "A Taiwan night market",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One founder named the drink pearl milk tea.",
+      "scene": {
+        "kind": "real",
+        "src": "1001-bubble-tea-s-pearls-were-named-for-pearls-3.jpg",
+        "fit": "card",
+        "label": "A pearl milk tea",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The name came from the pearly, translucent look of the tapioca.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Pearly and translucent",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "So the pearls in your cup were named for the real thing.",
+      "scene": {
+        "kind": "real",
+        "src": "1001-bubble-tea-s-pearls-were-named-for-pearls-4.jpg",
+        "fit": "card",
+        "label": "A pearl necklace, 1897",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The two shops still disagree about who was first.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "Both claim to be first",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A street snack borrowed its name from jewelry.",
+      "scene": {
+        "kind": "real",
+        "src": "1001-bubble-tea-s-pearls-were-named-for-pearls-5.jpg",
+        "fit": "card",
+        "label": "A Parisian Pearl ad",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Bubble tea's pearls were named for pearls. Bubble tea began in Taiwan in the 1980s. Two tea shops both say they invented it. The chewy balls are made of tapioca starch and sugar. They were already a sweet snack at Taiwan's night markets. One founder named the drink pearl milk tea. The name came from the pearly, translucent look of the tapioca. So the pearls in your cup were named for the real thing. The two shops still disagree about who was first. A street snack borrowed its name from jewelry.",
+    "hashtags": [
+      "#bubbletea",
+      "#pearls",
+      "#taiwan",
+      "#jewelrystory",
+      "#tapioca"
+    ]
+  },
+  "sources": [
+    "https://www.taipeitimes.com/News/feat/archives/2018/11/13/2003704115",
+    "https://www.nationalgeographic.com/travel/article/what-is-boba-bubble-tea-taiwan",
+    "https://amp.cnn.com/cnn/travel/article/taiwan-bubble-tea-origins"
+  ],
+  "images": [
+    {
+      "src": "1001-bubble-tea-s-pearls-were-named-for-pearls-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Brian Hioe",
+      "page": "https://commons.wikimedia.org/wiki/File:Taipei_street_signs.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1001-bubble-tea-s-pearls-were-named-for-pearls-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "毒島みるく",
+      "page": "https://commons.wikimedia.org/wiki/File:Ice_bubble_milk_tea_with_tapioca_balls_of_Mister_Donut_in_Japan.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1001-bubble-tea-s-pearls-were-named-for-pearls-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Bigmorr",
+      "page": "https://commons.wikimedia.org/wiki/File:Miaokou_Night_Market_20240907_(IMG_8390).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1001-bubble-tea-s-pearls-were-named-for-pearls-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Battlesnake1",
+      "page": "https://commons.wikimedia.org/wiki/File:Pearl_Milk_Tea_in_Chun_Shui_Tang.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1001-bubble-tea-s-pearls-were-named-for-pearls-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Kaiulani_in_1897,_wearing_pearl_necklace_(PPWD-15-3.016,_restored).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1001-bubble-tea-s-pearls-were-named-for-pearls-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Parisian Diamond Company",
+      "page": "https://commons.wikimedia.org/wiki/File:Parisian_Pearl,_by_the_Parisian_Diamond_Company.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
