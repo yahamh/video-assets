@@ -1,0 +1,171 @@
+{
+  "id": "1033-the-oyster-saying-began-as-a-threat",
+  "number": 1033,
+  "title": "The oyster saying began as a threat",
+  "style": "jewelbox",
+  "topic": "the world is your oyster shakespeare merry wives of windsor pistol falstaff loan penny world's mine oyster which i with sword will open take money by force pearl inside sword dropped out of the saying",
+  "music": "music-1033.wav",
+  "piece": {
+    "piece": "pearl",
+    "tone": "white",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "The oyster saying began as a threat.",
+    "gold": [
+      "oyster",
+      "threat."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The oyster saying began as a threat.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "We say the world is our oyster when life is good.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "When life is good",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Shakespeare gave the line to Pistol in The Merry Wives of Windsor.",
+      "scene": {
+        "kind": "real",
+        "src": "1033-the-oyster-saying-began-as-a-threat-0.jpg",
+        "fit": "card",
+        "label": "Shakespeare, Chandos portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Pistol asks Falstaff for a loan.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "A loan, asked of Falstaff",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Falstaff refuses to lend him a penny.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Not even a penny",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Pistol answers that the world's his oyster, to open with his sword.",
+      "scene": {
+        "kind": "real",
+        "src": "1033-the-oyster-saying-began-as-a-threat-1.jpg",
+        "fit": "card",
+        "label": "Shakespeare, 1623 engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He meant he would take money from the world by force.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Money, taken by force",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "The prize inside an oyster is a pearl.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "The prize hides inside",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Over time the sword dropped out of the saying.",
+      "scene": {
+        "kind": "real",
+        "src": "1033-the-oyster-saying-began-as-a-threat-2.jpg",
+        "fit": "card",
+        "label": "Shakespeare, an old print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Now it means a pearl is waiting for you.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A prize waiting for you",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The oyster saying began as a threat. We say the world is our oyster when life is good. Shakespeare gave the line to Pistol in The Merry Wives of Windsor. Pistol asks Falstaff for a loan. Falstaff refuses to lend him a penny. Pistol answers that the world's his oyster, to open with his sword. He meant he would take money from the world by force. The prize inside an oyster is a pearl. Over time the sword dropped out of the saying. Now it means a pearl is waiting for you.",
+    "hashtags": [
+      "#shakespeare",
+      "#pearl",
+      "#oyster",
+      "#jewelrystory",
+      "#wordorigin"
+    ]
+  },
+  "sources": [
+    "https://shakespeare.mit.edu/merry_wives/merry_wives.2.2.html",
+    "https://www.thehistoryofenglish.com/the-world-is-your-oyster",
+    "https://wordhistories.net/2017/08/22/world-my-oyster-origin/",
+    "https://www.irishtimes.com/opinion/in-a-nutshell-when-the-bard-says-anything-is-possible-1.935822"
+  ],
+  "images": [
+    {
+      "src": "1033-the-oyster-saying-began-as-a-threat-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Attributed to John Taylor",
+      "page": "https://commons.wikimedia.org/wiki/File:Shakespeare.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1033-the-oyster-saying-began-as-a-threat-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Martin Droeshout",
+      "page": "https://commons.wikimedia.org/wiki/File:Shakespeare_Droeshout_1623.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1033-the-oyster-saying-began-as-a-threat-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "William Shakespeare / Charles William Sherborn",
+      "page": "https://commons.wikimedia.org/wiki/File:William_Shakespeare_MET_DP858184.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

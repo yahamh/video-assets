@@ -1,0 +1,175 @@
+{
+  "id": "1032-elizabeth-wore-a-pelican-on-her-chest",
+  "number": 1032,
+  "title": "Elizabeth wore a pelican on her chest",
+  "style": "gouache",
+  "topic": "elizabeth i pelican portrait pelican jewel chest self sacrifice mother to her people about 1575 nicholas hilliard phoenix portrait twin walker art gallery national portrait gallery",
+  "music": "music-1032.wav",
+  "piece": {
+    "piece": "brooch",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Elizabeth wore a pelican on her chest.",
+    "gold": [
+      "Elizabeth",
+      "pelican"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Elizabeth wore a pelican on her chest.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A famous portrait of Elizabeth I is named for her jewel.",
+      "say": "A famous portrait of Elizabeth the First is named for her jewel.",
+      "scene": {
+        "kind": "real",
+        "src": "1032-elizabeth-wore-a-pelican-on-her-chest-0.jpg",
+        "fit": "card",
+        "label": "The Pelican Portrait, 1575",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The jewel is a pelican, worn at her chest.",
+      "scene": {
+        "kind": "real",
+        "src": "1032-elizabeth-wore-a-pelican-on-her-chest-1.jpg",
+        "fit": "card",
+        "label": "The pelican jewel, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A pelican was said to draw blood from its own breast.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "A bird of sacrifice"
+      }
+    },
+    {
+      "text": "So the bird stood for sacrifice and a mother's love.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "A mother's love",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "For Elizabeth, it meant she was a mother to her people.",
+      "scene": {
+        "kind": "real",
+        "src": "1032-elizabeth-wore-a-pelican-on-her-chest-2.jpg",
+        "fit": "card",
+        "label": "Elizabeth in coronation robes",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The portrait dates to about 1575.",
+      "say": "The portrait dates to about fifteen seventy five.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "About 1575"
+      }
+    },
+    {
+      "text": "It is linked to Nicholas Hilliard, her miniature painter.",
+      "scene": {
+        "kind": "real",
+        "src": "1032-elizabeth-wore-a-pelican-on-her-chest-3.jpg",
+        "fit": "card",
+        "label": "Another Hilliard portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A twin portrait shows a phoenix jewel instead.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A twin with a phoenix",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "So one small jewel carried her message.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "One jewel, one message",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Elizabeth wore a pelican on her chest. A famous portrait of Elizabeth I is named for her jewel. The jewel is a pelican, worn at her chest. A pelican was said to draw blood from its own breast. So the bird stood for sacrifice and a mother's love. For Elizabeth, it meant she was a mother to her people. The portrait dates to about 1575. It is linked to Nicholas Hilliard, her miniature painter. A twin portrait shows a phoenix jewel instead. So one small jewel carried her message.",
+    "hashtags": [
+      "#elizabethi",
+      "#pelican",
+      "#tudor",
+      "#jewelrystory",
+      "#portrait"
+    ]
+  },
+  "sources": [
+    "https://www.npg.org.uk/research/programmes/making-art-in-tudor-britain/the-phoenix-and-the-pelican-two-portraits-of-elizabeth-i-c.1575.php",
+    "https://liverpoolmuseums.org.uk/artifact/portrait-of-queen-elizabeth-i",
+    "https://www.rmg.co.uk/stories/art-culture/symbolism-portraits-queen-elizabeth-i"
+  ],
+  "images": [
+    {
+      "src": "1032-elizabeth-wore-a-pelican-on-her-chest-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Attributed to Nicholas Hilliard",
+      "page": "https://commons.wikimedia.org/wiki/File:Nicholas_Hilliard_Elizabeth_I_The_Pelican_Portrait.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1032-elizabeth-wore-a-pelican-on-her-chest-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Attributed to Nicholas Hilliard",
+      "page": "https://commons.wikimedia.org/wiki/File:Pelican_Portrait_-_detail_2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1032-elizabeth-wore-a-pelican-on-her-chest-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "After Levina Teerlinc",
+      "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_I_in_coronation_robes.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1032-elizabeth-wore-a-pelican-on-her-chest-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Nicholas Hilliard",
+      "page": "https://commons.wikimedia.org/wiki/File:Nicholas_Hilliard_-_Portrait_of_Elizabeth_I,_Queen_of_England_-_WGA11422.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

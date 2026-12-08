@@ -1,0 +1,171 @@
+{
+  "id": "1035-a-state-picked-its-own-jewelry",
+  "number": 1035,
+  "title": "A state picked its own jewelry",
+  "style": "gouache",
+  "topic": "south dakota official state jewelry black hills gold 1988 grape clusters leaves henri lebeau french goldsmith 1870s legend lost vision silver green copper rose twenty four karat made in the black hills",
+  "music": "music-1035.wav",
+  "piece": {
+    "piece": "bracelet",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "A state picked its own jewelry.",
+    "gold": [
+      "state",
+      "jewelry."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A state picked its own jewelry.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "South Dakota's official jewelry is Black Hills gold, since 1988.",
+      "say": "South Dakota's official jewelry is Black Hills gold, since nineteen eighty eight.",
+      "scene": {
+        "kind": "real",
+        "src": "1035-a-state-picked-its-own-jewelry-0.jpg",
+        "fit": "card",
+        "label": "Deadwood, South Dakota, 1900",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The design shows grape clusters and leaves.",
+      "scene": {
+        "kind": "real",
+        "src": "1035-a-state-picked-its-own-jewelry-1.jpg",
+        "fit": "card",
+        "label": "Grape leaves on a vine",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A French goldsmith, Henri LeBeau, first made it in the 1870s.",
+      "say": "A French goldsmith, Henri LeBeau, first made it in the eighteen seventies.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A goldsmith from France",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Legend says he got lost and saw a vision of grape leaves.",
+      "scene": {
+        "kind": "real",
+        "src": "1035-a-state-picked-its-own-jewelry-2.jpg",
+        "fit": "card",
+        "label": "Black Hills sandstone",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Adding silver turns the gold green, and copper turns it rose.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "rose",
+        "label": "Copper makes it rose",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "One piece often shows several colors of gold together.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Colors of gold together",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Everything begins as ordinary twenty four karat gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "It starts as pure gold",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Today only jewelry made in the Black Hills can use the name.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "Made in the Black Hills"
+      }
+    },
+    {
+      "text": "So South Dakota's official jewelry is a grape leaf in gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "A grape leaf in gold",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "A state picked its own jewelry. South Dakota's official jewelry is Black Hills gold, since 1988. The design shows grape clusters and leaves. A French goldsmith, Henri LeBeau, first made it in the 1870s. Legend says he got lost and saw a vision of grape leaves. Adding silver turns the gold green, and copper turns it rose. One piece often shows several colors of gold together. Everything begins as ordinary twenty four karat gold. Today only jewelry made in the Black Hills can use the name. So South Dakota's official jewelry is a grape leaf in gold.",
+    "hashtags": [
+      "#blackhillsgold",
+      "#southdakota",
+      "#gold",
+      "#jewelrystory",
+      "#statesymbols"
+    ]
+  },
+  "sources": [
+    "https://sdlegislature.gov/api/Statutes/1-6-16.2.html?all=true",
+    "https://sdsos.gov/general-information/about-state-south-dakota/state-seal-symbols.aspx",
+    "https://statesymbolsusa.org/node/3018",
+    "https://www.visitrapidcity.com/blog/post/the-most-unique-souvenir-from-the-black-hills"
+  ],
+  "images": [
+    {
+      "src": "1035-a-state-picked-its-own-jewelry-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Detroit Publishing Co., from photo by H. R. Locke & Co.",
+      "page": "https://commons.wikimedia.org/wiki/File:Deadwood,_South_Dakota,_1900.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1035-a-state-picked-its-own-jewelry-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Makysm",
+      "page": "https://commons.wikimedia.org/wiki/File:Grape_leaves_(Merlot).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1035-a-state-picked-its-own-jewelry-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Joseph H. Hartman",
+      "page": "https://commons.wikimedia.org/wiki/File:Unkpapa_Sandstone,_Black_Hills,_South_Dakota_(GeoDIL_number_-_1801).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

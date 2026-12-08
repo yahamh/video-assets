@@ -1,0 +1,180 @@
+{
+  "id": "1029-henry-viii-s-painter-drew-his-jewels",
+  "number": 1029,
+  "title": "Henry VIII's painter drew his jewels",
+  "style": "gouache",
+  "topic": "hans holbein the younger henry viii king's painter designs for jewellery metalwork british museum jewellery book sir hans sloane 1753 pendant monogram few jewels survive drawings",
+  "music": "music-1029.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "ruby",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Henry VIII's painter drew his jewels.",
+    "gold": [
+      "painter",
+      "jewels."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Henry VIII's painter drew his jewels.",
+      "say": "Henry the Eighth's painter drew his jewels.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Hans Holbein painted the famous portraits of Henry VIII.",
+      "say": "Hans Holbein painted the famous portraits of Henry the Eighth.",
+      "scene": {
+        "kind": "real",
+        "src": "1029-henry-viii-s-painter-drew-his-jewels-0.jpg",
+        "fit": "card",
+        "label": "Henry VIII, by Holbein",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "But a king's painter did more than paint.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "More than a portrait painter",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Holbein also drew designs for jewelry and other metalwork.",
+      "scene": {
+        "kind": "real",
+        "src": "1029-henry-viii-s-painter-drew-his-jewels-1.jpg",
+        "fit": "card",
+        "label": "A Holbein design for a cross",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A book of his jewelry designs survives in the British Museum.",
+      "scene": {
+        "kind": "real",
+        "src": "1029-henry-viii-s-painter-drew-his-jewels-2.jpg",
+        "fit": "card",
+        "label": "Pendant designs by Holbein",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The museum calls that volume the Jewellery Book.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "The Jewellery Book"
+      }
+    },
+    {
+      "text": "Sir Hans Sloane left it to the museum in 1753.",
+      "say": "Sir Hans Sloane left it to the museum in seventeen fifty three.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "A gift from Sir Hans Sloane",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "One design is a pendant shaped like a monogram.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A design for a pendant",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Few if any of the jewels he designed survive today.",
+      "scene": {
+        "kind": "real",
+        "src": "1029-henry-viii-s-painter-drew-his-jewels-3.jpg",
+        "fit": "card",
+        "label": "Anne of Cleves, by Holbein",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So the drawings are what remains of his jewels.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Drawings keep the jewels",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Henry VIII's painter drew his jewels. Hans Holbein painted the famous portraits of Henry VIII. But a king's painter did more than paint. Holbein also drew designs for jewelry and other metalwork. A book of his jewelry designs survives in the British Museum. The museum calls that volume the Jewellery Book. Sir Hans Sloane left it to the museum in 1753. One design is a pendant shaped like a monogram. Few if any of the jewels he designed survive today. So the drawings are what remains of his jewels.",
+    "hashtags": [
+      "#holbein",
+      "#henryviii",
+      "#jewelry",
+      "#jewelrystory",
+      "#tudor"
+    ]
+  },
+  "sources": [
+    "https://cmsadmin.rct.uk/sites/default/files/file-downloads/Holbein_LPL_NASH.pdf",
+    "https://theadventurine.com/culture/jewelry-history/henry-viiis-favorite-jewelry-designer",
+    "https://themorgan.org/node/1351971",
+    "https://www.britishmuseum.org/collection/object/P_SL-5308-79"
+  ],
+  "images": [
+    {
+      "src": "1029-henry-viii-s-painter-drew-his-jewels-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Hans Holbein the Younger",
+      "page": "https://commons.wikimedia.org/wiki/File:Hans_Holbein,_the_Younger,_Around_1497-1543_-_Portrait_of_Henry_VIII_of_England_-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1029-henry-viii-s-painter-drew-his-jewels-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Hans Holbein the Younger",
+      "page": "https://commons.wikimedia.org/wiki/File:Decoratve_Cross,_design_by_Hans_Holbein_the_Younger.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1029-henry-viii-s-painter-drew-his-jewels-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Hans Holbein the Younger",
+      "page": "https://commons.wikimedia.org/wiki/File:Designs_for_Pendant_Jewels_by_Hans_Holbein_the_Younger.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1029-henry-viii-s-painter-drew-his-jewels-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Hans Holbein the Younger",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_Anne_of_Cleves_by_Hans_Holbein_the_Younger_(Louvre).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

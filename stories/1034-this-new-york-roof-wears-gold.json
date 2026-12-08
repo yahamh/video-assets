@@ -1,0 +1,172 @@
+{
+  "id": "1034-this-new-york-roof-wears-gold",
+  "number": 1034,
+  "title": "This New York roof wears gold",
+  "style": "deco",
+  "topic": "new york life building madison avenue cass gilbert 1928 pyramid roof 25000 gold leaf tiles copper gold leaf first roof 1966 gold leaf clay tiles replaced restored 1990s six floors machinery",
+  "music": "music-1034.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "This New York roof wears gold.",
+    "gold": [
+      "roof",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This New York roof wears gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It tops the New York Life Building on Madison Avenue.",
+      "scene": {
+        "kind": "real",
+        "src": "1034-this-new-york-roof-wears-gold-0.jpg",
+        "fit": "card",
+        "label": "The roof, lit at night",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Architect Cass Gilbert designed it, and it opened in 1928.",
+      "say": "Architect Cass Gilbert designed it, and it opened in nineteen twenty eight.",
+      "scene": {
+        "kind": "real",
+        "src": "1034-this-new-york-roof-wears-gold-1.jpg",
+        "fit": "card",
+        "label": "Cass Gilbert, 1907",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The pyramid roof uses about 25,000 gold leaf tiles.",
+      "say": "The pyramid roof uses about twenty five thousand gold leaf tiles.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Gold leaf tiles"
+      }
+    },
+    {
+      "text": "The first roof was copper covered in gold leaf.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "Copper, then gold leaf",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "In 1966, gold leaf clay tiles replaced it.",
+      "say": "In nineteen sixty six, gold leaf clay tiles replaced it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "New tiles in 1966",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It was restored again in the 1990s.",
+      "say": "It was restored again in the nineteen nineties.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Restored in the 1990s",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Inside the pyramid are six floors of machinery.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Six floors of machinery"
+      }
+    },
+    {
+      "text": "From the park below, that pyramid glows gold.",
+      "scene": {
+        "kind": "real",
+        "src": "1034-this-new-york-roof-wears-gold-2.jpg",
+        "fit": "card",
+        "label": "Madison Square, early 1900s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So the golden crown on top is also a working roof.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A golden crown at work",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This New York roof wears gold. It tops the New York Life Building on Madison Avenue. Architect Cass Gilbert designed it, and it opened in 1928. The pyramid roof uses about 25,000 gold leaf tiles. The first roof was copper covered in gold leaf. In 1966, gold leaf clay tiles replaced it. It was restored again in the 1990s. Inside the pyramid are six floors of machinery. From the park below, that pyramid glows gold. So the golden crown on top is also a working roof.",
+    "hashtags": [
+      "#newyork",
+      "#goldleaf",
+      "#cassgilbert",
+      "#jewelrystory",
+      "#architecture"
+    ]
+  },
+  "sources": [
+    "https://evergreene.com/new-york-life/",
+    "https://flatironnomad.nyc/history/the-new-york-life-building/",
+    "https://ludowici.com/gallery-study/new-york-life-building-2/",
+    "https://cassgilbertsociety.org/works/nyc-newyorklife/",
+    "https://untappedcities.com/2017/05/11/9-must-see-buildings-by-cass-gilbert-in-nyc/6/"
+  ],
+  "images": [
+    {
+      "src": "1034-this-new-york-roof-wears-gold-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Julian Lupyan",
+      "page": "https://commons.wikimedia.org/wiki/File:Illuminated_Roof_of_the_New_York_Life_Building_in_Context,_2025.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1034-this-new-york-roof-wears-gold-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Pach, photographer",
+      "page": "https://commons.wikimedia.org/wiki/File:Cass_Gilbert_1907.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1034-this-new-york-roof-wears-gold-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Detroit Publishing Co.",
+      "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Madison_Square,_New_York_City_(Flatiron_building)_c1910-1915.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
