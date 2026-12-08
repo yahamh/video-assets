@@ -1,0 +1,179 @@
+{
+  "id": "1036-this-charm-hides-a-photograph",
+  "number": 1036,
+  "title": "This charm hides a photograph",
+  "style": "jewelbox",
+  "topic": "stanhope charm hides a photograph microphotograph tiny lens rene dagron paris photographer around 1860 watch keys bracelet charms rings brooches 450 photographs single plate queen victoria portraits of her family lord's prayer cross",
+  "music": "music-1036.wav",
+  "piece": {
+    "piece": "ring",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "This charm hides a photograph.",
+    "gold": [
+      "charm",
+      "photograph."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This charm hides a photograph.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Some Victorian charms hide a photo too small to see.",
+      "scene": {
+        "kind": "real",
+        "src": "1036-this-charm-hides-a-photograph-0.jpg",
+        "fit": "card",
+        "label": "A Stanhope magnifier and case",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Look into a tiny lens and a whole picture appears.",
+      "scene": {
+        "kind": "real",
+        "src": "1036-this-charm-hides-a-photograph-1.jpg",
+        "fit": "card",
+        "label": "Stanhope lenses, in a book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A Paris photographer, René Dagron, turned them into jewelry around 1860.",
+      "say": "A Paris photographer, René Dagron, turned them into jewelry around eighteen sixty.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Dagron, in Paris",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "They were built into watch keys and bracelet charms.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Watch keys and charms",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Some were set into rings and brooches.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "A brooch could hold one",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A Dagron camera squeezed 450 photos onto one plate.",
+      "say": "A Dagron camera squeezed four hundred fifty photos onto one plate.",
+      "scene": {
+        "kind": "real",
+        "src": "1036-this-charm-hides-a-photograph-2.jpg",
+        "fit": "card",
+        "label": "A portrait made by Dagron",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Queen Victoria owned some, with tiny portraits of her family.",
+      "scene": {
+        "kind": "real",
+        "src": "1036-this-charm-hides-a-photograph-3.jpg",
+        "fit": "card",
+        "label": "Victoria, Albert and children",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One jeweled cross hid the entire Lord's Prayer.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "The whole prayer, in a lens",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "A charm on your wrist could be a window.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A charm like a window",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This charm hides a photograph. Some Victorian charms hide a photo too small to see. Look into a tiny lens and a whole picture appears. A Paris photographer, René Dagron, turned them into jewelry around 1860. They were built into watch keys and bracelet charms. Some were set into rings and brooches. A Dagron camera squeezed 450 photos onto one plate. Queen Victoria owned some, with tiny portraits of her family. One jeweled cross hid the entire Lord's Prayer. A charm on your wrist could be a window.",
+    "hashtags": [
+      "#stanhope",
+      "#charm",
+      "#victorian",
+      "#jewelrystory",
+      "#photography"
+    ]
+  },
+  "sources": [
+    "https://www.collectorsweekly.com/articles/secrets-of-the-worlds-tiniest-photographs/",
+    "https://graphicarts.princeton.edu/2018/05/14/stanhopes",
+    "https://publicdomainreview.org/essay/dancing-naked-on-the-head-of-a-pin",
+    "https://albert.rct.uk/collections/photographs-collection/decorative-objects/gold-stanhope"
+  ],
+  "images": [
+    {
+      "src": "1036-this-charm-hides-a-photograph-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Stanhope_magnifier_with_case,_unsigned,_silver_handle,_early_1800s_-_College_of_Optical_Sciences_-_University_of_Arizona_-_Tucson,_AZ_-_DSC08592.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1036-this-charm-hides-a-photograph-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Palmer, Edward, 1803-1872",
+      "page": "https://commons.wikimedia.org/wiki/File:Figures_268-271._Stanhope_Lenses_-_DPLA_-_f3bcc4817a3118caae41ca37a59066a0.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1036-this-charm-hides-a-photograph-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "René Dagron",
+      "page": "https://commons.wikimedia.org/wiki/File:Laurent_de_Rillé.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1036-this-charm-hides-a-photograph-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Jabez Edwin Mayall",
+      "page": "https://commons.wikimedia.org/wiki/File:Prince_Albert_of_Saxe-Coburg-Gotha,_Queen_Victoria_and_their_children_by_John_Jabez_Edwin_Mayall_(née_Jabez_Meal).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
