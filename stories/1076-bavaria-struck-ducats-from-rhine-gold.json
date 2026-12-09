@@ -1,0 +1,187 @@
+{
+  "id": "1076-bavaria-struck-ducats-from-rhine-gold",
+  "number": 1076,
+  "title": "Bavaria struck ducats from Rhine gold",
+  "style": "deco",
+  "topic": "rhine river gold alps ice age panned for centuries ducats ex auro reni from the gold of the rhine bavaria baden last rhine gold ducat 1854 hobby panning",
+  "music": "music-1076.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Bavaria struck ducats from Rhine gold.",
+    "gold": [
+      "ducats",
+      "Rhine"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Bavaria struck ducats from Rhine gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Germany's Rhine river carries flecks of real gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Flecks of real gold",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "It came from the Alps and settled in ice age gravel.",
+      "scene": {
+        "kind": "real",
+        "src": "1076-bavaria-struck-ducats-from-rhine-gold-0.jpg",
+        "fit": "card",
+        "label": "Das Rheingold, an 1889 trade card",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "People panned it along the Rhine for centuries.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Panned for centuries"
+      }
+    },
+    {
+      "text": "Rulers had that river gold struck into ducat coins.",
+      "scene": {
+        "kind": "real",
+        "src": "1076-bavaria-struck-ducats-from-rhine-gold-1.jpg",
+        "fit": "card",
+        "label": "A Bavarian Rhine gold ducat, 1853",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A Latin phrase on them means from the gold of the Rhine.",
+      "scene": {
+        "kind": "real",
+        "src": "1076-bavaria-struck-ducats-from-rhine-gold-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.75,
+          "y": 0.5,
+          "k": 1.8
+        },
+        "label": "EX AURO RHENI, from Rhine gold",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Baden struck its last Rhine gold ducat in 1854.",
+      "say": "Baden struck its last Rhine gold ducat in eighteen fifty four.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Baden's last: 1854",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Bavaria struck them well into the 1800s.",
+      "say": "Bavaria struck them well into the eighteen hundreds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Bavaria into the 1800s",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Some people still pan Rhine gold as a hobby today.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Still panned as a hobby",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "So a river's flecks once became a ruler's coins.",
+      "scene": {
+        "kind": "real",
+        "src": "1076-bavaria-struck-ducats-from-rhine-gold-3.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.25,
+          "y": 0.5,
+          "k": 1.8
+        },
+        "label": "Maximilian II on the ducat",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Bavaria struck ducats from Rhine gold. Germany's Rhine river carries flecks of real gold. It came from the Alps and settled in ice age gravel. People panned it along the Rhine for centuries. Rulers had that river gold struck into ducat coins. A Latin phrase on them means from the gold of the Rhine. Baden struck its last Rhine gold ducat in 1854. Bavaria struck them well into the 1800s. Some people still pan Rhine gold as a hobby today. So a river's flecks once became a ruler's coins.",
+    "hashtags": [
+      "#rhine",
+      "#gold",
+      "#coins",
+      "#jewelrystory",
+      "#goldpanning"
+    ]
+  },
+  "sources": [
+    "https://www.coinworld.com/news/us-coins/german-ducat-made-of-rhine-river-gold-in-sincona-auction.html",
+    "https://www.landesmuseum.de/en/museum/museum-in-the-palace/temporary-exhibitions/rheingold",
+    "https://www.numismaticnews.net/collecting-101/gold-rush-2-0-coin-collecting-turns-into-an-adventure-with-river-gold",
+    "https://leunumismatik.com/en/lot/57/1074"
+  ],
+  "images": [
+    {
+      "src": "1076-bavaria-struck-ducats-from-rhine-gold-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Liebigbilder_1889,_Serie_135._Opernszenen_(Wagner)_-_6_Das_Rheingold_(Die_drei_Rheintöchter_den_Nibelungenschatz_bewachend).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1076-bavaria-struck-ducats-from-rhine-gold-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Stempelschneider: Carl Friedrich Voigt",
+      "page": "https://commons.wikimedia.org/wiki/File:Bavaria_1853_Maximilian_II_Rhine_Gold_Ducat_Speyer_View_Nemat_Zadeh_Mohammad.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1076-bavaria-struck-ducats-from-rhine-gold-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Stempelschneider: Carl Friedrich Voigt",
+      "page": "https://commons.wikimedia.org/wiki/File:Bavaria_1853_Maximilian_II_Rhine_Gold_Ducat_Speyer_View_Nemat_Zadeh_Mohammad.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1076-bavaria-struck-ducats-from-rhine-gold-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Stempelschneider: Carl Friedrich Voigt",
+      "page": "https://commons.wikimedia.org/wiki/File:Bavaria_1853_Maximilian_II_Rhine_Gold_Ducat_Speyer_View_Nemat_Zadeh_Mohammad.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
