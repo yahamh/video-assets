@@ -1,0 +1,172 @@
+{
+  "id": "1067-your-phone-camera-wears-a-sapphire",
+  "number": 1067,
+  "title": "Your phone camera wears a sapphire",
+  "style": "deco",
+  "topic": "iphone camera lens cover sapphire crystal apple iphone 18 pro mohs hardness 9 diamond 10 lab grown aluminum oxide watch crystals shatter",
+  "music": "music-1067.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Your phone camera wears a sapphire.",
+    "gold": [
+      "camera",
+      "sapphire."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Your phone camera wears a sapphire.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Apple lists a sapphire crystal lens cover on the iPhone 18 Pro.",
+      "say": "Apple lists a sapphire crystal lens cover on the iPhone eighteen Pro.",
+      "scene": {
+        "kind": "real",
+        "src": "1067-your-phone-camera-wears-a-sapphire-0.jpg",
+        "fit": "card",
+        "label": "A phone camera, shown as a stand in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That is the same mineral that makes a blue sapphire gem.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Same mineral as a sapphire gem",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Sapphire ranks 9 on the Mohs hardness scale.",
+      "say": "Sapphire ranks nine on the Mohs hardness scale.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Mohs scale: sapphire is a 9"
+      }
+    },
+    {
+      "text": "On that scale, only diamond ranks higher, at 10.",
+      "say": "On that scale, only diamond ranks higher, at ten.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Only diamond ranks higher: 10",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "That makes the lens cover very hard to scratch.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Very hard to scratch",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Lab grown sapphire starts as melted aluminum oxide.",
+      "scene": {
+        "kind": "real",
+        "src": "1067-your-phone-camera-wears-a-sapphire-1.jpg",
+        "fit": "card",
+        "label": "A lab grown sapphire boule",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Watchmakers also use lab grown sapphire over their dials.",
+      "scene": {
+        "kind": "real",
+        "src": "1067-your-phone-camera-wears-a-sapphire-2.jpg",
+        "fit": "card",
+        "label": "A wristwatch, shown as a stand in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Even sapphire can shatter when it takes a hard hit.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Hard, but still breakable",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "So a ring stone's mineral now guards your photos.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Your phone's gem cousin"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Your phone camera wears a sapphire. Apple lists a sapphire crystal lens cover on the iPhone 18 Pro. That is the same mineral that makes a blue sapphire gem. Sapphire ranks 9 on the Mohs hardness scale. On that scale, only diamond ranks higher, at 10. That makes the lens cover very hard to scratch. Lab grown sapphire starts as melted aluminum oxide. Watchmakers also use lab grown sapphire over their dials. Even sapphire can shatter when it takes a hard hit. So a ring stone's mineral now guards your photos.",
+    "hashtags": [
+      "#sapphire",
+      "#iphone",
+      "#gemstone",
+      "#jewelrystory",
+      "#tech"
+    ]
+  },
+  "sources": [
+    "https://www.apple.com/iphone-18-pro/specs/",
+    "https://pubs.usgs.gov/gip/gemstones/mineral.html",
+    "https://www.gia.edu/articles/sapphire-care-cleaning",
+    "https://magazine.tagheuer.com/en/2024/12/20/what-is-this-sapphire-crystal/"
+  ],
+  "images": [
+    {
+      "src": "1067-your-phone-camera-wears-a-sapphire-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Miyako Fujimiya",
+      "page": "https://commons.wikimedia.org/wiki/File:Rear_view_of_Google_Pixel_6_Pro.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1067-your-phone-camera-wears-a-sapphire-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "WhiteOakTree",
+      "page": "https://commons.wikimedia.org/wiki/File:Sapphire_boule,_Kyropoulos_method.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1067-your-phone-camera-wears-a-sapphire-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Francis Flinch",
+      "page": "https://commons.wikimedia.org/wiki/File:Qimei_watch_on_Zulu_strap.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

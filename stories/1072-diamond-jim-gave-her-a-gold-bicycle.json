@@ -1,0 +1,187 @@
+{
+  "id": "1072-diamond-jim-gave-her-a-gold-bicycle",
+  "number": 1072,
+  "title": "Diamond Jim gave her a gold bicycle",
+  "style": "jewelbox",
+  "topic": "diamond jim brady james buchanan brady lillian russell gold plated diamond bicycle jewelry set every day of the month wooed jewels gilded age",
+  "music": "music-1072.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Diamond Jim gave her a gold bicycle.",
+    "gold": [
+      "Diamond",
+      "bicycle."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Diamond Jim gave her a gold bicycle.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "His real name was James Buchanan Brady.",
+      "scene": {
+        "kind": "real",
+        "src": "1072-diamond-jim-gave-her-a-gold-bicycle-0.jpg",
+        "fit": "card",
+        "label": "James Buchanan Brady",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His jewelry earned him the nickname Diamond Jim.",
+      "scene": {
+        "kind": "real",
+        "src": "1072-diamond-jim-gave-her-a-gold-bicycle-1.jpg",
+        "fit": "card",
+        "label": "Diamond Jim Brady",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He allegedly wore a different jewelry set every day of the month.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "A set for every day",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Lillian Russell was a famous singer and actress in the 1890s.",
+      "say": "Lillian Russell was a famous singer and actress in the eighteen nineties.",
+      "scene": {
+        "kind": "real",
+        "src": "1072-diamond-jim-gave-her-a-gold-bicycle-2.jpg",
+        "fit": "card",
+        "label": "Lillian Russell on a trade card",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He wooed her with jewels and fancy dinners.",
+      "scene": {
+        "kind": "real",
+        "src": "1072-diamond-jim-gave-her-a-gold-bicycle-3.jpg",
+        "fit": "card",
+        "label": "Another Lillian Russell card",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One gift was a gold plated bicycle set with diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Gold plated, set with diamonds",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Accounts disagree about which other gems it held.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Accounts disagree on the gems",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Even so, three old accounts agree on the gold and diamonds.",
+      "scene": {
+        "kind": "real",
+        "src": "1072-diamond-jim-gave-her-a-gold-bicycle-4.jpg",
+        "fit": "card",
+        "label": "A third Lillian Russell card",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So Diamond Jim made even a bicycle sparkle.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Diamond Jim's sparkle",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Diamond Jim gave her a gold bicycle. His real name was James Buchanan Brady. His jewelry earned him the nickname Diamond Jim. He allegedly wore a different jewelry set every day of the month. Lillian Russell was a famous singer and actress in the 1890s. He wooed her with jewels and fancy dinners. One gift was a gold plated bicycle set with diamonds. Accounts disagree about which other gems it held. Even so, three old accounts agree on the gold and diamonds. So Diamond Jim made even a bicycle sparkle.",
+    "hashtags": [
+      "#diamondjim",
+      "#lillianrussell",
+      "#gilded",
+      "#jewelrystory",
+      "#diamonds"
+    ]
+  },
+  "sources": [
+    "https://time.com/archive/6767452/art-diamond-jims-settings",
+    "https://saratogatodaynewspaper.com/history/item/10216-history-of-saratoga-lillian-russell-diamond-jim-brady",
+    "https://margaretfrench.com/2010/07/17/saratoga-characters/",
+    "https://boweryboyshistory.com/?p=1465"
+  ],
+  "images": [
+    {
+      "src": "1072-diamond-jim-gave-her-a-gold-bicycle-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bain News Service, publisher",
+      "page": "https://commons.wikimedia.org/wiki/File:Jas._Brady_LCCN2014701495.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1072-diamond-jim-gave-her-a-gold-bicycle-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bain News Service, publisher",
+      "page": "https://commons.wikimedia.org/wiki/File:\"Diamond_Jim\"_Brady_LCCN2014697578.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1072-diamond-jim-gave-her-a-gold-bicycle-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Goodwin & Company",
+      "page": "https://commons.wikimedia.org/wiki/File:Lillian_Russell,_from_the_Actors_and_Actresses_series_(N171)_for_Gypsy_Queen_Cigarettes_MET_DP846806.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1072-diamond-jim-gave-her-a-gold-bicycle-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Goodwin & Company",
+      "page": "https://commons.wikimedia.org/wiki/File:Lillian_Russell,_from_the_Actors_and_Actresses_series_(N171)_for_Gypsy_Queen_Cigarettes_MET_DP846601.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1072-diamond-jim-gave-her-a-gold-bicycle-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Goodwin & Company",
+      "page": "https://commons.wikimedia.org/wiki/File:Lillian_Russell,_from_the_Actors_and_Actresses_series_(N171)_for_Gypsy_Queen_Cigarettes_MET_DP846600.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

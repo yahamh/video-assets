@@ -1,0 +1,183 @@
+{
+  "id": "1074-your-old-phone-hides-real-gold",
+  "number": 1074,
+  "title": "Your old phone hides real gold",
+  "style": "gouache",
+  "topic": "old phone gold circuit boards epa 40 to 800 times ore united nations 100 times gold ore few grams per ton recyclers extract tiny amount per phone e waste",
+  "music": "music-1074.wav",
+  "piece": {
+    "piece": "ring",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Your old phone hides real gold.",
+    "gold": [
+      "phone",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Your old phone hides real gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Gold is used inside the circuit boards of phones.",
+      "scene": {
+        "kind": "real",
+        "src": "1074-your-old-phone-hides-real-gold-0.jpg",
+        "fit": "card",
+        "label": "Shredded electronic waste",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A ton of gold ore often holds just a few grams.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A few grams per ton",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "A ton of circuit boards can hold many times more.",
+      "scene": {
+        "kind": "real",
+        "src": "1074-your-old-phone-hides-real-gold-1.jpg",
+        "fit": "card",
+        "label": "Shredded circuit boards",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The EPA puts it between 40 and 800 times more.",
+      "say": "The EPA puts it between forty and eight hundred times more.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "EPA: 40 to 800 times more",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A United Nations report says about 100 times more.",
+      "say": "A United Nations report says about one hundred times more.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "UN: about 100 times more"
+      }
+    },
+    {
+      "text": "Recyclers can extract that gold and use it again.",
+      "scene": {
+        "kind": "real",
+        "src": "1074-your-old-phone-hides-real-gold-2.jpg",
+        "fit": "card",
+        "label": "Sorted pieces of e waste",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Each phone holds only a tiny amount.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "A tiny amount per phone"
+      }
+    },
+    {
+      "text": "So gold from old phones can end up in new ones.",
+      "scene": {
+        "kind": "real",
+        "src": "1074-your-old-phone-hides-real-gold-3.jpg",
+        "fit": "card",
+        "label": "Sorted parts from recycled boards",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a drawer of old phones is a tiny mine.",
+      "scene": {
+        "kind": "real",
+        "src": "1074-your-old-phone-hides-real-gold-4.jpg",
+        "fit": "card",
+        "label": "A circuit board, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Your old phone hides real gold. Gold is used inside the circuit boards of phones. A ton of gold ore often holds just a few grams. A ton of circuit boards can hold many times more. The EPA puts it between 40 and 800 times more. A United Nations report says about 100 times more. Recyclers can extract that gold and use it again. Each phone holds only a tiny amount. So gold from old phones can end up in new ones. So a drawer of old phones is a tiny mine.",
+    "hashtags": [
+      "#gold",
+      "#recycling",
+      "#ewaste",
+      "#jewelrystory",
+      "#phone"
+    ]
+  },
+  "sources": [
+    "https://www.epa.gov/node/167767",
+    "https://knowledge.wharton.upenn.edu/article/reusing-and-recycling-big-challenges-big-opportunities/",
+    "https://www.unep.org/news-and-stories/press-release/un-report-time-seize-opportunity-tackle-challenge-e-waste",
+    "https://www.kitco.com/news/article/2022-12-02/falling-head-grades-put-pressure-gold-mining-industry-report"
+  ],
+  "images": [
+    {
+      "src": "1074-your-old-phone-hides-real-gold-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Syced",
+      "page": "https://commons.wikimedia.org/wiki/File:Electronic_junk_separation_in_view_of_recycling_2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1074-your-old-phone-hides-real-gold-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Syced",
+      "page": "https://commons.wikimedia.org/wiki/File:Electronic_junk_separation_in_view_of_recycling_3.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1074-your-old-phone-hides-real-gold-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Syced",
+      "page": "https://commons.wikimedia.org/wiki/File:Electronic_junk_separation_in_view_of_recycling_7.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1074-your-old-phone-hides-real-gold-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Syced",
+      "page": "https://commons.wikimedia.org/wiki/File:Electronic_junk_separation_in_view_of_recycling_8.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1074-your-old-phone-hides-real-gold-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Markus Kuhn",
+      "page": "https://commons.wikimedia.org/wiki/File:BIOS_POST_card_for_PCI,_PCIe_and_LPC_bus.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
