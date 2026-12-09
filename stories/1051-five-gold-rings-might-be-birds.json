@@ -1,0 +1,189 @@
+{
+  "id": "1051-five-gold-rings-might-be-birds",
+  "number": 1051,
+  "title": "Five gold rings might be birds",
+  "style": "jewelbox",
+  "topic": "five gold rings twelve days of christmas song pheasants ring necked pheasant neck ring birds frederic austin tune lines either side birds theory some say feathers",
+  "music": "music-1051.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Five gold rings might be birds.",
+    "gold": [
+      "Five",
+      "birds."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Five gold rings might be birds.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A Christmas song counts down five gold rings.",
+      "scene": {
+        "kind": "real",
+        "src": "1051-five-gold-rings-might-be-birds-0.jpg",
+        "fit": "card",
+        "label": "A gold ring, Frankish, about 600",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Most of us picture rings in a jewelry box.",
+      "scene": {
+        "kind": "real",
+        "src": "1051-five-gold-rings-might-be-birds-1.jpg",
+        "fit": "card",
+        "label": "A gold ring set with a stone",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Yet some think the rings were never jewelry at all.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Not what it seems",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "A male ring necked pheasant has a bright ring around its neck.",
+      "scene": {
+        "kind": "real",
+        "src": "1051-five-gold-rings-might-be-birds-2.jpg",
+        "fit": "card",
+        "label": "A male ring necked pheasant",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That neck ring can look golden.",
+      "scene": {
+        "kind": "real",
+        "src": "1051-five-gold-rings-might-be-birds-3.jpg",
+        "fit": "card",
+        "label": "The pheasant's neck ring",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The lines on either side of it are about birds too.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "rose",
+        "label": "Birds on both sides",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "So some say the five gold rings are pheasants.",
+      "scene": {
+        "kind": "real",
+        "src": "1051-five-gold-rings-might-be-birds-4.jpg",
+        "fit": "card",
+        "label": "A pheasant in the grass",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The tune we sing was set by composer Frederic Austin.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "The tune we sing",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "So the gold in five gold rings may be feathers.",
+      "scene": {
+        "kind": "real",
+        "src": "1051-five-gold-rings-might-be-birds-5.jpg",
+        "fit": "card",
+        "label": "A twisted gold ring, Frankish",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Five gold rings might be birds. A Christmas song counts down five gold rings. Most of us picture rings in a jewelry box. Yet some think the rings were never jewelry at all. A male ring necked pheasant has a bright ring around its neck. That neck ring can look golden. The lines on either side of it are about birds too. So some say the five gold rings are pheasants. The tune we sing was set by composer Frederic Austin. So the gold in five gold rings may be feathers.",
+    "hashtags": [
+      "#fivegoldrings",
+      "#christmas",
+      "#pheasant",
+      "#jewelrystory",
+      "#gold"
+    ]
+  },
+  "sources": [
+    "https://www.horniman.ac.uk/story/the-birds-of-the-12-days-of-christmas/",
+    "https://www.mentalfloss.com/holidays/christmas/12-things-you-might-not-know-about-twelve-days-christmas",
+    "https://blog.nature.org/2024/12/01/the-5-golden-rings-they-might-be-pheasants/"
+  ],
+  "images": [
+    {
+      "src": "1051-five-gold-rings-might-be-birds-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Gold_Finger_Ring_with_Inscription_MET_dp30318.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1051-five-gold-rings-might-be-birds-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Finger_Ring_MET_sf17-192-192s2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1051-five-gold-rings-might-be-birds-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Romzig",
+      "page": "https://commons.wikimedia.org/wiki/File:Jagdfasan-Hahn_(März_2025).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1051-five-gold-rings-might-be-birds-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Romzig",
+      "page": "https://commons.wikimedia.org/wiki/File:Jagdfasan-Hahn_(März_2025)_2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1051-five-gold-rings-might-be-birds-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Romzig",
+      "page": "https://commons.wikimedia.org/wiki/File:Jagdfasan-Hahn_(März_2025)_3.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1051-five-gold-rings-might-be-birds-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Finger_Ring_MET_sf17-191-99s1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

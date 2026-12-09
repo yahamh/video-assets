@@ -1,0 +1,185 @@
+{
+  "id": "1054-mars-has-opal-in-its-rocks",
+  "number": 1054,
+  "title": "Mars has opal in its rocks",
+  "style": "jewelbox",
+  "topic": "mars opal opaline silica 2008 mars reconnaissance orbiter crism valles marineris hydrated silica liquid water two billion years ago spirit rover home plate hot spring fumarole common opal nasa",
+  "music": "music-1054.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "aquamarine",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Mars has opal in its rocks.",
+    "gold": [
+      "Mars",
+      "rocks."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Mars has opal in its rocks.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 2008, an orbiter spotted opal like minerals on Mars.",
+      "say": "In two thousand eight, an orbiter spotted opal like minerals on Mars.",
+      "scene": {
+        "kind": "real",
+        "src": "1054-mars-has-opal-in-its-rocks-0.jpg",
+        "fit": "card",
+        "label": "Valles Marineris, from Viking orbiters",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its infrared spectrometer read them from orbit.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Read from orbit",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The beds lie around Valles Marineris, the giant Martian canyon.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Beds ringing the canyon",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Opal is silica that holds water inside it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "Water locked inside"
+      }
+    },
+    {
+      "text": "So liquid water once touched these Martian rocks.",
+      "scene": {
+        "kind": "real",
+        "src": "1054-mars-has-opal-in-its-rocks-1.jpg",
+        "fit": "card",
+        "label": "Mars as Spirit saw it, 2006",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It may have lingered until about two billion years ago.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Maybe two billion years ago",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The rover Spirit also dug up soil with opal's composition.",
+      "scene": {
+        "kind": "real",
+        "src": "1054-mars-has-opal-in-its-rocks-2.jpg",
+        "fit": "card",
+        "label": "Spirit's view from Husband Hill, 2005",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A hot spring or steaming vent may have made it.",
+      "scene": {
+        "kind": "real",
+        "src": "1054-mars-has-opal-in-its-rocks-3.jpg",
+        "fit": "card",
+        "label": "Home Plate, seen from orbit",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "This is common opal, without any rainbow flash.",
+      "scene": {
+        "kind": "real",
+        "src": "1054-mars-has-opal-in-its-rocks-4.jpg",
+        "fit": "card",
+        "label": "Spirit's view over West Valley",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Mars has opal in its rocks. In 2008, an orbiter spotted opal like minerals on Mars. Its infrared spectrometer read them from orbit. The beds lie around Valles Marineris, the giant Martian canyon. Opal is silica that holds water inside it. So liquid water once touched these Martian rocks. It may have lingered until about two billion years ago. The rover Spirit also dug up soil with opal's composition. A hot spring or steaming vent may have made it. This is common opal, without any rainbow flash.",
+    "hashtags": [
+      "#mars",
+      "#opal",
+      "#nasa",
+      "#jewelrystory",
+      "#space"
+    ]
+  },
+  "sources": [
+    "https://science.nasa.gov/photojournal/a-gem-of-a-find/",
+    "https://www.nbcnews.com/news/amp/wbna27428999",
+    "https://www.jhuapl.edu/PressRelease/081028",
+    "https://www.usgs.gov/publications/opaline-silica-young-deposits-mars"
+  ],
+  "images": [
+    {
+      "src": "1054-mars-has-opal-in-its-rocks-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA/USGS",
+      "page": "https://commons.wikimedia.org/wiki/File:PlanetMars-VallesMarineris-VikingOrbiter-1980.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1054-mars-has-opal-in-its-rocks-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA/JPL-Caltech/USGS/Cornell",
+      "page": "https://commons.wikimedia.org/wiki/File:Spirit_paige_panorama.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1054-mars-has-opal-in-its-rocks-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:MarsPanoramaa.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1054-mars-has-opal-in-its-rocks-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA/JPL-Caltech/University of Arizona",
+      "page": "https://commons.wikimedia.org/wiki/File:Spirit_MRO.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1054-mars-has-opal-in-its-rocks-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA/JPL-Caltech/Cornell University",
+      "page": "https://commons.wikimedia.org/wiki/File:Spirit's_West_Valley_Panorama_(PIA10216).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

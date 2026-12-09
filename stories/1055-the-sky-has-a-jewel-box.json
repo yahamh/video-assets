@@ -1,0 +1,180 @@
+{
+  "id": "1055-the-sky-has-a-jewel-box",
+  "number": 1055,
+  "title": "The sky has a Jewel Box",
+  "style": "deco",
+  "topic": "jewel box star cluster kappa crucis ngc 4755 john herschel eighteen thirties nickname exotic jewelry pale blue supergiants ruby red supergiant 6400 light years southern sky",
+  "music": "music-1055.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "ruby",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "The sky has a Jewel Box.",
+    "gold": [
+      "Jewel",
+      "Box."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The sky has a Jewel Box.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Deep in the southern sky sits a glittering cluster of stars.",
+      "scene": {
+        "kind": "real",
+        "src": "1055-the-sky-has-a-jewel-box-0.jpg",
+        "fit": "card",
+        "label": "The Jewel Box cluster, Hubble",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "John Herschel gave it that nickname in the 1830s.",
+      "say": "John Herschel gave it that nickname in the eighteen thirties.",
+      "scene": {
+        "kind": "real",
+        "src": "1055-the-sky-has-a-jewel-box-1.jpg",
+        "fit": "card",
+        "label": "Sir John Herschel, photographed 1867",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Through his telescope, its stars glowed pale blue and orange.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Seen through a telescope"
+      }
+    },
+    {
+      "text": "To him, it looked like exotic jewelry.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Exotic jewelry, he thought",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Astronomers officially call it the Kappa Crucis cluster.",
+      "scene": {
+        "kind": "real",
+        "src": "1055-the-sky-has-a-jewel-box-2.jpg",
+        "fit": "card",
+        "label": "A different cluster, NGC 3603",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It lies about 6,400 light years away.",
+      "say": "It lies about six thousand four hundred light years away.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "Far across the southern sky",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Its brightest stars are pale blue supergiants.",
+      "scene": {
+        "kind": "real",
+        "src": "1055-the-sky-has-a-jewel-box-3.jpg",
+        "fit": "card",
+        "label": "Another massive star cluster",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Among them glows a single ruby red supergiant.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "One ruby red star",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A whole treasure box of color, hanging in the southern sky.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "A treasure box in the sky",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The sky has a Jewel Box. Deep in the southern sky sits a glittering cluster of stars. John Herschel gave it that nickname in the 1830s. Through his telescope, its stars glowed pale blue and orange. To him, it looked like exotic jewelry. Astronomers officially call it the Kappa Crucis cluster. It lies about 6,400 light years away. Its brightest stars are pale blue supergiants. Among them glows a single ruby red supergiant. A whole treasure box of color, hanging in the southern sky.",
+    "hashtags": [
+      "#jewelbox",
+      "#starcluster",
+      "#space",
+      "#jewelrystory",
+      "#astronomy"
+    ]
+  },
+  "sources": [
+    "https://eso.org/public/news/eso0940/",
+    "https://www.amnh.org/research/hayden-planetarium/blog/new-views-of-kappa-crucis-cluster",
+    "https://www.smithsonianmag.com/science-nature/picture-of-the-week-the-kappa-crucis-cluster-aka-the-jewel-box-19078832/",
+    "https://www.astronomy.com/observing/opening-up-a-colorful-cosmic-jewel-box/"
+  ],
+  "images": [
+    {
+      "src": "1055-the-sky-has-a-jewel-box-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA/ESA and Jesús Maíz Apellániz (Instituto de Astrofísica de Andalucía, Spain)",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Hubble_gem_-_the_Jewel_Box.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1055-the-sky-has-a-jewel-box-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Julia Margaret Cameron / Adam Cuerden",
+      "page": "https://commons.wikimedia.org/wiki/File:Julia_Margaret_Cameron_-_John_Herschel_(Metropolitan_Museum_of_Art_copy,_restored)_levels.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1055-the-sky-has-a-jewel-box-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Hubble Space Telescope",
+      "page": "https://commons.wikimedia.org/wiki/File:Star-Forming_Nebula_NGC_3603_(3874).png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1055-the-sky-has-a-jewel-box-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Spitzer Image: NASA/JPL-Caltech, D. Figer (Space Telescope Science Institute/Rochester Institute of Technology), E. Chur",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Hidden,_Massive_Star_Cluster_Awash_with_Red_Supergiants_(2006-03-1848).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

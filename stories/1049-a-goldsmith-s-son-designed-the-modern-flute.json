@@ -1,0 +1,187 @@
+{
+  "id": "1049-a-goldsmith-s-son-designed-the-modern-flute",
+  "number": 1049,
+  "title": "A goldsmith's son designed the modern flute",
+  "style": "deco",
+  "topic": "theobald boehm goldsmith's son munich 1794 modern flute metalworking father's workshop silver gold flutes 1832 key system 1847 cylindrical body orchestras boehm flute",
+  "music": "music-1049.wav",
+  "piece": {
+    "piece": "necklace",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A goldsmith's son designed the modern flute.",
+    "gold": [
+      "goldsmith's",
+      "flute."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A goldsmith's son designed the modern flute.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Theobald Boehm was born in Munich in 1794.",
+      "say": "Theobald Boehm was born in Munich in seventeen ninety four.",
+      "scene": {
+        "kind": "real",
+        "src": "1049-a-goldsmith-s-son-designed-the-modern-flute-0.jpg",
+        "fit": "card",
+        "label": "Theobald Boehm, about 1852",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His father was a goldsmith.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "A goldsmith's bench",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Young Theobald learned metalworking in his father's workshop.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Learning the metal",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "That skill let him make his own flutes.",
+      "scene": {
+        "kind": "real",
+        "src": "1049-a-goldsmith-s-son-designed-the-modern-flute-1.jpg",
+        "fit": "card",
+        "label": "A flute Boehm made himself, about 1850",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He built flutes in silver and gold as well as wood.",
+      "scene": {
+        "kind": "real",
+        "src": "1049-a-goldsmith-s-son-designed-the-modern-flute-2.jpg",
+        "fit": "card",
+        "label": "An alto flute, Boehm system",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1832, he built a flute with new keys.",
+      "say": "In eighteen thirty two, he built a flute with new keys.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "New keys, 1832",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "In 1847, he gave it a cylindrical body.",
+      "say": "In eighteen forty seven, he gave it a cylindrical body.",
+      "scene": {
+        "kind": "real",
+        "src": "1049-a-goldsmith-s-son-designed-the-modern-flute-3.jpg",
+        "fit": "card",
+        "label": "Boehm's own flute music, 1839",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That design is, in essence, the flute orchestras play today.",
+      "scene": {
+        "kind": "real",
+        "src": "1049-a-goldsmith-s-son-designed-the-modern-flute-4.jpg",
+        "fit": "card",
+        "label": "A flute method from the 1800s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a goldsmith's workshop helped shape the sound of orchestras.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "From workshop to orchestra",
+        "cut": "round"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A goldsmith's son designed the modern flute. Theobald Boehm was born in Munich in 1794. His father was a goldsmith. Young Theobald learned metalworking in his father's workshop. That skill let him make his own flutes. He built flutes in silver and gold as well as wood. In 1832, he built a flute with new keys. In 1847, he gave it a cylindrical body. That design is, in essence, the flute orchestras play today. So a goldsmith's workshop helped shape the sound of orchestras.",
+    "hashtags": [
+      "#flute",
+      "#boehm",
+      "#goldsmith",
+      "#jewelrystory",
+      "#music"
+    ]
+  },
+  "sources": [
+    "https://www.britannica.com/biography/Theobald-Boehm",
+    "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/boehm-theobald",
+    "https://sites.temple.edu/performingartsnews/2026/04/06/the-flute/",
+    "https://www.metmuseum.org/art/collection/search/503510"
+  ],
+  "images": [
+    {
+      "src": "1049-a-goldsmith-s-son-designed-the-modern-flute-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Franz Hanfstaengl",
+      "page": "https://commons.wikimedia.org/wiki/File:Theobald_Böhm.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1049-a-goldsmith-s-son-designed-the-modern-flute-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Theobald Boehm",
+      "page": "https://commons.wikimedia.org/wiki/File:Flute_in_C_by_Theobald_Boehm,_metal_flute_made_by_Boehm_himself,_No._19,_Munich,_c._1850,_from_the_Dayton_C._Miller_Collection,_Library_of_Congress_-_iiif-public_music_musdcmflute-0099_0099f1u-full-pct_100.0-0-default.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1049-a-goldsmith-s-son-designed-the-modern-flute-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Creator:Boehm & Mendler, German",
+      "page": "https://commons.wikimedia.org/wiki/File:Alto_Flute_MET_DP158085.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1049-a-goldsmith-s-son-designed-the-modern-flute-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Boehm, Theobald (1794-1881). Compositeur",
+      "page": "https://commons.wikimedia.org/wiki/File:Variations_sur_un_air_suisse_pour_la_flûte_avec_accompagnement_d'orchestre_ou_piano_-_op._20_-_par_Théobald_Boehm_-_btv1b10866081j_(10_of_21).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1049-a-goldsmith-s-son-designed-the-modern-flute-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Gariboldi, Giuseppe (1833-1905). Compositeur",
+      "page": "https://commons.wikimedia.org/wiki/File:Méthode_élémentaire_pour_petite_flûte_et_flûte_tierce_systèmes_Boehm_et_ordinaire_-_btv1b10072857r_(11_of_28).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "id": "1053-vienna-s-golden-cabbage-is-gilded-iron",
+  "number": 1053,
+  "title": "Vienna's golden cabbage is gilded iron",
+  "style": "gouache",
+  "topic": "vienna secession building golden cabbage dome gilded iron laurel leaves olbrich 1898 victory crowns nickname locals gallery artists",
+  "music": "music-1053.wav",
+  "piece": {
+    "piece": "earrings",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Vienna's golden cabbage is gilded iron.",
+    "gold": [
+      "golden",
+      "iron."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Vienna's golden cabbage is gilded iron.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A group of artists called the Secession built a gallery in Vienna.",
+      "scene": {
+        "kind": "real",
+        "src": "1053-vienna-s-golden-cabbage-is-gilded-iron-0.jpg",
+        "fit": "card",
+        "label": "The Secession building, Vienna",
+        "credit": "Photo: Gryffindor, CC BY 2.5"
+      }
+    },
+    {
+      "text": "Architect Joseph Maria Olbrich finished it in 1898.",
+      "say": "Architect Joseph Maria Olbrich finished it in eighteen ninety eight.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Finished in 1898",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "On top sits a golden dome, a ball of laurel leaves.",
+      "scene": {
+        "kind": "real",
+        "src": "1053-vienna-s-golden-cabbage-is-gilded-iron-1.jpg",
+        "fit": "card",
+        "label": "Its golden dome",
+        "credit": "Photo: Jorge Láscar from Australia, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Those leaves are iron, covered in gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Iron leaves",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "A thin layer of gold coats every single leaf.",
+      "scene": {
+        "kind": "real",
+        "src": "1053-vienna-s-golden-cabbage-is-gilded-iron-2.jpg",
+        "fit": "card",
+        "label": "Gold leaf ornament by the door",
+        "credit": "Photo: Fred Romero from Paris, France, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Laurel leaves stand for victory, as in ancient crowns.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "Laurel, a sign of victory",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "People nicknamed the dome the golden cabbage.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A nickname is born",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Locals in Vienna still call it that today.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Still used today",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "So the city's most famous cabbage is covered in gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "A gold coat, iron beneath"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Vienna's golden cabbage is gilded iron. A group of artists called the Secession built a gallery in Vienna. Architect Joseph Maria Olbrich finished it in 1898. On top sits a golden dome, a ball of laurel leaves. Those leaves are iron, covered in gold. A thin layer of gold coats every single leaf. Laurel leaves stand for victory, as in ancient crowns. People nicknamed the dome the golden cabbage. Locals in Vienna still call it that today. So the city's most famous cabbage is covered in gold. Photo: Gryffindor, CC BY 2.5. Photo: Jorge Láscar from Australia, CC BY 2.0. Photo: Fred Romero from Paris, France, CC BY 2.0.",
+    "hashtags": [
+      "#vienna",
+      "#secession",
+      "#gold",
+      "#jewelrystory",
+      "#architecture"
+    ]
+  },
+  "sources": [
+    "https://secession.at/building",
+    "https://www.ngv.vic.gov.au/vienna/secession/secession-building.html",
+    "https://www.visitingvienna.com/footsteps/secession/",
+    "https://smarthistory.org/?p=59135"
+  ],
+  "images": [
+    {
+      "src": "1053-vienna-s-golden-cabbage-is-gilded-iron-0.jpg",
+      "license": "CC BY 2.5",
+      "cls": "by",
+      "artist": "Gryffindor",
+      "page": "https://commons.wikimedia.org/wiki/File:Secession_Vienna_June_2006_017.jpg",
+      "credit": "Photo: Gryffindor, CC BY 2.5"
+    },
+    {
+      "src": "1053-vienna-s-golden-cabbage-is-gilded-iron-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Jorge Láscar from Australia",
+      "page": "https://commons.wikimedia.org/wiki/File:Another_perspective_of_the_Secession_building_(4609013995).jpg",
+      "credit": "Photo: Jorge Láscar from Australia, CC BY 2.0"
+    },
+    {
+      "src": "1053-vienna-s-golden-cabbage-is-gilded-iron-2.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Fred Romero from Paris, France",
+      "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Ausstellungshaus_der_Wiener_Secession_(2).jpg",
+      "credit": "Photo: Fred Romero from Paris, France, CC BY 2.0"
+    }
+  ]
+}
