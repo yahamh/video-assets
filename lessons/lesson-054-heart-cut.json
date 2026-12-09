@@ -1,0 +1,158 @@
+{
+ "id": "lesson-054-heart-cut",
+ "series": "lesson",
+ "number": 54,
+ "title": "What a heart cut is",
+ "topic": "heart cut heart shaped brilliant two rounded lobes cleft v shaped dip point matching lobes symmetry about as wide as long larger stones show the shape point most vulnerable to damage extra prongs halo bezel recorded by the 1500s",
+ "music": "music-lesson-054.wav",
+ "hook": {
+  "text": "A heart cut needs a cleft.",
+  "gold": [
+   "heart",
+   "cleft."
+  ]
+ },
+ "end": {
+  "line": "Renders made with",
+  "handle": "HeyGema"
+ },
+ "lines": [
+  {
+   "text": "A heart cut needs a cleft.",
+   "scene": {
+    "kind": "photo",
+    "src": "pendant-pear-render.webp",
+    "label": "A pointed stone, here a pear",
+    "focus": {
+     "x": 0.47,
+     "y": 0.45,
+     "k": 1.6
+    }
+   }
+  },
+  {
+   "text": "It has two rounded lobes, a cleft between them, and a point.",
+   "scene": {
+    "kind": "title",
+    "text": "2 lobes, 1 point",
+    "sub": "With a cleft between"
+   }
+  },
+  {
+   "text": "It's a brilliant cut, shaped like a heart.",
+   "scene": {
+    "kind": "photo",
+    "src": "bridal-render.webp",
+    "label": "A brilliant cut, here a round",
+    "focus": {
+     "x": 0.53,
+     "y": 0.28,
+     "k": 1.5
+    }
+   }
+  },
+  {
+   "text": "The cleft is the V shaped dip at the top.",
+   "scene": {
+    "kind": "title",
+    "text": "The cleft",
+    "sub": "A V shaped dip"
+   }
+  },
+  {
+   "text": "Heart shaped diamonds are recorded as early as the 1500s.",
+   "say": "Heart shaped diamonds are recorded as early as the fifteen hundreds.",
+   "scene": {
+    "kind": "title",
+    "text": "1500s",
+    "sub": "Earliest records"
+   }
+  },
+  {
+   "text": "Both lobes should match, or the whole stone looks lopsided.",
+   "scene": {
+    "kind": "title",
+    "text": "Matching lobes",
+    "sub": "Or it looks lopsided"
+   }
+  },
+  {
+   "text": "A good heart is about as wide as it is long.",
+   "scene": {
+    "kind": "title",
+    "text": "Wide as long",
+    "sub": "Near 1 to 1"
+   }
+  },
+  {
+   "text": "Small hearts look less defined, so larger stones show the shape best.",
+   "scene": {
+    "kind": "photo",
+    "src": "cad-render.webp",
+    "label": "A large center stone, here a sapphire",
+    "focus": {
+     "x": 0.5,
+     "y": 0.12,
+     "k": 1.5
+    }
+   }
+  },
+  {
+   "text": "The point is the part most likely to be damaged.",
+   "scene": {
+    "kind": "photo",
+    "src": "pendant-pear-render.webp",
+    "label": "A point, here a pear's",
+    "focus": {
+     "x": 0.5,
+     "y": 0.62,
+     "k": 2.2
+    }
+   }
+  },
+  {
+   "text": "So jewelers cover it with extra prongs, a halo, or a bezel.",
+   "scene": {
+    "kind": "title",
+    "text": "Prongs, halo, bezel",
+    "sub": "Protect the point"
+   }
+  },
+  {
+   "text": "So a heart cut is a brilliant with a cleft and point.",
+   "scene": {
+    "kind": "title",
+    "text": "Brilliant heart",
+    "sub": "Cleft and point"
+   }
+  },
+  {
+   "text": "A render lets a client judge the lobes before anything is made.",
+   "scene": {
+    "kind": "compare",
+    "before": "cad-wireframe.webp",
+    "after": "cad-render.webp",
+    "beforeLabel": "3D file",
+    "afterLabel": "Render"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "Jewelry render basics: what a heart cut is",
+  "caption": "A heart cut is a brilliant cut shaped like a heart, with two rounded lobes, a V shaped cleft between them and a point at the bottom. Its lobes should match, it should be about as wide as it is long, and larger stones show the shape best. The point is the part most likely to be damaged, so jewelers cover it with extra prongs, a halo or a bezel. The renders in this video were made with HeyGema.",
+  "hashtags": [
+   "#jewelrymaking",
+   "#heartcut",
+   "#diamondcuts",
+   "#jewelrydesign",
+   "#jewelryrendering"
+  ]
+ },
+ "sources": [
+  "https://4cs.gia.edu/en-us/blog/diamond-heart-shaped-engagement-ring/",
+  "https://www.gemsociety.org/article/history-heart-shaped-diamonds",
+  "https://www.gemsociety.org/article/heart-cut-diamond-buying-guide",
+  "https://www.pricescope.com/wiki/diamonds/heart-cut-diamond",
+  "https://www.whiteflash.com/diamond-education/diamond-shapes/heart-cut/"
+ ]
+}
