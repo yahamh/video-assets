@@ -1,0 +1,179 @@
+{
+  "id": "1059-this-giant-diamond-is-touring-uncut",
+  "number": 1059,
+  "title": "This giant diamond is touring uncut",
+  "style": "gouache",
+  "topic": "botswana star 1098 carat rough diamond jwaneng mine found 2021 debswana christie's new york december 2026 tour diacore cut geneva auction november 2027 uncut",
+  "music": "music-1059.wav",
+  "piece": {
+    "piece": "rough",
+    "stone": "diamond"
+  },
+  "hook": {
+    "text": "This giant diamond is touring uncut.",
+    "gold": [
+      "giant",
+      "uncut."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This giant diamond is touring uncut.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It is the Botswana Star, weighing 1,098 carats.",
+      "say": "It is the Botswana Star, weighing one thousand ninety eight carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "1,098 carats",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Miners found it at Botswana's Jwaneng mine in 2021.",
+      "say": "Miners found it at Botswana's Jwaneng mine in twenty twenty one.",
+      "scene": {
+        "kind": "real",
+        "src": "1059-this-giant-diamond-is-touring-uncut-0.jpg",
+        "fit": "card",
+        "label": "Jwaneng mine, Botswana",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "News reports call it among the biggest rough diamonds ever found.",
+      "scene": {
+        "kind": "real",
+        "src": "1059-this-giant-diamond-is-touring-uncut-1.jpg",
+        "fit": "card",
+        "label": "A copy of the Cullinan rough diamond",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In December 2026, Christie's showed it in New York.",
+      "say": "In December twenty twenty six, Christie's showed it in New York.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Christie's, New York",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Christie's says it will tour major cities, still uncut.",
+      "scene": {
+        "kind": "real",
+        "src": "1059-this-giant-diamond-is-touring-uncut-2.jpg",
+        "fit": "card",
+        "label": "Botswana's Orapa mine, from space",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Then a cutting firm called Diacore will study it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "Then Diacore studies it",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Christie's plans to auction the biggest polished stone in Geneva.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A Geneva auction"
+      }
+    },
+    {
+      "text": "That sale is planned for November 2027.",
+      "say": "That sale is planned for November twenty twenty seven.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Planned for 2027",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "So a stone that is still rough already has a plan.",
+      "scene": {
+        "kind": "real",
+        "src": "1059-this-giant-diamond-is-touring-uncut-3.jpg",
+        "fit": "card",
+        "label": "Stones cut from the Cullinan rough",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This giant diamond is touring uncut. It is the Botswana Star, weighing 1,098 carats. Miners found it at Botswana's Jwaneng mine in 2021. News reports call it among the biggest rough diamonds ever found. In December 2026, Christie's showed it in New York. Christie's says it will tour major cities, still uncut. Then a cutting firm called Diacore will study it. Christie's plans to auction the biggest polished stone in Geneva. That sale is planned for November 2027. So a stone that is still rough already has a plan.",
+    "hashtags": [
+      "#diamond",
+      "#botswana",
+      "#roughdiamond",
+      "#jewelrystory",
+      "#christies"
+    ]
+  },
+  "sources": [
+    "https://nationaljeweler.com/articles/15566-1-098-carat-diamond-one-of-botswana-s-biggest-begins-its-journey",
+    "https://www.jckonline.com/?p=249189",
+    "https://www.livescience.com/worlds-third-largest-diamond-botswana.html",
+    "https://www.thenews.com.pk/latest/1426385-historic-1098-carat-botswana-star-diamond-set-for-world-tour-before-being-cut-and-auctioned"
+  ],
+  "images": [
+    {
+      "src": "1059-this-giant-diamond-is-touring-uncut-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Cretep",
+      "page": "https://commons.wikimedia.org/wiki/File:Jwaneng_Open_Mine.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1059-this-giant-diamond-is-touring-uncut-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Parent Géry",
+      "page": "https://commons.wikimedia.org/wiki/File:Cullinan_copie_(République_d'Afrique_du_Sud).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1059-this-giant-diamond-is-touring-uncut-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+      "page": "https://commons.wikimedia.org/wiki/File:Orapa_Diamond_Mine,_Botswana_(ASTER).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1059-this-giant-diamond-is-touring-uncut-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Cullinan_major_diamonds.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

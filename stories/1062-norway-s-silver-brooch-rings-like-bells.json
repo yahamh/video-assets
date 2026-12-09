@@ -1,0 +1,190 @@
+{
+  "id": "1062-norway-s-silver-brooch-rings-like-bells",
+  "number": 1062,
+  "title": "Norway's silver brooch rings like bells",
+  "style": "gouache",
+  "topic": "norwegian solje silver brooch bunad national costume tiny silver discs tinkle every step guard against evil powers newborn silver charm heirloom",
+  "music": "music-1062.wav",
+  "piece": {
+    "piece": "brooch",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Norway's silver brooch rings like bells.",
+    "gold": [
+      "Norway's",
+      "bells."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Norway's silver brooch rings like bells.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It is called a sølje, worn with the national costume.",
+      "say": "It is called a sur lyuh, worn with the national costume.",
+      "scene": {
+        "kind": "real",
+        "src": "1062-norway-s-silver-brooch-rings-like-bells-0.jpg",
+        "fit": "card",
+        "label": "A sølje, National Museum, Oslo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That costume is called the bunad.",
+      "scene": {
+        "kind": "real",
+        "src": "1062-norway-s-silver-brooch-rings-like-bells-1.jpg",
+        "fit": "card",
+        "label": "Women in Norwegian national costume",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Tiny silver discs dangle from the brooch.",
+      "scene": {
+        "kind": "real",
+        "src": "1062-norway-s-silver-brooch-rings-like-bells-2.jpg",
+        "fit": "card",
+        "label": "A sølje by Marius Hammer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "With every step, the discs tinkle together.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A sound with every step",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "One wearer says you could hear her coming from the sound.",
+      "scene": {
+        "kind": "real",
+        "src": "1062-norway-s-silver-brooch-rings-like-bells-3.jpg",
+        "fit": "card",
+        "label": "A Setesdal bride, by Nico Jungman",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Silver was long believed to guard against evil powers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A charm against harm",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Newborns often got a small silver charm to keep spirits away.",
+      "scene": {
+        "kind": "real",
+        "src": "1062-norway-s-silver-brooch-rings-like-bells-4.jpg",
+        "fit": "card",
+        "label": "A woman in bunad, by Adolph Tidemand",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Families pass such silver down for generations as protective heirlooms.",
+      "scene": {
+        "kind": "real",
+        "src": "1062-norway-s-silver-brooch-rings-like-bells-5.jpg",
+        "fit": "card",
+        "label": "A Telemark bunad with its sølje",
+        "credit": "Photo: Wolfmann, CC BY 4.0"
+      }
+    },
+    {
+      "text": "So a silver brooch is both music and a charm.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "Music and a charm",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Norway's silver brooch rings like bells. It is called a sølje, worn with the national costume. That costume is called the bunad. Tiny silver discs dangle from the brooch. With every step, the discs tinkle together. One wearer says you could hear her coming from the sound. Silver was long believed to guard against evil powers. Newborns often got a small silver charm to keep spirits away. Families pass such silver down for generations as protective heirlooms. So a silver brooch is both music and a charm. Photo: Wolfmann, CC BY 4.0.",
+    "hashtags": [
+      "#norway",
+      "#solje",
+      "#silver",
+      "#jewelrystory",
+      "#heirloom"
+    ]
+  },
+  "sources": [
+    "https://www.visitnorway.com/typically-norwegian/solje-norwegian-bunad-brooch/",
+    "https://www.tptoriginals.org/worn-within-how-did-solje-become-norwegian-heirlooms/",
+    "https://snl.no/s%C3%B8lje"
+  ],
+  "images": [
+    {
+      "src": "1062-norway-s-silver-brooch-rings-like-bells-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "anonymous",
+      "page": "https://commons.wikimedia.org/wiki/File:Sølje_-_OK-02052_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1062-norway-s-silver-brooch-rings-like-bells-1.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Fylkesarkivet i Sogn og Fjordane",
+      "page": "https://commons.wikimedia.org/wiki/File:Women_in_national_costume_(Fylkesarkivet_i_Sogn_og_Fjordane).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1062-norway-s-silver-brooch-rings-like-bells-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Marius Hammer",
+      "page": "https://commons.wikimedia.org/wiki/File:Marius_Hammer_-_Sølje_-_OK-1962-0087H_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1062-norway-s-silver-brooch-rings-like-bells-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Nico Jungmann",
+      "page": "https://commons.wikimedia.org/wiki/File:Nico_Jungman_(1872-1935)_-_SÆTERSDALEN_BRIDE_Portrait_of_a_young_girl_in_traditional_dress_(setesdalsbunad)_Illustration_originally_for_NORWAY_by_Beatrix_Jungman_1905_Painting_monogram_34.5_x_26cm_gouache_crayon_and_wash.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1062-norway-s-silver-brooch-rings-like-bells-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Adolph Tidemand",
+      "page": "https://commons.wikimedia.org/wiki/File:Adolph_Tidemand_-_Kvinne_i_bunad,_Vikøy_-_NG.K&H.B.04324_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1062-norway-s-silver-brooch-rings-like-bells-5.jpg",
+      "license": "CC BY 4.0",
+      "cls": "by",
+      "artist": "Wolfmann",
+      "page": "https://commons.wikimedia.org/wiki/File:BUNAD_Telemarksbunad_dame_Kvinnebunad_Øst-Telemark_beltestakk_Skjorte_Sølje_Bunadssølv_silver_filigree_brooch_Broderier_floral_embroideries_Norwegian_traditional_folk_costume._Utstillingsvindu_Window_display_Tønsberg_Norway_2025_B.jpg",
+      "credit": "Photo: Wolfmann, CC BY 4.0"
+    }
+  ]
+}

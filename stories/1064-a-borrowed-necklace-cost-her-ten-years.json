@@ -1,0 +1,183 @@
+{
+  "id": "1064-a-borrowed-necklace-cost-her-ten-years",
+  "number": 1064,
+  "title": "A borrowed necklace cost her ten years",
+  "style": "deco",
+  "topic": "maupassant the necklace la parure 1884 1885 borrowed diamond necklace clerk's wife ball lost replaced on credit ten years paste fake",
+  "music": "music-1064.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A borrowed necklace cost her ten years.",
+    "gold": [
+      "borrowed",
+      "years."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A borrowed necklace cost her ten years.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In Maupassant's famous story, a clerk's wife wants one glamorous night.",
+      "scene": {
+        "kind": "real",
+        "src": "1064-a-borrowed-necklace-cost-her-ten-years-0.jpg",
+        "fit": "card",
+        "label": "Guy de Maupassant, by Nadar",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She borrows a diamond necklace from a rich friend.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A loan from a rich friend",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "At the ball, she is the star of the evening.",
+      "scene": {
+        "kind": "real",
+        "src": "1064-a-borrowed-necklace-cost-her-ten-years-1.jpg",
+        "fit": "card",
+        "label": "A ball, painted by James Tissot",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "On the way home, the necklace is gone.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Lost on the way home",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Too proud to confess, the couple buys an identical one on credit.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "A copy bought on credit",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Paying for it takes ten years of hard work.",
+      "scene": {
+        "kind": "real",
+        "src": "1064-a-borrowed-necklace-cost-her-ten-years-2.jpg",
+        "fit": "card",
+        "label": "Maupassant's study in Paris",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Then she finally tells her friend the truth.",
+      "scene": {
+        "kind": "real",
+        "src": "1064-a-borrowed-necklace-cost-her-ten-years-3.jpg",
+        "fit": "card",
+        "label": "Maupassant, 1890 engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The friend gasps, because the first necklace was paste.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "The first one was paste"
+      }
+    },
+    {
+      "text": "So a fake diamond necklace took a decade of her life.",
+      "scene": {
+        "kind": "real",
+        "src": "1064-a-borrowed-necklace-cost-her-ten-years-4.jpg",
+        "fit": "card",
+        "label": "Maupassant monument, Paris",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A borrowed necklace cost her ten years. In Maupassant's famous story, a clerk's wife wants one glamorous night. She borrows a diamond necklace from a rich friend. At the ball, she is the star of the evening. On the way home, the necklace is gone. Too proud to confess, the couple buys an identical one on credit. Paying for it takes ten years of hard work. Then she finally tells her friend the truth. The friend gasps, because the first necklace was paste. So a fake diamond necklace took a decade of her life.",
+    "hashtags": [
+      "#maupassant",
+      "#thenecklace",
+      "#diamond",
+      "#jewelrystory",
+      "#literature"
+    ]
+  },
+  "sources": [
+    "https://www.ebsco.com/research-starters/history/necklace-guy-de-maupassant",
+    "https://encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/necklace-la-parure-guy-de-maupassant-1885",
+    "https://interestingliterature.com/2023/03/guy-de-maupassant-the-necklace-summary-analysis/"
+  ],
+  "images": [
+    {
+      "src": "1064-a-borrowed-necklace-cost-her-ten-years-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Nadar",
+      "page": "https://commons.wikimedia.org/wiki/File:Maupassant_par_Nadar.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1064-a-borrowed-necklace-cost-her-ten-years-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "James Tissot",
+      "page": "https://commons.wikimedia.org/wiki/File:James_Tissot_-_The_BallFXD.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1064-a-borrowed-necklace-cost-her-ten-years-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Gustave Fraipont",
+      "page": "https://commons.wikimedia.org/wiki/File:Cabinet_de_travail_de_Guy_de_Maupassant,_par_Gustave_Fraipont.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1064-a-borrowed-necklace-cost-her-ten-years-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Boileau, graveur",
+      "page": "https://commons.wikimedia.org/wiki/File:Guy_de_Maupassant_en_1890_-_gravure_de_Boileau.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1064-a-borrowed-necklace-cost-her-ten-years-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Romainbehar",
+      "page": "https://commons.wikimedia.org/wiki/File:Paris_8e_-_Parc_Monceau_-_Monument_à_Guy_de_Maupassant_(Raoul_Verlet).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

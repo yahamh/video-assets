@@ -1,0 +1,173 @@
+{
+  "id": "1058-a-tsarina-s-sapphire-became-a-bracelet",
+  "number": 1058,
+  "title": "A tsarina's sapphire became a bracelet",
+  "style": "deco",
+  "topic": "romanov sapphire ceylon nearly 198 carats never heated empress maria feodorovna cartier new york ganna walska 2015 bracelet rock crystal swap sotheby's geneva november 2026",
+  "music": "music-1058.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A tsarina's sapphire became a bracelet.",
+    "gold": [
+      "tsarina's",
+      "bracelet."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A tsarina's sapphire became a bracelet.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "This Ceylon sapphire weighs nearly 198 carats.",
+      "say": "This Ceylon sapphire weighs nearly one hundred ninety eight carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Nearly 198 carats",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "It was never heated, so its blue is natural.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Never heated"
+      }
+    },
+    {
+      "text": "It is said to have belonged to Empress Maria Feodorovna of Russia.",
+      "scene": {
+        "kind": "real",
+        "src": "1058-a-tsarina-s-sapphire-became-a-bracelet-0.jpg",
+        "fit": "card",
+        "label": "Empress Maria Feodorovna, 1885",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Later, Cartier in New York bought the stone.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "rose",
+        "label": "Bought in New York",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Cartier sold it to the opera star Ganna Walska.",
+      "scene": {
+        "kind": "real",
+        "src": "1058-a-tsarina-s-sapphire-became-a-bracelet-1.jpg",
+        "fit": "card",
+        "label": "Ganna Walska, the opera singer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 2015, Cartier built a bracelet around it.",
+      "say": "In twenty fifteen, Cartier built a bracelet around it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Rebuilt in 2015",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The bracelet can swap the sapphire for engraved rock crystal.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "rose",
+        "label": "One bracelet, two stones"
+      }
+    },
+    {
+      "text": "In November 2026, Sotheby's offered it in Geneva.",
+      "say": "In November twenty twenty six, Sotheby's offered it in Geneva.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "rose",
+        "label": "Geneva, November 2026",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "So an empress's jewel now lives on as a bracelet.",
+      "scene": {
+        "kind": "real",
+        "src": "1058-a-tsarina-s-sapphire-became-a-bracelet-2.jpg",
+        "fit": "card",
+        "label": "Empress Maria Feodorovna, 1881",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A tsarina's sapphire became a bracelet. This Ceylon sapphire weighs nearly 198 carats. It was never heated, so its blue is natural. It is said to have belonged to Empress Maria Feodorovna of Russia. Later, Cartier in New York bought the stone. Cartier sold it to the opera star Ganna Walska. In 2015, Cartier built a bracelet around it. The bracelet can swap the sapphire for engraved rock crystal. In November 2026, Sotheby's offered it in Geneva. So an empress's jewel now lives on as a bracelet.",
+    "hashtags": [
+      "#sapphire",
+      "#cartier",
+      "#romanov",
+      "#jewelrystory",
+      "#auction"
+    ]
+  },
+  "sources": [
+    "https://www.cartier.com/en-ca/high-jewelry/exceptional-stones/romanov-bracelet-2015",
+    "https://www.nationaljeweler.com/articles/15465-197-carat-romanov-sapphire-heads-to-sotheby-s-geneva",
+    "https://www.itv.com/news/2026-10-29/russian-crown-jewel-from-romanov-dynasty-could-fetch-15m-at-auction",
+    "https://www.sothebys.com/en/buy/auction/2026/royal-noble-jewelry-ge2609/sapphire-rock-crystal-and-diamond-bracelet"
+  ],
+  "images": [
+    {
+      "src": "1058-a-tsarina-s-sapphire-became-a-bracelet-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Empress_Marie_Feodorovna_of_Russia_1885.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1058-a-tsarina-s-sapphire-became-a-bracelet-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "George Grantham Bain Collection (Library of Congress)",
+      "page": "https://commons.wikimedia.org/wiki/File:Ganna_Walska.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1058-a-tsarina-s-sapphire-became-a-bracelet-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Charles Jacotin, Paris",
+      "page": "https://commons.wikimedia.org/wiki/File:Maria_Feodorovna_of_Russia_1881.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
