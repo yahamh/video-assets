@@ -1,0 +1,184 @@
+{
+  "id": "1046-kate-borrowed-a-diamond-maple-leaf",
+  "number": 1046,
+  "title": "Kate borrowed a diamond maple leaf",
+  "style": "deco",
+  "topic": "canadian diamond maple leaf brooch king george vi 1939 canada tour gift to queen elizabeth asprey platinum 1951 princess elizabeth borrowed camilla 2009 kate 2011 four royal women",
+  "music": "music-1046.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Kate borrowed a diamond maple leaf.",
+    "gold": [
+      "Kate",
+      "diamond"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Kate borrowed a diamond maple leaf.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1939, George VI toured Canada with his queen.",
+      "say": "In nineteen thirty nine, George the Sixth toured Canada with his queen.",
+      "scene": {
+        "kind": "real",
+        "src": "1046-kate-borrowed-a-diamond-maple-leaf-0.jpg",
+        "fit": "card",
+        "label": "The king and queen, 1939",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "To mark that trip, he gave his queen a brooch.",
+      "scene": {
+        "kind": "real",
+        "src": "1046-kate-borrowed-a-diamond-maple-leaf-1.jpg",
+        "fit": "card",
+        "label": "The royal train, Ontario, 1939",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It is a maple leaf of diamonds set in platinum.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Set in platinum",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Asprey, the London jeweler, made it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Made by Asprey of London",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "In 1951, their daughter borrowed it for a Canada tour.",
+      "say": "In nineteen fifty one, their daughter borrowed it for a Canada tour.",
+      "scene": {
+        "kind": "real",
+        "src": "1046-kate-borrowed-a-diamond-maple-leaf-2.jpg",
+        "fit": "card",
+        "label": "Princess Elizabeth, 1951",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "As queen, she wore it again in Canada.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "Worn again, as queen",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "In 2009, Camilla wore it on her first Canada visit.",
+      "say": "In two thousand nine, Camilla wore it on her first Canada visit.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Camilla wore it in 2009",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "In 2011, Kate wore it on her first Canada tour.",
+      "say": "In two thousand eleven, Kate wore it on her first Canada tour.",
+      "scene": {
+        "kind": "real",
+        "src": "1046-kate-borrowed-a-diamond-maple-leaf-3.jpg",
+        "fit": "card",
+        "label": "Kate in Calgary, July 2011",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One maple leaf, worn by four royal women.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "One brooch, four wearers",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "Kate borrowed a diamond maple leaf. In 1939, George VI toured Canada with his queen. To mark that trip, he gave his queen a brooch. It is a maple leaf of diamonds set in platinum. Asprey, the London jeweler, made it. In 1951, their daughter borrowed it for a Canada tour. As queen, she wore it again in Canada. In 2009, Camilla wore it on her first Canada visit. In 2011, Kate wore it on her first Canada tour. One maple leaf, worn by four royal women.",
+    "hashtags": [
+      "#mapleleaf",
+      "#royaljewels",
+      "#canada",
+      "#jewelrystory",
+      "#royals"
+    ]
+  },
+  "sources": [
+    "https://rct.uk/collection/exhibitions/platinum-jubilee-the-queens-coronation/windsor-castle/queen-elizabeths-canadian-maple-leaf-brooch",
+    "https://amp.cbc.ca/news/canada/british-columbia/kate-s-maple-leaf-brooch-connects-long-history-of-royal-visits-to-canada-1.3781281",
+    "https://www.thecourtjeweller.com/2016/05/the-diamond-maple-leaf-brooch.html",
+    "https://www.hellomagazine.com/royalty/348959/queen-canadian-diamond-maple-leaf-brooch-details"
+  ],
+  "images": [
+    {
+      "src": "1046-kate-borrowed-a-diamond-maple-leaf-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Wide World Photos (unknown photographer)",
+      "page": "https://commons.wikimedia.org/wiki/File:King_George_VI_and_Queen_Elizabeth_Rideau_Hall.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1046-kate-borrowed-a-diamond-maple-leaf-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Royal_visit_of_Queen_Elizabeth_and_King_George_VI_as_their_train_passes_through_Richmond_Hill,_Ontario.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1046-kate-borrowed-a-diamond-maple-leaf-2.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Community Archives of Belleville & Hastings County",
+      "page": "https://commons.wikimedia.org/wiki/File:1951_royal_tour_of_Canada_-_Princess_Elizabeth_and_Duke_of_Edinburgh_in_Belleville,_ON_(15).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1046-kate-borrowed-a-diamond-maple-leaf-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "US Embassy Canada",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Duchess_of_Cambridge_Visits_Calgary_(5934192317).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
