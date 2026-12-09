@@ -1,0 +1,171 @@
+{
+  "id": "1042-this-buddha-s-feet-are-mother-of-pearl",
+  "number": 1042,
+  "title": "This Buddha's feet are mother of pearl",
+  "style": "jewelbox",
+  "topic": "wat pho bangkok reclining buddha 46 meters 15 meters plaster brick core gold leaf feet soles mother of pearl inlay 108 symbols elephants lotus 108 bowls offerings",
+  "music": "music-1042.wav",
+  "piece": {
+    "piece": "pearl",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "This Buddha's feet are mother of pearl.",
+    "gold": [
+      "Buddha's",
+      "pearl."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This Buddha's feet are mother of pearl.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In Bangkok, a Buddha lies stretched out, 46 meters long.",
+      "say": "In Bangkok, a Buddha lies stretched out, forty six meters long.",
+      "scene": {
+        "kind": "real",
+        "src": "1042-this-buddha-s-feet-are-mother-of-pearl-0.jpg",
+        "fit": "card",
+        "label": "The Reclining Buddha, Wat Pho",
+        "credit": "Photo: Jorge Láscar from Australia, CC BY 2.0"
+      }
+    },
+    {
+      "text": "It is about fifteen meters high.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "About fifteen meters high",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Under its shine it is plaster built around a brick core.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "Plaster around a brick core"
+      }
+    },
+    {
+      "text": "The whole surface is finished in shining gold leaf.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Covered in gold leaf",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "But the soles of its feet are inlaid with mother of pearl.",
+      "scene": {
+        "kind": "real",
+        "src": "1042-this-buddha-s-feet-are-mother-of-pearl-1.jpg",
+        "fit": "card",
+        "label": "The soles of its feet",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The pearly inlay shows 108 symbols in all.",
+      "say": "The pearly inlay shows one hundred eight symbols in all.",
+      "scene": {
+        "kind": "real",
+        "src": "1042-this-buddha-s-feet-are-mother-of-pearl-2.jpg",
+        "fit": "card",
+        "label": "Mother of pearl, another temple",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "White elephants and lotus flowers are among them.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "White elephants and lotus"
+      }
+    },
+    {
+      "text": "Visitors leave offerings in 108 bowls along the wall.",
+      "say": "Visitors leave offerings in one hundred eight bowls along the wall.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "rose",
+        "label": "Offerings, bowl by bowl",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "So the statue is gold on top and mother of pearl underfoot.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Gold above, inlay below",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "This Buddha's feet are mother of pearl. In Bangkok, a Buddha lies stretched out, 46 meters long. It is about fifteen meters high. Under its shine it is plaster built around a brick core. The whole surface is finished in shining gold leaf. But the soles of its feet are inlaid with mother of pearl. The pearly inlay shows 108 symbols in all. White elephants and lotus flowers are among them. Visitors leave offerings in 108 bowls along the wall. So the statue is gold on top and mother of pearl underfoot. Photo: Jorge Láscar from Australia, CC BY 2.0.",
+    "hashtags": [
+      "#watpho",
+      "#bangkok",
+      "#motherofpearl",
+      "#jewelrystory",
+      "#thailand"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wat_Pho",
+    "https://www.lonelyplanet.com/points-of-interest/wat-pho/1148214",
+    "https://www.ebsco.com/research-starters/social-sciences-and-humanities/wat-pho",
+    "https://mcid.mcah.columbia.edu/node/240115"
+  ],
+  "images": [
+    {
+      "src": "1042-this-buddha-s-feet-are-mother-of-pearl-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Jorge Láscar from Australia",
+      "page": "https://commons.wikimedia.org/wiki/File:Lascar_Gold_plated_Reclining_Buddha_(46_meters_long_and_15_meters_high)_-_Wat_Pho_(4509721442).jpg",
+      "credit": "Photo: Jorge Láscar from Australia, CC BY 2.0"
+    },
+    {
+      "src": "1042-this-buddha-s-feet-are-mother-of-pearl-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Welcome to Thailand",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_Wat_Pho_3.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1042-this-buddha-s-feet-are-mother-of-pearl-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "มัทนา",
+      "page": "https://commons.wikimedia.org/wiki/File:Bangkok_wat_ratchabopit_012.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

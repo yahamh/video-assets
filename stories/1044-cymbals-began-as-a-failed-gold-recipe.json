@@ -1,0 +1,169 @@
+{
+  "id": "1044-cymbals-began-as-a-failed-gold-recipe",
+  "number": 1044,
+  "title": "Cymbals began as a failed gold recipe",
+  "style": "gouache",
+  "topic": "zildjian cymbals began as failed gold recipe constantinople avedis armenian alchemist copper tin alloy sultan court cymbals zildjian means cymbal maker secret recipe four hundred years gene krupa",
+  "music": "music-1044.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Cymbals began as a failed gold recipe.",
+    "gold": [
+      "Cymbals",
+      "gold"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Cymbals began as a failed gold recipe.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The Zildjian family says it all began in Constantinople.",
+      "scene": {
+        "kind": "real",
+        "src": "1044-cymbals-began-as-a-failed-gold-recipe-0.jpg",
+        "fit": "card",
+        "label": "An Ottoman band, Istanbul, 1917",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "An Armenian metalworker named Avedis was an alchemist.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "An alchemist at work",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "He was trying to make gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "rose",
+        "label": "A search for gold",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Instead he got a mix of copper and tin that rang.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Copper and tin that rang",
+        "stones": 9
+      }
+    },
+    {
+      "text": "The Sultan then let him make cymbals for the court.",
+      "scene": {
+        "kind": "real",
+        "src": "1044-cymbals-began-as-a-failed-gold-recipe-1.jpg",
+        "fit": "card",
+        "label": "Turkey's Mehter band, 2022",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His surname, Zildjian, means cymbal maker.",
+      "scene": {
+        "kind": "real",
+        "src": "1044-cymbals-began-as-a-failed-gold-recipe-2.jpg",
+        "fit": "card",
+        "label": "A Zildjian cymbal",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The family has kept its recipe secret for over four hundred years.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A recipe kept secret",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Jazz drummer Gene Krupa helped shape the cymbals of the jazz age.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Gene Krupa's jazz age"
+      }
+    },
+    {
+      "text": "So a recipe for gold still rings in music today.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "A recipe that still rings",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Cymbals began as a failed gold recipe. The Zildjian family says it all began in Constantinople. An Armenian metalworker named Avedis was an alchemist. He was trying to make gold. Instead he got a mix of copper and tin that rang. The Sultan then let him make cymbals for the court. His surname, Zildjian, means cymbal maker. The family has kept its recipe secret for over four hundred years. Jazz drummer Gene Krupa helped shape the cymbals of the jazz age. So a recipe for gold still rings in music today.",
+    "hashtags": [
+      "#zildjian",
+      "#cymbals",
+      "#alchemy",
+      "#jewelrystory",
+      "#music"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Zildjian",
+    "https://www.npr.org/transcripts/nx-s1-5220127",
+    "https://www.openculture.com/2018/08/zildjian-cymbals-created-alchemist-ottoman-empire-1618.html",
+    "https://www.smithsonianmag.com/videos/how-zildjian-cymbals-made-it-from-the-ottoman/"
+  ],
+  "images": [
+    {
+      "src": "1044-cymbals-began-as-a-failed-gold-recipe-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "unknown ottoman",
+      "page": "https://commons.wikimedia.org/wiki/File:Mehter_1917.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1044-cymbals-began-as-a-failed-gold-recipe-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "U.S. Army photo by Spc. Devin Klecan",
+      "page": "https://commons.wikimedia.org/wiki/File:Turkish_Mehter_Ottoman_Military_Band_Plays_at_MSPO_2022_Trade_Show_(7414212).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1044-cymbals-began-as-a-failed-gold-recipe-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Dooba at Danish Wikipedia",
+      "page": "https://commons.wikimedia.org/wiki/File:Zildjiancymbal.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

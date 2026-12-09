@@ -1,0 +1,194 @@
+{
+  "id": "1043-a-potato-field-hid-this-chalice",
+  "number": 1043,
+  "title": "A potato field hid this chalice",
+  "style": "deco",
+  "topic": "ardagh chalice 1868 limerick potato field eighth century silver gold filigree glass enamel studs rock crystal 354 pieces apostles names national museum of ireland dublin",
+  "music": "music-1043.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "emerald",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A potato field hid this chalice.",
+    "gold": [
+      "potato",
+      "chalice."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A potato field hid this chalice.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1868, digging in a Limerick potato field hit treasure.",
+      "say": "In eighteen sixty eight, digging in a Limerick potato field hit treasure.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Digging turned up treasure",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Among the finds was a chalice made of silver and gold.",
+      "scene": {
+        "kind": "real",
+        "src": "1043-a-potato-field-hid-this-chalice-0.jpg",
+        "fit": "card",
+        "label": "A replica of the chalice",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was made in the eighth century.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Made in the 700s",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Gold filigree panels circle its silver bowl.",
+      "scene": {
+        "kind": "real",
+        "src": "1043-a-potato-field-hid-this-chalice-1.jpg",
+        "fit": "card",
+        "label": "Gold filigree round the bowl",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Studs of glass and enamel add splashes of color.",
+      "scene": {
+        "kind": "real",
+        "src": "1043-a-potato-field-hid-this-chalice-2.jpg",
+        "fit": "card",
+        "label": "Glass and enamel studs",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A polished rock crystal sits under its foot.",
+      "scene": {
+        "kind": "real",
+        "src": "1043-a-potato-field-hid-this-chalice-3.jpg",
+        "fit": "card",
+        "label": "The replica's foot, from below",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Altogether, more than 350 separate pieces make it up.",
+      "say": "Altogether, more than three hundred fifty separate pieces make it up.",
+      "scene": {
+        "kind": "real",
+        "src": "1043-a-potato-field-hid-this-chalice-4.jpg",
+        "fit": "card",
+        "label": "The replica, from the side",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Letters engraved around it spell the names of the apostles.",
+      "scene": {
+        "kind": "real",
+        "src": "1043-a-potato-field-hid-this-chalice-5.jpg",
+        "fit": "card",
+        "label": "The replica, from above",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Today it rests in the National Museum of Ireland in Dublin.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "On show in Dublin",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A potato field hid this chalice. In 1868, digging in a Limerick potato field hit treasure. Among the finds was a chalice made of silver and gold. It was made in the eighth century. Gold filigree panels circle its silver bowl. Studs of glass and enamel add splashes of color. A polished rock crystal sits under its foot. Altogether, more than 350 separate pieces make it up. Letters engraved around it spell the names of the apostles. Today it rests in the National Museum of Ireland in Dublin.",
+    "hashtags": [
+      "#ardaghchalice",
+      "#ireland",
+      "#filigree",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.britannica.com/topic/Ardagh-Chalice",
+    "https://www.museum.ie/en-IE/Museums/Archaeology/Engage-And-Learn/For-Young-People/Things-to-See-Do/The-Ardagh-Chalice",
+    "https://www.irishtimes.com/news/environment/a-history-of-ireland-in-100-objects-ardagh-chalice-eighth-century-1.596332",
+    "https://www.worldhistory.org/Ardagh_Chalice/"
+  ],
+  "images": [
+    {
+      "src": "1043-a-potato-field-hid-this-chalice-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Ardagh_Chalice_MET_tem07658s1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1043-a-potato-field-hid-this-chalice-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Ardagh_Chalice_MET_sf07-65-8s2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1043-a-potato-field-hid-this-chalice-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Ardagh_Chalice_MET_tem07658s2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1043-a-potato-field-hid-this-chalice-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Ardagh_Chalice_MET_sf07-65-8s5.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1043-a-potato-field-hid-this-chalice-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Ardagh_Chalice_MET_sf07-65-8s1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1043-a-potato-field-hid-this-chalice-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Ardagh_Chalice_MET_tem07658s3.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

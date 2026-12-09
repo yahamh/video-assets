@@ -1,0 +1,171 @@
+{
+  "id": "1039-this-royal-jeweler-began-as-peddlers",
+  "number": 1039,
+  "title": "This royal jeweler began as peddlers",
+  "style": "jewelbox",
+  "topic": "mellerio dits meller rue de la paix paris oldest jeweler peddlers northern italy village marie de medici 1613 royal privilege marie antoinette bracelet family owned queens",
+  "music": "music-1039.wav",
+  "piece": {
+    "piece": "bracelet",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "This royal jeweler began as peddlers.",
+    "gold": [
+      "jeweler",
+      "peddlers."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This royal jeweler began as peddlers.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Mellerio is a jeweler on the rue de la Paix in Paris.",
+      "scene": {
+        "kind": "real",
+        "src": "1039-this-royal-jeweler-began-as-peddlers-0.jpg",
+        "fit": "card",
+        "label": "Rue de la Paix, Paris, 1932",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its family came from a village in northern Italy.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "From a village in Italy",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The first Mellerios were peddlers who sold small items.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "rose",
+        "label": "Small items, door to door",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In 1613, regent Marie de' Medici gave them a royal privilege.",
+      "say": "In sixteen thirteen, regent Marie de' Medici gave them a royal privilege.",
+      "scene": {
+        "kind": "real",
+        "src": "1039-this-royal-jeweler-began-as-peddlers-1.jpg",
+        "fit": "card",
+        "label": "Marie de' Medici, 1613",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It let them trade jewelry across the whole kingdom.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Trade across the kingdom"
+      }
+    },
+    {
+      "text": "Marie Antoinette reportedly bought a Mellerio bracelet in 1780.",
+      "say": "Marie Antoinette reportedly bought a Mellerio bracelet in seventeen eighty.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A royal purchase, reportedly",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Through all those centuries, the business stayed in the family.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "rose",
+        "label": "Centuries in one family",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It is still family owned today.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Still family owned",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "So a family of peddlers became jewelers to queens.",
+      "scene": {
+        "kind": "real",
+        "src": "1039-this-royal-jeweler-began-as-peddlers-2.jpg",
+        "fit": "card",
+        "label": "Marie de' Medici, the queen",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This royal jeweler began as peddlers. Mellerio is a jeweler on the rue de la Paix in Paris. Its family came from a village in northern Italy. The first Mellerios were peddlers who sold small items. In 1613, regent Marie de' Medici gave them a royal privilege. It let them trade jewelry across the whole kingdom. Marie Antoinette reportedly bought a Mellerio bracelet in 1780. Through all those centuries, the business stayed in the family. It is still family owned today. So a family of peddlers became jewelers to queens.",
+    "hashtags": [
+      "#mellerio",
+      "#paris",
+      "#jewelers",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.sothebys.com/en/articles/house-of-mellerio-jeweler-to-queens",
+    "https://rapaport.com/magazine-article/links-in-a-chain/",
+    "https://www.cijintl.com/highlights/mellerio-celebrates-its-400th-anniversary.html",
+    "https://www.jckonline.com/editorial-article/a-visit-to-mellerio-dits-meller-the-oldest-jeweler-in-the-world/"
+  ],
+  "images": [
+    {
+      "src": "1039-this-royal-jeweler-began-as-peddlers-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Agence de presse Meurisse",
+      "page": "https://commons.wikimedia.org/wiki/File:Sainte-Catherine_R_de_la_Paix_Meurisse_1932b.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1039-this-royal-jeweler-began-as-peddlers-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Frans Pourbus the Younger",
+      "page": "https://commons.wikimedia.org/wiki/File:Frans_Pourbus_(II)_-_Portrait_of_Marie_de_Médicis_-_WGA18242.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1039-this-royal-jeweler-began-as-peddlers-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "After Anthony van Dyck",
+      "page": "https://commons.wikimedia.org/wiki/File:Marie_de_Médicis_-_Antoine_van_Dyck.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

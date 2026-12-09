@@ -1,0 +1,176 @@
+{
+  "id": "1037-kyoto-s-silver-pavilion-has-no-silver",
+  "number": 1037,
+  "title": "Kyoto's Silver Pavilion has no silver",
+  "style": "deco",
+  "topic": "kyoto silver pavilion ginkakuji no silver yoshimasa retirement home golden pavilion gold foil silver foil never added money ran out lacquer moonlight silver glow temple",
+  "music": "music-1037.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Kyoto's Silver Pavilion has no silver.",
+    "gold": [
+      "Silver",
+      "silver."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Kyoto's Silver Pavilion has no silver.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A shogun named Ashikaga Yoshimasa built it as his retirement home.",
+      "scene": {
+        "kind": "real",
+        "src": "1037-kyoto-s-silver-pavilion-has-no-silver-0.jpg",
+        "fit": "card",
+        "label": "Ashikaga Yoshimasa, 1400s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Across the city, the Golden Pavilion really is covered in gold foil.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Gold foil, across the city",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The plan was to cover this temple in silver foil too.",
+      "scene": {
+        "kind": "real",
+        "src": "1037-kyoto-s-silver-pavilion-has-no-silver-1.jpg",
+        "fit": "card",
+        "label": "The pavilion, about 1900",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That silver foil was never added to the building.",
+      "scene": {
+        "kind": "real",
+        "src": "1037-kyoto-s-silver-pavilion-has-no-silver-2.jpg",
+        "fit": "card",
+        "label": "The garden, about 1900",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Money or time ran out, so the story goes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Money or time ran out",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Some say the name comes from moonlight on its lacquered exterior.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "rose",
+        "label": "Moonlight on lacquer"
+      }
+    },
+    {
+      "text": "In Japanese the temple is called Ginkakuji, which means silver pavilion.",
+      "scene": {
+        "kind": "real",
+        "src": "1037-kyoto-s-silver-pavilion-has-no-silver-3.jpg",
+        "fit": "card",
+        "label": "The pavilion today",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a temple named for silver has never worn any.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Named for silver, never clad",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Its silver glow, some say, belongs to the moon.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "A glow that belongs to the moon",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "Kyoto's Silver Pavilion has no silver. A shogun named Ashikaga Yoshimasa built it as his retirement home. Across the city, the Golden Pavilion really is covered in gold foil. The plan was to cover this temple in silver foil too. That silver foil was never added to the building. Money or time ran out, so the story goes. Some say the name comes from moonlight on its lacquered exterior. In Japanese the temple is called Ginkakuji, which means silver pavilion. So a temple named for silver has never worn any. Its silver glow, some say, belongs to the moon.",
+    "hashtags": [
+      "#kyoto",
+      "#ginkakuji",
+      "#silver",
+      "#jewelrystory",
+      "#japan"
+    ]
+  },
+  "sources": [
+    "https://www.britannica.com/place/Silver-Pavilion",
+    "https://www.japan.travel/en/spot/1170/",
+    "https://www.jrailpass.com/blog/ginkakuji-silver-pavillion",
+    "https://www.inkl.com/news/secrets-of-kyoto-all-that-glitters-isn-t-ginkaku"
+  ],
+  "images": [
+    {
+      "src": "1037-kyoto-s-silver-pavilion-has-no-silver-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Attributed to Tosa Mitsunobu",
+      "page": "https://commons.wikimedia.org/wiki/File:Ashikaga_Yoshimasa.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1037-kyoto-s-silver-pavilion-has-no-silver-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rijksmuseum",
+      "page": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Zilveren_Paviljoen_Tempel_aan_een_vijver_in_de_Ginkaku-ji_tuin_in_Kyoto,_Japan,_RP-F-2003-147-79.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1037-kyoto-s-silver-pavilion-has-no-silver-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rijksmuseum",
+      "page": "https://commons.wikimedia.org/wiki/File:Bomen,_paviljoen_en_stenen_in_de_Ginkakuji-tuin_in_Kyoto_Ginkakuji_Garden,_Kioto._(titel_op_object),_RP-F-F01206-AO.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1037-kyoto-s-silver-pavilion-has-no-silver-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "DimiTalen",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_Ginshadan,_Kogetsudai_and_the_Silver_Pavilion,_Ginkaku-ji,_Kyoto,_2016.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "1040-silver-lay-around-like-cannonballs",
+  "number": 1040,
+  "title": "Silver lay around like cannonballs",
+  "style": "deco",
+  "topic": "cobalt ontario silver rush 1903 railway timber men glittering rocks lake geologist cannonballs native silver silver sidewalk blacksmith hammer fox legend boom town",
+  "music": "music-1040.wav",
+  "piece": {
+    "piece": "necklace",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Silver lay around like cannonballs.",
+    "gold": [
+      "Silver",
+      "cannonballs."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Silver lay around like cannonballs.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1903, men cutting timber for a railway found silver.",
+      "say": "In nineteen oh three, men cutting timber for a railway found silver.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "A railway crew's find",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Glittering rocks lay along the shore of a lake in Ontario.",
+      "scene": {
+        "kind": "real",
+        "src": "1040-silver-lay-around-like-cannonballs-0.jpg",
+        "fit": "card",
+        "label": "A native silver specimen",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A government geologist said silver lumps lay about like cannonballs.",
+      "scene": {
+        "kind": "real",
+        "src": "1040-silver-lay-around-like-cannonballs-1.jpg",
+        "fit": "card",
+        "label": "Silver on quartz, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Much of the silver was native, nearly pure metal in the rock.",
+      "scene": {
+        "kind": "real",
+        "src": "1040-silver-lay-around-like-cannonballs-2.jpg",
+        "fit": "card",
+        "label": "Silver in a quartz matrix",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One smooth vein earned the nickname Silver Sidewalk.",
+      "scene": {
+        "kind": "real",
+        "src": "1040-silver-lay-around-like-cannonballs-3.jpg",
+        "fit": "card",
+        "label": "Inside a Cobalt silver mine",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A legend says a blacksmith's thrown hammer found even more silver.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "A thrown hammer, says legend",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "He was supposedly aiming at a fox.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "Aimed at a fox, says legend",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Most likely that tale is untrue, but the silver boom was real.",
+      "scene": {
+        "kind": "real",
+        "src": "1040-silver-lay-around-like-cannonballs-4.jpg",
+        "fit": "card",
+        "label": "Milling ore at Cobalt, 1911",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a boom town grew up around those glittering rocks.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A boom town grows up",
+        "cut": "round"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Silver lay around like cannonballs. In 1903, men cutting timber for a railway found silver. Glittering rocks lay along the shore of a lake in Ontario. A government geologist said silver lumps lay about like cannonballs. Much of the silver was native, nearly pure metal in the rock. One smooth vein earned the nickname Silver Sidewalk. A legend says a blacksmith's thrown hammer found even more silver. He was supposedly aiming at a fox. Most likely that tale is untrue, but the silver boom was real. So a boom town grew up around those glittering rocks.",
+    "hashtags": [
+      "#cobalt",
+      "#ontario",
+      "#silver",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://cobalt.ca/visitors/history/",
+    "https://en.wikipedia.org/wiki/Cobalt_silver_rush",
+    "https://magazine.cim.org/en/in-search/canadas-forgotten-silver-boomtown/",
+    "https://mysteriesofcanada.com/ontario/cobalt-fox-hammer"
+  ],
+  "images": [
+    {
+      "src": "1040-silver-lay-around-like-cannonballs-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Darla Sondrol",
+      "page": "https://commons.wikimedia.org/wiki/File:Native_silver_(GeoDIL_number_-_852).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1040-silver-lay-around-like-cannonballs-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Darla Sondrol",
+      "page": "https://commons.wikimedia.org/wiki/File:Native_silver_(GeoDIL_number_-_891).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1040-silver-lay-around-like-cannonballs-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Darla Sondrol",
+      "page": "https://commons.wikimedia.org/wiki/File:Native_silver_(GeoDIL_number_-_883).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1040-silver-lay-around-like-cannonballs-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_a_Cobalt_silver_mine.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1040-silver-lay-around-like-cannonballs-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Arthur Augustus Cole",
+      "page": "https://commons.wikimedia.org/wiki/File:Milling_ore,_Buffalo_Mine,_Cobalt_(HS85-10-23704).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

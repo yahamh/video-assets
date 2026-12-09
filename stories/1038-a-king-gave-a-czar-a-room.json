@@ -1,0 +1,169 @@
+{
+  "id": "1038-a-king-gave-a-czar-a-room",
+  "number": 1038,
+  "title": "A king gave a czar a room",
+  "style": "gouache",
+  "topic": "amber room king of prussia frederick william gift peter the great schluter wolfram 1701 1716 grenadiers lost in war copy 1979 six tons baltic amber opened 2003 saint petersburg 300th anniversary catherine palace",
+  "music": "music-1038.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "citrine",
+    "cut": "emerald",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A king gave a czar a room.",
+    "gold": [
+      "king",
+      "room."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A king gave a czar a room.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It was a whole room covered in Baltic amber.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Covered, floor to ceiling",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Sculptor Andreas Schluter designed it for Prussia's first king.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "rose",
+        "label": "A sculptor's design",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Danish craftsman Gottfried Wolfram built it, starting in 1701.",
+      "say": "Danish craftsman Gottfried Wolfram built it, starting in seventeen oh one.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Built by Wolfram, from 1701",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "In 1716, King Frederick William gave it to Peter the Great.",
+      "say": "In seventeen sixteen, King Frederick William gave it to Peter the Great.",
+      "scene": {
+        "kind": "real",
+        "src": "1038-a-king-gave-a-czar-a-room-0.jpg",
+        "fit": "card",
+        "label": "Peter the Great, 1690s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Some say Prussia got very tall soldiers in return.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Tall soldiers, some say",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Russian craftsmen began a copy of the room in 1979.",
+      "say": "Russian craftsmen began a copy of the room in nineteen seventy nine.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "rose",
+        "label": "A copy begins, 1979",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "It took nearly twenty five years and about six tons of amber.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Six tons of amber",
+        "stones": 9
+      }
+    },
+    {
+      "text": "It opened in 2003, for St. Petersburg's 300th birthday.",
+      "say": "It opened in two thousand three, for St. Petersburg's three hundredth birthday.",
+      "scene": {
+        "kind": "real",
+        "src": "1038-a-king-gave-a-czar-a-room-1.jpg",
+        "fit": "card",
+        "label": "Peter, who founded the city",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So Baltic amber glows in that room again.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "The room glows again",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A king gave a czar a room. It was a whole room covered in Baltic amber. Sculptor Andreas Schluter designed it for Prussia's first king. Danish craftsman Gottfried Wolfram built it, starting in 1701. In 1716, King Frederick William gave it to Peter the Great. Some say Prussia got very tall soldiers in return. Russian craftsmen began a copy of the room in 1979. It took nearly twenty five years and about six tons of amber. It opened in 2003, for St. Petersburg's 300th birthday. So Baltic amber glows in that room again.",
+    "hashtags": [
+      "#amberroom",
+      "#amber",
+      "#stpetersburg",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.smithsonianmag.com/history/a-brief-history-of-the-amber-room-160940121/",
+    "https://www.gia.edu/articles/winter-2018-history-and-reconstruction-of-amber-room",
+    "https://www.irishtimes.com/news/recrafted-amber-room-greets-world-leaders-1.360915",
+    "https://www.npr.org/2003/05/30/1280811/st-petersburgs-amber-room-recreated"
+  ],
+  "images": [
+    {
+      "src": "1038-a-king-gave-a-czar-a-room-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Pieter van der Werff",
+      "page": "https://commons.wikimedia.org/wiki/File:Pieter_van_der_Werff_-_Portrait_of_Peter_the_Great_-_WGA25542.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1038-a-king-gave-a-czar-a-room-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Peter_the_Great_SPMZ.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
