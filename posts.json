@@ -2041,7 +2041,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2225528544696196",
+      "instagram": "https://www.instagram.com/reel/DgvHvSNPxjB/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7717358183462751540"
+    }
   },
   "103-pearls-rarely-start-with-sand": {
     "at": "2026-11-12T23:00:00Z",
@@ -2067,14 +2073,24 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1087724447619220",
+      "instagram": "https://www.instagram.com/reel/DgvLgASPWY-/",
+      "youtube": "https://www.youtube.com/watch?v=-nt6ZODZypc"
+    }
   },
   "1031-liberace-owned-a-fifty-pound-rhinestone": {
     "at": "2026-12-09T18:30:00Z",
     "zernio_id": "6b18900d457fae9d01cfbaaa",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgvOoZkpQkl/"
+    }
   },
   "1032-elizabeth-wore-a-pelican-on-her-chest": {
     "at": "2026-12-09T19:00:00Z",
@@ -2083,7 +2099,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1358640249648173",
+      "instagram": "https://www.instagram.com/reel/DgvSVJgo9qX/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7717381992953974036"
+    }
   },
   "1033-the-oyster-saying-began-as-a-threat": {
     "at": "2026-12-09T19:30:00Z",
@@ -2091,14 +2113,23 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1911872079950291",
+      "instagram": "https://www.instagram.com/reel/DgvViIdhpg4/"
+    }
   },
   "1034-this-new-york-roof-wears-gold": {
     "at": "2026-12-09T20:00:00Z",
     "zernio_id": "6b18901ce548cfb4258cef67",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgvZGHWi75d/"
+    }
   },
   "1035-a-state-picked-its-own-jewelry": {
     "at": "2026-12-09T20:30:00Z",
@@ -2108,7 +2139,14 @@
       "instagram",
       "tiktok",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1140918065486115",
+      "instagram": "https://www.instagram.com/reel/DgvcWuRB9DX/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7717404594992614677",
+      "youtube": "https://www.youtube.com/watch?v=x4blQZJhoIM"
+    }
   },
   "1036-this-charm-hides-a-photograph": {
     "at": "2026-12-09T21:00:00Z",
@@ -2116,7 +2154,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1460957892862762",
+      "instagram": "https://www.instagram.com/reel/Dgvf8XZqwqS/"
+    }
   },
   "1037-kyoto-s-silver-pavilion-has-no-silver": {
     "at": "2026-12-09T21:30:00Z",
@@ -2124,7 +2167,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2174324833184033",
+      "instagram": "https://www.instagram.com/reel/DgvjTZxoZtG/"
+    }
   },
   "1038-a-king-gave-a-czar-a-room": {
     "at": "2026-12-09T22:00:00Z",
@@ -15319,6 +15367,13 @@
   "lesson-053-trillion-cut": {
     "at": "2026-12-15T16:00:00Z",
     "zernio_id": "6b187ec56ef79b36c8633d9c",
+    "platforms": [
+      "youtube"
+    ]
+  },
+  "lesson-054-heart-cut": {
+    "at": "2026-12-16T16:00:00Z",
+    "zernio_id": "6b19cf8bf253ed917cc97971",
     "platforms": [
       "youtube"
     ]
