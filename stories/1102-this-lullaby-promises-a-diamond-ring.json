@@ -1,0 +1,185 @@
+{
+  "id": "1102-this-lullaby-promises-a-diamond-ring",
+  "number": 1102,
+  "title": "This lullaby promises a diamond ring",
+  "style": "jewelbox",
+  "topic": "hush little baby lullaby diamond ring mockingbird looking glass traditional american south cecil sharp 1918 virginia folk song author unknown",
+  "music": "music-1102.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "This lullaby promises a diamond ring.",
+    "gold": [
+      "lullaby",
+      "diamond"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This lullaby promises a diamond ring.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Nobody knows who wrote Hush, Little Baby.",
+      "scene": {
+        "kind": "real",
+        "src": "1102-this-lullaby-promises-a-diamond-ring-0.jpg",
+        "fit": "card",
+        "label": "A mother and her baby",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It is a traditional lullaby, thought to come from the American South.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "A traditional lullaby"
+      }
+    },
+    {
+      "text": "In 1918, folklorist Cecil Sharp wrote down a version in Virginia.",
+      "say": "In nineteen eighteen, folklorist Cecil Sharp wrote down a version in Virginia.",
+      "scene": {
+        "kind": "real",
+        "src": "1102-this-lullaby-promises-a-diamond-ring-1.jpg",
+        "fit": "card",
+        "label": "Folklorist Cecil Sharp, 1916",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The song is a chain of promises to a baby.",
+      "scene": {
+        "kind": "real",
+        "src": "1102-this-lullaby-promises-a-diamond-ring-2.jpg",
+        "fit": "card",
+        "label": "Sharp's notes on another folk song",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "First comes a mockingbird.",
+      "scene": {
+        "kind": "real",
+        "src": "1102-this-lullaby-promises-a-diamond-ring-3.jpg",
+        "fit": "card",
+        "label": "A Mountain Mocking Bird, by Audubon",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "If it will not sing, the next gift is a diamond ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Next, a diamond gift",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "If the diamond ring turns to brass, a looking glass comes next.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Then a looking glass",
+        "stones": 9
+      }
+    },
+    {
+      "text": "The promises keep going, one gift after another.",
+      "scene": {
+        "kind": "real",
+        "src": "1102-this-lullaby-promises-a-diamond-ring-4.jpg",
+        "fit": "card",
+        "label": "A mother and her happy baby",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a diamond ring is only the second promise in the song.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "The second promise",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This lullaby promises a diamond ring. Nobody knows who wrote Hush, Little Baby. It is a traditional lullaby, thought to come from the American South. In 1918, folklorist Cecil Sharp wrote down a version in Virginia. The song is a chain of promises to a baby. First comes a mockingbird. If it will not sing, the next gift is a diamond ring. If the diamond ring turns to brass, a looking glass comes next. The promises keep going, one gift after another. So a diamond ring is only the second promise in the song.",
+    "hashtags": [
+      "#hushlittlebaby",
+      "#lullaby",
+      "#diamondring",
+      "#jewelrystory",
+      "#folksong"
+    ]
+  },
+  "sources": [
+    "https://americansongwriter.com/who-wrote-the-traditional-lullaby-hush-little-baby",
+    "https://www.classical-music.com/articles/hush-little-baby-lyrics",
+    "https://www.mainlynorfolk.info/steeleye.span/songs/hushlittlebaby.html",
+    "https://folklore.usc.edu/?p=61890"
+  ],
+  "images": [
+    {
+      "src": "1102-this-lullaby-promises-a-diamond-ring-0.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "State Library of Queensland, Australia",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mrs._Gertrude_Steindl_and_baby,_ca.1900_(4585009947).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1102-this-lullaby-promises-a-diamond-ring-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Cecil_James_Sharp_(1916,_full).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1102-this-lullaby-promises-a-diamond-ring-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Cecil Sharp died 1924",
+      "page": "https://commons.wikimedia.org/wiki/File:Six_Pretty_Maidens_in_1904_from_Emma_Overd_by_Cecil_Sharp.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1102-this-lullaby-promises-a-diamond-ring-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Robert Havell after John James Audubon",
+      "page": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon,_Mountain_Mocking-bird_and_Varied_Thrush,_1837,_NGA_32510.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1102-this-lullaby-promises-a-diamond-ring-4.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "State Library of Queensland, Australia",
+      "page": "https://commons.wikimedia.org/wiki/File:Mother_and_baby_Mrs_W._B._G._Johnson_and_her_happy_baby_(4583235816).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

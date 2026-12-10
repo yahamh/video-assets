@@ -1,0 +1,178 @@
+{
+  "id": "1104-cars-clean-their-exhaust-with-platinum",
+  "number": 1104,
+  "title": "Cars clean their exhaust with platinum",
+  "style": "gouache",
+  "topic": "catalytic converter platinum palladium rhodium coating exhaust eugene houdry 1950s model year 1975 clean air act science history institute",
+  "music": "music-1104.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Cars clean their exhaust with platinum.",
+    "gold": [
+      "exhaust",
+      "platinum."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Cars clean their exhaust with platinum.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Your car's catalytic converter is coated with precious metals.",
+      "scene": {
+        "kind": "real",
+        "src": "1104-cars-clean-their-exhaust-with-platinum-0.jpg",
+        "fit": "card",
+        "label": "Inside a catalytic converter",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The coating is usually platinum, says the Science History Institute.",
+      "scene": {
+        "kind": "real",
+        "src": "1104-cars-clean-their-exhaust-with-platinum-1.jpg",
+        "fit": "card",
+        "label": "A platinum mineral sample",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Palladium and rhodium often share the job.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Palladium and rhodium",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Those metals turn harmful exhaust gases into cleaner ones.",
+      "scene": {
+        "kind": "real",
+        "src": "1104-cars-clean-their-exhaust-with-platinum-2.jpg",
+        "fit": "card",
+        "label": "A Los Angeles air plan",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "French engineer Eugene Houdry began this work in the 1950s.",
+      "say": "French engineer Eugene Houdry began this work in the nineteen fifties.",
+      "scene": {
+        "kind": "real",
+        "src": "1104-cars-clean-their-exhaust-with-platinum-3.jpg",
+        "fit": "card",
+        "label": "Eugene Houdry's citizenship papers",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The U.S. required them starting with model year 1975.",
+      "say": "The U S required them starting with model year nineteen seventy five.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Required from model year 1975"
+      }
+    },
+    {
+      "text": "Platinum and palladium are also jewelry metals.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Jewelry metals",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The metal in a ring now helps clean city air.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Cleaner city air",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "So jewelry metal rides along under almost every car.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Under almost every car",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Cars clean their exhaust with platinum. Your car's catalytic converter is coated with precious metals. The coating is usually platinum, says the Science History Institute. Palladium and rhodium often share the job. Those metals turn harmful exhaust gases into cleaner ones. French engineer Eugene Houdry began this work in the 1950s. The U.S. required them starting with model year 1975. Platinum and palladium are also jewelry metals. The metal in a ring now helps clean city air. So jewelry metal rides along under almost every car.",
+    "hashtags": [
+      "#platinum",
+      "#catalyticconverter",
+      "#cars",
+      "#jewelrystory",
+      "#preciousmetals"
+    ]
+  },
+  "sources": [
+    "https://sciencehistory.org/stories/magazine/clean-machine/",
+    "https://www.ebsco.com/research-starters/environmental-sciences/catalytic-converters",
+    "https://www.sciencehistory.org/historical-profile/eugene-houdry",
+    "https://www.environmentandsociety.org/tools/keywords/houdrys-catalytic-converter"
+  ],
+  "images": [
+    {
+      "src": "1104-cars-clean-their-exhaust-with-platinum-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Cyrogigabyte",
+      "page": "https://commons.wikimedia.org/wiki/File:Catalytic_Converter_Interior.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1104-cars-clean-their-exhaust-with-platinum-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Darla Sondrol",
+      "page": "https://commons.wikimedia.org/wiki/File:Platinum_(GeoDIL_number_-_869).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1104-cars-clean-their-exhaust-with-platinum-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Los Angeles Chamber of Commerce",
+      "page": "https://commons.wikimedia.org/wiki/File:An_Area-Wide_Plan_of_Action_to_Eliminate_Air_Pollution_-_DPLA_-_c3401e5db79494af2bb645cf67535de9_(page_1).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1104-cars-clean-their-exhaust-with-platinum-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "United States. District Court (Pennsylvania : Eastern District)",
+      "page": "https://commons.wikimedia.org/wiki/File:Eugene_Houdry_certificate_of_naturalization_-_DPLA_-_46aefc5f69c0243929858cd7f7c81e8a_(page_1).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

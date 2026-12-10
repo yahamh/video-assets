@@ -1,0 +1,193 @@
+{
+  "id": "1101-some-tudor-babies-got-silver-spoons",
+  "number": 1101,
+  "title": "Some Tudor babies got silver spoons",
+  "style": "gouache",
+  "topic": "apostle spoons silver christening gift godparent tudor born with a silver spoon henry viii shakespeare cranmer elizabeth you'd spare your spoons folger",
+  "music": "music-1101.wav",
+  "piece": {
+    "piece": "necklace",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Some Tudor babies got silver spoons.",
+    "gold": [
+      "silver",
+      "spoons."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Some Tudor babies got silver spoons.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "That may be where \"born with a silver spoon\" comes from.",
+      "say": "That may be where, born with a silver spoon, comes from.",
+      "scene": {
+        "kind": "real",
+        "src": "1101-some-tudor-babies-got-silver-spoons-0.jpg",
+        "fit": "card",
+        "label": "An apostle spoon",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "At a christening, a wealthy godparent often gave a silver spoon.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A christening gift",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The handle ended in a tiny figure of an apostle.",
+      "scene": {
+        "kind": "real",
+        "src": "1101-some-tudor-babies-got-silver-spoons-1.jpg",
+        "fit": "card",
+        "label": "The apostle on the handle",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Some godparents gave a whole set, others just one spoon.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Sometimes a whole set"
+      }
+    },
+    {
+      "text": "Shakespeare's Henry VIII has a christening for baby Elizabeth.",
+      "say": "Shakespeare's Henry the Eighth has a christening for baby Elizabeth.",
+      "scene": {
+        "kind": "real",
+        "src": "1101-some-tudor-babies-got-silver-spoons-2.jpg",
+        "fit": "card",
+        "label": "King Henry VIII",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The king asks Cranmer to be godfather, and he hesitates.",
+      "scene": {
+        "kind": "real",
+        "src": "1101-some-tudor-babies-got-silver-spoons-3.jpg",
+        "fit": "card",
+        "label": "Another apostle spoon",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The king teases him, \"You'd spare your spoons.\"",
+      "say": "The king teases him, you'd spare your spoons.",
+      "scene": {
+        "kind": "real",
+        "src": "1101-some-tudor-babies-got-silver-spoons-4.jpg",
+        "fit": "card",
+        "label": "Henry VIII, by Hans Holbein",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Museums still keep apostle spoons about five hundred years old.",
+      "scene": {
+        "kind": "real",
+        "src": "1101-some-tudor-babies-got-silver-spoons-5.jpg",
+        "fit": "card",
+        "label": "An apostle spoon, in a museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a christening gift may hide inside a saying we still use.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A saying we still use",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Some Tudor babies got silver spoons. That may be where \"born with a silver spoon\" comes from. At a christening, a wealthy godparent often gave a silver spoon. The handle ended in a tiny figure of an apostle. Some godparents gave a whole set, others just one spoon. Shakespeare's Henry VIII has a christening for baby Elizabeth. The king asks Cranmer to be godfather, and he hesitates. The king teases him, \"You'd spare your spoons.\" Museums still keep apostle spoons about five hundred years old. So a christening gift may hide inside a saying we still use.",
+    "hashtags": [
+      "#silverspoon",
+      "#apostlespoons",
+      "#tudor",
+      "#jewelrystory",
+      "#silver"
+    ]
+  },
+  "sources": [
+    "https://www.metmuseum.org/art/collection/search/471576",
+    "https://holburne.org/a-spoonful-of-history/",
+    "https://www.shakespeare.org.uk/explore-shakespeare/blogs/shakespeare-100-objects-monks-head-spoon/",
+    "https://folger.edu/explore/shakespeares-works/henry-viii/read/5/2",
+    "https://phrases.org.uk/meanings/72200.html"
+  ],
+  "images": [
+    {
+      "src": "1101-some-tudor-babies-got-silver-spoons-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "John Foxe",
+      "page": "https://commons.wikimedia.org/wiki/File:Apostle_spoon_MET_100814.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1101-some-tudor-babies-got-silver-spoons-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Apostle_spoon_MET_17630.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1101-some-tudor-babies-got-silver-spoons-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Hans Holbein the Younger",
+      "page": "https://commons.wikimedia.org/wiki/File:Enrique_VIII_de_Inglaterra,_por_Hans_Holbein_el_Joven.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1101-some-tudor-babies-got-silver-spoons-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Apostle_spoon_MET_17665.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1101-some-tudor-babies-got-silver-spoons-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Hans Holbein the Younger",
+      "page": "https://commons.wikimedia.org/wiki/File:Hans_Holbein,_the_Younger,_Around_1497-1543_-_Portrait_of_Henry_VIII_of_England_-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1101-some-tudor-babies-got-silver-spoons-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Apostle_spoon_MET_17676.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

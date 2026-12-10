@@ -1,0 +1,183 @@
+{
+  "id": "1100-sheaffer-pens-began-in-a-jewelry-shop",
+  "number": 1100,
+  "title": "Sheaffer pens began in a jewelry shop",
+  "style": "deco",
+  "topic": "sheaffer pen walter sheaffer jeweler fort madison iowa lever filler eyedropper 1912 jewelry store workshop became pen factory",
+  "music": "music-1100.wav",
+  "piece": {
+    "piece": "bracelet",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "Sheaffer pens began in a jewelry shop.",
+    "gold": [
+      "Sheaffer",
+      "jewelry"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Sheaffer pens began in a jewelry shop.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Walter Sheaffer ran a jewelry store in Fort Madison, Iowa.",
+      "scene": {
+        "kind": "real",
+        "src": "1100-sheaffer-pens-began-in-a-jewelry-shop-0.jpg",
+        "fit": "card",
+        "label": "Lee County, in a 1914 book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In the back of the shop, he tinkered with fountain pens.",
+      "scene": {
+        "kind": "real",
+        "src": "1100-sheaffer-pens-began-in-a-jewelry-shop-1.jpg",
+        "fit": "card",
+        "label": "A Sheaffer fountain pen",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Pens of that day filled with a messy eyedropper.",
+      "scene": {
+        "kind": "real",
+        "src": "1100-sheaffer-pens-began-in-a-jewelry-shop-2.jpg",
+        "fit": "card",
+        "label": "A fountain pen ad, 1910",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Sheaffer put a lever inside the barrel instead.",
+      "scene": {
+        "kind": "real",
+        "src": "1100-sheaffer-pens-began-in-a-jewelry-shop-3.jpg",
+        "fit": "card",
+        "label": "A Sheaffer pen advertisement",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One press of the lever drew ink into the pen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "Press the lever",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "In spring 1912, his jewelry workshop became a pen factory.",
+      "say": "In spring nineteen twelve, his jewelry workshop became a pen factory.",
+      "scene": {
+        "kind": "real",
+        "src": "1100-sheaffer-pens-began-in-a-jewelry-shop-4.jpg",
+        "fit": "card",
+        "label": "A Sheaffer set, 1922",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The jeweler left jewelry behind and made pens full time.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Jewelry left behind",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A jeweler's workbench gave the world a famous pen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "rose",
+        "label": "A jeweler's workbench",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "So the jewelry trade turned into a pen company.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A pen company is born",
+        "stones": 9
+      }
+    }
+  ],
+  "post": {
+    "caption": "Sheaffer pens began in a jewelry shop. Walter Sheaffer ran a jewelry store in Fort Madison, Iowa. In the back of the shop, he tinkered with fountain pens. Pens of that day filled with a messy eyedropper. Sheaffer put a lever inside the barrel instead. One press of the lever drew ink into the pen. In spring 1912, his jewelry workshop became a pen factory. The jeweler left jewelry behind and made pens full time. A jeweler's workbench gave the world a famous pen. So the jewelry trade turned into a pen company.",
+    "hashtags": [
+      "#sheaffer",
+      "#fountainpen",
+      "#jeweler",
+      "#jewelrystory",
+      "#iowa"
+    ]
+  },
+  "sources": [
+    "https://www.iowapbs.org/iowapathways/mypath/2704/iowan-writes-his-way-history-sheaffer-pen-story",
+    "https://www.encyclopedia.com/books/politics-and-business-magazines/sheaffer-pen-corporation"
+  ],
+  "images": [
+    {
+      "src": "1100-sheaffer-pens-began-in-a-jewelry-shop-0.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Moorhead, Samuel W., 1849-; Roberts, Nelson Commins, 1856-",
+      "page": "https://commons.wikimedia.org/wiki/File:Story_of_Lee_County,_Iowa_(1914)_(14744228826).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1100-sheaffer-pens-began-in-a-jewelry-shop-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daniel López",
+      "page": "https://commons.wikimedia.org/wiki/File:Sheaffer_m.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1100-sheaffer-pens-began-in-a-jewelry-shop-2.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:Liber_brunensis_(1910)_(14778219002).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1100-sheaffer-pens-began-in-a-jewelry-shop-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Sheaffer Corporation",
+      "page": "https://commons.wikimedia.org/wiki/File:Sheaffer_fountain_pen.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1100-sheaffer-pens-began-in-a-jewelry-shop-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Sheaffer_Giftie_Set,_1922.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

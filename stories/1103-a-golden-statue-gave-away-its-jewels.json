@@ -1,0 +1,190 @@
+{
+  "id": "1103-a-golden-statue-gave-away-its-jewels",
+  "number": 1103,
+  "title": "A golden statue gave away its jewels",
+  "style": "deco",
+  "topic": "oscar wilde the happy prince golden statue gold leaf sapphire eyes ruby sword hilt swallow gave jewels to the poor 1888 walter crane jacomb hood",
+  "music": "music-1103.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "sapphire",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A golden statue gave away its jewels.",
+    "gold": [
+      "golden",
+      "jewels."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A golden statue gave away its jewels.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Oscar Wilde wrote a fairy tale about a golden statue.",
+      "scene": {
+        "kind": "real",
+        "src": "1103-a-golden-statue-gave-away-its-jewels-0.jpg",
+        "fit": "card",
+        "label": "Oscar Wilde, by Sarony",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The Happy Prince is covered in thin gold leaf.",
+      "scene": {
+        "kind": "real",
+        "src": "1103-a-golden-statue-gave-away-its-jewels-1.jpg",
+        "fit": "card",
+        "label": "Squares of gold leaf",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "For eyes, he has two bright sapphires.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Two sapphire eyes"
+      }
+    },
+    {
+      "text": "A big red ruby glows on his sword hilt.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A ruby on the hilt",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "A swallow stops to rest at the statue's feet.",
+      "scene": {
+        "kind": "real",
+        "src": "1103-a-golden-statue-gave-away-its-jewels-2.jpg",
+        "fit": "card",
+        "label": "The prince and the swallow",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The prince asks the bird to carry his jewels to the poor.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Jewels for the poor",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Piece by piece, his treasure goes to people in need.",
+      "scene": {
+        "kind": "real",
+        "src": "1103-a-golden-statue-gave-away-its-jewels-3.jpg",
+        "fit": "card",
+        "label": "A page from the 1888 book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The tale appeared in a book in May 1888.",
+      "say": "The tale appeared in a book in May eighteen eighty eight.",
+      "scene": {
+        "kind": "real",
+        "src": "1103-a-golden-statue-gave-away-its-jewels-4.jpg",
+        "fit": "card",
+        "label": "The book's dedication page",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Walter Crane and Jacomb Hood illustrated that first edition.",
+      "scene": {
+        "kind": "real",
+        "src": "1103-a-golden-statue-gave-away-its-jewels-5.jpg",
+        "fit": "card",
+        "label": "A Crane plate from the book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A golden statue gave away its jewels. Oscar Wilde wrote a fairy tale about a golden statue. The Happy Prince is covered in thin gold leaf. For eyes, he has two bright sapphires. A big red ruby glows on his sword hilt. A swallow stops to rest at the statue's feet. The prince asks the bird to carry his jewels to the poor. Piece by piece, his treasure goes to people in need. The tale appeared in a book in May 1888. Walter Crane and Jacomb Hood illustrated that first edition.",
+    "hashtags": [
+      "#oscarwilde",
+      "#thehappyprince",
+      "#goldleaf",
+      "#jewelrystory",
+      "#fairytale"
+    ]
+  },
+  "sources": [
+    "https://gutenberg.org/files/902/902-h/902-h.htm",
+    "https://en.wikipedia.org/wiki/The_Happy_Prince_and_Other_Tales"
+  ],
+  "images": [
+    {
+      "src": "1103-a-golden-statue-gave-away-its-jewels-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Napoleon Sarony / Adam Cuerden",
+      "page": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph,_seated.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1103-a-golden-statue-gave-away-its-jewels-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Tom Jac",
+      "page": "https://commons.wikimedia.org/wiki/File:Heyden_Gold_Farbmuster_1927.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1103-a-golden-statue-gave-away-its-jewels-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Crane, Walter, 1845-1915",
+      "page": "https://commons.wikimedia.org/wiki/File:Plate_1_of_The_Happy_Prince_and_Other_Tales_(1888).png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1103-a-golden-statue-gave-away-its-jewels-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "The_happy_prince_and_other_tales.djvu : Oscar Wilde; Charles Robinson derivative work: Theornamentalist ( talk )",
+      "page": "https://commons.wikimedia.org/wiki/File:The_happy_prince_and_other_tales_pg_19.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1103-a-golden-statue-gave-away-its-jewels-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "The_happy_prince_and_other_tales.djvu : Oscar Wilde; Charles Robinson derivative work: Theornamentalist ( talk )",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Happy_prince_and_other_tales_pg_13.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1103-a-golden-statue-gave-away-its-jewels-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Crane, Walter, 1845-1915",
+      "page": "https://commons.wikimedia.org/wiki/File:Plate_3_of_The_Happy_Prince_and_Other_Tales_(1888).png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

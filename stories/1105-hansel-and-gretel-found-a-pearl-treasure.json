@@ -1,0 +1,211 @@
+{
+  "id": "1105-hansel-and-gretel-found-a-pearl-treasure",
+  "number": 1105,
+  "title": "Hansel and Gretel found a pearl treasure",
+  "style": "jewelbox",
+  "topic": "hansel and gretel brothers grimm 1812 gingerbread house chests of pearls and precious stones these are better than pebbles pockets apron",
+  "music": "music-1105.wav",
+  "piece": {
+    "piece": "pearl",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Hansel and Gretel found a pearl treasure.",
+    "gold": [
+      "Gretel",
+      "pearl"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Hansel and Gretel found a pearl treasure.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The Brothers Grimm printed the tale in their book in 1812.",
+      "say": "The Brothers Grimm printed the tale in their book in eighteen twelve.",
+      "scene": {
+        "kind": "real",
+        "src": "1105-hansel-and-gretel-found-a-pearl-treasure-0.jpg",
+        "fit": "card",
+        "label": "The Brothers Grimm",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Everyone remembers the sweet gingerbread house in the forest.",
+      "scene": {
+        "kind": "real",
+        "src": "1105-hansel-and-gretel-found-a-pearl-treasure-1.jpg",
+        "fit": "card",
+        "label": "Hansel and Gretel, by Rackham",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Few remember the treasure hidden somewhere inside it.",
+      "scene": {
+        "kind": "real",
+        "src": "1105-hansel-and-gretel-found-a-pearl-treasure-2.jpg",
+        "fit": "card",
+        "label": "The witch's house, in a book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In every corner stood chests of pearls and precious stones.",
+      "scene": {
+        "kind": "real",
+        "src": "1105-hansel-and-gretel-found-a-pearl-treasure-3.jpg",
+        "fit": "card",
+        "label": "Pearl strands, from a 1901 ad",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "\"These are better than pebbles,\" said Hansel.",
+      "say": "These are better than pebbles, said Hansel.",
+      "scene": {
+        "kind": "real",
+        "src": "1105-hansel-and-gretel-found-a-pearl-treasure-4.jpg",
+        "fit": "card",
+        "label": "A forest, from a 1916 Grimm book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Earlier, pebbles had helped him find the way home.",
+      "scene": {
+        "kind": "real",
+        "src": "1105-hansel-and-gretel-found-a-pearl-treasure-5.jpg",
+        "fit": "card",
+        "label": "Hansel and Gretel, in the opera",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Now he filled his pockets with the sparkling jewels.",
+      "scene": {
+        "kind": "real",
+        "src": "1105-hansel-and-gretel-found-a-pearl-treasure-6.jpg",
+        "fit": "card",
+        "label": "A strand of pearls",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Gretel filled her apron, and they hurried home.",
+      "scene": {
+        "kind": "real",
+        "src": "1105-hansel-and-gretel-found-a-pearl-treasure-7.jpg",
+        "fit": "card",
+        "label": "The witch's house, on the opera stage",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So the famous tale ends with a treasure of pearls.",
+      "scene": {
+        "kind": "real",
+        "src": "1105-hansel-and-gretel-found-a-pearl-treasure-8.jpg",
+        "fit": "card",
+        "label": "A multi-strand pearl necklace",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Hansel and Gretel found a pearl treasure. The Brothers Grimm printed the tale in their book in 1812. Everyone remembers the sweet gingerbread house in the forest. Few remember the treasure hidden somewhere inside it. In every corner stood chests of pearls and precious stones. \"These are better than pebbles,\" said Hansel. Earlier, pebbles had helped him find the way home. Now he filled his pockets with the sparkling jewels. Gretel filled her apron, and they hurried home. So the famous tale ends with a treasure of pearls.",
+    "hashtags": [
+      "#hanselandgretel",
+      "#grimm",
+      "#pearls",
+      "#jewelrystory",
+      "#fairytale"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hansel_and_Gretel",
+    "https://sites.pitt.edu/~dash/grimm015a.html"
+  ],
+  "images": [
+    {
+      "src": "1105-hansel-and-gretel-found-a-pearl-treasure-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rijksmuseum",
+      "page": "https://commons.wikimedia.org/wiki/File:Fotoreproductie_van_een_gegraveerd_portret_van_de_gebroeders_Jacob_en_Wilhelm_Grimm,_RP-F-F00677-CA.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1105-hansel-and-gretel-found-a-pearl-treasure-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Arthur Rackham",
+      "page": "https://commons.wikimedia.org/wiki/File:Hansel-and-gretel-rackham.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1105-hansel-and-gretel-found-a-pearl-treasure-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Sue Clark Malcom McGregor Jamieson",
+      "page": "https://commons.wikimedia.org/wiki/File:Hansel_and_Gretel.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1105-hansel-and-gretel-found-a-pearl-treasure-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Parisian Diamond Company",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Parisian_Diamond_Company_Orient_Pearls,_1901.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1105-hansel-and-gretel-found-a-pearl-treasure-4.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:The_fairy_tales_of_the_Brothers_Grimm_(1916)_(14780354394).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1105-hansel-and-gretel-found-a-pearl-treasure-5.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:Humperdinck_-_Hänsel_und_Gretel_-_Hänsel_and_Gretel_knocking_at_the_witch's_door_-_Royer_-_The_Victrola_book_of_the_opera.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1105-hansel-and-gretel-found-a-pearl-treasure-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Effisk at English Wikipedia",
+      "page": "https://commons.wikimedia.org/wiki/File:Strand-of-akoya-pearls.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1105-hansel-and-gretel-found-a-pearl-treasure-7.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:Humperdinck_-_Hänsel_und_Gretel_-_The_home_of_the_witch_-_Photo_White_-_The_Victrola_book_of_the_opera.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1105-hansel-and-gretel-found-a-pearl-treasure-8.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Kinney Brothers Tobacco Company",
+      "page": "https://commons.wikimedia.org/wiki/File:Actress_wearing_multi-strand_pearl_necklace,_from_the_Actresses_series_(T176)_issued_by_Sweet_Caporal_Cigarettes_MET_DP842604.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
