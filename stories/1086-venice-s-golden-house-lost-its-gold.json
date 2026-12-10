@@ -1,0 +1,194 @@
+{
+  "id": "1086-venice-s-golden-house-lost-its-gold",
+  "number": 1086,
+  "title": "Venice's Golden House lost its gold",
+  "style": "gouache",
+  "topic": "ca d'oro venice golden house grand canal gold leaf facade early 1400s merchant faded museum gilded roof balls column tops ultramarine vermilion",
+  "music": "music-1086.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "ruby",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Venice's Golden House lost its gold.",
+    "gold": [
+      "Golden",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Venice's Golden House lost its gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Venice has a palace called the Golden House.",
+      "scene": {
+        "kind": "real",
+        "src": "1086-venice-s-golden-house-lost-its-gold-0.jpg",
+        "fit": "card",
+        "label": "The Ca' d'Oro on the Grand Canal",
+        "credit": "Photo: Wolfgang Moroder, CC BY 3.0"
+      }
+    },
+    {
+      "text": "In Italian it is Ca' d'Oro, right on the Grand Canal.",
+      "say": "In Italian it is Ca d'Oro, right on the Grand Canal.",
+      "scene": {
+        "kind": "real",
+        "src": "1086-venice-s-golden-house-lost-its-gold-1.jpg",
+        "fit": "card",
+        "label": "The Ca' d'Oro, in an old photograph",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was built in the early 1400s for a merchant.",
+      "say": "It was built in the early fourteen hundreds for a merchant.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Built in the early 1400s",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Its stone carvings were once picked out in real gold leaf.",
+      "scene": {
+        "kind": "real",
+        "src": "1086-venice-s-golden-house-lost-its-gold-2.jpg",
+        "fit": "card",
+        "label": "The courtyard and portal",
+        "credit": "Photo: Wolfgang Moroder, CC BY 3.0"
+      }
+    },
+    {
+      "text": "Gold went on the roof balls and the column tops.",
+      "scene": {
+        "kind": "real",
+        "src": "1086-venice-s-golden-house-lost-its-gold-3.jpg",
+        "fit": "card",
+        "label": "The water entrance",
+        "credit": "Photo: Wolfgang Moroder, CC BY 3.0"
+      }
+    },
+    {
+      "text": "Painters added bright blue and red beside the gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Blue and red beside the gold",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "In the sun, the whole front must have shimmered.",
+      "scene": {
+        "kind": "real",
+        "src": "1086-venice-s-golden-house-lost-its-gold-4.jpg",
+        "fit": "card",
+        "label": "A portrait before the Ca' d'Oro",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The gold wore away long ago, but the name stayed.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "The gold wore away",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Today the palace is a museum on the canal.",
+      "scene": {
+        "kind": "real",
+        "src": "1086-venice-s-golden-house-lost-its-gold-5.jpg",
+        "fit": "card",
+        "label": "A carved ceiling inside",
+        "credit": "Photo: Wolfgang Moroder, CC BY 3.0"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Venice's Golden House lost its gold. Venice has a palace called the Golden House. In Italian it is Ca' d'Oro, right on the Grand Canal. It was built in the early 1400s for a merchant. Its stone carvings were once picked out in real gold leaf. Gold went on the roof balls and the column tops. Painters added bright blue and red beside the gold. In the sun, the whole front must have shimmered. The gold wore away long ago, but the name stayed. Today the palace is a museum on the canal. Photo: Wolfgang Moroder, CC BY 3.0.",
+    "hashtags": [
+      "#venice",
+      "#cadoro",
+      "#goldleaf",
+      "#jewelrystory",
+      "#gold"
+    ]
+  },
+  "sources": [
+    "https://smarthistory.org/?p=1576",
+    "https://www.archdaily.com/782044/ad-classics-palazzo-santa-sofia-the-ca-doro",
+    "https://aviewoncities.com/venice/ca-doro"
+  ],
+  "images": [
+    {
+      "src": "1086-venice-s-golden-house-lost-its-gold-0.jpg",
+      "license": "CC BY 3.0",
+      "cls": "by",
+      "artist": "Wolfgang Moroder",
+      "page": "https://commons.wikimedia.org/wiki/File:Ca_d_Oro_Venezia_facciata_Canal_Grande.jpg",
+      "credit": "Photo: Wolfgang Moroder, CC BY 3.0"
+    },
+    {
+      "src": "1086-venice-s-golden-house-lost-its-gold-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rijksmuseum",
+      "page": "https://commons.wikimedia.org/wiki/File:Ca'_d'Oro_aan_het_Canal_Grande_in_Venetië_Venezia_-_Palazzo_detto_cà_Doro_(titel_op_object)_Grand_Canal._(titel_op_object),_RP-F-F01002-O.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1086-venice-s-golden-house-lost-its-gold-2.jpg",
+      "license": "CC BY 3.0",
+      "cls": "by",
+      "artist": "Wolfgang Moroder",
+      "page": "https://commons.wikimedia.org/wiki/File:Ca_d_Oro_Cortile_e_portale_Venezia.jpg",
+      "credit": "Photo: Wolfgang Moroder, CC BY 3.0"
+    },
+    {
+      "src": "1086-venice-s-golden-house-lost-its-gold-3.jpg",
+      "license": "CC BY 3.0",
+      "cls": "by",
+      "artist": "Wolfgang Moroder",
+      "page": "https://commons.wikimedia.org/wiki/File:Ca_d_Oro_cavana_Venezia.jpg",
+      "credit": "Photo: Wolfgang Moroder, CC BY 3.0"
+    },
+    {
+      "src": "1086-venice-s-golden-house-lost-its-gold-4.jpg",
+      "license": "PDM-owner",
+      "cls": "pd",
+      "artist": "Carl Freiherr von Pidoll zu Quintenbach",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Anna_Cossmann_before_Ca_d’Oro_in_Venice_(SM_1365).png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1086-venice-s-golden-house-lost-its-gold-5.jpg",
+      "license": "CC BY 3.0",
+      "cls": "by",
+      "artist": "Wolfgang Moroder",
+      "page": "https://commons.wikimedia.org/wiki/File:Ca_d_Oro_soffitto_a_cassettoni_Venezia.jpg",
+      "credit": "Photo: Wolfgang Moroder, CC BY 3.0"
+    }
+  ]
+}
