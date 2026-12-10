@@ -1,0 +1,200 @@
+{
+  "id": "1106-king-solomon-s-mines-began-with-a-bet",
+  "number": 1106,
+  "title": "King Solomon's Mines began with a bet",
+  "style": "deco",
+  "topic": "king solomon's mines h rider haggard bet his brother treasure island 1885 legendary diamond mines adventure novel",
+  "music": "music-1106.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "diamond",
+    "cut": "cushion",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "King Solomon's Mines began with a bet.",
+    "gold": [
+      "Solomon's",
+      "bet."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "King Solomon's Mines began with a bet.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "H. Rider Haggard read Treasure Island, the pirate adventure.",
+      "say": "H Rider Haggard read Treasure Island, the pirate adventure.",
+      "scene": {
+        "kind": "real",
+        "src": "1106-king-solomon-s-mines-began-with-a-bet-0.jpg",
+        "fit": "card",
+        "label": "H. Rider Haggard",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He bet his brother he could write a successful adventure.",
+      "scene": {
+        "kind": "real",
+        "src": "1106-king-solomon-s-mines-began-with-a-bet-1.jpg",
+        "fit": "card",
+        "label": "Another portrait of Haggard",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The result was King Solomon's Mines, published in 1885.",
+      "say": "The result was King Solomon's Mines, published in eighteen eighty five.",
+      "scene": {
+        "kind": "real",
+        "src": "1106-king-solomon-s-mines-began-with-a-bet-2.jpg",
+        "fit": "card",
+        "label": "A cover of the book, 1887",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its heroes hunt for the lost diamond mines of King Solomon.",
+      "scene": {
+        "kind": "real",
+        "src": "1106-king-solomon-s-mines-began-with-a-bet-3.jpg",
+        "fit": "card",
+        "label": "A map from the book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In the end, they escape with some of the diamonds.",
+      "scene": {
+        "kind": "real",
+        "src": "1106-king-solomon-s-mines-began-with-a-bet-4.jpg",
+        "fit": "card",
+        "label": "Rough and cut diamonds",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The mines in the title come from an old legend.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "An old legend",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Readers have followed the hunt for generations.",
+      "scene": {
+        "kind": "real",
+        "src": "1106-king-solomon-s-mines-began-with-a-bet-5.jpg",
+        "fit": "card",
+        "label": "A King Solomon's Mines comic",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One bet gave adventure fans a diamond treasure hunt.",
+      "scene": {
+        "kind": "real",
+        "src": "1106-king-solomon-s-mines-began-with-a-bet-6.jpg",
+        "fit": "card",
+        "label": "Uncut diamonds, in an old photo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A brotherly dare started the whole book.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "A dare, and a book",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "King Solomon's Mines began with a bet. H. Rider Haggard read Treasure Island, the pirate adventure. He bet his brother he could write a successful adventure. The result was King Solomon's Mines, published in 1885. Its heroes hunt for the lost diamond mines of King Solomon. In the end, they escape with some of the diamonds. The mines in the title come from an old legend. Readers have followed the hunt for generations. One bet gave adventure fans a diamond treasure hunt. A brotherly dare started the whole book.",
+    "hashtags": [
+      "#kingsolomonsmines",
+      "#riderhaggard",
+      "#diamond",
+      "#jewelrystory",
+      "#adventure"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/King_Solomon%27s_Mines",
+    "https://interestingliterature.com/2015/08/five-fascinating-facts-about-h-rider-haggard/amp/",
+    "https://www.britannica.com/topic/King-Solomons-Mines-novel-by-Haggard"
+  ],
+  "images": [
+    {
+      "src": "1106-king-solomon-s-mines-began-with-a-bet-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown (Bain News Service, publisher)",
+      "page": "https://commons.wikimedia.org/wiki/File:Henry_Rider_Haggard_03.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1106-king-solomon-s-mines-began-with-a-bet-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Newsboy",
+      "page": "https://commons.wikimedia.org/wiki/File:Author_and_playwrite_H_Rider_Haggard_(SAYRE_3959).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1106-king-solomon-s-mines-began-with-a-bet-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "unknown / неизвестен",
+      "page": "https://commons.wikimedia.org/wiki/File:Front_cover_King_Solomon's_Mines_1887.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1106-king-solomon-s-mines-began-with-a-bet-3.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "The British Library",
+      "page": "https://commons.wikimedia.org/wiki/File:22_of_'(King_Solomon's_Mines.)'_(11295474544).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1106-king-solomon-s-mines-began-with-a-bet-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Smithsonian Institution",
+      "page": "https://commons.wikimedia.org/wiki/File:Colorado_Diamond_Crystal,_Freedom_Diamond,_Uncle_Sam_Diamond,_Canary_Diamond.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1106-king-solomon-s-mines-began-with-a-bet-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Lee J. Ames",
+      "page": "https://commons.wikimedia.org/wiki/File:King_Solomon's_Mines_comic_cover.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1106-king-solomon-s-mines-began-with-a-bet-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Frank and Frances Carpenter Collection",
+      "page": "https://commons.wikimedia.org/wiki/File:Uncut_diamonds_gathered_by_five_different_mines_in_two_days,_Kimberley,_South_Africa_LCCN92510043.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
