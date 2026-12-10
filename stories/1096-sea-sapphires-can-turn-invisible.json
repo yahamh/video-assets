@@ -1,0 +1,159 @@
+{
+  "id": "1096-sea-sapphires-can-turn-invisible",
+  "number": 1096,
+  "title": "Sea sapphires can turn invisible",
+  "style": "jewelbox",
+  "topic": "sea sapphire sapphirina copepod crustacean guanine crystal plates photonic spacing sets color tilt ultraviolet invisible weizmann institute 2015",
+  "music": "music-1096.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Sea sapphires can turn invisible.",
+    "gold": [
+      "sapphires",
+      "invisible."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Sea sapphires can turn invisible.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "They are tiny sea creatures, only a few millimeters long.",
+      "scene": {
+        "kind": "real",
+        "src": "1096-sea-sapphires-can-turn-invisible-0.jpg",
+        "fit": "card",
+        "label": "Tiny crustaceans, by Ernst Haeckel",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Some of them flash blue and violet, like cut gems.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Blue and violet"
+      }
+    },
+    {
+      "text": "Their backs hold stacked, see through plates of crystal.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Plates of crystal",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The gap between the plates sets the color you see.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Spacing sets the color",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Tilt the animal, and the color slides toward violet.",
+      "scene": {
+        "kind": "real",
+        "src": "1096-sea-sapphires-can-turn-invisible-1.jpg",
+        "fit": "card",
+        "label": "Crustaceans, in a book by Haeckel",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Then it slides into ultraviolet, which humans cannot see.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Into ultraviolet"
+      }
+    },
+    {
+      "text": "To us, the sea sapphire simply disappears.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Gone from sight",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Scientists at Israel's Weizmann Institute explained the trick in 2015.",
+      "say": "Scientists at Israel's Weizmann Institute explained the trick in twenty fifteen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Weizmann Institute, 2015"
+      }
+    },
+    {
+      "text": "A tiny animal that plays tricks with light, like a gem.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A trick with light"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Sea sapphires can turn invisible. They are tiny sea creatures, only a few millimeters long. Some of them flash blue and violet, like cut gems. Their backs hold stacked, see through plates of crystal. The gap between the plates sets the color you see. Tilt the animal, and the color slides toward violet. Then it slides into ultraviolet, which humans cannot see. To us, the sea sapphire simply disappears. Scientists at Israel's Weizmann Institute explained the trick in 2015. A tiny animal that plays tricks with light, like a gem.",
+    "hashtags": [
+      "#seasapphire",
+      "#sapphire",
+      "#ocean",
+      "#jewelrystory",
+      "#gemstone"
+    ]
+  },
+  "sources": [
+    "https://www.scientificamerican.com/blog/artful-amoeba/how-do-sea-sapphires-become-invisible/",
+    "https://wis-wander.weizmann.ac.il/node/7588"
+  ],
+  "images": [
+    {
+      "src": "1096-sea-sapphires-can-turn-invisible-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Ernst Haeckel",
+      "page": "https://commons.wikimedia.org/wiki/File:Haeckel_Copepoda.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1096-sea-sapphires-can-turn-invisible-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Haeckel, Ernst, 1834-1919; Schutze, A",
+      "page": "https://commons.wikimedia.org/wiki/File:Plate_X-_Early_development_of_crustaceans_including_barnacles_and_shrimp_-_DPLA_-_a562659acf1a4fb63d862a895aa4bb8f.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
