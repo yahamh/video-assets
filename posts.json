@@ -2669,14 +2669,24 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1629331938466728",
+      "instagram": "https://www.instagram.com/reel/DgxwVNxtIPm/",
+      "youtube": "https://www.youtube.com/watch?v=FfmkjL4wi48"
+    }
   },
   "1071-boxing-s-lonsdale-belt-began-in-gold": {
     "at": "2026-12-10T18:30:00Z",
     "zernio_id": "6b19e2dd5628b6bca95ae2c6",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DgxzYvXgPte/"
+    }
   },
   "1072-diamond-jim-gave-her-a-gold-bicycle": {
     "at": "2026-12-10T19:00:00Z",
@@ -2685,7 +2695,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=4776589509290554",
+      "instagram": "https://www.instagram.com/reel/Dgx24SRTbmH/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7717752548446309639"
+    }
   },
   "1073-blue-leds-grow-on-sapphire": {
     "at": "2026-12-10T19:30:00Z",
@@ -2693,14 +2709,23 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=920282374444542",
+      "instagram": "https://www.instagram.com/reel/Dgx6P2GS2FU/"
+    }
   },
   "1074-your-old-phone-hides-real-gold": {
     "at": "2026-12-10T20:00:00Z",
     "zernio_id": "6b19e2ec310f5e44f0e5c4fa",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/Dgx9297tIZA/"
+    }
   },
   "1075-crystal-gayle-s-name-was-a-burger-sign": {
     "at": "2026-12-10T20:30:00Z",
@@ -2710,7 +2735,14 @@
       "instagram",
       "tiktok",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1193504003353077",
+      "instagram": "https://www.instagram.com/reel/DgyBHIhRIeE/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7717775556330278150",
+      "youtube": "https://www.youtube.com/watch?v=jTc8eo1HcxI"
+    }
   },
   "1076-bavaria-struck-ducats-from-rhine-gold": {
     "at": "2026-12-10T21:00:00Z",
@@ -2718,7 +2750,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=4674683699526267",
+      "instagram": "https://www.instagram.com/reel/DgyEuhxQDRz/"
+    }
   },
   "1077-this-red-glass-is-colored-with-gold": {
     "at": "2026-12-10T21:30:00Z",
@@ -2726,7 +2763,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1898336991176272",
+      "instagram": "https://www.instagram.com/reel/DgyH9wsBMs_/"
+    }
   },
   "1078-the-steamboat-inventor-painted-tiny-lockets": {
     "at": "2026-12-10T22:00:00Z",
@@ -15872,6 +15914,13 @@
   "lesson-054-heart-cut": {
     "at": "2026-12-16T16:00:00Z",
     "zernio_id": "6b19cf8bf253ed917cc97971",
+    "platforms": [
+      "youtube"
+    ]
+  },
+  "lesson-055-pearl-types": {
+    "at": "2026-12-17T16:00:00Z",
+    "zernio_id": "6b1b20c70e1fec5081f6e7af",
     "platforms": [
       "youtube"
     ]
