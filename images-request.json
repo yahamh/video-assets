@@ -1,8 +1,152 @@
 {
  "queries": [
-  {"key": "r89-colorado", "commons": ["Colorado State Capitol dome", "Colorado State Capitol", "Colorado State Capitol gold dome", "Denver Capitol Building", "Colorado State Capitol Denver 1908"], "max": 10},
-  {"key": "r89-goldleaf", "commons": ["gold leaf gilding", "gilder applying gold leaf", "gold leaf sheets", "Cripple Creek Colorado gold mine", "Victor Colorado gold mining"], "max": 10},
-  {"key": "r89-kodakcam", "commons": ["Kodak No. 1 camera", "Eastman Kodak camera 1888", "Kodak camera advertisement 1889", "Brownie camera", "box camera 1890s"], "max": 10},
-  {"key": "r89-leonardo", "commons": ["Leonardo da Vinci portrait", "Leonardo da Vinci self-portrait red chalk", "Verrocchio David Bargello", "Verrocchio Colleoni", "Leonardo da Vinci angel Baptism of Christ"], "max": 10}
+  {
+   "key": "r90-twinkle",
+   "commons": [
+    "Wolfgang Amadeus Mozart",
+    "Mozart portrait Barbara Krafft",
+    "Mozart Lange portrait",
+    "Jane Taylor 1783 1824",
+    "Rhymes for the Nursery 1806",
+    "Twinkle twinkle little star",
+    "Ah vous dirai-je maman",
+    "night sky stars"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r90-sleepingbeauty",
+   "commons": [
+    "Sleeping Beauty ballet 1890",
+    "Sleeping Beauty by L. Bakst",
+    "Marius Petipa",
+    "Tchaikovsky portrait",
+    "Mariinsky Theatre",
+    "Cecchetti Bluebird Sleeping Beauty",
+    "Carlotta Brianza Aurora"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r90-tiffaneagle",
+   "commons": [
+    "Great Seal of the United States",
+    "Great Seal 1885 die Tiffany",
+    "Tiffany and Company Union Square",
+    "one dollar bill reverse",
+    "Charles Lewis Tiffany",
+    "James Horton Whitehouse",
+    "bald eagle Great Seal"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r90-gould",
+   "commons": [
+    "John Gould ornithologist",
+    "A monograph of the Trochilidae",
+    "Gould hummingbird plate",
+    "Queen Victoria 1850s portrait",
+    "Gould hummingbird house Zoological Gardens 1851",
+    "gold leaf book gilding"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r90-seasapphire",
+   "commons": [
+    "Sapphirina",
+    "Sapphirina darwinii",
+    "Sapphirinidae copepod",
+    "Giesbrecht copepods Naples",
+    "Haeckel Copepoda",
+    "sapphire gemstone blue"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r90-sheffield",
+   "commons": [
+    "Sheffield plate",
+    "Old Sheffield plate candlestick",
+    "Thomas Boulsover",
+    "silver plated candlestick 18th century",
+    "Sheffield 18th century",
+    "Sheffield plate teapot"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r90-moissanite",
+   "commons": [
+    "Henri Moissan",
+    "Moissanite",
+    "silicon carbide crystals",
+    "silicon carbide wafer",
+    "Tesla Model 3",
+    "Tesla Model 3 motor",
+    "Meteor Crater Arizona"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r90-empire",
+   "commons": [
+    "Empire State Building lobby",
+    "Empire State Building lobby ceiling",
+    "Empire State Building 1931",
+    "Empire State Building lobby mural",
+    "Empire State Building art deco",
+    "gold leaf ceiling"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r90-andersen",
+   "commons": [
+    "Hans Christian Andersen",
+    "The Nightingale Andersen illustration",
+    "Edmund Dulac Nightingale",
+    "Vilhelm Pedersen Nightingale",
+    "Jenny Lind",
+    "mechanical bird automaton jewelled"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r90-peugeot",
+   "commons": [
+    "Peugeot lion logo",
+    "Peugeot Type 3 1891",
+    "Peugeot saw blade",
+    "Peugeot pepper mill",
+    "Armand Peugeot",
+    "Montbeliard Peugeot museum"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r90-chaucer",
+   "commons": [
+    "Ellesmere Chaucer Prioress",
+    "Canterbury Tales Ellesmere manuscript",
+    "Geoffrey Chaucer portrait",
+    "medieval gold brooch",
+    "Amor vincit omnia brooch"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r90-botticelli",
+   "commons": [
+    "Sandro Botticelli",
+    "Birth of Venus Botticelli",
+    "Primavera Botticelli",
+    "Giuliano de Medici Botticelli",
+    "Filippo Lippi",
+    "Adoration of the Magi Botticelli"
+   ],
+   "max": 10
+  }
  ]
 }
