@@ -1,0 +1,177 @@
+{
+  "id": "1094-empire-state-s-lobby-ceiling-wears-gold",
+  "number": 1094,
+  "title": "Empire State's lobby ceiling wears gold",
+  "style": "deco",
+  "topic": "empire state building lobby ceiling mural 1931 leif neandross gold silver leaf 1960s acrylic dropped ceiling fluorescent restored gold leaf aluminum leaf",
+  "music": "music-1094.wav",
+  "piece": {
+    "piece": "bracelet",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Empire State's lobby ceiling wears gold.",
+    "gold": [
+      "lobby",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Empire State's lobby ceiling wears gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Step into the Empire State Building's lobby and look up.",
+      "scene": {
+        "kind": "real",
+        "src": "1094-empire-state-s-lobby-ceiling-wears-gold-0.jpg",
+        "fit": "card",
+        "label": "The Empire State Building lobby",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The ceiling is a sky of stars and sunbursts.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A sky of stars and sunbursts",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "It was first painted when the building opened in 1931.",
+      "say": "It was first painted when the building opened in nineteen thirty one.",
+      "scene": {
+        "kind": "real",
+        "src": "1094-empire-state-s-lobby-ceiling-wears-gold-1.jpg",
+        "fit": "card",
+        "label": "The Empire State, opened 1931",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Artist Leif Neandross made it in gold and silver tones.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Artist Leif Neandross",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "In the early 1960s, a plastic dropped ceiling covered it.",
+      "say": "In the early nineteen sixties, a plastic dropped ceiling covered it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A plastic dropped ceiling",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Fluorescent lights hid the gold for decades.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Fluorescent lights"
+      }
+    },
+    {
+      "text": "The original was too damaged to save.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Too damaged to save",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "So craftspeople rebuilt it by hand with gold leaf and aluminum leaf.",
+      "scene": {
+        "kind": "real",
+        "src": "1094-empire-state-s-lobby-ceiling-wears-gold-2.jpg",
+        "fit": "card",
+        "label": "Gold leaf ceiling, in Washington",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Today the gold sky shines again over every visitor.",
+      "scene": {
+        "kind": "real",
+        "src": "1094-empire-state-s-lobby-ceiling-wears-gold-3.jpg",
+        "fit": "card",
+        "label": "Inside the Empire State lobby",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Empire State's lobby ceiling wears gold. Step into the Empire State Building's lobby and look up. The ceiling is a sky of stars and sunbursts. It was first painted when the building opened in 1931. Artist Leif Neandross made it in gold and silver tones. In the early 1960s, a plastic dropped ceiling covered it. Fluorescent lights hid the gold for decades. The original was too damaged to save. So craftspeople rebuilt it by hand with gold leaf and aluminum leaf. Today the gold sky shines again over every visitor.",
+    "hashtags": [
+      "#empirestatebuilding",
+      "#goldleaf",
+      "#artdeco",
+      "#jewelrystory",
+      "#newyork"
+    ]
+  },
+  "sources": [
+    "https://www.traditionalbuilding.com/projects/empire-strikes-back",
+    "https://secretnyc.co/empire-state-building-art-deco-gold-ceiling/",
+    "https://evergreene.com/projects/empire-state-building-ceiling/",
+    "https://prnewswire.com/news-releases/empire-state-building-celebrates-completion-of-landmark-lobby-renovations-with-specially-commissioned-work-of-art-116388974.html"
+  ],
+  "images": [
+    {
+      "src": "1094-empire-state-s-lobby-ceiling-wears-gold-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Ken Thomas",
+      "page": "https://commons.wikimedia.org/wiki/File:Empire_State_Lobby-27527.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1094-empire-state-s-lobby-ceiling-wears-gold-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Sam Valadi",
+      "page": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_(aerial_view).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1094-empire-state-s-lobby-ceiling-wears-gold-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "USCapitol",
+      "page": "https://commons.wikimedia.org/wiki/File:Russell_Building_Ceiling_Detail_(28017910883).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1094-empire-state-s-lobby-ceiling-wears-gold-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Cody escadron delta",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Empire_State_Building_in_New_York_City..jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

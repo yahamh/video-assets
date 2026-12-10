@@ -1,0 +1,175 @@
+{
+  "id": "1092-a-knife-repair-invented-silver-plate",
+  "number": 1092,
+  "title": "A knife repair invented silver plate",
+  "style": "gouache",
+  "topic": "sheffield plate thomas boulsover cutler knife handle silver copper fused overheated joseph hancock hollow ware teapots candlesticks electroplating",
+  "music": "music-1092.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A knife repair invented silver plate.",
+    "gold": [
+      "knife",
+      "silver"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A knife repair invented silver plate.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Long ago, a Sheffield knife maker was mending a knife handle.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Mending a knife handle"
+      }
+    },
+    {
+      "text": "The handle was inlaid with silver and copper.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Silver and copper",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He overheated it, and the two metals fused together.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Too much heat",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Silver on copper still bent and rolled like one single metal.",
+      "scene": {
+        "kind": "real",
+        "src": "1092-a-knife-repair-invented-silver-plate-0.jpg",
+        "fit": "card",
+        "label": "Sheffield plate candlesticks, about 1777",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He saw a way to make silver looking objects for much less.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Silver looking, for less",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "At first, he used it for small objects.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Small objects first",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Then Joseph Hancock made big hollow pieces, like teapots.",
+      "scene": {
+        "kind": "real",
+        "src": "1092-a-knife-repair-invented-silver-plate-1.jpg",
+        "fit": "card",
+        "label": "Sheffield plate candlesticks, about 1780",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "We call it Sheffield plate, named after the English city.",
+      "scene": {
+        "kind": "real",
+        "src": "1092-a-knife-repair-invented-silver-plate-2.jpg",
+        "fit": "card",
+        "label": "Sheffield plate candlesticks, about 1778",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A lucky accident gave the world a cheaper kind of silver.",
+      "scene": {
+        "kind": "real",
+        "src": "1092-a-knife-repair-invented-silver-plate-3.jpg",
+        "fit": "card",
+        "label": "Sheffield plate piano candlesticks",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A knife repair invented silver plate. Long ago, a Sheffield knife maker was mending a knife handle. The handle was inlaid with silver and copper. He overheated it, and the two metals fused together. Silver on copper still bent and rolled like one single metal. He saw a way to make silver looking objects for much less. At first, he used it for small objects. Then Joseph Hancock made big hollow pieces, like teapots. We call it Sheffield plate, named after the English city. A lucky accident gave the world a cheaper kind of silver.",
+    "hashtags": [
+      "#sheffieldplate",
+      "#silver",
+      "#silverplate",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.britannica.com/art/Sheffield-plate",
+    "https://copper.org/education/history/60centuries/industrial_age/bolsover.php",
+    "https://www.thestar.co.uk/retro/the-creation-of-old-sheffield-plate-and-the-most-fortuitous-moment-of-luck-8961091"
+  ],
+  "images": [
+    {
+      "src": "1092-a-knife-repair-invented-silver-plate-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Creator:John Winter and Co.",
+      "page": "https://commons.wikimedia.org/wiki/File:Pair_of_candlesticks_MET_17569.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1092-a-knife-repair-invented-silver-plate-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Creator:John Parsons & Co.",
+      "page": "https://commons.wikimedia.org/wiki/File:Pair_of_candlesticks_MET_14789.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1092-a-knife-repair-invented-silver-plate-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Creator:Matthew Fenton and Co.",
+      "page": "https://commons.wikimedia.org/wiki/File:Pair_of_candlesticks_MET_12994.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1092-a-knife-repair-invented-silver-plate-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Creator:N. Smith and Co.",
+      "page": "https://commons.wikimedia.org/wiki/File:Pair_of_piano_candlesticks_MET_183236.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

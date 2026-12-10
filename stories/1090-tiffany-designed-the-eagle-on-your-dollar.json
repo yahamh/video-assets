@@ -1,0 +1,184 @@
+{
+  "id": "1090-tiffany-designed-the-eagle-on-your-dollar",
+  "number": 1090,
+  "title": "Tiffany designed the eagle on your dollar",
+  "style": "jewelbox",
+  "topic": "tiffany and company great seal of the united states 1880s die state department james horton whitehouse eagle obverse one dollar bill 1935",
+  "music": "music-1090.wav",
+  "piece": {
+    "piece": "brooch",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Tiffany designed the eagle on your dollar.",
+    "gold": [
+      "eagle",
+      "dollar."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Tiffany designed the eagle on your dollar.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Tiffany is famous for diamonds, yet it also made a national emblem.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Famous for diamonds",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "In the 1880s, the government wanted a new Great Seal die.",
+      "say": "In the eighteen eighties, the government wanted a new Great Seal die.",
+      "scene": {
+        "kind": "real",
+        "src": "1090-tiffany-designed-the-eagle-on-your-dollar-0.jpg",
+        "fit": "card",
+        "label": "A Great Seal drawing, 1877",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The job went to Tiffany and Company of New York.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Tiffany and Company, New York",
+        "stones": 9
+      }
+    },
+    {
+      "text": "A Tiffany designer, James Horton Whitehouse, drew the sketches.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Designer James Horton Whitehouse",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The eagle side of his design became the pattern still used today.",
+      "scene": {
+        "kind": "real",
+        "src": "1090-tiffany-designed-the-eagle-on-your-dollar-1.jpg",
+        "fit": "card",
+        "label": "The 1885 Great Seal die",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1935, the seal's two sides first reached the dollar.",
+      "say": "In nineteen thirty five, the seal's two sides first reached the dollar.",
+      "scene": {
+        "kind": "real",
+        "src": "1090-tiffany-designed-the-eagle-on-your-dollar-2.jpg",
+        "fit": "card",
+        "label": "The back of a one dollar bill",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So the dollar in your pocket carries a Tiffany design.",
+      "scene": {
+        "kind": "real",
+        "src": "1090-tiffany-designed-the-eagle-on-your-dollar-3.jpg",
+        "fit": "card",
+        "label": "The eagle side of the Great Seal",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A jeweler's drawing now sits in millions of wallets.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "In millions of wallets"
+      }
+    },
+    {
+      "text": "Next time you hold a dollar, look for the eagle.",
+      "scene": {
+        "kind": "real",
+        "src": "1090-tiffany-designed-the-eagle-on-your-dollar-4.jpg",
+        "fit": "card",
+        "label": "A folded one dollar bill",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Tiffany designed the eagle on your dollar. Tiffany is famous for diamonds, yet it also made a national emblem. In the 1880s, the government wanted a new Great Seal die. The job went to Tiffany and Company of New York. A Tiffany designer, James Horton Whitehouse, drew the sketches. The eagle side of his design became the pattern still used today. In 1935, the seal's two sides first reached the dollar. So the dollar in your pocket carries a Tiffany design. A jeweler's drawing now sits in millions of wallets. Next time you hold a dollar, look for the eagle.",
+    "hashtags": [
+      "#tiffany",
+      "#greatseal",
+      "#dollar",
+      "#jewelrystory",
+      "#eagle"
+    ]
+  },
+  "sources": [
+    "https://press.tiffany.com/our-story/tiffanys-legacy-pioneer-of-american-luxury",
+    "https://diplomacy.state.gov/wp-content/uploads/2022/10/Great-Seal-PDF.pdf",
+    "https://www.antiquesandthearts.com/spotlight-on-presentation-silver-the-hay-pauncefote-treaty-cup",
+    "https://en.wikipedia.org/wiki/Notable_depictions_of_the_Great_Seal_of_the_United_States"
+  ],
+  "images": [
+    {
+      "src": "1090-tiffany-designed-the-eagle-on-your-dollar-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Illustration made by Walter Manton (1832? - October 22, 1895), an employee in the State Department. 1877 seal die engrav",
+      "page": "https://commons.wikimedia.org/wiki/File:US_Great_Seal_1877_drawing.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1090-tiffany-designed-the-eagle-on-your-dollar-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Photo courtesy of the Presidential Commissions office.",
+      "page": "https://commons.wikimedia.org/wiki/File:1885_US_Great_Seal_die.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1090-tiffany-designed-the-eagle-on-your-dollar-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "United States Government",
+      "page": "https://commons.wikimedia.org/wiki/File:United_States_one_dollar_bill,_reverse.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1090-tiffany-designed-the-eagle-on-your-dollar-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Pearson Scott Foresman",
+      "page": "https://commons.wikimedia.org/wiki/File:Great_Seal_of_the_US_obverse_(PSF).png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1090-tiffany-designed-the-eagle-on-your-dollar-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Wouter Engler",
+      "page": "https://commons.wikimedia.org/wiki/File:1-dollar-us-DSC_0210.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "1087-twinkle-twinkle-calls-a-star-a-diamond",
+  "number": 1087,
+  "title": "Twinkle, Twinkle calls a star a diamond",
+  "style": "jewelbox",
+  "topic": "twinkle twinkle little star like a diamond in the sky jane taylor ann taylor rhymes for the nursery 1806 the star french song ah vous dirai-je maman mozart piano variations",
+  "music": "music-1087.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Twinkle, Twinkle calls a star a diamond.",
+    "gold": [
+      "star",
+      "diamond."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Twinkle, Twinkle calls a star a diamond.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Its fourth line says, \"Like a diamond in the sky.\"",
+      "scene": {
+        "kind": "real",
+        "src": "1087-twinkle-twinkle-calls-a-star-a-diamond-0.jpg",
+        "fit": "card",
+        "label": "Star trails, from the International Space Station",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Jane Taylor and her sister Ann published it in 1806.",
+      "say": "Jane Taylor and her sister Ann published it in eighteen oh six.",
+      "scene": {
+        "kind": "real",
+        "src": "1087-twinkle-twinkle-calls-a-star-a-diamond-1.jpg",
+        "fit": "card",
+        "label": "A Taylor family portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It appeared in their book, Rhymes for the Nursery.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Rhymes for the Nursery",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Jane's poem was called \"The Star.\"",
+      "say": "Jane's poem was called, The Star.",
+      "scene": {
+        "kind": "real",
+        "src": "1087-twinkle-twinkle-calls-a-star-a-diamond-2.jpg",
+        "fit": "card",
+        "label": "The Flaming Star Nebula",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The tune is older than the poem, from a French song.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "An older French song"
+      }
+    },
+    {
+      "text": "That song is called \"Ah, vous dirai-je, Maman.\"",
+      "say": "That song is called, Ah, vous dirai je, Maman.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Ah, vous dirai-je, Maman",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Mozart wrote famous piano variations on that same tune.",
+      "scene": {
+        "kind": "real",
+        "src": "1087-twinkle-twinkle-calls-a-star-a-diamond-3.jpg",
+        "fit": "card",
+        "label": "Mozart's seventh variation, in notation",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One little star links an English poem to Mozart.",
+      "scene": {
+        "kind": "real",
+        "src": "1087-twinkle-twinkle-calls-a-star-a-diamond-4.jpg",
+        "fit": "card",
+        "label": "Mozart, painted by Barbara Krafft",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Next time you sing it, you are singing about a diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Singing about a diamond",
+        "cut": "round"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Twinkle, Twinkle calls a star a diamond. Its fourth line says, \"Like a diamond in the sky.\" Jane Taylor and her sister Ann published it in 1806. It appeared in their book, Rhymes for the Nursery. Jane's poem was called \"The Star.\" The tune is older than the poem, from a French song. That song is called \"Ah, vous dirai-je, Maman.\" Mozart wrote famous piano variations on that same tune. One little star links an English poem to Mozart. Next time you sing it, you are singing about a diamond.",
+    "hashtags": [
+      "#twinkletwinkle",
+      "#mozart",
+      "#diamond",
+      "#jewelrystory",
+      "#nurseryrhyme"
+    ]
+  },
+  "sources": [
+    "https://www.britannica.com/story/did-mozart-write-twinkle-twinkle-little-star",
+    "https://www.classical-music.com/features/articles/what-are-the-lyrics-to-twinkle-twinkle-little-star/",
+    "https://rpo.library.utoronto.ca/content/star",
+    "https://www.britannica.com/topic/Twelve-Variations-on-Ah-vous-dirai-je-Maman"
+  ],
+  "images": [
+    {
+      "src": "1087-twinkle-twinkle-calls-a-star-a-diamond-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA/Don Pettit",
+      "page": "https://commons.wikimedia.org/wiki/File:International_Space_Station_star_trails_-_JSC2012E039800.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1087-twinkle-twinkle-calls-a-star-a-diamond-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Isaac Taylor (died 1829)",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Taylor_Family_(Martin_Taylor;_Ann_Taylor;_Jefferys_Taylor;_Isaac_Taylor;_Isaac_Taylor;_Jane_Taylor;_Ann_Taylor)_by_Isaac_Taylor.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1087-twinkle-twinkle-calls-a-star-a-diamond-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Chuck Ayoub",
+      "page": "https://commons.wikimedia.org/wiki/File:Flaming_Star_Nebula,_IC_405.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1087-twinkle-twinkle-calls-a-star-a-diamond-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Mozart",
+      "page": "https://commons.wikimedia.org/wiki/File:Ah_je_vous_dirai_maman_Var_7.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1087-twinkle-twinkle-calls-a-star-a-diamond-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Barbara Krafft",
+      "page": "https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
