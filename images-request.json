@@ -1,16 +1,169 @@
 {
  "queries": [
-  {"key": "r88-iphone", "commons": ["sapphire boule Kyropoulos", "synthetic sapphire crystal", "iPhone camera lens", "smartphone rear camera lenses", "sapphire crystal glass"], "max": 10},
-  {"key": "r88-led", "commons": ["blue LED light emitting diode", "Isamu Akasaki", "Hiroshi Amano", "Shuji Nakamura", "LED lamp white light"], "max": 10},
-  {"key": "r88-mccartney", "commons": ["Paul McCartney 1964 Anefo", "Paul McCartney 1979", "Paul McCartney Wings 1976", "Beatles Hillegom 1964", "Paul McCartney portrait"], "max": 10},
-  {"key": "r88-rhodium", "commons": ["rhodium metal sample", "rhodium pellet", "rhodium plated white gold ring", "vinyl record gramophone", "gold record award"], "max": 10},
-  {"key": "r88-cadillac", "commons": ["Cadillac emblem crest wreath", "Antoine de la Mothe Cadillac", "1909 Cadillac Model Thirty", "Cadillac radiator emblem 1920s", "Detroit 1701 Cadillac founding"], "max": 10},
-  {"key": "r88-terry", "commons": ["Ellen Terry Lady Macbeth Sargent", "Ellen Terry as Lady Macbeth Window Grove", "Ellen Terry portrait", "Smallhythe Place", "Lyceum Theatre London"], "max": 10},
-  {"key": "r88-beetle", "commons": ["jewel beetle Buprestidae", "Sternocera aequisignata", "beetle wing embroidery", "Tamamushi shrine", "iridescent beetle elytra"], "max": 10},
-  {"key": "r88-lonsdale", "commons": ["Lonsdale Belt", "Hugh Lowther 5th Earl of Lonsdale", "Freddie Welsh boxer", "Bombardier Billy Wells", "Henry Cooper boxer"], "max": 10},
-  {"key": "r88-rhine", "commons": ["Rhine gold ducat", "Goldwaschen Rhein", "Rhine river gold panning", "Das Rheingold Wagner", "Rhine at Karlsruhe"], "max": 10},
-  {"key": "r88-brady", "commons": ["Diamond Jim Brady", "Lillian Russell", "Lillian Russell Sarony 1892", "ladies safety bicycle 1890s", "Gilded Age Broadway theater 1890s"], "max": 10},
-  {"key": "r88-phone", "commons": ["printed circuit board gold contacts", "smartphone motherboard", "gold edge connector circuit board", "electronic waste recycling", "gold plated connector pins"], "max": 10},
-  {"key": "r88-gayle", "commons": ["Crystal Gayle", "Crystal Gayle 1979", "Loretta Lynn", "Krystal restaurant sign", "Grand Ole Opry 1970s"], "max": 10}
+  {
+   "key": "r89-fulton",
+   "commons": [
+    "Robert Fulton",
+    "Robert Fulton miniature portrait",
+    "Clermont steamboat 1807",
+    "Fulton steamboat Hudson River",
+    "miniature portrait locket ivory"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r89-verrocchio",
+   "commons": [
+    "Andrea del Verrocchio",
+    "Verrocchio David bronze",
+    "Baptism of Christ Verrocchio Leonardo",
+    "Verrocchio silver altar Baptistery Florence",
+    "Leonardo da Vinci portrait"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r89-botticelli",
+   "commons": [
+    "Sandro Botticelli",
+    "Birth of Venus Botticelli",
+    "Botticelli Primavera",
+    "Florence Renaissance goldsmith workshop",
+    "Filippo Lippi"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r89-saintgaudens",
+   "commons": [
+    "Augustus Saint-Gaudens",
+    "Saint-Gaudens double eagle 1907",
+    "Saint-Gaudens twenty dollar gold coin",
+    "cameo carving shell",
+    "Saint-Gaudens Standing Lincoln"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r89-rubyglass",
+   "commons": [
+    "gold ruby glass",
+    "cranberry glass",
+    "Johann Kunckel",
+    "ruby glass goblet Potsdam",
+    "stained glass red window"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r89-goldenhall",
+   "commons": [
+    "Gyllene salen Stockholm City Hall",
+    "Golden Hall Stockholm mosaic",
+    "Stockholm City Hall Stadshuset",
+    "Nobel banquet Blue Hall",
+    "Einar Forseth"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r89-empire",
+   "commons": [
+    "Empire State Building lobby ceiling",
+    "Empire State Building lobby mural",
+    "Empire State Building 1931",
+    "Empire State Building art deco",
+    "gold leaf application"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r89-kodak",
+   "commons": [
+    "Kodak camera 1888",
+    "George Eastman",
+    "Kodak film roll",
+    "silver halide crystals",
+    "Kodak advertisement 1890s"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r89-kilogram",
+   "commons": [
+    "International Prototype of the Kilogram",
+    "Le Grand K",
+    "national prototype kilogram",
+    "platinum iridium alloy",
+    "Pavillon de Breteuil Sevres"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r89-coober",
+   "commons": [
+    "Coober Pedy",
+    "Coober Pedy dugout",
+    "Coober Pedy opal",
+    "opal mine South Australia",
+    "Mad Max Beyond Thunderdome"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r89-jefferson",
+   "commons": [
+    "Thomas Jefferson Building dome",
+    "Library of Congress Great Hall",
+    "Library of Congress Main Reading Room",
+    "Library of Congress gilded dome",
+    "Library of Congress 1897"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r89-chicago",
+   "commons": [
+    "Chicago Cultural Center Tiffany dome",
+    "Preston Bradley Hall",
+    "Chicago Cultural Center",
+    "Tiffany glass dome Chicago",
+    "Louis Comfort Tiffany"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r89-sfcityhall",
+   "commons": [
+    "San Francisco City Hall dome",
+    "San Francisco City Hall rotunda",
+    "San Francisco City Hall gilded",
+    "San Francisco City Hall 1915",
+    "Civic Center San Francisco"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r89-cador",
+   "commons": [
+    "Ca' d'Oro Venice",
+    "Ca' d'Oro facade",
+    "Ca' d'Oro Grand Canal",
+    "Venice Gothic palace Grand Canal",
+    "gilded Gothic facade Venice"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r89-garnier",
+   "commons": [
+    "Palais Garnier Apollo gilded",
+    "Palais Garnier facade",
+    "Pont Alexandre III gilded",
+    "Palais Garnier grand staircase",
+    "Paris Opera 1875"
+   ],
+   "max": 10
+  }
  ]
 }
