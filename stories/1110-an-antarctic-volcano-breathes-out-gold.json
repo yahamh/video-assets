@@ -1,0 +1,201 @@
+{
+  "id": "1110-an-antarctic-volcano-breathes-out-gold",
+  "number": 1110,
+  "title": "An Antarctic volcano breathes out gold",
+  "style": "gouache",
+  "topic": "mount erebus antarctica ross island gold crystals plume 1991 meeker chuan kyle palais geophysical research letters 60 microns 80 grams a day 1000 kilometers",
+  "music": "music-1110.wav",
+  "piece": {
+    "piece": "bracelet",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "An Antarctic volcano breathes out gold.",
+    "gold": [
+      "volcano",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "An Antarctic volcano breathes out gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Mount Erebus is a volcano on Ross Island, Antarctica.",
+      "scene": {
+        "kind": "real",
+        "src": "1110-an-antarctic-volcano-breathes-out-gold-0.jpg",
+        "fit": "card",
+        "label": "Mount Erebus, on Ross Island",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1991, researchers reported gold crystals in its plume.",
+      "say": "In nineteen ninety one, researchers reported gold crystals in its plume.",
+      "scene": {
+        "kind": "real",
+        "src": "1110-an-antarctic-volcano-breathes-out-gold-1.jpg",
+        "fit": "card",
+        "label": "Erebus and its plume, long ago",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Under a microscope, the crystals look neat and faceted.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Faceted crystals",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Some are about 60 microns across, near the width of a hair.",
+      "say": "Some are about sixty microns across, near the width of a hair.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "About the width of a hair",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Estimates say the volcano puffs out about 80 grams a day.",
+      "say": "Estimates say the volcano puffs out about eighty grams a day.",
+      "scene": {
+        "kind": "real",
+        "src": "1110-an-antarctic-volcano-breathes-out-gold-2.jpg",
+        "fit": "card",
+        "label": "Mount Erebus, seen from space",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The gold has turned up as far as 1,000 kilometers away.",
+      "say": "The gold has turned up as far as a thousand kilometers away.",
+      "scene": {
+        "kind": "real",
+        "src": "1110-an-antarctic-volcano-breathes-out-gold-3.jpg",
+        "fit": "card",
+        "label": "Ross Island, on a map of Antarctica",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It is real gold, drifting on the wind.",
+      "scene": {
+        "kind": "real",
+        "src": "1110-an-antarctic-volcano-breathes-out-gold-4.jpg",
+        "fit": "card",
+        "label": "Native gold, in its natural form",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Scientists are still studying how it gets there.",
+      "scene": {
+        "kind": "real",
+        "src": "1110-an-antarctic-volcano-breathes-out-gold-5.jpg",
+        "fit": "card",
+        "label": "The ice near Erebus",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a jeweler's metal drifts up from the coldest continent.",
+      "scene": {
+        "kind": "real",
+        "src": "1110-an-antarctic-volcano-breathes-out-gold-6.jpg",
+        "fit": "card",
+        "label": "The Erebus Ice Tongue, from space",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "An Antarctic volcano breathes out gold. Mount Erebus is a volcano on Ross Island, Antarctica. In 1991, researchers reported gold crystals in its plume. Under a microscope, the crystals look neat and faceted. Some are about 60 microns across, near the width of a hair. Estimates say the volcano puffs out about 80 grams a day. The gold has turned up as far as 1,000 kilometers away. It is real gold, drifting on the wind. Scientists are still studying how it gets there. So a jeweler's metal drifts up from the coldest continent.",
+    "hashtags": [
+      "#erebus",
+      "#antarctica",
+      "#gold",
+      "#jewelrystory",
+      "#volcano"
+    ]
+  },
+  "sources": [
+    "https://earthref.org/ERR/12102/",
+    "https://www.sciencealert.com/?p=206681",
+    "https://explorersweb.com/?p=95144",
+    "https://www.foxweather.com/extreme-weather/mount-erebus-antarctica-gold-dust"
+  ],
+  "images": [
+    {
+      "src": "1110-an-antarctic-volcano-breathes-out-gold-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NSF/Josh Landis, employee 1999-2001",
+      "page": "https://commons.wikimedia.org/wiki/File:Mount_Erebus_craters,_Ross_Island,_Antarctica_(aerial_view,_18_December_2000).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1110-an-antarctic-volcano-breathes-out-gold-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Herbert Ponting",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Summit_of_Mount_Erebus_(Ponting).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1110-an-antarctic-volcano-breathes-out-gold-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+      "page": "https://commons.wikimedia.org/wiki/File:Mt_Erebus,_Antarctica_(ASTER).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1110-an-antarctic-volcano-breathes-out-gold-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "TooncesB ( talk )",
+      "page": "https://commons.wikimedia.org/wiki/File:Antarctica_Ross_Island_relief_location_map.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1110-an-antarctic-volcano-breathes-out-gold-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Salwa Farwaneh Dameh",
+      "page": "https://commons.wikimedia.org/wiki/File:Native_gold_and_mineral_specimens_on_display_(2010).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1110-an-antarctic-volcano-breathes-out-gold-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NSF/Josh Landis, employee 1999-2001",
+      "page": "https://commons.wikimedia.org/wiki/File:Erebus_Ice_Tongue_-_Antarctica.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1110-an-antarctic-volcano-breathes-out-gold-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+      "page": "https://commons.wikimedia.org/wiki/File:Erebus_Ice_Tongue_(ASTER).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

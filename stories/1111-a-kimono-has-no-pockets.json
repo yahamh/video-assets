@@ -1,0 +1,183 @@
+{
+  "id": "1111-a-kimono-has-no-pockets",
+  "number": 1111,
+  "title": "A kimono has no pockets",
+  "style": "jewelbox",
+  "topic": "netsuke kimono no pockets toggle silk cord obi inro sagemono merchants sumptuary rules edo carvers wood coral mother-of-pearl metropolitan museum miniature sculpture",
+  "music": "music-1111.wav",
+  "piece": {
+    "piece": "brooch",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "A kimono has no pockets.",
+    "gold": [
+      "kimono",
+      "pockets."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A kimono has no pockets.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "So men hung pouches from a silk cord.",
+      "scene": {
+        "kind": "real",
+        "src": "1111-a-kimono-has-no-pockets-0.jpg",
+        "fit": "card",
+        "label": "A netsuke and a cord bead",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A small carved toggle kept the cord from slipping.",
+      "scene": {
+        "kind": "real",
+        "src": "1111-a-kimono-has-no-pockets-1.jpg",
+        "fit": "card",
+        "label": "A small carved toggle",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That toggle is called a netsuke.",
+      "scene": {
+        "kind": "real",
+        "src": "1111-a-kimono-has-no-pockets-2.jpg",
+        "fit": "card",
+        "label": "Netsuke, in a museum case",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Merchants ranked low, and rules limited their show of wealth.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "Rules on wealth",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "A fine netsuke may have let them show wealth within those rules.",
+      "scene": {
+        "kind": "real",
+        "src": "1111-a-kimono-has-no-pockets-3.jpg",
+        "fit": "card",
+        "label": "A round netsuke with inlay",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Carvers used wood, and sometimes coral or mother-of-pearl.",
+      "say": "Carvers used wood, and sometimes coral or mother of pearl.",
+      "scene": {
+        "kind": "real",
+        "src": "1111-a-kimono-has-no-pockets-4.jpg",
+        "fit": "card",
+        "label": "More netsuke, in a museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Today, collectors prize the best ones as miniature sculpture.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Miniature sculpture"
+      }
+    },
+    {
+      "text": "The Metropolitan Museum of Art cares for many of them.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "At the Met",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "A tiny carving once did the job of a pocket.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A tiny pocket",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A kimono has no pockets. So men hung pouches from a silk cord. A small carved toggle kept the cord from slipping. That toggle is called a netsuke. Merchants ranked low, and rules limited their show of wealth. A fine netsuke may have let them show wealth within those rules. Carvers used wood, and sometimes coral or mother-of-pearl. Today, collectors prize the best ones as miniature sculpture. The Metropolitan Museum of Art cares for many of them. A tiny carving once did the job of a pocket.",
+    "hashtags": [
+      "#netsuke",
+      "#japan",
+      "#kimono",
+      "#jewelrystory",
+      "#miniatures"
+    ]
+  },
+  "sources": [
+    "https://www.atlasobscura.com/articles/what-are-netsuke",
+    "https://www.metmuseum.org/essays/netsuke-from-fashion-fobs-to-coveted-collectibles",
+    "https://www.japantimes.co.jp/culture/2009/04/24/arts/netsuke-delicate-treats-for-the-dandies-of-edo",
+    "https://www.britannica.com/topic/netsuke"
+  ],
+  "images": [
+    {
+      "src": "1111-a-kimono-has-no-pockets-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Netsuke_and_ojime_MET_LC-36_100_259bc-001.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1111-a-kimono-has-no-pockets-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:染付子運び唐子形根付-Child_Carrying_an_Infant_Netsuke_MET_23_225_81_O3_sf.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1111-a-kimono-has-no-pockets-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Various_netsuke_-_Fairbanks_Museum_and_Planetarium_-_DSC04345.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1111-a-kimono-has-no-pockets-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Netsuke_MET_LC-X_70-001.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1111-a-kimono-has-no-pockets-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Various_netsuke_-_Fairbanks_Museum_and_Planetarium_-_DSC04339.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

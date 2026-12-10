@@ -1,0 +1,191 @@
+{
+  "id": "1115-this-waltz-was-named-for-two-metals",
+  "number": 1115,
+  "title": "This waltz was named for two metals",
+  "style": "deco",
+  "topic": "gold and silver waltz lehar op 79 princess pauline metternich gold and silver ball january 27 1902 sophiensale vienna bandmaster name waltz merry widow 1905",
+  "music": "music-1115.wav",
+  "piece": {
+    "piece": "bracelet",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "This waltz was named for two metals.",
+    "gold": [
+      "waltz",
+      "metals."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This waltz was named for two metals.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It is called the Gold and Silver Waltz.",
+      "scene": {
+        "kind": "real",
+        "src": "1115-this-waltz-was-named-for-two-metals-0.jpg",
+        "fit": "card",
+        "label": "The Gold and Silver Waltz score",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1902, Princess Pauline Metternich held a ball in Vienna.",
+      "say": "In nineteen oh two, Princess Pauline Metternich held a ball in Vienna.",
+      "scene": {
+        "kind": "real",
+        "src": "1115-this-waltz-was-named-for-two-metals-1.jpg",
+        "fit": "card",
+        "label": "Princess Pauline Metternich",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its theme was gold and silver.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Gold and silver",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "She asked a young bandmaster named Franz Lehar to write its waltz.",
+      "scene": {
+        "kind": "real",
+        "src": "1115-this-waltz-was-named-for-two-metals-2.jpg",
+        "fit": "card",
+        "label": "Franz Lehar, in a portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The ball was held at the Sophiensale theater in Vienna.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A Vienna theater",
+        "stones": 9
+      }
+    },
+    {
+      "text": "One account says guests talked straight through it.",
+      "scene": {
+        "kind": "real",
+        "src": "1115-this-waltz-was-named-for-two-metals-3.jpg",
+        "fit": "card",
+        "label": "The princess, by Eugene Boudin",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Later, it became one of Lehar's best known waltzes.",
+      "scene": {
+        "kind": "real",
+        "src": "1115-this-waltz-was-named-for-two-metals-4.jpg",
+        "fit": "card",
+        "label": "Franz Lehar, the composer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Three years later, he composed The Merry Widow.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "The Merry Widow, 1905",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "So two metals gave Vienna a lasting waltz tune.",
+      "scene": {
+        "kind": "real",
+        "src": "1115-this-waltz-was-named-for-two-metals-5.jpg",
+        "fit": "card",
+        "label": "The princess, in an old photo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This waltz was named for two metals. It is called the Gold and Silver Waltz. In 1902, Princess Pauline Metternich held a ball in Vienna. Its theme was gold and silver. She asked a young bandmaster named Franz Lehar to write its waltz. The ball was held at the Sophiensale theater in Vienna. One account says guests talked straight through it. Later, it became one of Lehar's best known waltzes. Three years later, he composed The Merry Widow. So two metals gave Vienna a lasting waltz tune.",
+    "hashtags": [
+      "#lehar",
+      "#waltz",
+      "#vienna",
+      "#jewelrystory",
+      "#silver"
+    ]
+  },
+  "sources": [
+    "https://www.jwpepper.com/gold-and-silver-waltz-11406549/p",
+    "https://acuriousinvitation.com/pauline.html",
+    "https://www.themorgan.org/node/1258171",
+    "https://www.britannica.com/biography/Franz-Lehar"
+  ],
+  "images": [
+    {
+      "src": "1115-this-waltz-was-named-for-two-metals-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "graphic design: unknown; scan: Walter Anton",
+      "page": "https://commons.wikimedia.org/wiki/File:Franz_Lehar_Gold_und_Silber_Walzer_op_79.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1115-this-waltz-was-named-for-two-metals-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Franz Xaver Winterhalter",
+      "page": "https://commons.wikimedia.org/wiki/File:Pauline_Sándor,_Princess_Metternich,_by_Franz_Xavier_Winterhalter.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1115-this-waltz-was-named-for-two-metals-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown (Bain News Service, publisher). Restoration by Adam Cuerden",
+      "page": "https://commons.wikimedia.org/wiki/File:Bain_News_Service_-_Franz_Lehár.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1115-this-waltz-was-named-for-two-metals-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Eugène Louis Boudin",
+      "page": "https://commons.wikimedia.org/wiki/File:Princess_Pauline_Metternich_(1836–1921)_on_the_Beach_MET_DT4425.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1115-this-waltz-was-named-for-two-metals-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bain News Service, publisher",
+      "page": "https://commons.wikimedia.org/wiki/File:Franz_Lehar_LCCN2014711837.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1115-this-waltz-was-named-for-two-metals-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Hermann Krone",
+      "page": "https://commons.wikimedia.org/wiki/File:Hermann_Krone_-_Prinzessin_Pauline_von_Metternich_(31.12.1854).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
