@@ -1,0 +1,181 @@
+{
+  "id": "1081-leonardo-s-teacher-was-a-goldsmith",
+  "number": 1081,
+  "title": "Leonardo's teacher was a goldsmith",
+  "style": "jewelbox",
+  "topic": "andrea del verrocchio goldsmith trained florence workshop leonardo da vinci apprentice teenager silver relief baptistery altar 1480 only surviving silver work",
+  "music": "music-1081.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "emerald",
+    "cut": "emerald",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Leonardo's teacher was a goldsmith.",
+    "gold": [
+      "Leonardo's",
+      "goldsmith."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Leonardo's teacher was a goldsmith.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Andrea del Verrocchio ran a busy workshop in Renaissance Florence.",
+      "scene": {
+        "kind": "real",
+        "src": "1081-leonardo-s-teacher-was-a-goldsmith-0.jpg",
+        "fit": "card",
+        "label": "Saint Jerome, attributed to Verrocchio",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He first trained as a goldsmith, then mastered many materials.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Trained as a goldsmith",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Later he became a famous sculptor and painter too.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Sculptor and painter too",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Leonardo da Vinci joined that workshop as a teenager to learn painting.",
+      "scene": {
+        "kind": "real",
+        "src": "1081-leonardo-s-teacher-was-a-goldsmith-1.jpg",
+        "fit": "card",
+        "label": "Leonardo, in a pupil's portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Leonardo painted parts of his teacher's pictures.",
+      "scene": {
+        "kind": "real",
+        "src": "1081-leonardo-s-teacher-was-a-goldsmith-2.jpg",
+        "fit": "card",
+        "label": "Baptism of Christ, Verrocchio and Leonardo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Verrocchio also made a silver relief for the Florence Baptistery altar.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "A silver relief for the altar",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "It was delivered in 1480.",
+      "say": "It was delivered in fourteen eighty.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Delivered in 1480",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "It is the only silver work of his that survives.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "His only surviving silver",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "So a goldsmith taught the man who later painted the Mona Lisa.",
+      "scene": {
+        "kind": "real",
+        "src": "1081-leonardo-s-teacher-was-a-goldsmith-3.jpg",
+        "fit": "card",
+        "label": "The Mona Lisa, by Leonardo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Leonardo's teacher was a goldsmith. Andrea del Verrocchio ran a busy workshop in Renaissance Florence. He first trained as a goldsmith, then mastered many materials. Later he became a famous sculptor and painter too. Leonardo da Vinci joined that workshop as a teenager to learn painting. Leonardo painted parts of his teacher's pictures. Verrocchio also made a silver relief for the Florence Baptistery altar. It was delivered in 1480. It is the only silver work of his that survives. So a goldsmith taught the man who later painted the Mona Lisa.",
+    "hashtags": [
+      "#verrocchio",
+      "#leonardodavinci",
+      "#goldsmith",
+      "#jewelrystory",
+      "#florence"
+    ]
+  },
+  "sources": [
+    "https://britannica.com/biography/Andrea-del-Verrocchio",
+    "https://www.nga.gov/features/verrocchio-closer-look.html",
+    "https://www.nga.gov/features/slideshows/verrocchio-sculptor-and-painter-of-renaissance-florence.html",
+    "https://eclecticlight.co/2019/03/16/leonardo-the-apprentice-verrocchio-and-his-studio/"
+  ],
+  "images": [
+    {
+      "src": "1081-leonardo-s-teacher-was-a-goldsmith-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Andrea del Verrocchio",
+      "page": "https://commons.wikimedia.org/wiki/File:Andrea_del_Verrocchio_-_Testa_di_San_Gerolamo;_Firenze,_palazzo_Pitti,_Galleria_palatina.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1081-leonardo-s-teacher-was-a-goldsmith-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Attributed to Francesco Melzi",
+      "page": "https://commons.wikimedia.org/wiki/File:A_portrait_of_Leonardo,_by_Francesco_Melzi.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1081-leonardo-s-teacher-was-a-goldsmith-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Andrea del Verrocchio / Leonardo da Vinci",
+      "page": "https://commons.wikimedia.org/wiki/File:Andrea_del_Verrocchio,_Leonardo_da_Vinci_-_Baptism_of_Christ_-_Uffizi.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1081-leonardo-s-teacher-was-a-goldsmith-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Leonardo da Vinci",
+      "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

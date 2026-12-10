@@ -1,0 +1,202 @@
+{
+  "id": "1082-this-dome-wears-four-pounds-of-gold",
+  "number": 1082,
+  "title": "This dome wears four pounds of gold",
+  "style": "deco",
+  "topic": "colorado state capitol dome gold leaf copper 1908 regilded 2013 65 ounces cripple creek florence italy 140000 leaves four pounds denver",
+  "music": "music-1082.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "topaz",
+    "cut": "emerald",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "This dome wears four pounds of gold.",
+    "gold": [
+      "dome",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This dome wears four pounds of gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It crowns the Colorado State Capitol in Denver.",
+      "scene": {
+        "kind": "real",
+        "src": "1082-this-dome-wears-four-pounds-of-gold-0.jpg",
+        "fit": "card",
+        "label": "The Colorado State Capitol dome",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Under the gold leaf, the dome is made of copper.",
+      "scene": {
+        "kind": "real",
+        "src": "1082-this-dome-wears-four-pounds-of-gold-1.jpg",
+        "fit": "card",
+        "label": "The dome, with scaffolding",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Gold leaf first went on it in 1908.",
+      "say": "Gold leaf first went on it in nineteen oh eight.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Gold leaf first, 1908",
+        "stones": 9
+      }
+    },
+    {
+      "text": "In 2013 gilders covered it again with about 65 ounces.",
+      "say": "In twenty thirteen gilders covered it again with about sixty five ounces.",
+      "scene": {
+        "kind": "real",
+        "src": "1082-this-dome-wears-four-pounds-of-gold-2.jpg",
+        "fit": "card",
+        "label": "The gold dome, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That gold was mined in Colorado, near Cripple Creek.",
+      "scene": {
+        "kind": "real",
+        "src": "1082-this-dome-wears-four-pounds-of-gold-3.jpg",
+        "fit": "card",
+        "label": "A map of Cripple Creek and Victor",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was sent to Florence, Italy, to be beaten into leaf.",
+      "scene": {
+        "kind": "real",
+        "src": "1082-this-dome-wears-four-pounds-of-gold-4.jpg",
+        "fit": "card",
+        "label": "A goldbeater, from a Jost Amman print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The sheets are thinner than tissue paper.",
+      "scene": {
+        "kind": "real",
+        "src": "1082-this-dome-wears-four-pounds-of-gold-5.jpg",
+        "fit": "card",
+        "label": "A knife for cutting gold leaf, Japan",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "About 140,000 of them went up, one by one.",
+      "say": "About one hundred forty thousand of them went up, one by one.",
+      "scene": {
+        "kind": "real",
+        "src": "1082-this-dome-wears-four-pounds-of-gold-6.jpg",
+        "fit": "card",
+        "label": "The dome in winter",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A whole dome got its shine from sheets of Colorado gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Colorado gold, sheet by sheet",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This dome wears four pounds of gold. It crowns the Colorado State Capitol in Denver. Under the gold leaf, the dome is made of copper. Gold leaf first went on it in 1908. In 2013 gilders covered it again with about 65 ounces. That gold was mined in Colorado, near Cripple Creek. It was sent to Florence, Italy, to be beaten into leaf. The sheets are thinner than tissue paper. About 140,000 of them went up, one by one. A whole dome got its shine from sheets of Colorado gold.",
+    "hashtags": [
+      "#colorado",
+      "#goldleaf",
+      "#denver",
+      "#jewelrystory",
+      "#gold"
+    ]
+  },
+  "sources": [
+    "https://capitol.colorado.gov/dome-restoration",
+    "https://coloradosun.com/2025/05/12/was-the-colorado-capitol-dome-covered-with-4-pounds-of-real-gold/",
+    "https://www.cbsnews.com/colorado/news/gold-for-colorado-capitol-dome-back-from-italy",
+    "https://www.loc.gov/item/2017885399/"
+  ],
+  "images": [
+    {
+      "src": "1082-this-dome-wears-four-pounds-of-gold-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Dome,_Colorado_State_Capitol_-_DSC01267.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1082-this-dome-wears-four-pounds-of-gold-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Dome,_Colorado_State_Capitol_-_DSC01255.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1082-this-dome-wears-four-pounds-of-gold-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Dome,_Colorado_State_Capitol_-_DSC01264.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1082-this-dome-wears-four-pounds-of-gold-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "McClure, Louis Charles, 1867-1957",
+      "page": "https://commons.wikimedia.org/wiki/File:Map_of_Cripple_Creek_and_Victor_mining_districts_-_DPLA_-_d53028f72815528deb5a149b6fd6a5f9.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1082-this-dome-wears-four-pounds-of-gold-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Print made by: Jost Amman Published by: Sigmund Feierabend",
+      "page": "https://commons.wikimedia.org/wiki/File:Bractearius._Der_Goltschlager._(The_Gold_Leaf_Maker)_(BM_1904,0206.103.32).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1082-this-dome-wears-four-pounds-of-gold-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Japanese fine prints, pre-1915",
+      "page": "https://commons.wikimedia.org/wiki/File:Knife_for_cutting_the_gold_leaf_into_squares_LCCN2009630203.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1082-this-dome-wears-four-pounds-of-gold-6.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Hollowayvideo",
+      "page": "https://commons.wikimedia.org/wiki/File:Colorado_State_Capitol_Building_in_Winter_2010.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

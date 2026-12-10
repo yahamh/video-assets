@@ -1,0 +1,188 @@
+{
+  "id": "1078-the-steamboat-inventor-painted-tiny-lockets",
+  "number": 1078,
+  "title": "The steamboat inventor painted tiny lockets",
+  "style": "jewelbox",
+  "topic": "robert fulton steamboat philadelphia 1782 jewelry shop apprentice miniature portraits ivory lockets rings met museum 1807 new york albany 150 miles 32 hours",
+  "music": "music-1078.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "The steamboat inventor painted tiny lockets.",
+    "gold": [
+      "steamboat",
+      "lockets."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The steamboat inventor painted tiny lockets.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Robert Fulton moved to Philadelphia at 17.",
+      "say": "Robert Fulton moved to Philadelphia at seventeen.",
+      "scene": {
+        "kind": "real",
+        "src": "1078-the-steamboat-inventor-painted-tiny-lockets-0.jpg",
+        "fit": "card",
+        "label": "Robert Fulton, a self portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "There he took a job in a jewelry shop.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Work in a jewelry shop",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He painted tiny portraits on ivory for lockets and rings.",
+      "scene": {
+        "kind": "real",
+        "src": "1078-the-steamboat-inventor-painted-tiny-lockets-1.jpg",
+        "fit": "card",
+        "label": "A miniature portrait by Fulton",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Some of those little portraits are now in the Met.",
+      "scene": {
+        "kind": "real",
+        "src": "1078-the-steamboat-inventor-painted-tiny-lockets-2.jpg",
+        "fit": "card",
+        "label": "A Fulton miniature at the Met",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Work like that takes a steady hand and a sharp eye.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "A steady hand, a sharp eye",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "In 1807 his steamboat left New York for Albany.",
+      "say": "In eighteen oh seven his steamboat left New York for Albany.",
+      "scene": {
+        "kind": "real",
+        "src": "1078-the-steamboat-inventor-painted-tiny-lockets-3.jpg",
+        "fit": "card",
+        "label": "The steamboat Clermont, 1807",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It went 150 miles to Albany in 32 hours.",
+      "say": "It went one hundred fifty miles to Albany in thirty two hours.",
+      "scene": {
+        "kind": "real",
+        "src": "1078-the-steamboat-inventor-painted-tiny-lockets-4.jpg",
+        "fit": "card",
+        "label": "Robert Fulton, a bust by Houdon",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So the boy who painted lockets built a famous steamboat.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "From lockets to steamboats"
+      }
+    },
+    {
+      "text": "A jewelry shop job led to a boat that changed river travel.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A small start for a big boat",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The steamboat inventor painted tiny lockets. Robert Fulton moved to Philadelphia at 17. There he took a job in a jewelry shop. He painted tiny portraits on ivory for lockets and rings. Some of those little portraits are now in the Met. Work like that takes a steady hand and a sharp eye. In 1807 his steamboat left New York for Albany. It went 150 miles to Albany in 32 hours. So the boy who painted lockets built a famous steamboat. A jewelry shop job led to a boat that changed river travel.",
+    "hashtags": [
+      "#robertfulton",
+      "#locket",
+      "#miniature",
+      "#jewelrystory",
+      "#steamboat"
+    ]
+  },
+  "sources": [
+    "https://www.britannica.com/print/article/221963",
+    "https://www.hudsonrivervalley.org/documents/d/guest/fultonbio",
+    "https://www.metmuseum.org/art/collection/search/10928",
+    "https://graphicarts.princeton.edu/2014/10/21/creator-of-submarines-and-miniature-paintings"
+  ],
+  "images": [
+    {
+      "src": "1078-the-steamboat-inventor-painted-tiny-lockets-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Robert Fulton (1765-1815)",
+      "page": "https://commons.wikimedia.org/wiki/File:Robert_Fulton_and_the_submarine_-_self_portait.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1078-the-steamboat-inventor-painted-tiny-lockets-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Robert Fulton",
+      "page": "https://commons.wikimedia.org/wiki/File:John_Brown_MET_ap36.34.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1078-the-steamboat-inventor-painted-tiny-lockets-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Robert Fulton",
+      "page": "https://commons.wikimedia.org/wiki/File:Mrs._Manigault_Heyward_(Susan_Hayne_Simmons)_MET_DP162105.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1078-the-steamboat-inventor-painted-tiny-lockets-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Samuel Ward Stanton (d1912)",
+      "page": "https://commons.wikimedia.org/wiki/File:Clermont_(steamboat).JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1078-the-steamboat-inventor-painted-tiny-lockets-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Jean-Antoine Houdon",
+      "page": "https://commons.wikimedia.org/wiki/File:Robert_Fulton_(1765–1815)_MET_DT2055.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

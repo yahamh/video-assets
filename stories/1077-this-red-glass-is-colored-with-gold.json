@@ -1,0 +1,186 @@
+{
+  "id": "1077-this-red-glass-is-colored-with-gold",
+  "number": 1077,
+  "title": "This red glass is colored with gold",
+  "style": "gouache",
+  "topic": "gold ruby glass colloidal gold particles reheating johann kunckel potsdam 1679 secret andreas cassius hamburg 1676 purple of cassius carved goblets rijksmuseum walters",
+  "music": "music-1077.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "ruby",
+    "cut": "round",
+    "metal": "yellow",
+    "petals": 8
+  },
+  "hook": {
+    "text": "This red glass is colored with gold.",
+    "gold": [
+      "red",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This red glass is colored with gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Tiny specks of real gold are melted into the glass.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Real gold in the glass",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "At first the glass comes out pale and grayish.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Pale at first"
+      }
+    },
+    {
+      "text": "Reheating it makes microscopic gold particles form inside.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Reheated, gold particles form",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Those particles scatter light, so the glass glows deep red.",
+      "scene": {
+        "kind": "real",
+        "src": "1077-this-red-glass-is-colored-with-gold-0.jpg",
+        "fit": "card",
+        "label": "A gold ruby glass goblet, Potsdam",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1676 a Hamburg doctor described a red from gold.",
+      "say": "In sixteen seventy six a Hamburg doctor described a red from gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A red made from gold"
+      }
+    },
+    {
+      "text": "Around 1679 Potsdam chemist Johann Kunckel made deep red glass.",
+      "say": "Around sixteen seventy nine Potsdam chemist Johann Kunckel made deep red glass.",
+      "scene": {
+        "kind": "real",
+        "src": "1077-this-red-glass-is-colored-with-gold-1.jpg",
+        "fit": "card",
+        "label": "Johann Kunckel, a portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He kept his method a secret.",
+      "scene": {
+        "kind": "real",
+        "src": "1077-this-red-glass-is-colored-with-gold-2.jpg",
+        "fit": "card",
+        "label": "Kunckel, in a later portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Craftsmen carved goblets and bottles from that red glass.",
+      "scene": {
+        "kind": "real",
+        "src": "1077-this-red-glass-is-colored-with-gold-3.jpg",
+        "fit": "card",
+        "label": "Glasswork credited to Kunckel",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Today it is called gold ruby glass.",
+      "scene": {
+        "kind": "real",
+        "src": "1077-this-red-glass-is-colored-with-gold-4.jpg",
+        "fit": "card",
+        "label": "A ruby glass vase, a stand in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This red glass is colored with gold. Tiny specks of real gold are melted into the glass. At first the glass comes out pale and grayish. Reheating it makes microscopic gold particles form inside. Those particles scatter light, so the glass glows deep red. In 1676 a Hamburg doctor described a red from gold. Around 1679 Potsdam chemist Johann Kunckel made deep red glass. He kept his method a secret. Craftsmen carved goblets and bottles from that red glass. Today it is called gold ruby glass.",
+    "hashtags": [
+      "#rubyglass",
+      "#gold",
+      "#glass",
+      "#jewelrystory",
+      "#kunckel"
+    ]
+  },
+  "sources": [
+    "https://www.britannica.com/technology/ruby-glass",
+    "https://cameo.mfa.org/wiki/Gold_ruby_glass",
+    "https://art.thewalters.org/object/47.374/",
+    "https://www.rijksmuseum.nl/en/stories/whats-new-in-the-collection/story/gold-ruby-glass"
+  ],
+  "images": [
+    {
+      "src": "1077-this-red-glass-is-colored-with-gold-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Covered_goblet,_Germany,_Potsdam,_1725-1735,_gold_ruby_glass_-_Metropolitan_Museum_of_Art_-_New_York_City_-_DSC07011.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1077-this-red-glass-is-colored-with-gold-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown artist Unknown artist",
+      "page": "https://commons.wikimedia.org/wiki/File:PPN663956099_Bildnis_von_Johann_von_Löwenstern_Kunckel.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1077-this-red-glass-is-colored-with-gold-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Reinhard Saczewski",
+      "page": "https://commons.wikimedia.org/wiki/File:Umkreis_Johann_Carl_Wilhelm_Moehsen-_Johann_Kunckel_von_Löwenstern_-_Münzkabinett,_Berlin_-_5555395.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1077-this-red-glass-is-colored-with-gold-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Johann von Löwenstern-Kunckel",
+      "page": "https://commons.wikimedia.org/wiki/File:Johannes_Kunckel-Zwei_Pokale-4843.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1077-this-red-glass-is-colored-with-gold-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Ralph Atkinson",
+      "page": "https://commons.wikimedia.org/wiki/File:Ralph_Atkinson,_Vase_(Ruby_Glass),_c._1936,_NGA_23029.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

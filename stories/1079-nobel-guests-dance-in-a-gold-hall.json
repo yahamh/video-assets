@@ -1,0 +1,196 @@
+{
+  "id": "1079-nobel-guests-dance-in-a-gold-hall",
+  "number": 1079,
+  "title": "Nobel guests dance in a gold hall",
+  "style": "deco",
+  "topic": "golden hall gyllene salen stockholm city hall stadshuset nobel banquet blue hall dancing glass gold mosaic pieces einar forseth",
+  "music": "music-1079.wav",
+  "piece": {
+    "piece": "bracelet",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Nobel guests dance in a gold hall.",
+    "gold": [
+      "Nobel",
+      "gold"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Nobel guests dance in a gold hall.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Every December the Nobel Prize dinner takes over Stockholm's City Hall.",
+      "scene": {
+        "kind": "real",
+        "src": "1079-nobel-guests-dance-in-a-gold-hall-0.jpg",
+        "fit": "card",
+        "label": "The Golden Hall, Stockholm City Hall",
+        "credit": "Photo: Jorge Láscar from Melbourne, Australia, CC BY 2.0"
+      }
+    },
+    {
+      "text": "The dinner itself is held in the Blue Hall.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Dinner in the Blue Hall",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Afterward the guests walk into the Golden Hall for the dancing.",
+      "scene": {
+        "kind": "real",
+        "src": "1079-nobel-guests-dance-in-a-gold-hall-1.jpg",
+        "fit": "card",
+        "label": "Guests walk into the Golden Hall",
+        "credit": "Photo: Jorge Láscar from Melbourne, Australia, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Its walls are covered in millions of tiny mosaic pieces.",
+      "scene": {
+        "kind": "real",
+        "src": "1079-nobel-guests-dance-in-a-gold-hall-2.jpg",
+        "fit": "card",
+        "label": "Mosaic walls of glass and gold",
+        "credit": "Photo: Jorge Láscar from Melbourne, Australia, CC BY 2.0"
+      }
+    },
+    {
+      "text": "The pieces are made of glass or gold.",
+      "scene": {
+        "kind": "real",
+        "src": "1079-nobel-guests-dance-in-a-gold-hall-3.jpg",
+        "fit": "card",
+        "label": "A mosaic of the Queen of Lake Mälaren",
+        "credit": "Photo: Jorge Láscar from Melbourne, Australia, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Artist Einar Forseth made those mosaics for the building.",
+      "scene": {
+        "kind": "real",
+        "src": "1079-nobel-guests-dance-in-a-gold-hall-4.jpg",
+        "fit": "card",
+        "label": "A work by Einar Forseth",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In Swedish the room is called Gyllene salen, the Golden Hall.",
+      "scene": {
+        "kind": "real",
+        "src": "1079-nobel-guests-dance-in-a-gold-hall-5.jpg",
+        "fit": "card",
+        "label": "Gyllene salen, the Golden Hall",
+        "credit": "Photo: Jorge Láscar from Melbourne, Australia, CC BY 2.0"
+      }
+    },
+    {
+      "text": "The gold is on the walls, not on the floor.",
+      "scene": {
+        "kind": "real",
+        "src": "1079-nobel-guests-dance-in-a-gold-hall-6.jpg",
+        "fit": "card",
+        "label": "Gold on the walls",
+        "credit": "Photo: Jorge Láscar from Melbourne, Australia, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Winners and royals dance under all that gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Dancing under the gold"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Nobel guests dance in a gold hall. Every December the Nobel Prize dinner takes over Stockholm's City Hall. The dinner itself is held in the Blue Hall. Afterward the guests walk into the Golden Hall for the dancing. Its walls are covered in millions of tiny mosaic pieces. The pieces are made of glass or gold. Artist Einar Forseth made those mosaics for the building. In Swedish the room is called Gyllene salen, the Golden Hall. The gold is on the walls, not on the floor. Winners and royals dance under all that gold. Photo: Jorge Láscar from Melbourne, Australia, CC BY 2.0.",
+    "hashtags": [
+      "#nobelprize",
+      "#stockholm",
+      "#goldmosaic",
+      "#jewelrystory",
+      "#gold"
+    ]
+  },
+  "sources": [
+    "https://www.visitstockholm.com/see--do/attractions/the-city-hall/",
+    "https://stadshuset.stockholm/en/lease-of-event-premises-at-the-city-hall/the-golden-hall",
+    "https://www.mozaico.com/blogs/news/swedens-forgotten-treasure",
+    "https://www.lonelyplanet.com/points-of-interest/stadshuset/406834"
+  ],
+  "images": [
+    {
+      "src": "1079-nobel-guests-dance-in-a-gold-hall-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Jorge Láscar from Melbourne, Australia",
+      "page": "https://commons.wikimedia.org/wiki/File:Gyllene_salen_(Golden_Hall)_-_Stockholms_stadshus_(24562244240).jpg",
+      "credit": "Photo: Jorge Láscar from Melbourne, Australia, CC BY 2.0"
+    },
+    {
+      "src": "1079-nobel-guests-dance-in-a-gold-hall-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Jorge Láscar from Melbourne, Australia",
+      "page": "https://commons.wikimedia.org/wiki/File:Gyllene_salen_(Golden_Hall)_-_Stockholms_stadshus_(24764284121).jpg",
+      "credit": "Photo: Jorge Láscar from Melbourne, Australia, CC BY 2.0"
+    },
+    {
+      "src": "1079-nobel-guests-dance-in-a-gold-hall-2.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Jorge Láscar from Melbourne, Australia",
+      "page": "https://commons.wikimedia.org/wiki/File:Gyllene_salen_(Golden_Hall)_and_mosaic_of_Mälardrottningen_-_Stockholms_stadshus_(24831465706).jpg",
+      "credit": "Photo: Jorge Láscar from Melbourne, Australia, CC BY 2.0"
+    },
+    {
+      "src": "1079-nobel-guests-dance-in-a-gold-hall-3.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Jorge Láscar from Melbourne, Australia",
+      "page": "https://commons.wikimedia.org/wiki/File:Gyllene_salen_(Golden_Hall)_and_mosaic_of_Mälardrottningen_-_Stockholms_stadshus_(24764275451).jpg",
+      "credit": "Photo: Jorge Láscar from Melbourne, Australia, CC BY 2.0"
+    },
+    {
+      "src": "1079-nobel-guests-dance-in-a-gold-hall-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Einar Forseth",
+      "page": "https://commons.wikimedia.org/wiki/File:Dante_Aligieri_x_Einar_Forseth.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1079-nobel-guests-dance-in-a-gold-hall-5.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Jorge Láscar from Melbourne, Australia",
+      "page": "https://commons.wikimedia.org/wiki/File:Gyllene_salen_(Golden_Hall)_-_Stockholms_stadshus_(24562432670).jpg",
+      "credit": "Photo: Jorge Láscar from Melbourne, Australia, CC BY 2.0"
+    },
+    {
+      "src": "1079-nobel-guests-dance-in-a-gold-hall-6.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Jorge Láscar from Melbourne, Australia",
+      "page": "https://commons.wikimedia.org/wiki/File:Gyllene_salen_(Golden_Hall)_and_mosaic_of_Mälardrottningen_-_Stockholms_stadshus_(24763561251).jpg",
+      "credit": "Photo: Jorge Láscar from Melbourne, Australia, CC BY 2.0"
+    }
+  ]
+}

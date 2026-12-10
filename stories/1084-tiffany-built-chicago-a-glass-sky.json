@@ -1,0 +1,188 @@
+{
+  "id": "1084-tiffany-built-chicago-a-glass-sky",
+  "number": 1084,
+  "title": "Tiffany built Chicago a glass sky",
+  "style": "jewelbox",
+  "topic": "chicago cultural center preston bradley hall tiffany glass dome 1897 public library 38 feet 30000 pieces faceted glass jewels fish scale 1930s roof 2008 restoration mother of pearl",
+  "music": "music-1084.wav",
+  "piece": {
+    "piece": "eternity",
+    "stone": "sapphire",
+    "metal": "yellow",
+    "stones": 9
+  },
+  "hook": {
+    "text": "Tiffany built Chicago a glass sky.",
+    "gold": [
+      "Tiffany",
+      "sky."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Tiffany built Chicago a glass sky.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Chicago's first public library opened in 1897.",
+      "say": "Chicago's first public library opened in eighteen ninety seven.",
+      "scene": {
+        "kind": "real",
+        "src": "1084-tiffany-built-chicago-a-glass-sky-0.jpg",
+        "fit": "card",
+        "label": "The Tiffany dome in Chicago",
+        "credit": "Photo: Amerique, CC BY 3.0"
+      }
+    },
+    {
+      "text": "Its main hall is topped by a Tiffany glass dome.",
+      "scene": {
+        "kind": "real",
+        "src": "1084-tiffany-built-chicago-a-glass-sky-1.jpg",
+        "fit": "card",
+        "label": "Looking up into the dome",
+        "credit": "Photo: Sharon Mollerus, CC BY 2.0"
+      }
+    },
+    {
+      "text": "The dome is about 38 feet across.",
+      "say": "The dome is about thirty eight feet across.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Thirty eight feet across",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It holds about 30,000 pieces of glass.",
+      "say": "It holds about thirty thousand pieces of glass.",
+      "scene": {
+        "kind": "real",
+        "src": "1084-tiffany-built-chicago-a-glass-sky-2.jpg",
+        "fit": "card",
+        "label": "Thousands of glass pieces",
+        "credit": "Photo: Sharon Mollerus, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Many are faceted glass jewels, set in a fish scale pattern.",
+      "scene": {
+        "kind": "real",
+        "src": "1084-tiffany-built-chicago-a-glass-sky-3.jpg",
+        "fit": "card",
+        "label": "Glass jewels in a fish scale pattern",
+        "credit": "Photo: Amerique, CC BY 3.0"
+      }
+    },
+    {
+      "text": "In the 1930s a new roof hid the dome.",
+      "say": "In the nineteen thirties a new roof hid the dome.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "A roof hid it for decades"
+      }
+    },
+    {
+      "text": "A restoration finished in 2008 let daylight back in.",
+      "say": "A restoration finished in two thousand eight let daylight back in.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Daylight back in 2008",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The marble walls glitter with mother of pearl and glass mosaics.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Mother of pearl and glass"
+      }
+    },
+    {
+      "text": "It is billed as the largest Tiffany glass dome anywhere.",
+      "scene": {
+        "kind": "real",
+        "src": "1084-tiffany-built-chicago-a-glass-sky-4.jpg",
+        "fit": "card",
+        "label": "Louis Comfort Tiffany",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Tiffany built Chicago a glass sky. Chicago's first public library opened in 1897. Its main hall is topped by a Tiffany glass dome. The dome is about 38 feet across. It holds about 30,000 pieces of glass. Many are faceted glass jewels, set in a fish scale pattern. In the 1930s a new roof hid the dome. A restoration finished in 2008 let daylight back in. The marble walls glitter with mother of pearl and glass mosaics. It is billed as the largest Tiffany glass dome anywhere. Photo: Amerique, CC BY 3.0. Photo: Sharon Mollerus, CC BY 2.0.",
+    "hashtags": [
+      "#tiffany",
+      "#chicago",
+      "#glassdome",
+      "#jewelrystory",
+      "#louiscomforttiffany"
+    ]
+  },
+  "sources": [
+    "https://www.chicago.gov/city/en/depts/dca/supp_info/pbh.html",
+    "https://www.huffpost.com/entry/tiffanys-largest-dome-shi_b_118564",
+    "https://architecture.org/online-resources/buildings-of-chicago/chicago-cultural-center",
+    "https://atlasobscura.com/places/tiffany-dome"
+  ],
+  "images": [
+    {
+      "src": "1084-tiffany-built-chicago-a-glass-sky-0.jpg",
+      "license": "CC BY 3.0",
+      "cls": "by",
+      "artist": "Amerique",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiffany_Dome,_Chicago_Cultural_Center.JPG",
+      "credit": "Photo: Amerique, CC BY 3.0"
+    },
+    {
+      "src": "1084-tiffany-built-chicago-a-glass-sky-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Sharon Mollerus",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiffany_Dome,_Chicago_Cultural_Center_1_26_18_(25450283027).jpg",
+      "credit": "Photo: Sharon Mollerus, CC BY 2.0"
+    },
+    {
+      "src": "1084-tiffany-built-chicago-a-glass-sky-2.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Sharon Mollerus",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiffany_Dome,_Chicago_Cultural_Center_1_26_18_(26528095438).jpg",
+      "credit": "Photo: Sharon Mollerus, CC BY 2.0"
+    },
+    {
+      "src": "1084-tiffany-built-chicago-a-glass-sky-3.jpg",
+      "license": "CC BY 3.0",
+      "cls": "by",
+      "artist": "Amerique",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiffany_Dome,_Chicago_Cultural_Center,_edge.JPG",
+      "credit": "Photo: Amerique, CC BY 3.0"
+    },
+    {
+      "src": "1084-tiffany-built-chicago-a-glass-sky-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "William Kurtz",
+      "page": "https://commons.wikimedia.org/wiki/File:Louis_Comfort_Tiffany_by_William_Kurtz.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

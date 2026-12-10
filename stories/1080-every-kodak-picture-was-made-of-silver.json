@@ -1,0 +1,191 @@
+{
+  "id": "1080-every-kodak-picture-was-made-of-silver",
+  "number": 1080,
+  "title": "Every Kodak picture was made of silver",
+  "style": "gouache",
+  "topic": "kodak film silver halide crystals gelatin george eastman 1888 first kodak camera mailed to factory rochester you press the button we do the rest smithsonian",
+  "music": "music-1080.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Every Kodak picture was made of silver.",
+    "gold": [
+      "Kodak",
+      "silver."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Every Kodak picture was made of silver.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Film holds tiny silver crystals in a layer of gelatin.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Silver crystals in gelatin",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Light changes those crystals as the picture is taken.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Light changes the crystals"
+      }
+    },
+    {
+      "text": "In 1888 Eastman put the first Kodak camera on sale.",
+      "say": "In eighteen eighty eight Eastman put the first Kodak camera on sale.",
+      "scene": {
+        "kind": "real",
+        "src": "1080-every-kodak-picture-was-made-of-silver-0.jpg",
+        "fit": "card",
+        "label": "Eastman's camera patent, 1888",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "You took your pictures, then mailed the whole camera away.",
+      "scene": {
+        "kind": "real",
+        "src": "1080-every-kodak-picture-was-made-of-silver-1.jpg",
+        "fit": "card",
+        "label": "An Eastman camera, National Archives",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The factory in Rochester processed the roll and printed your pictures.",
+      "scene": {
+        "kind": "real",
+        "src": "1080-every-kodak-picture-was-made-of-silver-2.jpg",
+        "fit": "card",
+        "label": "Kodak's Rochester factory, about 1900",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Eastman's slogan was, You press the button, we do the rest.",
+      "scene": {
+        "kind": "real",
+        "src": "1080-every-kodak-picture-was-made-of-silver-3.jpg",
+        "fit": "card",
+        "label": "George Eastman",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Behind every one of those pictures was silver.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Silver behind every picture",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "So old family albums are really made of silver.",
+      "scene": {
+        "kind": "real",
+        "src": "1080-every-kodak-picture-was-made-of-silver-4.jpg",
+        "fit": "card",
+        "label": "A Kodak advertisement, 1905",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "An original Kodak camera from 1888 sits in the Smithsonian.",
+      "say": "An original Kodak camera from eighteen eighty eight sits in the Smithsonian.",
+      "scene": {
+        "kind": "real",
+        "src": "1080-every-kodak-picture-was-made-of-silver-5.jpg",
+        "fit": "card",
+        "label": "A Brownie, a later Kodak camera",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Every Kodak picture was made of silver. Film holds tiny silver crystals in a layer of gelatin. Light changes those crystals as the picture is taken. In 1888 Eastman put the first Kodak camera on sale. You took your pictures, then mailed the whole camera away. The factory in Rochester processed the roll and printed your pictures. Eastman's slogan was, You press the button, we do the rest. Behind every one of those pictures was silver. So old family albums are really made of silver. An original Kodak camera from 1888 sits in the Smithsonian.",
+    "hashtags": [
+      "#kodak",
+      "#silver",
+      "#photography",
+      "#jewelrystory",
+      "#georgeeastman"
+    ]
+  },
+  "sources": [
+    "https://britannica.com/technology/Kodak-camera",
+    "https://si.edu/object/nmah_760118",
+    "https://www.britannica.com/technology/technology-of-photography/Black-and-white-films",
+    "https://www.encyclopedia.com/manufacturing/news-wires-white-papers-and-books/photographic-film"
+  ],
+  "images": [
+    {
+      "src": "1080-every-kodak-picture-was-made-of-silver-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "George Eastman",
+      "page": "https://commons.wikimedia.org/wiki/File:George_Eastman_patent_no_388,850-2.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1080-every-kodak-picture-was-made-of-silver-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author or not provided",
+      "page": "https://commons.wikimedia.org/wiki/File:G._Eastman_Camera_-_NARA_-_50926052.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1080-every-kodak-picture-was-made-of-silver-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Detroit Publishing Company",
+      "page": "https://commons.wikimedia.org/wiki/File:Eastman_Kodak_HQ_1900.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1080-every-kodak-picture-was-made-of-silver-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "The original uploader was Megapixie at English Wikipedia .",
+      "page": "https://commons.wikimedia.org/wiki/File:GeorgeEastman2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1080-every-kodak-picture-was-made-of-silver-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Kodak",
+      "page": "https://commons.wikimedia.org/wiki/File:Kodak_Camera_(1905)_(ADVERT_340).jpeg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1080-every-kodak-picture-was-made-of-silver-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "cogdogblog",
+      "page": "https://commons.wikimedia.org/wiki/File:2014-365-233_The_Basic_Brownie_Camera_(14809795240).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
