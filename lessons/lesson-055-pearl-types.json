@@ -1,0 +1,158 @@
+{
+ "id": "lesson-055-pearl-types",
+ "series": "lesson",
+ "number": 55,
+ "title": "The four main types of pearls",
+ "topic": "pearl types akoya south sea tahitian freshwater cultured pearls pinctada fucata maxima margaritifera hyriopsis mussels japan china australia indonesia philippines french polynesia six to nine millimeters eight millimeters and up gia four major types",
+ "music": "music-lesson-055.wav",
+ "hook": {
+  "text": "Pearls come in four main types.",
+  "gold": [
+   "Pearls",
+   "four"
+  ]
+ },
+ "end": {
+  "line": "Renders made with",
+  "handle": "HeyGema"
+ },
+ "lines": [
+  {
+   "text": "Pearls come in four main types.",
+   "scene": {
+    "kind": "photo",
+    "src": "earrings-render.webp",
+    "label": "A pearl drop earring",
+    "focus": {
+     "x": 0.47,
+     "y": 0.68,
+     "k": 1.5
+    }
+   }
+  },
+  {
+   "text": "Akoya pearls grow in saltwater oysters, mostly in Japan and China.",
+   "scene": {
+    "kind": "title",
+    "text": "Akoya",
+    "sub": "Japan and China"
+   }
+  },
+  {
+   "text": "They are usually 6 to 9 millimeters wide, white or cream.",
+   "say": "They are usually six to nine millimeters wide, white or cream.",
+   "scene": {
+    "kind": "title",
+    "text": "6 to 9 mm",
+    "sub": "White or cream"
+   }
+  },
+  {
+   "text": "South Sea pearls grow in one of the largest pearl oysters.",
+   "scene": {
+    "kind": "photo",
+    "src": "earrings-render.webp",
+    "label": "A round pearl, here a white one",
+    "focus": {
+     "x": 0.46,
+     "y": 0.74,
+     "k": 2.4
+    }
+   }
+  },
+  {
+   "text": "They are the largest type, from about 8 millimeters up.",
+   "say": "They are the largest type, from about eight millimeters up.",
+   "scene": {
+    "kind": "title",
+    "text": "8 mm and up",
+    "sub": "The largest type"
+   }
+  },
+  {
+   "text": "Tahitian pearls grow in the black lipped oyster of French Polynesia.",
+   "scene": {
+    "kind": "title",
+    "text": "Tahitian",
+    "sub": "French Polynesia"
+   }
+  },
+  {
+   "text": "Their colors run from silver gray to green and eggplant.",
+   "scene": {
+    "kind": "photo",
+    "src": "earrings-render.webp",
+    "label": "A pearl's overtone, here a pink one",
+    "focus": {
+     "x": 0.4,
+     "y": 0.7,
+     "k": 2.8
+    }
+   }
+  },
+  {
+   "text": "Freshwater pearls grow in mussels, mostly in China.",
+   "scene": {
+    "kind": "title",
+    "text": "Freshwater",
+    "sub": "Grown in mussels"
+   }
+  },
+  {
+   "text": "One mussel can grow many pearls at once.",
+   "scene": {
+    "kind": "title",
+    "text": "Many at once",
+    "sub": "From one mussel"
+   }
+  },
+  {
+   "text": "That makes freshwater the most widely produced pearl type.",
+   "scene": {
+    "kind": "photo",
+    "src": "earrings-render.webp",
+    "label": "A pearl drop earring",
+    "focus": {
+     "x": 0.5,
+     "y": 0.5,
+     "k": 1.15
+    }
+   }
+  },
+  {
+   "text": "So a pearl's type comes from its shell and its water.",
+   "scene": {
+    "kind": "title",
+    "text": "Shell and water",
+    "sub": "Set the type"
+   }
+  },
+  {
+   "text": "A render shows a pearl's size and luster before anything is made.",
+   "scene": {
+    "kind": "compare",
+    "before": "earrings-input.webp",
+    "after": "earrings-render.webp",
+    "beforeLabel": "3D file",
+    "afterLabel": "Render"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "Jewelry render basics: the four main pearl types",
+  "caption": "Cultured pearls come in four main types: Akoya, South Sea, Tahitian and freshwater. Akoya pearls grow in saltwater oysters in Japan and China and are usually 6 to 9 millimeters wide. South Sea pearls grow in one of the largest pearl oysters and start around 8 millimeters. Tahitian pearls grow in a black lipped oyster in French Polynesia, and freshwater pearls grow in mussels, mostly in China. The renders in this video were made with HeyGema.",
+  "hashtags": [
+   "#jewelrymaking",
+   "#pearls",
+   "#pearljewelry",
+   "#jewelrydesign",
+   "#jewelryrendering"
+  ]
+ },
+ "sources": [
+  "https://www.gia.edu/gia-news-research/differences-between-pearl-types",
+  "https://www.gia.edu/pearl-description",
+  "https://www.pearls.jp/types-of-pearls/",
+  "https://www.thesouthseapearl.com/pages/pearl-types-comparison"
+ ]
+}
