@@ -1,35 +1,134 @@
 {
  "queries": [
   {
-   "key": "r92-gold",
+   "key": "r93-valley",
    "commons": [
-    "native gold crystals",
-    "gold crystals mineral specimen",
+    "Valley of Diamonds Maxfield Parrish",
+    "Sinbad Valley of Diamonds illustration",
+    "Arthur Rackham Sinbad",
+    "Edmund Dulac Sinbad the Sailor",
+    "Arabian Nights Sinbad eagle diamonds"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r93-rough",
+   "commons": [
+    "rough diamond",
+    "diamond crystal octahedron",
+    "uncut diamonds",
+    "diamond mine Kimberley",
+    "rough diamonds Smithsonian"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r93-perrault",
+   "commons": [
+    "Charles Perrault portrait",
+    "Harry Clarke Perrault fairy tales",
+    "Diamonds and Toads illustration",
+    "Toads and Diamonds fairy tale",
+    "Perrault Les Fees fairy well"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r93-toad",
+   "commons": [
+    "common toad",
+    "European toad Bufo bufo",
+    "toad",
+    "toad on a path",
+    "frog and toad"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r93-roses",
+   "commons": [
+    "red roses bouquet",
+    "rose flower",
+    "pink rose petals",
+    "pearl necklace strand",
+    "loose pearls"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r93-fleece",
+   "commons": [
+    "Golden Fleece Draper",
+    "Jason and the Golden Fleece painting",
+    "Jason Golden Fleece Thorvaldsen",
+    "Medea Jason fleece",
+    "Argonauts Colchis painting"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r93-sheep",
+   "commons": [
+    "sheepskin",
+    "sheep fleece wool",
+    "gold panning",
+    "gold panning stream",
+    "gold flakes pan"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r93-colchis",
+   "commons": [
+    "Colchis Georgia",
+    "Svaneti mountains",
+    "Svaneti Georgia village",
+    "Rioni river Georgia",
+    "Strabo geographer"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r93-bluedia",
+   "commons": [
+    "Hope Diamond",
+    "blue diamond gemstone",
+    "Hope Diamond Smithsonian",
+    "Wittelsbach Graff diamond",
+    "Tavernier blue diamond"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r93-mantle",
+   "commons": [
+    "Earth interior diagram",
+    "Earth mantle cross section",
+    "subduction zone diagram",
+    "ocean floor plate",
+    "kimberlite pipe diamond"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r93-bacteria",
+   "commons": [
+    "Delftia acidovorans",
+    "bacteria biofilm electron microscope",
     "gold nugget",
-    "gold dust",
-    "gold crystals microscope"
+    "bacteria petri dish",
+    "McMaster University"
    ],
    "max": 10
   },
   {
-   "key": "r92-charles",
+   "key": "r93-jadar",
    "commons": [
-    "Charles I Van Dyck",
-    "Charles I of England portrait",
-    "Charles I Van Dyck portrait pearl earring",
-    "Charles I king of England painting",
-    "Anthony van Dyck Charles I"
-   ],
-   "max": 10
-  },
-  {
-   "key": "r92-pearl2",
-   "commons": [
-    "teardrop pearl",
-    "baroque pearl",
-    "pearl drop earring museum",
-    "natural pearl jewelry Metropolitan Museum",
-    "pearl earring Renaissance"
+    "Jadar valley Serbia",
+    "Loznica Serbia",
+    "jadarite mineral",
+    "Serbia landscape river",
+    "borate mineral specimen"
    ],
    "max": 10
   }
