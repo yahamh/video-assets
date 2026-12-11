@@ -1,0 +1,184 @@
+{
+  "id": "1136-a-pub-may-have-chosen-two-hallmarks",
+  "number": 1136,
+  "title": "A pub may have chosen two hallmarks",
+  "style": "deco",
+  "topic": "birmingham anchor sheffield crown hallmark 1773 assay office crown and anchor tavern london legend matthew boulton silver hallmarks coin toss",
+  "music": "music-1136.wav",
+  "piece": {
+    "piece": "brooch",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A pub may have chosen two hallmarks.",
+    "gold": [
+      "pub",
+      "hallmarks."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A pub may have chosen two hallmarks.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Birmingham and Sheffield opened silver testing offices in 1773.",
+      "say": "Birmingham and Sheffield opened silver testing offices in seventeen seventy three.",
+      "scene": {
+        "kind": "real",
+        "src": "1136-a-pub-may-have-chosen-two-hallmarks-0.jpg",
+        "fit": "card",
+        "label": "A silver marrow scoop, 1792",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Matthew Boulton was Birmingham's first customer that same year.",
+      "scene": {
+        "kind": "real",
+        "src": "1136-a-pub-may-have-chosen-two-hallmarks-1.jpg",
+        "fit": "card",
+        "label": "Matthew Boulton, in a portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Each town needed its own symbol to stamp on silver.",
+      "scene": {
+        "kind": "real",
+        "src": "1136-a-pub-may-have-chosen-two-hallmarks-2.jpg",
+        "fit": "card",
+        "label": "A hallmark, on a silver bottle",
+        "credit": "Photo: Reynolds & Westwood, CC BY 4.0"
+      }
+    },
+    {
+      "text": "The story says both towns met at London's Crown and Anchor pub.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "The Crown and Anchor",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Then each town took one of the pub's two signs.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "rose",
+        "label": "Two pub signs",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Birmingham took the anchor, and Sheffield took the crown.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "An anchor and a crown",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Some say they tossed a coin to decide.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A coin toss, maybe",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Nobody can prove it, but the pub was real.",
+      "scene": {
+        "kind": "real",
+        "src": "1136-a-pub-may-have-chosen-two-hallmarks-3.jpg",
+        "fit": "card",
+        "label": "Matthew Boulton, in an old print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a pub's two signs may still mark silver today.",
+      "scene": {
+        "kind": "real",
+        "src": "1136-a-pub-may-have-chosen-two-hallmarks-4.jpg",
+        "fit": "card",
+        "label": "A silver scent bottle",
+        "credit": "Photo: Reynolds & Westwood, CC BY 4.0"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A pub may have chosen two hallmarks. Birmingham and Sheffield opened silver testing offices in 1773. Matthew Boulton was Birmingham's first customer that same year. Each town needed its own symbol to stamp on silver. The story says both towns met at London's Crown and Anchor pub. Then each town took one of the pub's two signs. Birmingham took the anchor, and Sheffield took the crown. Some say they tossed a coin to decide. Nobody can prove it, but the pub was real. So a pub's two signs may still mark silver today. Photo: Reynolds & Westwood, CC BY 4.0.",
+    "hashtags": [
+      "#hallmarks",
+      "#silver",
+      "#birmingham",
+      "#jewelrystory",
+      "#legend"
+    ]
+  },
+  "sources": [
+    "https://www.assayoffice.co.uk/about-us/history",
+    "https://www.birmingham.gov.uk/info/50165/birmingham_connection/1579/archives_of_soho/13",
+    "https://www.revolutionaryplayers.org.uk/?p=2703",
+    "https://schredds.com/pursuivant/crown_and_anchor.htm"
+  ],
+  "images": [
+    {
+      "src": "1136-a-pub-may-have-chosen-two-hallmarks-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown artist Unknown artist",
+      "page": "https://commons.wikimedia.org/wiki/File:Marrow_Scoop_(England),_1792_(CH_18701135).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1136-a-pub-may-have-chosen-two-hallmarks-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Carl Frederik von Breda",
+      "page": "https://commons.wikimedia.org/wiki/File:Matthew_Boulton_-_Carl_Frederik_von_Breda.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1136-a-pub-may-have-chosen-two-hallmarks-2.jpg",
+      "license": "CC BY 4.0",
+      "cls": "by",
+      "artist": "Reynolds & Westwood",
+      "page": "https://commons.wikimedia.org/wiki/File:Bottle,_(snuff_or_scent)_(AM_19673-4).jpg",
+      "credit": "Photo: Reynolds & Westwood, CC BY 4.0"
+    },
+    {
+      "src": "1136-a-pub-may-have-chosen-two-hallmarks-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Samuel William Reynolds I",
+      "page": "https://commons.wikimedia.org/wiki/File:Samuel_William_Reynolds_I,_Matthew_Boulton,_F.R.S.,_NGA_32929.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1136-a-pub-may-have-chosen-two-hallmarks-4.jpg",
+      "license": "CC BY 4.0",
+      "cls": "by",
+      "artist": "Reynolds & Westwood",
+      "page": "https://commons.wikimedia.org/wiki/File:Bottle,_(snuff_or_scent)_(AM_19673-7).jpg",
+      "credit": "Photo: Reynolds & Westwood, CC BY 4.0"
+    }
+  ]
+}
