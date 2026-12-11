@@ -1,12 +1,147 @@
-{"queries": [
- {"key": "r94-quartz", "commons": ["quartz crystal USGS", "quartz crystal oscillator", "piezoelectric quartz crystal", "rock crystal quartz cluster", "quartz crystal mineral specimen"], "max": 10},
- {"key": "r94-tourm", "commons": ["tourmaline elbaite crystal USGS", "tourmaline crystals mineral", "watermelon tourmaline", "pink tourmaline crystal", "green tourmaline gemstone"], "max": 10},
- {"key": "r94-sonar", "commons": ["sonar ship transducer", "vintage microphone", "sonar operator Navy", "condenser microphone studio", "ultrasound transducer"], "max": 10},
- {"key": "r94-meteor", "commons": ["Widmanstatten pattern iron meteorite", "Gibeon meteorite slice", "Canyon Diablo meteorite", "iron meteorite Smithsonian", "Campo del Cielo meteorite"], "max": 10},
- {"key": "r94-gerzeh", "commons": ["Gerzeh predynastic Egypt", "Naqada predynastic beads", "predynastic Egyptian jewelry", "Flinders Petrie Gerzeh 1911", "Manchester Museum Egyptian collection"], "max": 10},
- {"key": "r94-twelve", "commons": ["Twelve Dancing Princesses illustration", "Kay Nielsen twelve dancing princesses", "Walter Crane twelve dancing princesses", "shoes that were danced to pieces", "dancing princesses underground castle illustration"], "max": 10},
- {"key": "r94-urals", "commons": ["Ural Mountains landscape", "Alexander von Humboldt Russia 1829 journey", "Yekaterinburg 1830s", "Humboldt Ural expedition", "diamond crystal octahedron"], "max": 10},
- {"key": "r94-brazil", "commons": ["Diamantina Minas Gerais", "Rugendas diamond washing Brazil", "diamond mining Brazil 19th century", "Brazilian diamond washing 1800s", "diamond rough crystal"], "max": 10},
- {"key": "r94-assay", "commons": ["hallmark silver Birmingham anchor", "Sheffield crown hallmark silver", "Birmingham Assay Office", "silver spoon hallmarks 18th century", "Matthew Boulton Soho Manufactory"], "max": 10},
- {"key": "r94-belt", "commons": ["John L. Sullivan championship belt", "diamond belt boxing champion", "Police Gazette diamond belt", "championship belt boxing", "John L. Sullivan boxing 1880s"], "max": 10}
-]}
+{
+ "queries": [
+  {
+   "key": "r95-rossini",
+   "commons": [
+    "Gioachino Rossini portrait Nadar",
+    "Rossini Carjat 1865",
+    "Teatro Valle Rome 1800s",
+    "Cinderella Gustave Dor\u00e9",
+    "Cinderella Arthur Rackham",
+    "La Cenerentola Rossini score"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r95-saltan",
+   "commons": [
+    "Bilibin Tale of Tsar Saltan",
+    "Tale of Tsar Saltan squirrel emerald",
+    "Rimsky-Korsakov Serov portrait",
+    "Swan Princess Vrubel",
+    "Pushkin Tsar Saltan illustration",
+    "emerald rough crystal"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r95-chopin",
+   "commons": [
+    "Chopin portrait Delacroix",
+    "Chopin Calamatta",
+    "Frederic Chopin young",
+    "gold pocket watch 1820",
+    "Zelazowa Wola Chopin birthplace",
+    "Warsaw 1820 Chopin childhood"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r95-anne",
+   "commons": [
+    "Anne of Green Gables 1908 illustration",
+    "Lucy Maud Montgomery portrait",
+    "Green Gables Cavendish Prince Edward Island",
+    "amethyst crystal purple",
+    "diamond ring 1900",
+    "Anne of Green Gables book 1908"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r95-faraday",
+   "commons": [
+    "Michael Faraday portrait",
+    "Faraday gold colloid",
+    "gold nanoparticles ruby glass",
+    "Royal Institution Faraday laboratory",
+    "Faraday Michael lecture Christmas",
+    "cranberry glass gold ruby"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r95-lalique",
+   "commons": [
+    "Lalique dragonfly woman Gulbenkian",
+    "Ren\u00e9 Lalique portrait",
+    "Lalique jewel 1900 Paris exhibition",
+    "Lalique brooch Art Nouveau",
+    "Lalique pendant chrysoprase",
+    "Exposition Universelle 1900 Lalique"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r95-nuna",
+   "commons": [
+    "Argyle diamond mine",
+    "Argyle pink diamond",
+    "Argyle diamond crystal James St. John",
+    "supercontinent Nuna",
+    "Kimberley Western Australia landscape",
+    "Curtin University"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r95-topaz",
+   "commons": [
+    "blue topaz",
+    "London blue topaz",
+    "topaz crystal orange",
+    "research reactor core Cherenkov",
+    "TRIGA reactor",
+    "James St. John topaz"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r95-rooster",
+   "commons": [
+    "Aesop rooster pearl",
+    "The Cock and the Pearl",
+    "Milo Winter Aesop Cock Jewel",
+    "rooster 1900 illustration Rackham",
+    "pearl necklace pearls",
+    "barley field"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r95-liszt",
+   "commons": [
+    "Franz Liszt portrait Lehmann",
+    "Liszt Barabas 1840",
+    "Hungarian National Theatre Pest 1840",
+    "Liszt dit au sabre caricature",
+    "Hungarian sabre 19th century",
+    "Liszt concert Pest"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r95-beetle",
+   "commons": [
+    "Lamprocyphus augustus",
+    "diamond weevil",
+    "Chrysina resplendens",
+    "Chrysina gold scarab beetle",
+    "jewel beetle",
+    "Michelson beetle"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r95-boodles",
+   "commons": [
+    "Argyle pink diamonds",
+    "Mabinogion Culhwch and Olwen",
+    "white clover trefoil",
+    "Lady Charlotte Guest Mabinogion",
+    "Welsh legend illustration"
+   ],
+   "max": 10
+  }
+ ]
+}
