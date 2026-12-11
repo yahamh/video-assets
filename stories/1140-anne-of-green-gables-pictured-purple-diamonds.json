@@ -1,0 +1,194 @@
+{
+  "id": "1140-anne-of-green-gables-pictured-purple-diamonds",
+  "number": 1140,
+  "title": "Anne of Green Gables pictured purple diamonds",
+  "style": "gouache",
+  "topic": "anne of green gables lucy maud montgomery 1908 chapter 13 delights of anticipation marilla amethyst brooch anne imagined diamonds purple glimmering disappointed cried souls of good violets",
+  "music": "music-1140.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "amethyst",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Anne of Green Gables pictured purple diamonds.",
+    "gold": [
+      "purple",
+      "diamonds."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Anne of Green Gables pictured purple diamonds.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Anne loved Marilla's amethyst brooch the first time she saw it.",
+      "scene": {
+        "kind": "real",
+        "src": "1140-anne-of-green-gables-pictured-purple-diamonds-0.jpg",
+        "fit": "card",
+        "label": "Anne of Green Gables, 1908 cover",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Marilla wore it to church, as usual.",
+      "scene": {
+        "kind": "real",
+        "src": "1140-anne-of-green-gables-pictured-purple-diamonds-1.jpg",
+        "fit": "card",
+        "label": "Brooches, in a 1905 catalogue",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Anne said she thought amethysts were just sweet.",
+      "scene": {
+        "kind": "real",
+        "src": "1140-anne-of-green-gables-pictured-purple-diamonds-2.jpg",
+        "fit": "card",
+        "label": "A purple amethyst geode",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Long before, she had pictured diamonds as glimmering purple stones.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Purple, in her mind",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Then she saw a real diamond in a lady's ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A diamond, drawn",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "She was so disappointed that she cried.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "Disappointed",
+        "stones": 9
+      }
+    },
+    {
+      "text": "She called it lovely, yet it missed her idea of a diamond.",
+      "scene": {
+        "kind": "real",
+        "src": "1140-anne-of-green-gables-pictured-purple-diamonds-3.jpg",
+        "fit": "card",
+        "label": "Design for a pendant, 1875 to 1900",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Then she asks if amethysts are the souls of good violets.",
+      "scene": {
+        "kind": "real",
+        "src": "1140-anne-of-green-gables-pictured-purple-diamonds-4.jpg",
+        "fit": "card",
+        "label": "Violets, in an 1883 plate",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Lucy Maud Montgomery published her story in 1908.",
+      "say": "Lucy Maud Montgomery published her story in nineteen oh eight.",
+      "scene": {
+        "kind": "real",
+        "src": "1140-anne-of-green-gables-pictured-purple-diamonds-5.jpg",
+        "fit": "card",
+        "label": "The 1908 title page",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Anne of Green Gables pictured purple diamonds. Anne loved Marilla's amethyst brooch the first time she saw it. Marilla wore it to church, as usual. Anne said she thought amethysts were just sweet. Long before, she had pictured diamonds as glimmering purple stones. Then she saw a real diamond in a lady's ring. She was so disappointed that she cried. She called it lovely, yet it missed her idea of a diamond. Then she asks if amethysts are the souls of good violets. Lucy Maud Montgomery published her story in 1908.",
+    "hashtags": [
+      "#anneofgreengables",
+      "#amethyst",
+      "#montgomery",
+      "#jewelrystory",
+      "#books"
+    ]
+  },
+  "sources": [
+    "https://standardebooks.org/ebooks/l-m-montgomery/anne-of-green-gables/text/chapter-13",
+    "https://www.literature.org/authors/montgomery-lucy-maud/anne-of-green-gables/chapter-13.html",
+    "https://annemanuscript.ca/manuscript/chapter-13/cm-67-5-1_0417_r_ch13/",
+    "https://www.britannica.com/topic/Anne-of-Green-Gables",
+    "https://thecanadianencyclopedia.ca/en/article/lucy-maud-montgomery"
+  ],
+  "images": [
+    {
+      "src": "1140-anne-of-green-gables-pictured-purple-diamonds-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "George Fort Gibbs (1870–1942) (Note: M. A. & W. A. J. Claus did not illustrate the cover)",
+      "page": "https://commons.wikimedia.org/wiki/File:Anne_of_Green_Gables_-_cover.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1140-anne-of-green-gables-pictured-purple-diamonds-1.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "John Wanamaker (Firm)",
+      "page": "https://commons.wikimedia.org/wiki/File:Holiday_catalogue._(1905)_(14773738624).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1140-anne-of-green-gables-pictured-purple-diamonds-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Pseudopanax at English Wikipedia",
+      "page": "https://commons.wikimedia.org/wiki/File:Opened_dark_purple_amethyst_cathedral_in_Crystal_Mountain_Museum.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1140-anne-of-green-gables-pictured-purple-diamonds-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown artist Unknown artist",
+      "page": "https://commons.wikimedia.org/wiki/File:Drawing,_Design_for_a_Pendant,_1875–1900_(CH_18128413).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1140-anne-of-green-gables-pictured-purple-diamonds-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Creator:Susie Barstow Skelding",
+      "page": "https://commons.wikimedia.org/wiki/File:Skelding-Violets-and-White-Clover-1883.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1140-anne-of-green-gables-pictured-purple-diamonds-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Lucy Maud Montgomery",
+      "page": "https://commons.wikimedia.org/wiki/File:Lucy_Maud_Montgomery,_Anne_of_Green_Gables,_1908,_title_page.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

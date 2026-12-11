@@ -1,0 +1,201 @@
+{
+  "id": "1142-a-singer-gave-chopin-a-gold-watch",
+  "number": 1142,
+  "title": "A singer gave Chopin a gold watch",
+  "style": "deco",
+  "topic": "chopin gold watch angelica catalani warsaw january 1820 engraved aged ten nine years old chopin museum fryderyk chopin institute",
+  "music": "music-1142.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "ruby",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A singer gave Chopin a gold watch.",
+    "gold": [
+      "gold",
+      "watch."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A singer gave Chopin a gold watch.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Angelica Catalani was an Italian opera star of her day.",
+      "scene": {
+        "kind": "real",
+        "src": "1142-a-singer-gave-chopin-a-gold-watch-0.jpg",
+        "fit": "card",
+        "label": "Angelica Catalani, engraved",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In January 1820, she gave concerts in Warsaw.",
+      "say": "In January eighteen twenty, she gave concerts in Warsaw.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Warsaw, January 1820",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A young pianist named Frédéric Chopin played for her.",
+      "scene": {
+        "kind": "real",
+        "src": "1142-a-singer-gave-chopin-a-gold-watch-1.jpg",
+        "fit": "card",
+        "label": "Chopin, by Delacroix",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She was so moved that she gave him a gold watch.",
+      "scene": {
+        "kind": "real",
+        "src": "1142-a-singer-gave-chopin-a-gold-watch-2.jpg",
+        "fit": "card",
+        "label": "Chopin's watch, in Warsaw",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The watch is engraved: from Madame Catalani to Frédéric Chopin.",
+      "scene": {
+        "kind": "real",
+        "src": "1142-a-singer-gave-chopin-a-gold-watch-3.jpg",
+        "fit": "card",
+        "label": "The watch's engraved lid",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The engraving adds the words, aged ten.",
+      "scene": {
+        "kind": "real",
+        "src": "1142-a-singer-gave-chopin-a-gold-watch-4.jpg",
+        "fit": "card",
+        "label": "The watch, opened",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In fact, he was only nine years old.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Nine years old"
+      }
+    },
+    {
+      "text": "Today the Chopin Museum in Warsaw still shows that gold watch.",
+      "scene": {
+        "kind": "real",
+        "src": "1142-a-singer-gave-chopin-a-gold-watch-5.jpg",
+        "fit": "card",
+        "label": "Ostrogski Palace, Chopin Museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a famous singer's gift to a boy still survives.",
+      "scene": {
+        "kind": "real",
+        "src": "1142-a-singer-gave-chopin-a-gold-watch-6.jpg",
+        "fit": "card",
+        "label": "Catalani, by Riepenhausen",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A singer gave Chopin a gold watch. Angelica Catalani was an Italian opera star of her day. In January 1820, she gave concerts in Warsaw. A young pianist named Frédéric Chopin played for her. She was so moved that she gave him a gold watch. The watch is engraved: from Madame Catalani to Frédéric Chopin. The engraving adds the words, aged ten. In fact, he was only nine years old. Today the Chopin Museum in Warsaw still shows that gold watch. So a famous singer's gift to a boy still survives.",
+    "hashtags": [
+      "#chopin",
+      "#watch",
+      "#catalani",
+      "#jewelrystory",
+      "#music"
+    ]
+  },
+  "sources": [
+    "https://greatcomposers.nifc.pl/en/chopin/catalogs/places/160",
+    "https://gutenberg.org/cache/epub/46577/pg46577-images.html",
+    "https://polskabibliotekamuzyczna.pl/encyklopedia/catalani-angelica/?lang=en",
+    "https://www.fulltextarchive.com/book/Frederick-Chopin-as-a-Man-and-Musician/",
+    "https://www.britannica.com/biography/Frederic-Chopin",
+    "http://kolekcja.nifc.pl/object-m-29"
+  ],
+  "images": [
+    {
+      "src": "1142-a-singer-gave-chopin-a-gold-watch-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Angelica Catalani",
+      "page": "https://commons.wikimedia.org/wiki/File:PPN663959446_Angelica_Catalani.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1142-a-singer-gave-chopin-a-gold-watch-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Eugène Delacroix",
+      "page": "https://commons.wikimedia.org/wiki/File:Frédéric_Chopin_-_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_RF_1717.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1142-a-singer-gave-chopin-a-gold-watch-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Anonymous ( Warsaw ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Warsaw_Gold_pocket_watch_of_Fryderyk_Chopin_01.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1142-a-singer-gave-chopin-a-gold-watch-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Anonymous ( Warsaw ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Warsaw_Gold_pocket_watch_of_Fryderyk_Chopin_03.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1142-a-singer-gave-chopin-a-gold-watch-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Anonymous ( Warsaw ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Warsaw_Gold_pocket_watch_of_Fryderyk_Chopin_02.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1142-a-singer-gave-chopin-a-gold-watch-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Szczebrzeszynski",
+      "page": "https://commons.wikimedia.org/wiki/File:Ostrogski_Palace_Chopin_Museum_June_2010_a.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1142-a-singer-gave-chopin-a-gold-watch-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Riepenhausen, Ernst Ludwig (1762-1840). Graveur",
+      "page": "https://commons.wikimedia.org/wiki/File:Angelica_Catalani_-_Riepenhausen_-_btv1b8416268g.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
