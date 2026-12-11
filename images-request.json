@@ -1,145 +1,177 @@
 {
  "queries": [
   {
-   "key": "r95-rossini",
+   "key": "r95-cinder",
    "commons": [
-    "Gioachino Rossini portrait Nadar",
-    "Rossini Carjat 1865",
-    "Teatro Valle Rome 1800s",
-    "Cinderella Gustave Dor\u00e9",
-    "Cinderella Arthur Rackham",
-    "La Cenerentola Rossini score"
+    "Cinderella Walter Crane 1873",
+    "Cendrillon Gustave Dor\u00e9",
+    "Cinderella Arthur Rackham 1919",
+    "Cinderella illustration 1900 ball",
+    "Cinderella glass slipper illustration vintage"
    ],
    "max": 10
   },
   {
-   "key": "r95-saltan",
+   "key": "r95-bracelet",
    "commons": [
-    "Bilibin Tale of Tsar Saltan",
-    "Tale of Tsar Saltan squirrel emerald",
-    "Rimsky-Korsakov Serov portrait",
-    "Swan Princess Vrubel",
-    "Pushkin Tsar Saltan illustration",
-    "emerald rough crystal"
+    "Castellani bracelet Metropolitan Museum",
+    "Italian gold bracelet 1860",
+    "gold bracelet Etruscan revival",
+    "gold bracelet 19th century Metropolitan Museum",
+    "Naples gold shell bracelet"
    ],
    "max": 10
   },
   {
-   "key": "r95-chopin",
+   "key": "r95-valle",
    "commons": [
-    "Chopin portrait Delacroix",
-    "Chopin Calamatta",
-    "Frederic Chopin young",
+    "Teatro Valle Rome",
+    "Rome engraving 1800s street",
+    "Rome 1817 view Piranesi",
+    "Rossini La Cenerentola score title"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r95-bilibin",
+   "commons": [
+    "Bilibin Tsar Saltan 1905",
+    "Bilibin Gvidon island Buyan",
+    "Bilibin Tsar Saltan squirrel",
+    "Bilibin Saltan ship barrel",
+    "Bilibin Tale of Tsar Saltan Swan"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r95-emerald",
+   "commons": [
+    "emerald crystal Colombia",
+    "emerald rough crystal",
+    "emerald gemstone cut",
+    "emerald in matrix James St. John"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r95-squirrel",
+   "commons": [
+    "red squirrel eating nut",
+    "squirrel fir tree",
+    "squirrel with nut forest",
+    "Eurasian red squirrel Sciurus vulgaris"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r95-bee",
+   "commons": [
+    "bumblebee on flower",
+    "Bombus terrestris",
+    "bumblebee flying",
+    "bumblebee wings close up"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r95-catalani",
+   "commons": [
+    "Angelica Catalani portrait",
+    "Angelica Catalani singer",
+    "Angelica Catalani Vig\u00e9e Le Brun",
+    "Catalani soprano 1810"
+   ],
+   "max": 10
+  },
+  {
+   "key": "r95-watch",
+   "commons": [
+    "Walters Art Museum gold watch Swiss 1820",
     "gold pocket watch 1820",
-    "Zelazowa Wola Chopin birthplace",
-    "Warsaw 1820 Chopin childhood"
+    "verge watch 19th century gold",
+    "antique gold pocket watch enamel",
+    "watch engraved inscription antique"
    ],
    "max": 10
   },
   {
-   "key": "r95-anne",
+   "key": "r95-warsaw",
    "commons": [
-    "Anne of Green Gables 1908 illustration",
-    "Lucy Maud Montgomery portrait",
-    "Green Gables Cavendish Prince Edward Island",
-    "amethyst crystal purple",
-    "diamond ring 1900",
-    "Anne of Green Gables book 1908"
+    "Warsaw 1820 view",
+    "Plac Saski Warsaw 1820",
+    "Warszawa 1820 Krakowskie Przedmie\u015bcie",
+    "Chopin Museum Warsaw Ostrogski Palace",
+    "Warsaw Royal Castle 19th century print"
    ],
    "max": 10
   },
   {
-   "key": "r95-faraday",
+   "key": "r95-brooch",
    "commons": [
-    "Michael Faraday portrait",
-    "Faraday gold colloid",
-    "gold nanoparticles ruby glass",
-    "Royal Institution Faraday laboratory",
-    "Faraday Michael lecture Christmas",
-    "cranberry glass gold ruby"
+    "amethyst brooch Victorian",
+    "brooch gold amethyst 19th century Metropolitan Museum",
+    "violet flowers botanical plate",
+    "Victorian brooch purple stones",
+    "brooch Met Museum 1850 gold"
    ],
    "max": 10
   },
   {
-   "key": "r95-lalique",
+   "key": "r95-fair",
    "commons": [
-    "Lalique dragonfly woman Gulbenkian",
-    "Ren\u00e9 Lalique portrait",
-    "Lalique jewel 1900 Paris exhibition",
-    "Lalique brooch Art Nouveau",
-    "Lalique pendant chrysoprase",
-    "Exposition Universelle 1900 Lalique"
+    "Exposition Universelle 1900 Paris",
+    "Calouste Gulbenkian portrait",
+    "Lalique dragonfly brooch Cleveland",
+    "Lalique jewelry exhibition 1900 Paris",
+    "Gulbenkian Museum Lisbon"
    ],
    "max": 10
   },
   {
-   "key": "r95-nuna",
+   "key": "r95-nuna2",
    "commons": [
-    "Argyle diamond mine",
-    "Argyle pink diamond",
-    "Argyle diamond crystal James St. John",
-    "supercontinent Nuna",
-    "Kimberley Western Australia landscape",
-    "Curtin University"
+    "supercontinent Columbia Nuna map",
+    "Nuna supercontinent reconstruction",
+    "Kimberley Western Australia satellite NASA",
+    "pink diamond gemstone",
+    "Argyle pink diamond Rio Tinto",
+    "Australia continent map"
    ],
    "max": 10
   },
   {
-   "key": "r95-topaz",
+   "key": "r95-topaz2",
    "commons": [
-    "blue topaz",
-    "London blue topaz",
-    "topaz crystal orange",
-    "research reactor core Cherenkov",
-    "TRIGA reactor",
-    "James St. John topaz"
+    "irradiated topaz",
+    "TRIGA reactor core blue glow",
+    "blue topaz ring",
+    "blue topaz oval faceted",
+    "gemstone heating furnace",
+    "London blue topaz Smithsonian"
    ],
    "max": 10
   },
   {
-   "key": "r95-rooster",
-   "commons": [
-    "Aesop rooster pearl",
-    "The Cock and the Pearl",
-    "Milo Winter Aesop Cock Jewel",
-    "rooster 1900 illustration Rackham",
-    "pearl necklace pearls",
-    "barley field"
-   ],
-   "max": 10
-  },
-  {
-   "key": "r95-liszt",
-   "commons": [
-    "Franz Liszt portrait Lehmann",
-    "Liszt Barabas 1840",
-    "Hungarian National Theatre Pest 1840",
-    "Liszt dit au sabre caricature",
-    "Hungarian sabre 19th century",
-    "Liszt concert Pest"
-   ],
-   "max": 10
-  },
-  {
-   "key": "r95-beetle",
+   "key": "r95-weevil",
    "commons": [
     "Lamprocyphus augustus",
-    "diamond weevil",
-    "Chrysina resplendens",
-    "Chrysina gold scarab beetle",
-    "jewel beetle",
-    "Michelson beetle"
+    "Entimus imperialis",
+    "diamond weevil Brazil",
+    "weevil scales photonic crystal",
+    "Chrysolopus spectabilis",
+    "green weevil Brazil"
    ],
    "max": 10
   },
   {
-   "key": "r95-boodles",
+   "key": "r95-odin",
    "commons": [
-    "Argyle pink diamonds",
-    "Mabinogion Culhwch and Olwen",
-    "white clover trefoil",
-    "Lady Charlotte Guest Mabinogion",
-    "Welsh legend illustration"
+    "Odin Draupnir ring illustration",
+    "Lorenz Fr\u00f8lich Odin",
+    "Brokkr Sindri forge illustration",
+    "Prose Edda manuscript",
+    "Viking gold arm ring museum",
+    "Norse gods Rackham Wotan"
    ],
    "max": 10
   }
