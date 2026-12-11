@@ -1,0 +1,195 @@
+{
+  "id": "1134-two-scientists-saw-inside-a-diamond",
+  "number": 1134,
+  "title": "Two scientists saw inside a diamond",
+  "style": "gouache",
+  "topic": "william henry bragg lawrence bragg 1913 structure of diamond x rays tetrahedron four neighbours carbon atoms 1915 nobel prize physics shared father and son",
+  "music": "music-1134.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Two scientists saw inside a diamond.",
+    "gold": [
+      "saw",
+      "inside",
+      "diamond."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Two scientists saw inside a diamond.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The pair were William Henry Bragg and his son Lawrence.",
+      "scene": {
+        "kind": "real",
+        "src": "1134-two-scientists-saw-inside-a-diamond-0.jpg",
+        "fit": "card",
+        "label": "William Henry Bragg, in a portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1913, they published the structure of diamond.",
+      "say": "In nineteen thirteen, they published the structure of diamond.",
+      "scene": {
+        "kind": "real",
+        "src": "1134-two-scientists-saw-inside-a-diamond-1.jpg",
+        "fit": "card",
+        "label": "A crystal figure, Braggs' 1915 book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They used X rays to find where the atoms sit.",
+      "scene": {
+        "kind": "real",
+        "src": "1134-two-scientists-saw-inside-a-diamond-2.jpg",
+        "fit": "card",
+        "label": "X ray apparatus, Braggs' 1915 book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Every carbon atom has four neighbors at equal distances.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Four neighbors"
+      }
+    },
+    {
+      "text": "Those neighbors sit at the corners of a four faced pyramid.",
+      "scene": {
+        "kind": "real",
+        "src": "1134-two-scientists-saw-inside-a-diamond-3.jpg",
+        "fit": "card",
+        "label": "A diagram, from the Braggs' book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That confirmed the shape chemists had long proposed for carbon.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "What chemists proposed",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "In 1915, the two shared the Nobel Prize in Physics.",
+      "say": "In nineteen fifteen, the two shared the Nobel Prize in Physics.",
+      "scene": {
+        "kind": "real",
+        "src": "1134-two-scientists-saw-inside-a-diamond-4.jpg",
+        "fit": "card",
+        "label": "William Henry Bragg, Nobel portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Lawrence was only 25 when they received the prize.",
+      "say": "Lawrence was only twenty five when they received the prize.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Lawrence, only 25"
+      }
+    },
+    {
+      "text": "So a diamond is, inside, an orderly lattice of carbon atoms.",
+      "scene": {
+        "kind": "real",
+        "src": "1134-two-scientists-saw-inside-a-diamond-5.jpg",
+        "fit": "card",
+        "label": "Another figure, Braggs' 1915 book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Two scientists saw inside a diamond. The pair were William Henry Bragg and his son Lawrence. In 1913, they published the structure of diamond. They used X rays to find where the atoms sit. Every carbon atom has four neighbors at equal distances. Those neighbors sit at the corners of a four faced pyramid. That confirmed the shape chemists had long proposed for carbon. In 1915, the two shared the Nobel Prize in Physics. Lawrence was only 25 when they received the prize. So a diamond is, inside, an orderly lattice of carbon atoms.",
+    "hashtags": [
+      "#bragg",
+      "#diamond",
+      "#xrays",
+      "#jewelrystory",
+      "#nobelprize"
+    ]
+  },
+  "sources": [
+    "https://www.nobelprize.org/prizes/physics/1915/ceremony-speech/",
+    "https://www.nature.com/articles/091557a0",
+    "https://blog.oup.com/2013/08/100th-anniversary-first-crystal-structure-determinations-bragg/",
+    "https://www.iucr.org/publ/50yearsofxraydiffraction/full-text/immediate-sequels",
+    "https://library.leeds.ac.uk/special-collections/research-spotlight/2062"
+  ],
+  "images": [
+    {
+      "src": "1134-two-scientists-saw-inside-a-diamond-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "anonymous",
+      "page": "https://commons.wikimedia.org/wiki/File:William_Bragg_-_portret.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1134-two-scientists-saw-inside-a-diamond-1.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:X_rays_and_crystal_structure_(1915)_(14778089875).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1134-two-scientists-saw-inside-a-diamond-2.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:X_rays_and_crystal_structure_(1915)_(14591513467).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1134-two-scientists-saw-inside-a-diamond-3.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:X_rays_and_crystal_structure_(1915)_(14591373038).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1134-two-scientists-saw-inside-a-diamond-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Nobel foundation",
+      "page": "https://commons.wikimedia.org/wiki/File:William_Henry_Bragg_Nobel_bw_(cropped).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1134-two-scientists-saw-inside-a-diamond-5.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:X_rays_and_crystal_structure_(1915)_(14778018695).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

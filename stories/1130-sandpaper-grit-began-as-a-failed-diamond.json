@@ -1,0 +1,188 @@
+{
+  "id": "1130-sandpaper-grit-began-as-a-failed-diamond",
+  "number": 1130,
+  "title": "Sandpaper grit began as a failed diamond",
+  "style": "deco",
+  "topic": "edward acheson carborundum silicon carbide thomas edison menlo park artificial diamonds electric furnace clay coke 1891 corundum alumina sandpaper grit wet or dry",
+  "music": "music-1130.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "citrine",
+    "cut": "emerald",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Sandpaper grit began as a failed diamond.",
+    "gold": [
+      "failed",
+      "diamond."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Sandpaper grit began as a failed diamond.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Edward Acheson once worked in Thomas Edison's lab, in New Jersey.",
+      "scene": {
+        "kind": "real",
+        "src": "1130-sandpaper-grit-began-as-a-failed-diamond-0.jpg",
+        "fit": "card",
+        "label": "Edward Acheson, the inventor",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His dream was to make artificial diamonds of his own.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A diamond of his own",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "He fused clay and carbon with electricity, in an iron bowl.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Clay and carbon",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "In 1891, he spotted small shiny specks instead of diamonds.",
+      "say": "In eighteen ninety one, he spotted small shiny specks instead of diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "Small shiny specks",
+        "stones": 9
+      }
+    },
+    {
+      "text": "They were silicon carbide, nearly as hard as diamond.",
+      "scene": {
+        "kind": "real",
+        "src": "1130-sandpaper-grit-began-as-a-failed-diamond-1.jpg",
+        "fit": "card",
+        "label": "Silicon carbide, cut as a gem",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He named it carborundum, after corundum, the mineral of rubies.",
+      "scene": {
+        "kind": "real",
+        "src": "1130-sandpaper-grit-began-as-a-failed-diamond-2.jpg",
+        "fit": "card",
+        "label": "An old Carborundum ad",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He wrongly thought he had joined carbon with alumina from the clay.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A wrong guess",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Today it is the black grit on wet or dry sandpaper.",
+      "scene": {
+        "kind": "real",
+        "src": "1130-sandpaper-grit-began-as-a-failed-diamond-3.jpg",
+        "fit": "card",
+        "label": "Silicon carbide grit",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So the grit in your toolbox began as a diamond attempt.",
+      "scene": {
+        "kind": "real",
+        "src": "1130-sandpaper-grit-began-as-a-failed-diamond-4.jpg",
+        "fit": "card",
+        "label": "Acheson, in an old magazine",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Sandpaper grit began as a failed diamond. Edward Acheson once worked in Thomas Edison's lab, in New Jersey. His dream was to make artificial diamonds of his own. He fused clay and carbon with electricity, in an iron bowl. In 1891, he spotted small shiny specks instead of diamonds. They were silicon carbide, nearly as hard as diamond. He named it carborundum, after corundum, the mineral of rubies. He wrongly thought he had joined carbon with alumina from the clay. Today it is the black grit on wet or dry sandpaper. So the grit in your toolbox began as a diamond attempt.",
+    "hashtags": [
+      "#carborundum",
+      "#edison",
+      "#siliconcarbide",
+      "#jewelrystory",
+      "#sandpaper"
+    ]
+  },
+  "sources": [
+    "https://lemelson.mit.edu/resources/edward-acheson",
+    "https://www.britannica.com/biography/Edward-Goodrich-Acheson",
+    "https://www.sciencehistory.org/classroom/chemach/electrochem/acheson.html",
+    "https://www.ebsco.com/research-starters/biography/edward-goodrich-acheson",
+    "https://www.britannica.com/science/silicon-carbide"
+  ],
+  "images": [
+    {
+      "src": "1130-sandpaper-grit-began-as-a-failed-diamond-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown photographer",
+      "page": "https://commons.wikimedia.org/wiki/File:Dr._Edward_G._Acheson.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1130-sandpaper-grit-began-as-a-failed-diamond-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Alon-De-Lon",
+      "page": "https://commons.wikimedia.org/wiki/File:Synthetic_SiC.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1130-sandpaper-grit-began-as-a-failed-diamond-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Farrar, Gilbert Powderly, 1886-",
+      "page": "https://commons.wikimedia.org/wiki/File:The_typography_of_advertisements_that_pay_-_how_to_choose_and_combine_type_faces,_engravings_and_all_the_other_mechanical_elements_of_modern_advertisement_construction_(IA_typographyofadve00farr)_(page_288_crop).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1130-sandpaper-grit-began-as-a-failed-diamond-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "W.carter",
+      "page": "https://commons.wikimedia.org/wiki/File:Silicon_carbide_-_mesh_60.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1130-sandpaper-grit-began-as-a-failed-diamond-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:PSM_V73_D316_Edward_Goodrich_Acheson.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

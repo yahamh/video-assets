@@ -1,0 +1,203 @@
+{
+  "id": "1128-two-brothers-squeezed-gems-for-electricity",
+  "number": 1128,
+  "title": "Two brothers squeezed gems for electricity",
+  "style": "gouache",
+  "topic": "pierre and jacques curie 1880 piezoelectricity quartz tourmaline crystals voltage squeezed pressed converse effect 1881 lippmann sonar microphones",
+  "music": "music-1128.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "amethyst",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Two brothers squeezed gems for electricity.",
+    "gold": [
+      "squeezed",
+      "gems"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Two brothers squeezed gems for electricity.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Brothers Pierre and Jacques Curie tested crystals in 1880.",
+      "say": "Brothers Pierre and Jacques Curie tested crystals in eighteen eighty.",
+      "scene": {
+        "kind": "real",
+        "src": "1128-two-brothers-squeezed-gems-for-electricity-0.jpg",
+        "fit": "card",
+        "label": "Pierre Curie, in a colorized photo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Pierre was only 21, and his brother Jacques was 25.",
+      "say": "Pierre was only twenty one, and his brother Jacques was twenty five.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Brothers, 21 and 25",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "They carefully pressed quartz and tourmaline along certain directions.",
+      "scene": {
+        "kind": "real",
+        "src": "1128-two-brothers-squeezed-gems-for-electricity-1.jpg",
+        "fit": "card",
+        "label": "Tourmaline crystals, in rock",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A voltage appeared on the surface of the squeezed crystal.",
+      "scene": {
+        "kind": "real",
+        "src": "1128-two-brothers-squeezed-gems-for-electricity-2.jpg",
+        "fit": "card",
+        "label": "Piezoelectric quartz crystals",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Today we call that squeezing effect piezoelectricity.",
+      "scene": {
+        "kind": "real",
+        "src": "1128-two-brothers-squeezed-gems-for-electricity-3.jpg",
+        "fit": "card",
+        "label": "Pages from the Curie papers",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A year later, they confirmed that the reverse also works.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "The reverse effect",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Apply a voltage to the crystal, and it changes shape slightly.",
+      "scene": {
+        "kind": "real",
+        "src": "1128-two-brothers-squeezed-gems-for-electricity-4.jpg",
+        "fit": "card",
+        "label": "Quartz crystals, in a NIST lab",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Sonar and microphones still use that very effect today.",
+      "scene": {
+        "kind": "real",
+        "src": "1128-two-brothers-squeezed-gems-for-electricity-5.jpg",
+        "fit": "card",
+        "label": "Sonar, mapping the seabed",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a crystal experiment from 1880 now hides inside microphones.",
+      "say": "So a crystal experiment from eighteen eighty now hides inside microphones.",
+      "scene": {
+        "kind": "real",
+        "src": "1128-two-brothers-squeezed-gems-for-electricity-6.jpg",
+        "fit": "card",
+        "label": "A modern microphone",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Two brothers squeezed gems for electricity. Brothers Pierre and Jacques Curie tested crystals in 1880. Pierre was only 21, and his brother Jacques was 25. They carefully pressed quartz and tourmaline along certain directions. A voltage appeared on the surface of the squeezed crystal. Today we call that squeezing effect piezoelectricity. A year later, they confirmed that the reverse also works. Apply a voltage to the crystal, and it changes shape slightly. Sonar and microphones still use that very effect today. So a crystal experiment from 1880 now hides inside microphones.",
+    "hashtags": [
+      "#curie",
+      "#piezoelectricity",
+      "#tourmaline",
+      "#jewelrystory",
+      "#science"
+    ]
+  },
+  "sources": [
+    "https://www.britannica.com/biography/Paul-Jacques-Curie",
+    "https://www.espci.psl.eu/en/news/2022/pierre-curie-inventor-and-researcher-of-genius",
+    "https://piezo.com/pages/history-of-piezoelectricity",
+    "https://www.umontpellier.fr/en/articles/connaissez-vous-jacques-curie-la-piezoelectricite-dans-tous-ses-etats/",
+    "https://dictionary.iucr.org/Piezoelectricity"
+  ],
+  "images": [
+    {
+      "src": "1128-two-brothers-squeezed-gems-for-electricity-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown photographer",
+      "page": "https://commons.wikimedia.org/wiki/File:Pierre_Curie_1906_colorized.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1128-two-brothers-squeezed-gems-for-electricity-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Shannon Heinle",
+      "page": "https://commons.wikimedia.org/wiki/File:Tourmaline_(GeoDIL_number_-_1856).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1128-two-brothers-squeezed-gems-for-electricity-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "National Institute of Standards and Technology",
+      "page": "https://commons.wikimedia.org/wiki/File:Piezoelectric_Quartz_Crystals_(12753462345).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1128-two-brothers-squeezed-gems-for-electricity-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Curie, Pierre (1859-1906). Producteur d'un fonds d'archives Curie, Marie (1867-1934). Producteur d'un fonds d'archives C",
+      "page": "https://commons.wikimedia.org/wiki/File:Pierre_et_Marie_Curie._Papiers._I_—_ŒUVRES_ET_TRAVAUX_SCIENTIFIQUES._I-XIVPierre_Curie._Œuvres_et_travaux._II_Notes_prises_à_divers_cours_et_sujets_de_problèmes._1888-1892_-_btv1b90802503_(073_of_116).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1128-two-brothers-squeezed-gems-for-electricity-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "National Institute of Standards and Technology",
+      "page": "https://commons.wikimedia.org/wiki/File:Piezoelectric_Quartz_Crystals_(12753899534).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1128-two-brothers-squeezed-gems-for-electricity-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NOAA's National Ocean Service",
+      "page": "https://commons.wikimedia.org/wiki/File:Collecting_Multibeam_Sonar_Data.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1128-two-brothers-squeezed-gems-for-electricity-6.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Jenkuh",
+      "page": "https://commons.wikimedia.org/wiki/File:Shure_SM61_Microphone_with_Shadow.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

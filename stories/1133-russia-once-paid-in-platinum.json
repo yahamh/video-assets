@@ -1,0 +1,181 @@
+{
+  "id": "1133-russia-once-paid-in-platinum",
+  "number": 1133,
+  "title": "Russia once paid in platinum",
+  "style": "deco",
+  "topic": "russia platinum coins 1828 1845 urals 1819 finance minister cancrin three to twelve rubles st petersburg mint nicholas i withdrawn melted down numismatic",
+  "music": "music-1133.wav",
+  "piece": {
+    "piece": "bracelet",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Russia once paid in platinum.",
+    "gold": [
+      "paid",
+      "platinum."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Russia once paid in platinum.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1819, a platinum deposit was found in Russia's Ural Mountains.",
+      "say": "In eighteen nineteen, a platinum deposit was found in Russia's Ural Mountains.",
+      "scene": {
+        "kind": "real",
+        "src": "1133-russia-once-paid-in-platinum-0.jpg",
+        "fit": "card",
+        "label": "Platinum from Russia",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "The finance minister proposed turning that platinum into coins.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A minister's idea",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "In 1828, Russia began minting platinum coins for circulation.",
+      "say": "In eighteen twenty eight, Russia began minting platinum coins for circulation.",
+      "scene": {
+        "kind": "real",
+        "src": "1133-russia-once-paid-in-platinum-1.jpg",
+        "fit": "card",
+        "label": "A Russian six ruble coin, 1830",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The St Petersburg mint struck coins worth three to twelve rubles.",
+      "say": "The Saint Petersburg mint struck coins worth three to twelve rubles.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "St Petersburg's mint",
+        "stones": 9
+      }
+    },
+    {
+      "text": "The pale metal coins never won the public over.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "Pale metal coins",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "By 1845, the platinum experiment was over, and minting stopped.",
+      "say": "By eighteen forty five, the platinum experiment was over, and minting stopped.",
+      "scene": {
+        "kind": "real",
+        "src": "1133-russia-once-paid-in-platinum-2.jpg",
+        "fit": "card",
+        "label": "More Russian platinum",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "The remaining coins were recalled, and most were melted down.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Recalled and melted",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Today the few surviving platinum coins are great rarities.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A rare survivor",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "So Russia once tried making money from a jeweler's metal.",
+      "scene": {
+        "kind": "real",
+        "src": "1133-russia-once-paid-in-platinum-3.jpg",
+        "fit": "card",
+        "label": "A big platinum nugget (replica)",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Russia once paid in platinum. In 1819, a platinum deposit was found in Russia's Ural Mountains. The finance minister proposed turning that platinum into coins. In 1828, Russia began minting platinum coins for circulation. The St Petersburg mint struck coins worth three to twelve rubles. The pale metal coins never won the public over. By 1845, the platinum experiment was over, and minting stopped. The remaining coins were recalled, and most were melted down. Today the few surviving platinum coins are great rarities. So Russia once tried making money from a jeweler's metal. Photo: James St. John, CC BY 2.0.",
+    "hashtags": [
+      "#platinum",
+      "#russia",
+      "#coins",
+      "#jewelrystory",
+      "#metals"
+    ]
+  },
+  "sources": [
+    "https://www.coinworld.com/news/world-coins/russian-platinum-12-ruble-coin-relic-of-short-experiment.html",
+    "https://museum.goznak.ru/en/content/news/1510/",
+    "https://www.gw2ru.com/history/3664-russia-leading-producer-platinum",
+    "https://www.gia.edu/platinum-from-ural-mountains-russia-reading-list",
+    "https://stacksbowers.com/imperial-russian-platinum/"
+  ],
+  "images": [
+    {
+      "src": "1133-russia-once-paid-in-platinum-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Platinum_(Russia)_3_(17151299739).jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "1133-russia-once-paid-in-platinum-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Reinhard Saczewski",
+      "page": "https://commons.wikimedia.org/wiki/File:Russland-_Nikolaus_I._-_Münzkabinett,_Berlin_-_5531654.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1133-russia-once-paid-in-platinum-2.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Platinum_(Russia)_4_(17337141151).jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "1133-russia-once-paid-in-platinum-3.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Large_platinum_nugget_(replica)_(Ural_Mountains,_Russia)_2_(16715145674).jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    }
+  ]
+}

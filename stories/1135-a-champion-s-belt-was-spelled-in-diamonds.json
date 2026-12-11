@@ -1,0 +1,201 @@
+{
+  "id": "1135-a-champion-s-belt-was-spelled-in-diamonds",
+  "number": 1135,
+  "title": "A champion's belt was spelled in diamonds",
+  "style": "jewelbox",
+  "topic": "john l sullivan diamond belt 1887 bare knuckle heavyweight champion 1882 1892 presented to the champion of champions centerplate hundreds of diamonds pawned",
+  "music": "music-1135.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A champion's belt was spelled in diamonds.",
+    "gold": [
+      "belt",
+      "diamonds."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A champion's belt was spelled in diamonds.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1887, fans gave John L. Sullivan a diamond belt.",
+      "say": "In eighteen eighty seven, fans gave John L. Sullivan a diamond belt.",
+      "scene": {
+        "kind": "real",
+        "src": "1135-a-champion-s-belt-was-spelled-in-diamonds-0.jpg",
+        "fit": "card",
+        "label": "John L. Sullivan, in 1882",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Sullivan was the last bare knuckle heavyweight champion.",
+      "scene": {
+        "kind": "real",
+        "src": "1135-a-champion-s-belt-was-spelled-in-diamonds-1.jpg",
+        "fit": "card",
+        "label": "A Currier and Ives print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He was heavyweight champion from 1882 to 1892.",
+      "say": "He was heavyweight champion from eighteen eighty two to eighteen ninety two.",
+      "scene": {
+        "kind": "real",
+        "src": "1135-a-champion-s-belt-was-spelled-in-diamonds-2.jpg",
+        "fit": "card",
+        "label": "John L. Sullivan, in 1898",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The belt's centerplate read, Presented to the Champion of Champions.",
+      "scene": {
+        "kind": "real",
+        "src": "1135-a-champion-s-belt-was-spelled-in-diamonds-3.jpg",
+        "fit": "card",
+        "label": "A modern championship belt",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Hundreds of diamonds spelled out those words on the plate.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Hundreds of diamonds",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Over the years, the belt was pawned many times.",
+      "scene": {
+        "kind": "real",
+        "src": "1135-a-champion-s-belt-was-spelled-in-diamonds-4.jpg",
+        "fit": "card",
+        "label": "A Bellows print of Sullivan",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In time, its diamonds were gone from the belt.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "The diamonds, gone",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Accounts differ on what became of the belt.",
+      "scene": {
+        "kind": "real",
+        "src": "1135-a-champion-s-belt-was-spelled-in-diamonds-5.jpg",
+        "fit": "card",
+        "label": "Sullivan, in a Boston lithograph",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a champion's belt became a legend in diamonds.",
+      "scene": {
+        "kind": "real",
+        "src": "1135-a-champion-s-belt-was-spelled-in-diamonds-6.jpg",
+        "fit": "card",
+        "label": "John L. Sullivan, in a suit",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A champion's belt was spelled in diamonds. In 1887, fans gave John L. Sullivan a diamond belt. Sullivan was the last bare knuckle heavyweight champion. He was heavyweight champion from 1882 to 1892. The belt's centerplate read, Presented to the Champion of Champions. Hundreds of diamonds spelled out those words on the plate. Over the years, the belt was pawned many times. In time, its diamonds were gone from the belt. Accounts differ on what became of the belt. So a champion's belt became a legend in diamonds.",
+    "hashtags": [
+      "#boxing",
+      "#johnlsullivan",
+      "#championshipbelt",
+      "#jewelrystory",
+      "#diamonds"
+    ]
+  },
+  "sources": [
+    "https://americanhistory.si.edu/collections/object/nmah_681093",
+    "https://vault.si.com/vault/1994/04/04/belting-the-champions-jeweler-phil-valentino-sr-makes-the-trophies-that-gird-the-great",
+    "https://www.thehistoryblog.com/?p=37553",
+    "https://www.britannica.com/biography/John-L-Sullivan",
+    "https://www.massmoments.org/moment-details/fans-celebrate-john-l-sullivan.html"
+  ],
+  "images": [
+    {
+      "src": "1135-a-champion-s-belt-was-spelled-in-diamonds-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "José María Mora",
+      "page": "https://commons.wikimedia.org/wiki/File:John_L._Sullivan_1882.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1135-a-champion-s-belt-was-spelled-in-diamonds-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Currier & Ives.",
+      "page": "https://commons.wikimedia.org/wiki/File:John_L._Sullivan,_champion_pugilist_of_the_world_-_J._Cameron._LCCN90710653.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1135-a-champion-s-belt-was-spelled-in-diamonds-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Copyrighted by Richard K. Fox, New York. photo by Chickering, Boston, Mass.",
+      "page": "https://commons.wikimedia.org/wiki/File:John_L._Sullivan_1898.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1135-a-champion-s-belt-was-spelled-in-diamonds-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "U.S. Army photo by Ismael Ortega",
+      "page": "https://commons.wikimedia.org/wiki/File:USAG_Bavaria_Boxing_Invitational_Championship_(6790611).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1135-a-champion-s-belt-was-spelled-in-diamonds-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bellows, George, 1882-1925, artist",
+      "page": "https://commons.wikimedia.org/wiki/File:Introducing_John_L._Sullivan_LCCN2003652027.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1135-a-champion-s-belt-was-spelled-in-diamonds-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Carbee, Scott Clifton, 1860-, artist",
+      "page": "https://commons.wikimedia.org/wiki/File:John_L._Sullivan_-_S.C._Carbee,_lith.,_Boston._LCCN97520335.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1135-a-champion-s-belt-was-spelled-in-diamonds-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Elmer Chickering",
+      "page": "https://commons.wikimedia.org/wiki/File:John_L._Sullivan_in_a_suit.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

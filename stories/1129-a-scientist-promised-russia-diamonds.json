@@ -1,0 +1,199 @@
+{
+  "id": "1129-a-scientist-promised-russia-diamonds",
+  "number": 1129,
+  "title": "A scientist promised Russia diamonds",
+  "style": "jewelbox",
+  "topic": "alexander von humboldt 1829 ural mountains russia diamonds brazil minas gerais finance minister cancrin tsar nicholas empress first diamond urals diamond mining",
+  "music": "music-1129.wav",
+  "piece": {
+    "piece": "rough",
+    "stone": "diamond"
+  },
+  "hook": {
+    "text": "A scientist promised Russia diamonds.",
+    "gold": [
+      "Russia",
+      "diamonds."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A scientist promised Russia diamonds.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1829, Alexander von Humboldt traveled to Russia's Ural Mountains.",
+      "say": "In eighteen twenty nine, Alexander von Humboldt traveled to Russia's Ural Mountains.",
+      "scene": {
+        "kind": "real",
+        "src": "1129-a-scientist-promised-russia-diamonds-0.jpg",
+        "fit": "card",
+        "label": "Alexander von Humboldt",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Russia's government had invited him to look for metals.",
+      "scene": {
+        "kind": "real",
+        "src": "1129-a-scientist-promised-russia-diamonds-1.jpg",
+        "fit": "card",
+        "label": "The Urals, in a photo",
+        "credit": "Photo: ugraland [1] from Moscow, Russia, CC BY 2.0"
+      }
+    },
+    {
+      "text": "He noticed the Urals' rocks resembled those of Brazil's diamond country.",
+      "scene": {
+        "kind": "real",
+        "src": "1129-a-scientist-promised-russia-diamonds-2.jpg",
+        "fit": "card",
+        "label": "A diamond mine, in Brazil",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Many thought diamonds came only from the tropics.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Only from the tropics",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Still, he promised the empress he would bring diamonds home.",
+      "scene": {
+        "kind": "real",
+        "src": "1129-a-scientist-promised-russia-diamonds-3.jpg",
+        "fit": "card",
+        "label": "Baron Alexander von Humboldt",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Some even mocked him as a Prussian prince with a wild idea.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "A rumor in Russia",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "That year, the first diamond turned up in the Urals.",
+      "scene": {
+        "kind": "real",
+        "src": "1129-a-scientist-promised-russia-diamonds-4.jpg",
+        "fit": "card",
+        "label": "Diamond and gem crystals, old plate",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He was proven right, and Ural diamond mining began.",
+      "scene": {
+        "kind": "real",
+        "src": "1129-a-scientist-promised-russia-diamonds-5.jpg",
+        "fit": "card",
+        "label": "Diamonds, rough and cut",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a scientist's sharp eye saw diamonds where no one looked.",
+      "scene": {
+        "kind": "real",
+        "src": "1129-a-scientist-promised-russia-diamonds-6.jpg",
+        "fit": "card",
+        "label": "Humboldt, in an old engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A scientist promised Russia diamonds. In 1829, Alexander von Humboldt traveled to Russia's Ural Mountains. Russia's government had invited him to look for metals. He noticed the Urals' rocks resembled those of Brazil's diamond country. Many thought diamonds came only from the tropics. Still, he promised the empress he would bring diamonds home. Some even mocked him as a Prussian prince with a wild idea. That year, the first diamond turned up in the Urals. He was proven right, and Ural diamond mining began. So a scientist's sharp eye saw diamonds where no one looked. Photo: ugraland [1] from Moscow, Russia, CC BY 2.0.",
+    "hashtags": [
+      "#humboldt",
+      "#diamonds",
+      "#urals",
+      "#jewelrystory",
+      "#russia"
+    ]
+  },
+  "sources": [
+    "https://www.humboldt-foundation.de/en/explore/alexander-von-humboldt/at-the-easternmost-point-of-his-life",
+    "https://en.israelidiamond.co.il/?p=11067",
+    "https://hin-online.de/index.php/hin/article/download/328/645/2163",
+    "https://lisa.gerda-henkel-stiftung.de/carsten_eckert_von_minas_gerais_zum_ural_humboldts_diamanten?language=en&nav_id=4723",
+    "https://www.britannica.com/biography/Alexander-von-Humboldt"
+  ],
+  "images": [
+    {
+      "src": "1129-a-scientist-promised-russia-diamonds-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Krüger, Franz (German painter, 1797-1836) (artist) (designer)",
+      "page": "https://commons.wikimedia.org/wiki/File:Alexander_von_Humboldt,_PA02532.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1129-a-scientist-promised-russia-diamonds-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "ugraland [1] from Moscow, Russia",
+      "page": "https://commons.wikimedia.org/wiki/File:Mountain_lakes_and_clouds_over_snowy_peaks_in_Urals.jpg",
+      "credit": "Photo: ugraland [1] from Moscow, Russia, CC BY 2.0"
+    },
+    {
+      "src": "1129-a-scientist-promised-russia-diamonds-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Riedel, Augusto (1836-1877?)",
+      "page": "https://commons.wikimedia.org/wiki/File:Mr._Vidigal's_Diamond_Mine_in_the_Jequitinhonha_River_(Removing_Gravel)_WDL137.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1129-a-scientist-promised-russia-diamonds-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+      "page": "https://commons.wikimedia.org/wiki/File:Baron_Alexander_von_Humboldt,_half-length_portrait,_facing_front_LCCN2005692506.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1129-a-scientist-promised-russia-diamonds-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Kurr, J. G. (Johann Gottlob), 1798-1870",
+      "page": "https://commons.wikimedia.org/wiki/File:Plate_I-_Diamond,_Sapphire_and_Ruby,_Chrysoberyl,_Spinel,_Zircon,_Hyacinth,_Beryl,_and_Emerald_-_DPLA_-_7191a5f8c760b50283ebbf7e5f18324f.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1129-a-scientist-promised-russia-diamonds-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Smithsonian Institution",
+      "page": "https://commons.wikimedia.org/wiki/File:Colorado_Diamond_Crystal,_Freedom_Diamond,_Uncle_Sam_Diamond,_Canary_Diamond.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1129-a-scientist-promised-russia-diamonds-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "D. J. Pound, 1859, after C. Begas, 1840.",
+      "page": "https://commons.wikimedia.org/wiki/File:Friedrich_Heinrich_Alexander_von_Humboldt._Stipple_engraving_Wellcome_V0002930.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

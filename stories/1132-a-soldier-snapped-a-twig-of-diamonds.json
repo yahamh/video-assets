@@ -1,0 +1,171 @@
+{
+  "id": "1132-a-soldier-snapped-a-twig-of-diamonds",
+  "number": 1132,
+  "title": "A soldier snapped a twig of diamonds",
+  "style": "jewelbox",
+  "topic": "twelve dancing princesses grimm shoes danced to pieces soldier invisible cloak underground castle avenue silver leaves gold leaves diamond leaves twig cracks three twigs king",
+  "music": "music-1132.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "morganite",
+    "cut": "pear",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "A soldier snapped a twig of diamonds.",
+    "gold": [
+      "twig",
+      "diamonds."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A soldier snapped a twig of diamonds.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In a Grimm tale, twelve princesses wear out their shoes every night.",
+      "scene": {
+        "kind": "real",
+        "src": "1132-a-soldier-snapped-a-twig-of-diamonds-0.jpg",
+        "fit": "card",
+        "label": "Old shoes, in a Rackham drawing",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A soldier follows them, hidden under a cloak that makes him invisible.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "An invisible cloak"
+      }
+    },
+    {
+      "text": "They climb down through the floor to a castle underground.",
+      "scene": {
+        "kind": "real",
+        "src": "1132-a-soldier-snapped-a-twig-of-diamonds-1.jpg",
+        "fit": "card",
+        "label": "A castle on a lake, Grimm book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "First comes an avenue of trees with silver leaves.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Silver leaves",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Then comes an avenue where every leaf is gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Golden leaves",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Last comes a third avenue, where the leaves are diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Leaves of diamonds",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "From each avenue, the soldier breaks off a twig.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "A twig from each",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Each twig cracks loudly, and the youngest princess trembles.",
+      "scene": {
+        "kind": "real",
+        "src": "1132-a-soldier-snapped-a-twig-of-diamonds-2.jpg",
+        "fit": "card",
+        "label": "They danced till their shoes wore out",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Next day, he shows the king the three twigs as proof.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Three twigs, as proof",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "A soldier snapped a twig of diamonds. In a Grimm tale, twelve princesses wear out their shoes every night. A soldier follows them, hidden under a cloak that makes him invisible. They climb down through the floor to a castle underground. First comes an avenue of trees with silver leaves. Then comes an avenue where every leaf is gold. Last comes a third avenue, where the leaves are diamonds. From each avenue, the soldier breaks off a twig. Each twig cracks loudly, and the youngest princess trembles. Next day, he shows the king the three twigs as proof.",
+    "hashtags": [
+      "#grimm",
+      "#fairytale",
+      "#dancingprincesses",
+      "#jewelrystory",
+      "#diamonds"
+    ]
+  },
+  "sources": [
+    "https://sites.pitt.edu/~dash/grimm133.html",
+    "https://etc.usf.edu/lit2go/175/grimms-fairy-tales/3061/the-twelve-dancing-princesses/",
+    "https://standardebooks.org/ebooks/jacob-grimm_wilhelm-grimm/household-tales/margaret-hunt/text/the-shoes-that-were-danced-to-pieces"
+  ],
+  "images": [
+    {
+      "src": "1132-a-soldier-snapped-a-twig-of-diamonds-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Brothers Grimm",
+      "page": "https://commons.wikimedia.org/wiki/File:Hansel_and_Grethal-Rackham-069.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1132-a-soldier-snapped-a-twig-of-diamonds-1.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:The_fairy_tales_of_the_Brothers_Grimm_(1916)_(14779559771).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1132-a-soldier-snapped-a-twig-of-diamonds-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Sue Clark",
+      "page": "https://commons.wikimedia.org/wiki/File:Dancing_Princesses_Page_328.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
