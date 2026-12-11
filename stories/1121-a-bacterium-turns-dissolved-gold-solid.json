@@ -1,0 +1,198 @@
+{
+  "id": "1121-a-bacterium-turns-dissolved-gold-solid",
+  "number": 1121,
+  "title": "A bacterium turns dissolved gold solid",
+  "style": "deco",
+  "topic": "delftia acidovorans bacterium dissolved gold delftibactin mcmaster university nathan magarvey nature chemical biology 2013 gold grains biofilm toxic gold nanoparticles",
+  "music": "music-1121.wav",
+  "piece": {
+    "piece": "bracelet",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A bacterium turns dissolved gold solid.",
+    "gold": [
+      "gold",
+      "solid."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A bacterium turns dissolved gold solid.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Dissolved gold is toxic to many kinds of tiny microbes.",
+      "scene": {
+        "kind": "real",
+        "src": "1121-a-bacterium-turns-dissolved-gold-solid-0.jpg",
+        "fit": "card",
+        "label": "Bacteria, in a petri dish",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One bacterium, Delftia acidovorans, forms thick films on gold grains.",
+      "scene": {
+        "kind": "real",
+        "src": "1121-a-bacterium-turns-dissolved-gold-solid-1.jpg",
+        "fit": "card",
+        "label": "A bacterial film, magnified",
+        "credit": "Photo: Anthony D'Onofrio, CC BY 2.0"
+      }
+    },
+    {
+      "text": "It releases a molecule that binds the dissolved gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A molecule grabs gold",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "That molecule turns the gold into tiny solid particles.",
+      "scene": {
+        "kind": "real",
+        "src": "1121-a-bacterium-turns-dissolved-gold-solid-2.jpg",
+        "fit": "card",
+        "label": "A gold nugget, close up",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "A McMaster University team in Canada named it delftibactin.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A team in Canada",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "They published the result in Nature Chemical Biology in 2013.",
+      "say": "They published the result in Nature Chemical Biology in twenty thirteen.",
+      "scene": {
+        "kind": "real",
+        "src": "1121-a-bacterium-turns-dissolved-gold-solid-3.jpg",
+        "fit": "card",
+        "label": "A scientist, with a petri dish",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The microbe is protecting itself from the toxic metal.",
+      "scene": {
+        "kind": "real",
+        "src": "1121-a-bacterium-turns-dissolved-gold-solid-4.jpg",
+        "fit": "card",
+        "label": "A different bacterium, magnified",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It is not making new gold from nothing at all.",
+      "scene": {
+        "kind": "real",
+        "src": "1121-a-bacterium-turns-dissolved-gold-solid-5.jpg",
+        "fit": "card",
+        "label": "A gold nugget, in an old print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Still, a microbe can turn dissolved gold into solid gold.",
+      "scene": {
+        "kind": "real",
+        "src": "1121-a-bacterium-turns-dissolved-gold-solid-6.jpg",
+        "fit": "card",
+        "label": "A prospector, panning for gold",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A bacterium turns dissolved gold solid. Dissolved gold is toxic to many kinds of tiny microbes. One bacterium, Delftia acidovorans, forms thick films on gold grains. It releases a molecule that binds the dissolved gold. That molecule turns the gold into tiny solid particles. A McMaster University team in Canada named it delftibactin. They published the result in Nature Chemical Biology in 2013. The microbe is protecting itself from the toxic metal. It is not making new gold from nothing at all. Still, a microbe can turn dissolved gold into solid gold. Photo: Anthony D'Onofrio, CC BY 2.0. Photo: James St. John, CC BY 2.0.",
+    "hashtags": [
+      "#gold",
+      "#bacteria",
+      "#delftibactin",
+      "#jewelrystory",
+      "#science"
+    ]
+  },
+  "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/23377039/",
+    "https://www.nature.com/articles/494008c",
+    "https://sciencenews.org/?p=9351",
+    "https://www.cbsnews.com/news/gold-digging-bacteria-could-be-high-tech-miners"
+  ],
+  "images": [
+    {
+      "src": "1121-a-bacterium-turns-dissolved-gold-solid-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Frankincense Diala",
+      "page": "https://commons.wikimedia.org/wiki/File:Microbes_(bacteria_-_staphylococcus_aureus)_-_the_yellowish_dots_there,_after_incubating_a_urine_culture_for_24hrs;_from_in_a_medical_laboratory_in_Abuja,_Nigeria.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1121-a-bacterium-turns-dissolved-gold-solid-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Anthony D'Onofrio",
+      "page": "https://commons.wikimedia.org/wiki/File:Sand_Biofilm_17_(4482210139).jpg",
+      "credit": "Photo: Anthony D'Onofrio, CC BY 2.0"
+    },
+    {
+      "src": "1121-a-bacterium-turns-dissolved-gold-solid-2.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Gold_nugget_(placer_gold)_1_(17001285916).jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "1121-a-bacterium-turns-dissolved-gold-solid-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "U.S. Navy photo by Photographer's Mate Airman Jessica Davis.",
+      "page": "https://commons.wikimedia.org/wiki/File:US_Navy_020913-N-3986D-001_Growing_bacteria_in_a_petri_dish.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1121-a-bacterium-turns-dissolved-gold-solid-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Photo Credit: Janice Haney Carr Content Providers(s): CDC/ Janice Haney Carr",
+      "page": "https://commons.wikimedia.org/wiki/File:Pseudomonas.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1121-a-bacterium-turns-dissolved-gold-solid-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Samuel Sidney",
+      "page": "https://commons.wikimedia.org/wiki/File:A_nugget_of_gold.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1121-a-bacterium-turns-dissolved-gold-solid-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "W. Sihmedtgen",
+      "page": "https://commons.wikimedia.org/wiki/File:The_First_Pan.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

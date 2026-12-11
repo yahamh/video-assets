@@ -1,0 +1,197 @@
+{
+  "id": "1124-diamonds-fell-from-her-lips",
+  "number": 1124,
+  "title": "Diamonds fell from her lips",
+  "style": "deco",
+  "topic": "diamonds and toads les fees the fairies charles perrault fairy tale kind girl old woman fairy flower jewel snake toad rude sister blue fairy book",
+  "music": "music-1124.wav",
+  "piece": {
+    "piece": "pearl",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Diamonds fell from her lips.",
+    "gold": [
+      "Diamonds",
+      "lips."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Diamonds fell from her lips.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Charles Perrault wrote this fairy tale over three hundred years ago.",
+      "scene": {
+        "kind": "real",
+        "src": "1124-diamonds-fell-from-her-lips-0.jpg",
+        "fit": "card",
+        "label": "Charles Perrault, in a portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A poor old woman asks a kind girl for a drink.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A kind girl, a drink",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "The old woman is really a fairy in disguise.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A fairy, in disguise",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Her reward: with every word, a flower or a jewel falls.",
+      "scene": {
+        "kind": "real",
+        "src": "1124-diamonds-fell-from-her-lips-1.jpg",
+        "fit": "card",
+        "label": "Roses, in a bouquet",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Pearls and diamonds fall from her lips as she speaks.",
+      "scene": {
+        "kind": "real",
+        "src": "1124-diamonds-fell-from-her-lips-2.jpg",
+        "fit": "card",
+        "label": "A card: actress in pearls",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "At home, her mother cries out in wonder at the jewels.",
+      "scene": {
+        "kind": "real",
+        "src": "1124-diamonds-fell-from-her-lips-3.jpg",
+        "fit": "card",
+        "label": "A pearl necklace, about 1830",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Her rude sister meets the fairy too, dressed as a princess.",
+      "scene": {
+        "kind": "real",
+        "src": "1124-diamonds-fell-from-her-lips-4.jpg",
+        "fit": "card",
+        "label": "Harry Clarke's Perrault book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Her gift: a snake or a toad with every word.",
+      "scene": {
+        "kind": "real",
+        "src": "1124-diamonds-fell-from-her-lips-5.jpg",
+        "fit": "card",
+        "label": "A common toad",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Perrault called it The Fairies. Today we say Diamonds and Toads.",
+      "scene": {
+        "kind": "real",
+        "src": "1124-diamonds-fell-from-her-lips-6.jpg",
+        "fit": "card",
+        "label": "Perrault, in an engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Diamonds fell from her lips. Charles Perrault wrote this fairy tale over three hundred years ago. A poor old woman asks a kind girl for a drink. The old woman is really a fairy in disguise. Her reward: with every word, a flower or a jewel falls. Pearls and diamonds fall from her lips as she speaks. At home, her mother cries out in wonder at the jewels. Her rude sister meets the fairy too, dressed as a princess. Her gift: a snake or a toad with every word. Perrault called it The Fairies. Today we say Diamonds and Toads.",
+    "hashtags": [
+      "#perrault",
+      "#fairytale",
+      "#diamondsandtoads",
+      "#jewelrystory",
+      "#diamonds"
+    ]
+  },
+  "sources": [
+    "https://sites.pitt.edu/~dash/perrault05.html",
+    "https://www.surlalunefairytales.com/a-g/diamonds-toads/diamonds-toads-history.html",
+    "https://www.ebsco.com/research-starters/literature-and-writing/diamonds-and-toads-fairy-tale",
+    "https://sacred-texts.com/neu/lfb/bl/blfb28.htm"
+  ],
+  "images": [
+    {
+      "src": "1124-diamonds-fell-from-her-lips-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Charles Le Brun",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_de_Charles_Perrault_par_Charles_Le_Brun.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1124-diamonds-fell-from-her-lips-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Gkm563",
+      "page": "https://commons.wikimedia.org/wiki/File:Red_roses_(Rosa)_bouquet_with_water_droplets_01.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1124-diamonds-fell-from-her-lips-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Kinney Brothers Tobacco Company",
+      "page": "https://commons.wikimedia.org/wiki/File:Actress_wearing_multi-strand_pearl_necklace,_from_the_Actresses_series_(T176)_issued_by_Sweet_Caporal_Cigarettes_MET_DP842604.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1124-diamonds-fell-from-her-lips-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown artist Unknown artist",
+      "page": "https://commons.wikimedia.org/wiki/File:Necklace,_ca._1830_(CH_18603561).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1124-diamonds-fell-from-her-lips-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Charles Perrault, Harry Clarke (ill.)",
+      "page": "https://commons.wikimedia.org/wiki/File:Page_9_illustration_from_Fairy_tales_of_Charles_Perrault_(Clarke,_1922).png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1124-diamonds-fell-from-her-lips-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "George Chernilevsky",
+      "page": "https://commons.wikimedia.org/wiki/File:Bufo_bufo_2015_G3.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1124-diamonds-fell-from-her-lips-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "«Gérard» d'après «Franck»",
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Perrault_(par_Gérard).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": "1120-a-jewel-song-won-a-real-casket",
+  "number": 1120,
+  "title": "A jewel song won a real casket",
+  "style": "jewelbox",
+  "topic": "metropolitan opera opening night 22 october 1883 gounod faust christine nilsson marguerite jewel song casket gold wreath ovation sung in italian horseshoe boxes",
+  "music": "music-1120.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "ruby",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A jewel song won a real casket.",
+    "gold": [
+      "real",
+      "casket."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A jewel song won a real casket.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1883, the Metropolitan Opera opened in New York.",
+      "say": "In eighteen eighty three, the Metropolitan Opera opened in New York.",
+      "scene": {
+        "kind": "real",
+        "src": "1120-a-jewel-song-won-a-real-casket-0.jpg",
+        "fit": "card",
+        "label": "The old Met opera house",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its first opera was Gounod's Faust, sung in Italian that night.",
+      "say": "Its first opera was Goonoh's Faust, sung in Italian that night.",
+      "scene": {
+        "kind": "real",
+        "src": "1120-a-jewel-song-won-a-real-casket-1.jpg",
+        "fit": "card",
+        "label": "Faust, in old press prints",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The Swedish star Christine Nilsson sang the role of Marguerite.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A Swedish soprano",
+        "stones": 9
+      }
+    },
+    {
+      "text": "In the story, Marguerite finds a casket of jewels.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "A casket of jewels",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "She tries them on and sings the famous Jewel Song.",
+      "scene": {
+        "kind": "real",
+        "src": "1120-a-jewel-song-won-a-real-casket-2.jpg",
+        "fit": "card",
+        "label": "An old Faust press page",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That night, the Jewel Song drew the first big ovation.",
+      "scene": {
+        "kind": "real",
+        "src": "1120-a-jewel-song-won-a-real-casket-3.jpg",
+        "fit": "card",
+        "label": "A Met crowd, drawn in 1888",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Then a velvet casket holding a gold wreath was handed up.",
+      "scene": {
+        "kind": "real",
+        "src": "1120-a-jewel-song-won-a-real-casket-4.jpg",
+        "fit": "card",
+        "label": "A gold laurel wreath, ancient",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Diamonds flashed all around the horseshoe of boxes.",
+      "scene": {
+        "kind": "real",
+        "src": "1120-a-jewel-song-won-a-real-casket-5.jpg",
+        "fit": "card",
+        "label": "Inside the old Met, years later",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A jewel song won her a real casket of gold.",
+      "scene": {
+        "kind": "real",
+        "src": "1120-a-jewel-song-won-a-real-casket-6.jpg",
+        "fit": "card",
+        "label": "A New York Times page, 1883",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A jewel song won a real casket. In 1883, the Metropolitan Opera opened in New York. Its first opera was Gounod's Faust, sung in Italian that night. The Swedish star Christine Nilsson sang the role of Marguerite. In the story, Marguerite finds a casket of jewels. She tries them on and sings the famous Jewel Song. That night, the Jewel Song drew the first big ovation. Then a velvet casket holding a gold wreath was handed up. Diamonds flashed all around the horseshoe of boxes. A jewel song won her a real casket of gold.",
+    "hashtags": [
+      "#metopera",
+      "#faust",
+      "#jewelsong",
+      "#jewelrystory",
+      "#opera"
+    ]
+  },
+  "sources": [
+    "https://archives.metopera.org/MetOperaSearch/record.jsp?dockey=0357408",
+    "http://archives.metoperafamily.org/Imgs/Faust1883openingnight.htm",
+    "https://www.historytoday.com/archive/months-past/opening-new-york%E2%80%99s-metropolitan-opera-house",
+    "https://daytoninmanhattan.blogspot.com/2012/05/lost-1883-metropolitan-opera-house.html",
+    "https://lyricopera.org/lyric-lately/faust-jewel-song/"
+  ],
+  "images": [
+    {
+      "src": "1120-a-jewel-song-won-a-real-casket-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "J. Cleaveland Cady, architect unidentified photographer",
+      "page": "https://commons.wikimedia.org/wiki/File:Metropolitan_Opera_House_American_Architect_&_Building_News_Nov._28,_1885_p.265.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1120-a-jewel-song-won-a-real-casket-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bibliothèque nationale de France",
+      "page": "https://commons.wikimedia.org/wiki/File:Faust,_opéra_de_Charles_Gounod_-_illustrations_de_presse_-_btv1b8405764z_(4_of_8).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1120-a-jewel-song-won-a-real-casket-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bibliothèque nationale de France",
+      "page": "https://commons.wikimedia.org/wiki/File:Faust,_opéra_de_Charles_Gounod_-_illustrations_de_presse_-_btv1b8405764z_(8_of_8).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1120-a-jewel-song-won-a-real-casket-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Metropolitan_Opera,_Lohengrin,_November_30,_1888.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1120-a-jewel-song-won-a-real-casket-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Jebulon",
+      "page": "https://commons.wikimedia.org/wiki/File:Golden_laurel_wreath_T_HL_04_Kerameikos_Athens.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1120-a-jewel-song-won-a-real-casket-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown or not provided Retouched by Mmxx",
+      "page": "https://commons.wikimedia.org/wiki/File:Metropolitan_Opera_House,_a_concert_by_pianist_Josef_Hofmann_-_NARA_541890_-_Edit.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1120-a-jewel-song-won-a-real-casket-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "The New York Times",
+      "page": "https://commons.wikimedia.org/wiki/File:18831023_Old_Metropolitan_Opera_House_opening_-_NY_Times.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
