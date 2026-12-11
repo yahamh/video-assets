@@ -1,0 +1,157 @@
+{
+ "id": "lesson-056-baguette-cut",
+ "series": "lesson",
+ "number": 56,
+ "title": "What a baguette cut is",
+ "topic": "baguette cut step cut small long rectangle straight or tapered parallel facets terraces 14 facets round brilliant 58 broad flashes french rod stick loaf art deco cartier side stones channel set ballerina tapered baguette center stone inclusions visible hogback",
+ "music": "music-lesson-056.wav",
+ "hook": {
+  "text": "A baguette cut is all steps.",
+  "gold": [
+   "baguette",
+   "steps"
+  ]
+ },
+ "end": {
+  "line": "Renders made with",
+  "handle": "HeyGema"
+ },
+ "lines": [
+  {
+   "text": "A baguette cut is all steps.",
+   "scene": {
+    "kind": "photo",
+    "src": "mix585-render-top.webp",
+    "label": "A step cut, here an emerald cut",
+    "focus": {
+     "x": 0.5,
+     "y": 0.5,
+     "k": 1.4
+    }
+   }
+  },
+  {
+   "text": "It's a small, long rectangle with straight or tapered sides.",
+   "scene": {
+    "kind": "title",
+    "text": "Long and narrow",
+    "sub": "Straight or tapered"
+   }
+  },
+  {
+   "text": "Its facets step down in parallel rows, like terraces.",
+   "scene": {
+    "kind": "photo",
+    "src": "mix585-render-top.webp",
+    "label": "Parallel steps, here on an emerald cut",
+    "focus": {
+     "x": 0.5,
+     "y": 0.47,
+     "k": 2.5
+    }
+   }
+  },
+  {
+   "text": "It often has 14 facets, where a round brilliant has 58.",
+   "say": "It often has fourteen facets, where a round brilliant has fifty eight.",
+   "scene": {
+    "kind": "title",
+    "text": "14 facets",
+    "sub": "A round has 58"
+   }
+  },
+  {
+   "text": "That gives broad flashes of light, not scattered sparkle.",
+   "scene": {
+    "kind": "title",
+    "text": "Broad flashes",
+    "sub": "Not scattered sparkle"
+   }
+  },
+  {
+   "text": "Baguette is French for rod, like the long loaf.",
+   "scene": {
+    "kind": "title",
+    "text": "Baguette",
+    "sub": "French for a rod"
+   }
+  },
+  {
+   "text": "Art Deco jewelers loved its clean geometric lines.",
+   "scene": {
+    "kind": "title",
+    "text": "Art Deco",
+    "sub": "Clean geometric lines"
+   }
+  },
+  {
+   "text": "Most baguettes are side stones, often channel set.",
+   "scene": {
+    "kind": "photo",
+    "src": "signet-render.webp",
+    "label": "Stones in a row, here round sapphires",
+    "focus": {
+     "x": 0.5,
+     "y": 0.32,
+     "k": 1.7
+    }
+   }
+  },
+  {
+   "text": "A tapered one narrows at an end, fitting beside a center stone.",
+   "scene": {
+    "kind": "photo",
+    "src": "bridal-render.webp",
+    "label": "Side stones, here marquise and round",
+    "focus": {
+     "x": 0.42,
+     "y": 0.55,
+     "k": 1.5
+    }
+   }
+  },
+  {
+   "text": "Flat steps show flaws more easily than round brilliants do.",
+   "scene": {
+    "kind": "title",
+    "text": "Flaws show",
+    "sub": "Clear stones suit it"
+   }
+  },
+  {
+   "text": "So a baguette is a long rectangle cut in flat steps.",
+   "scene": {
+    "kind": "title",
+    "text": "Long, flat steps",
+    "sub": "A stepped rectangle"
+   }
+  },
+  {
+   "text": "A render shows those steps and edges before anything is cast.",
+   "scene": {
+    "kind": "compare",
+    "before": "mix585-front-input.webp",
+    "after": "mix585-front-render.webp",
+    "beforeLabel": "3D file",
+    "afterLabel": "Render"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "Jewelry render basics: what a baguette cut is",
+  "caption": "A baguette cut is a small, long rectangular step cut with straight or tapered sides. Its facets step down in parallel rows, and a baguette often has about 14 facets where a round brilliant has 58, so it gives broad flashes of light instead of scattered sparkle. Art Deco jewelers loved its clean lines, and today most baguettes are channel set as side stones. Its flat steps show flaws more easily, so clear stones suit it best. The renders in this video were made with HeyGema.",
+  "hashtags": [
+   "#jewelrymaking",
+   "#baguettecut",
+   "#diamondcuts",
+   "#jewelrydesign",
+   "#jewelryrendering"
+  ]
+ },
+ "sources": [
+  "https://4cs.gia.edu/en-us/blog/baguette-diamond-engagement-ring/",
+  "https://www.berganza.com/knowledge/gemmology/cuts/baguette-cut",
+  "https://skyjems.ca/pages/encyclopedia-baguette",
+  "https://www.thejewelleryeditor.com/glossary/baguette-cut/"
+ ]
+}
