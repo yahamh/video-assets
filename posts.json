@@ -3269,14 +3269,24 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1846799963251808",
+      "instagram": "https://www.instagram.com/reel/Dg0VDJ6g2C3/",
+      "youtube": "https://www.youtube.com/watch?v=XqNFRWoTj2w"
+    }
   },
   "1111-a-kimono-has-no-pockets": {
     "at": "2026-12-11T18:30:00Z",
     "zernio_id": "6b1b398d2963d6733450afb9",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/Dg0YMUepQCK/"
+    }
   },
   "1112-lizzo-played-james-madison-s-crystal-flute": {
     "at": "2026-12-11T19:00:00Z",
@@ -3285,7 +3295,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1837223680941609",
+      "instagram": "https://www.instagram.com/reel/Dg0btgOhFqF/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7718123709403368710"
+    }
   },
   "1113-the-biggest-diamonds-grew-in-liquid-metal": {
     "at": "2026-12-11T19:30:00Z",
@@ -3293,14 +3309,23 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1842335620369990",
+      "instagram": "https://www.instagram.com/reel/Dg0fCGtiglF/"
+    }
   },
   "1114-an-emerald-hid-a-sweet-element": {
     "at": "2026-12-11T20:00:00Z",
     "zernio_id": "6b1b399a7e911f16e790c68f",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/Dg0iqzVJchx/"
+    }
   },
   "1115-this-waltz-was-named-for-two-metals": {
     "at": "2026-12-11T20:30:00Z",
@@ -3310,7 +3335,14 @@
       "instagram",
       "tiktok",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1697524921821500",
+      "instagram": "https://www.instagram.com/reel/Dg0l6qBM-mL/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7718146697108458772",
+      "youtube": "https://www.youtube.com/watch?v=VE3ffFOn4HI"
+    }
   },
   "1116-scientists-made-gold-one-atom-thick": {
     "at": "2026-12-11T21:00:00Z",
@@ -3318,7 +3350,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1472358508296670",
+      "instagram": "https://www.instagram.com/reel/Dg0pho4TORT/"
+    }
   },
   "1117-kryptonite-almost-exists-in-real-life": {
     "at": "2026-12-11T21:30:00Z",
@@ -3326,7 +3363,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1191876253298473",
+      "instagram": "https://www.instagram.com/reel/Dg0syTRtrJX/"
+    }
   },
   "1118-merchants-threw-meat-into-a-diamond-valley": {
     "at": "2026-12-11T22:00:00Z",
@@ -16419,6 +16461,13 @@
   "lesson-055-pearl-types": {
     "at": "2026-12-17T16:00:00Z",
     "zernio_id": "6b1b20c70e1fec5081f6e7af",
+    "platforms": [
+      "youtube"
+    ]
+  },
+  "lesson-056-baguette-cut": {
+    "at": "2026-12-18T16:00:00Z",
+    "zernio_id": "6b1c726d30142848bbf0f51f",
     "platforms": [
       "youtube"
     ]
