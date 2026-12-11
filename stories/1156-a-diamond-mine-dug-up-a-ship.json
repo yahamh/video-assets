@@ -1,0 +1,198 @@
+{
+  "id": "1156-a-diamond-mine-dug-up-a-ship",
+  "number": 1156,
+  "title": "A diamond mine dug up a ship",
+  "style": "jewelbox",
+  "topic": "bom jesus portuguese ship lost 1533 namibia diamond mine 2008 left lisbon bound east gold coins spanish excelentes ferdinand and isabella copper ingots fugger trident elephant tusks dna west africa desert sand",
+  "music": "music-1156.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A diamond mine dug up a ship.",
+    "gold": [
+      "diamond",
+      "ship."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A diamond mine dug up a ship.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 2008, diamond miners in Namibia found a ship.",
+      "say": "In two thousand eight, diamond miners in Namibia found a ship.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Miners hunting diamonds",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "The Portuguese ship Bom Jesus was lost in 1533.",
+      "say": "The Portuguese ship Bom Jesus was lost in fifteen thirty three.",
+      "scene": {
+        "kind": "real",
+        "src": "1156-a-diamond-mine-dug-up-a-ship-0.jpg",
+        "fit": "card",
+        "label": "Portuguese carracks, in a painting",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It had left Lisbon that March, bound east.",
+      "scene": {
+        "kind": "real",
+        "src": "1156-a-diamond-mine-dug-up-a-ship-1.jpg",
+        "fit": "card",
+        "label": "A Portuguese ship, in a 1500s atlas",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Inside lay about 2,000 coins, mostly gold.",
+      "say": "Inside lay about two thousand coins, mostly gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A hoard of gold",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Most were Spanish excelentes showing Ferdinand and Isabella.",
+      "scene": {
+        "kind": "real",
+        "src": "1156-a-diamond-mine-dug-up-a-ship-2.jpg",
+        "fit": "card",
+        "label": "A gold coin of Ferdinand and Isabella",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Copper ingots stamped with the Fugger family's trident lay nearby.",
+      "scene": {
+        "kind": "real",
+        "src": "1156-a-diamond-mine-dug-up-a-ship-3.jpg",
+        "fit": "card",
+        "label": "Jakob Fugger, by Dürer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Over 100 elephant tusks lay there too.",
+      "say": "Over one hundred elephant tusks lay there too.",
+      "scene": {
+        "kind": "real",
+        "src": "1156-a-diamond-mine-dug-up-a-ship-4.jpg",
+        "fit": "card",
+        "label": "Elephant tusks, in a photo",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "DNA traced those tusks back to West Africa.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "Traced to West Africa",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "For nearly 500 years, it lay under desert sand.",
+      "say": "For nearly five hundred years, it lay under desert sand.",
+      "scene": {
+        "kind": "real",
+        "src": "1156-a-diamond-mine-dug-up-a-ship-5.jpg",
+        "fit": "card",
+        "label": "The Namib Desert coast, from the ISS",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A diamond mine dug up a ship. In 2008, diamond miners in Namibia found a ship. The Portuguese ship Bom Jesus was lost in 1533. It had left Lisbon that March, bound east. Inside lay about 2,000 coins, mostly gold. Most were Spanish excelentes showing Ferdinand and Isabella. Copper ingots stamped with the Fugger family's trident lay nearby. Over 100 elephant tusks lay there too. DNA traced those tusks back to West Africa. For nearly 500 years, it lay under desert sand. Photo: James St. John, CC BY 2.0.",
+    "hashtags": [
+      "#bomjesus",
+      "#namibia",
+      "#shipwreck",
+      "#jewelrystory",
+      "#goldcoins"
+    ]
+  },
+  "sources": [
+    "https://www.nationalgeographic.com/magazine/article/shipwreck",
+    "https://mass.cultureelerfgoed.nl/bom-jesus",
+    "https://numismaticnews.net/lost-at-sea-found-in-the-sand-unearthing-a-500-year-old-shipwreck-in-namibia",
+    "https://www.mining.com/long-lost-ship-found-in-namibian-desert-with-gold-aboard/",
+    "https://arkeonews.net/bom-jesus-the-oldest-and-most-valuable-shipwreck-found-in-the-namibian-desert/"
+  ],
+  "images": [
+    {
+      "src": "1156-a-diamond-mine-dug-up-a-ship-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Portuguese_Carracks_off_a_Rocky_Coast.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1156-a-diamond-mine-dug-up-a-ship-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Francisco Rodrigues Joaquim de Mello (book author)",
+      "page": "https://commons.wikimedia.org/wiki/File:Frol_de_la_mar_in_roteiro_de_malaca.jpeg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1156-a-diamond-mine-dug-up-a-ship-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Spanish 16th Century",
+      "page": "https://commons.wikimedia.org/wiki/File:Spanish_16th_Century,_Ferdinand_II,_1452-1516,_King_of_Aragon_1479,_and_Isabella,_1451-1504,_Queen_of_Castile_and_León_1474_(obverse),_16th_century,_NGA_45497.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1156-a-diamond-mine-dug-up-a-ship-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Albrecht Dürer",
+      "page": "https://commons.wikimedia.org/wiki/File:Albrecht_Dürer_-_Jakob_Fugger,_the_Wealthy_-_WGA07011.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1156-a-diamond-mine-dug-up-a-ship-4.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Elephant_ivory_tusks_11_(27640950281).jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "1156-a-diamond-mine-dug-up-a-ship-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:ISS-40_Namib_Desert_coast_and_dust_plumes.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
