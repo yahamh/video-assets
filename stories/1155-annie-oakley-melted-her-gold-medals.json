@@ -1,0 +1,190 @@
+{
+  "id": "1155-annie-oakley-melted-her-gold-medals",
+  "number": 1155,
+  "title": "Annie Oakley melted her gold medals",
+  "style": "gouache",
+  "topic": "annie oakley sharpshooter buffalo bill wild west silver and gold medals melted down charity frank butler pinehurst north carolina seven winters taught women to shoot",
+  "music": "music-1155.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "aquamarine",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Annie Oakley melted her gold medals.",
+    "gold": [
+      "Oakley",
+      "medals."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Annie Oakley melted her gold medals.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Annie Oakley was a star sharpshooter in Buffalo Bill's Wild West.",
+      "scene": {
+        "kind": "real",
+        "src": "1155-annie-oakley-melted-her-gold-medals-0.jpg",
+        "fit": "card",
+        "label": "Annie Oakley, in an 1894 photo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She won silver and gold medals for her shooting.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Silver and gold medals",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "She and her husband Frank Butler later wintered at Pinehurst.",
+      "scene": {
+        "kind": "real",
+        "src": "1155-annie-oakley-melted-her-gold-medals-1.jpg",
+        "fit": "card",
+        "label": "Annie Oakley, in an 1888 photo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They spent seven winters in that North Carolina town.",
+      "scene": {
+        "kind": "real",
+        "src": "1155-annie-oakley-melted-her-gold-medals-2.jpg",
+        "fit": "card",
+        "label": "Annie Oakley, in a 1903 photo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "There she taught women how to shoot.",
+      "scene": {
+        "kind": "real",
+        "src": "1155-annie-oakley-melted-her-gold-medals-3.jpg",
+        "fit": "card",
+        "label": "Annie Oakley, with a shotgun",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Then she had most of her medals melted down.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "rose",
+        "label": "Melted down",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "She gave the money away for charity, helping others.",
+      "scene": {
+        "kind": "real",
+        "src": "1155-annie-oakley-melted-her-gold-medals-4.jpg",
+        "fit": "card",
+        "label": "Annie Oakley, in an 1891 photo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Only a few of her medals still survive today.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Only a few remain"
+      }
+    },
+    {
+      "text": "Her gold became a gift to people in need.",
+      "scene": {
+        "kind": "real",
+        "src": "1155-annie-oakley-melted-her-gold-medals-5.jpg",
+        "fit": "card",
+        "label": "Annie Oakley, in a portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Annie Oakley melted her gold medals. Annie Oakley was a star sharpshooter in Buffalo Bill's Wild West. She won silver and gold medals for her shooting. She and her husband Frank Butler later wintered at Pinehurst. They spent seven winters in that North Carolina town. There she taught women how to shoot. Then she had most of her medals melted down. She gave the money away for charity, helping others. Only a few of her medals still survive today. Her gold became a gift to people in need.",
+    "hashtags": [
+      "#annieoakley",
+      "#wildwest",
+      "#medals",
+      "#jewelrystory",
+      "#gold"
+    ]
+  },
+  "sources": [
+    "https://centerofthewest.org/2014/08/10/treasures-annie-oakley-gold-rifle-pin/",
+    "https://gardenandgun.com/articles/when-annie-oakley-came-to-pinehurst/",
+    "https://www.womenshistory.org/education-resources/biographies/annie-oakley",
+    "https://www.dncr.nc.gov/blog/2016/02/11/annie-oakley-star-attraction-pinehurst"
+  ],
+  "images": [
+    {
+      "src": "1155-annie-oakley-melted-her-gold-medals-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Stacy, Charles E. (photographer)",
+      "page": "https://commons.wikimedia.org/wiki/File:Annie_Oakley_by_Charles_Stacy,_1894.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1155-annie-oakley-melted-her-gold-medals-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "unattributed",
+      "page": "https://commons.wikimedia.org/wiki/File:Annie_Oakley_1888.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1155-annie-oakley-melted-her-gold-medals-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "White, NY",
+      "page": "https://commons.wikimedia.org/wiki/File:Annie_Oakley_by_White,_1903.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1155-annie-oakley-melted-her-gold-medals-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "unattributed",
+      "page": "https://commons.wikimedia.org/wiki/File:Annie_Oakley_with_shotgun.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1155-annie-oakley-melted-her-gold-medals-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anthony Percival",
+      "page": "https://commons.wikimedia.org/wiki/File:Annie_Oakley_by_Percival,_1891.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1155-annie-oakley-melted-her-gold-medals-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "The original uploader was Katharina at German Wikipedia .",
+      "page": "https://commons.wikimedia.org/wiki/File:Annie_Oakley_Portrait.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

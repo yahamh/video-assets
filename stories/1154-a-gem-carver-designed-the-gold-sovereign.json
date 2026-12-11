@@ -1,0 +1,194 @@
+{
+  "id": "1154-a-gem-carver-designed-the-gold-sovereign",
+  "number": 1154,
+  "title": "A gem carver designed the gold sovereign",
+  "style": "deco",
+  "topic": "benedetto pistrucci gem engraver cameo carver rome saint george and the dragon gold sovereign 1817 royal mint master admired cameo silver crown 1818 later monarchs coins still on the sovereign",
+  "music": "music-1154.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "emerald",
+    "cut": "emerald",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A gem carver designed the gold sovereign.",
+    "gold": [
+      "gem",
+      "sovereign."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A gem carver designed the gold sovereign.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Britain's sovereign shows Saint George and the dragon.",
+      "scene": {
+        "kind": "real",
+        "src": "1154-a-gem-carver-designed-the-gold-sovereign-0.jpg",
+        "fit": "card",
+        "label": "An 1817 sovereign, Saint George side",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A gem engraver from Rome carved that design.",
+      "scene": {
+        "kind": "real",
+        "src": "1154-a-gem-carver-designed-the-gold-sovereign-1.jpg",
+        "fit": "card",
+        "label": "A George III sovereign, 1817",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Benedetto Pistrucci began his career in Rome, carving cameos.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A carved gem, in spirit",
+        "stones": 9
+      }
+    },
+    {
+      "text": "The Met says he carved cameos with amazing dexterity.",
+      "scene": {
+        "kind": "real",
+        "src": "1154-a-gem-carver-designed-the-gold-sovereign-2.jpg",
+        "fit": "card",
+        "label": "A Pistrucci sovereign, at the Met",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The Royal Mint's master admired his Saint George cameo.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "A cameo, admired",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "His design appeared on the new gold sovereign of 1817.",
+      "say": "His design appeared on the new gold sovereign of eighteen seventeen.",
+      "scene": {
+        "kind": "real",
+        "src": "1154-a-gem-carver-designed-the-gold-sovereign-3.jpg",
+        "fit": "card",
+        "label": "The 1817 sovereign, reverse",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A silver crown also carried the design in 1818.",
+      "say": "A silver crown also carried the design in eighteen eighteen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A silver crown, 1818"
+      }
+    },
+    {
+      "text": "Later monarchs' coins kept the same Saint George design.",
+      "scene": {
+        "kind": "real",
+        "src": "1154-a-gem-carver-designed-the-gold-sovereign-4.jpg",
+        "fit": "card",
+        "label": "A 1963 sovereign, same design",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Two centuries on, it still graces the sovereign.",
+      "scene": {
+        "kind": "real",
+        "src": "1154-a-gem-carver-designed-the-gold-sovereign-5.jpg",
+        "fit": "card",
+        "label": "A pattern sovereign, at the Met",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A gem carver designed the gold sovereign. Britain's sovereign shows Saint George and the dragon. A gem engraver from Rome carved that design. Benedetto Pistrucci began his career in Rome, carving cameos. The Met says he carved cameos with amazing dexterity. The Royal Mint's master admired his Saint George cameo. His design appeared on the new gold sovereign of 1817. A silver crown also carried the design in 1818. Later monarchs' coins kept the same Saint George design. Two centuries on, it still graces the sovereign.",
+    "hashtags": [
+      "#pistrucci",
+      "#sovereign",
+      "#cameo",
+      "#jewelrystory",
+      "#royalmint"
+    ]
+  },
+  "sources": [
+    "https://www.royalmintmuseum.org.uk/journal/people/benedetto-pistrucci/",
+    "https://metmuseum.org/art/collection/search/210241",
+    "https://www.royalmint.com/stories/collect/benedetto-pistrucci/",
+    "https://www.clevelandart.org/art/1969.212",
+    "https://www.metmuseum.org/art/collection/search/210240"
+  ],
+  "images": [
+    {
+      "src": "1154-a-gem-carver-designed-the-gold-sovereign-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Mandtplatt",
+      "page": "https://commons.wikimedia.org/wiki/File:1817_George_III_Gold_Sovereign_UNC_(1).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1154-a-gem-carver-designed-the-gold-sovereign-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:George_III_sovereign_with_St._George_reverse_MET_DP100376.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1154-a-gem-carver-designed-the-gold-sovereign-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:George_III_sovereign_MET_DP100392.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1154-a-gem-carver-designed-the-gold-sovereign-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Heritage Auctions for the photo, Benedetto Pistrucci designed the coin",
+      "page": "https://commons.wikimedia.org/wiki/File:1817_sovereign_reverse.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1154-a-gem-carver-designed-the-gold-sovereign-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Royal Mint & Benedetto Pistrucci",
+      "page": "https://commons.wikimedia.org/wiki/File:1963_Gold_Sovereign_–_St._George_Reverse.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1154-a-gem-carver-designed-the-gold-sovereign-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:George_III_pattern_sovereign_with_St._George_reverse_MET_DP100375.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

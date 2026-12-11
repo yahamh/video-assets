@@ -1,0 +1,188 @@
+{
+  "id": "1147-tom-thumb-s-wedding-fit-in-a-locket",
+  "number": 1147,
+  "title": "Tom Thumb's wedding fit in a locket",
+  "style": "jewelbox",
+  "topic": "tom thumb general lavinia warren wedding 1863 grace church barnum souvenir locket suitcase somebody's luggage dickens mathew brady twelve photographs photo jewelry cleveland museum",
+  "music": "music-1147.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "ruby",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Tom Thumb's wedding fit in a locket.",
+    "gold": [
+      "wedding",
+      "locket."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Tom Thumb's wedding fit in a locket.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1863, Tom Thumb married Lavinia Warren at Grace Church.",
+      "say": "In eighteen sixty three, Tom Thumb married Lavinia Warren at Grace Church.",
+      "scene": {
+        "kind": "real",
+        "src": "1147-tom-thumb-s-wedding-fit-in-a-locket-0.jpg",
+        "fit": "card",
+        "label": "The wedding, in a Brady Studio photo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Showman Barnum paid for it, and it became a media sensation.",
+      "scene": {
+        "kind": "real",
+        "src": "1147-tom-thumb-s-wedding-fit-in-a-locket-1.jpg",
+        "fit": "card",
+        "label": "Barnum and Tom Thumb, in a daguerreotype",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One souvenir was a locket shaped like a tiny suitcase.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A keepsake to wear",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It stands just over an inch tall.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Just over an inch",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Inside are twelve tiny photographs by Mathew Brady.",
+      "scene": {
+        "kind": "real",
+        "src": "1147-tom-thumb-s-wedding-fit-in-a-locket-2.jpg",
+        "fit": "card",
+        "label": "Brady's Lilliputian Souvenir photographs",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The front reads Somebody's Luggage, likely a nod to Dickens.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "Somebody's Luggage",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "One photo shows Lavinia holding a borrowed baby.",
+      "scene": {
+        "kind": "real",
+        "src": "1147-tom-thumb-s-wedding-fit-in-a-locket-3.jpg",
+        "fit": "card",
+        "label": "Lavinia Warren, in a Brady portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Photo jewelry was popular then, so it may have been worn.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Photo jewelry",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A whole photo album, small enough to carry.",
+      "scene": {
+        "kind": "real",
+        "src": "1147-tom-thumb-s-wedding-fit-in-a-locket-4.jpg",
+        "fit": "card",
+        "label": "The Fairy Wedding group, on a card",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Tom Thumb's wedding fit in a locket. In 1863, Tom Thumb married Lavinia Warren at Grace Church. Showman Barnum paid for it, and it became a media sensation. One souvenir was a locket shaped like a tiny suitcase. It stands just over an inch tall. Inside are twelve tiny photographs by Mathew Brady. The front reads Somebody's Luggage, likely a nod to Dickens. One photo shows Lavinia holding a borrowed baby. Photo jewelry was popular then, so it may have been worn. A whole photo album, small enough to carry.",
+    "hashtags": [
+      "#tomthumb",
+      "#barnum",
+      "#locket",
+      "#jewelrystory",
+      "#photojewelry"
+    ]
+  },
+  "sources": [
+    "https://www.clevelandart.org/art/2015.51",
+    "https://live-legacy-admin.nypl.org/blog/2014/10/29/photographic-locket-general-tom-thumb",
+    "https://www.historytoday.com/archive/tom-thumbs-wedding",
+    "https://www.metmuseum.org/art/collection/search/282753",
+    "https://blogs.loc.gov/loc/2015/12/lcm-going-to-extremes-the-greatest-wedding-cake-on-earth/"
+  ],
+  "images": [
+    {
+      "src": "1147-tom-thumb-s-wedding-fit-in-a-locket-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Mathew Brady Studio (active 1844–1883)",
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Sherwood_Stratton_and_Lavinia_Warren_marriage.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1147-tom-thumb-s-wedding-fit-in-a-locket-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Samuel Root or Marcus Aurelius Root Details on Google Art Project",
+      "page": "https://commons.wikimedia.org/wiki/File:Samuel_Root_or_Marcus_Aurelius_Root_-_P.T._Barnum_and_General_Tom_Thumb_-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1147-tom-thumb-s-wedding-fit-in-a-locket-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Mathew Benjamin Brady",
+      "page": "https://commons.wikimedia.org/wiki/File:Lilliputian_Souvenir_MET_DP261075.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1147-tom-thumb-s-wedding-fit-in-a-locket-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Mathew Benjamin Brady",
+      "page": "https://commons.wikimedia.org/wiki/File:Lavinia_Warren_-_Brady-Handy.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1147-tom-thumb-s-wedding-fit-in-a-locket-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Brady, Mathew B., approximately 1823-1896, photographer",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Fairy_Wedding_group_-_From_photographic_negative_in_Brady's_National_Portrait_Gallery,_from_photographic_negative_by_Brady._LCCN2017659631.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": "1148-robert-burns-wrote-with-a-diamond",
+  "number": 1148,
+  "title": "Robert Burns wrote with a diamond",
+  "style": "deco",
+  "topic": "robert burns earl of glencairn pen tipped with a diamond scratched verses inn window panes carron ironworks porter carron inn window verse hell gates worker answered",
+  "music": "music-1148.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Robert Burns wrote with a diamond.",
+    "gold": [
+      "Burns",
+      "diamond."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Robert Burns wrote with a diamond.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The Earl of Glencairn gave Burns a pen tipped with a diamond.",
+      "scene": {
+        "kind": "real",
+        "src": "1148-robert-burns-wrote-with-a-diamond-0.jpg",
+        "fit": "card",
+        "label": "Robert Burns, in a Nasmyth portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "With it, he scratched verses onto inn window panes.",
+      "scene": {
+        "kind": "real",
+        "src": "1148-robert-burns-wrote-with-a-diamond-1.jpg",
+        "fit": "card",
+        "label": "A glass engraved by Burns",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One Sunday, he tried to tour the Carron Ironworks.",
+      "scene": {
+        "kind": "real",
+        "src": "1148-robert-burns-wrote-with-a-diamond-2.jpg",
+        "fit": "card",
+        "label": "A Carron fireplace model",
+        "credit": "Photo: Carron Iron Works, CC BY 4.0"
+      }
+    },
+    {
+      "text": "But the porter turned him away.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "rose",
+        "label": "Turned away at the gate",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "So he scratched a verse on the Carron Inn window.",
+      "scene": {
+        "kind": "real",
+        "src": "1148-robert-burns-wrote-with-a-diamond-3.jpg",
+        "fit": "card",
+        "label": "Diamonds, at the Smithsonian",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It makes a joke about the gates of hell.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A joke about hell's gates",
+        "stones": 9
+      }
+    },
+    {
+      "text": "A Carron worker answered him with a verse of his own.",
+      "scene": {
+        "kind": "real",
+        "src": "1148-robert-burns-wrote-with-a-diamond-4.jpg",
+        "fit": "card",
+        "label": "A page from Burns's poems",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a window pane carried a conversation in verse.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A window pane, as a page",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Burns's diamond pen made the glass his notebook.",
+      "scene": {
+        "kind": "real",
+        "src": "1148-robert-burns-wrote-with-a-diamond-5.jpg",
+        "fit": "card",
+        "label": "Burns, in John Beugo's engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Robert Burns wrote with a diamond. The Earl of Glencairn gave Burns a pen tipped with a diamond. With it, he scratched verses onto inn window panes. One Sunday, he tried to tour the Carron Ironworks. But the porter turned him away. So he scratched a verse on the Carron Inn window. It makes a joke about the gates of hell. A Carron worker answered him with a verse of his own. So a window pane carried a conversation in verse. Burns's diamond pen made the glass his notebook. Photo: Carron Iron Works, CC BY 4.0.",
+    "hashtags": [
+      "#robertburns",
+      "#diamond",
+      "#poetry",
+      "#jewelrystory",
+      "#scotland"
+    ]
+  },
+  "sources": [
+    "https://www.futuremuseum.co.uk/collections/people/key-people/burns/the-earl-of-glencairn",
+    "https://www.futuremuseum.co.uk/collections/people/key-people/burns/robert-burns/robert-burns-diamond-cutter",
+    "https://falkirkherald.co.uk/heritage-and-retro/heritage/looking-back-with-ian-scott-at-rabbie-burns-visit-to-carron-4487342",
+    "https://ourstoriesfalkirk.com/story/soo-house-the-carron-inn-and-robert-burns",
+    "https://nts.org.uk/gd-gb/collections/object/object-55930"
+  ],
+  "images": [
+    {
+      "src": "1148-robert-burns-wrote-with-a-diamond-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Alexander Nasmyth",
+      "page": "https://commons.wikimedia.org/wiki/File:Alexander_Nasmyth_(1758-1840)_(after)_-_Robert_Burns_(1759–1796)_-_CAC1978-229_-_City_Art_Centre.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1148-robert-burns-wrote-with-a-diamond-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "J.G.Lockhart. 1913.",
+      "page": "https://commons.wikimedia.org/wiki/File:Drinking_glass_engraved_by_Robert_Burns._Owned_by_Sir_Walter_Scott.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1148-robert-burns-wrote-with-a-diamond-2.jpg",
+      "license": "CC BY 4.0",
+      "cls": "by",
+      "artist": "Carron Iron Works",
+      "page": "https://commons.wikimedia.org/wiki/File:Model,_fireplace_(AM_1949.2).jpg",
+      "credit": "Photo: Carron Iron Works, CC BY 4.0"
+    },
+    {
+      "src": "1148-robert-burns-wrote-with-a-diamond-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Smithsonian Institution",
+      "page": "https://commons.wikimedia.org/wiki/File:Colorado_Diamond_Crystal,_Freedom_Diamond,_Uncle_Sam_Diamond,_Canary_Diamond.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1148-robert-burns-wrote-with-a-diamond-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Image-taken-from-page-10-of-the-poems-and-songs-of-robert-burns-edited-with-introduction-notes-and-glossary-by-andrew-lang-assisted-by-w-a-craigie-with-a-portrait_11299727346_o.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1148-robert-burns-wrote-with-a-diamond-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Beugo",
+      "page": "https://commons.wikimedia.org/wiki/File:John_Beugo's_portrait_of_Robert_Burns_after_Alexander_Nasmyth.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

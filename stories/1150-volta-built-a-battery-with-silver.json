@@ -1,0 +1,180 @@
+{
+  "id": "1150-volta-built-a-battery-with-silver",
+  "number": 1150,
+  "title": "Volta built a battery with silver",
+  "style": "jewelbox",
+  "topic": "alessandro volta voltaic pile silver zinc discs brine cloth steady current letter 20 march 1800 joseph banks royal society philosophical transactions volt named 1881",
+  "music": "music-1150.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "sapphire",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Volta built a battery with silver.",
+    "gold": [
+      "battery",
+      "silver."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Volta built a battery with silver.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Alessandro Volta stacked discs of silver and zinc.",
+      "scene": {
+        "kind": "real",
+        "src": "1150-volta-built-a-battery-with-silver-0.jpg",
+        "fit": "card",
+        "label": "Alessandro Volta, in a Bettoni print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Between each pair, he laid cloth soaked in salt water.",
+      "scene": {
+        "kind": "real",
+        "src": "1150-volta-built-a-battery-with-silver-1.jpg",
+        "fit": "card",
+        "label": "A replica of Volta's first pile",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "When he joined the two ends, a steady current flowed.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A steady current"
+      }
+    },
+    {
+      "text": "It gave a lasting current, rather than a quick spark.",
+      "scene": {
+        "kind": "real",
+        "src": "1150-volta-built-a-battery-with-silver-2.jpg",
+        "fit": "card",
+        "label": "Volta's pile and crown of cups, in a plate",
+        "credit": "Photo: Wellcome Collection, CC BY 4.0"
+      }
+    },
+    {
+      "text": "He described it in a letter dated March 20, 1800.",
+      "say": "He described it in a letter dated March twentieth, eighteen hundred.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A letter, in 1800",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "That letter went to Joseph Banks, head of the Royal Society.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "To the Royal Society",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "It was printed in the Society's journal that year.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Printed that year",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Within six weeks, two English chemists used one to split water.",
+      "scene": {
+        "kind": "real",
+        "src": "1150-volta-built-a-battery-with-silver-3.jpg",
+        "fit": "card",
+        "label": "A voltaic pile, in a museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1881, the volt took his name.",
+      "say": "In eighteen eighty one, the volt took his name.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "The volt, named for him",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Volta built a battery with silver. Alessandro Volta stacked discs of silver and zinc. Between each pair, he laid cloth soaked in salt water. When he joined the two ends, a steady current flowed. It gave a lasting current, rather than a quick spark. He described it in a letter dated March 20, 1800. That letter went to Joseph Banks, head of the Royal Society. It was printed in the Society's journal that year. Within six weeks, two English chemists used one to split water. In 1881, the volt took his name. Photo: Wellcome Collection, CC BY 4.0.",
+    "hashtags": [
+      "#volta",
+      "#battery",
+      "#silver",
+      "#jewelrystory",
+      "#science"
+    ]
+  },
+  "sources": [
+    "https://www.aps.org/apsnews/2006/03/this-month-in-physics-history",
+    "https://www.britannica.com/technology/voltaic-pile",
+    "https://lemelson.mit.edu/resources/alessandro-volta",
+    "https://spectrum.ieee.org/voltaic-pile-first-battery",
+    "https://exhibits.lib.lehigh.edu/exhibits/show/royalsociety/rd/volta"
+  ],
+  "images": [
+    {
+      "src": "1150-volta-built-a-battery-with-silver-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Nicolò Bettoni",
+      "page": "https://commons.wikimedia.org/wiki/File:Bettoni,_Nicolò_(1770-1842)_-_Volta,_Alessandro_(1745-1827).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1150-volta-built-a-battery-with-silver-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Staff photographer",
+      "page": "https://commons.wikimedia.org/wiki/File:Reproduction_of_first_electric_Voltaic_Pile_cr56n2016_47429b20d_dl_full_size.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1150-volta-built-a-battery-with-silver-2.jpg",
+      "license": "CC BY 4.0",
+      "cls": "by",
+      "artist": "Wellcome Collection",
+      "page": "https://commons.wikimedia.org/wiki/File:Volta's_pile_and_'crown_of_cups'._Wellcome_M0014526.jpg",
+      "credit": "Photo: Wellcome Collection, CC BY 4.0"
+    },
+    {
+      "src": "1150-volta-built-a-battery-with-silver-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Voltaic_pile,_circa_1805.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

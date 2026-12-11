@@ -1,0 +1,193 @@
+{
+  "id": "1151-sacagawea-s-beads-bought-a-sea-otter-robe",
+  "number": 1151,
+  "title": "Sacagawea's beads bought a sea otter robe",
+  "style": "deco",
+  "topic": "sacagawea blue beads belt lewis and clark november 1805 pacific sea otter robe two skins refused blanket coat clark blue cloth coat journals",
+  "music": "music-1151.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "blue",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Sacagawea's beads bought a sea otter robe.",
+    "gold": [
+      "beads",
+      "robe."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Sacagawea's beads bought a sea otter robe.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Lewis and Clark camped near the Pacific in November 1805.",
+      "say": "Lewis and Clark camped near the Pacific in November eighteen oh five.",
+      "scene": {
+        "kind": "real",
+        "src": "1151-sacagawea-s-beads-bought-a-sea-otter-robe-0.jpg",
+        "fit": "card",
+        "label": "Cape Disappointment, Pacific coast",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A visitor wore a robe made of two sea otter skins.",
+      "scene": {
+        "kind": "real",
+        "src": "1151-sacagawea-s-beads-bought-a-sea-otter-robe-1.jpg",
+        "fit": "card",
+        "label": "A sea otter, in a federal photo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He refused every offer, even a blanket and a coat.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Every offer refused",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Then the captains pointed to Sacagawea's belt of blue beads.",
+      "scene": {
+        "kind": "real",
+        "src": "1151-sacagawea-s-beads-bought-a-sea-otter-robe-2.jpg",
+        "fit": "card",
+        "label": "Lewis and Clark, in Peale portraits",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She wore that belt around her waist.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A blue bracelet, drawn"
+      }
+    },
+    {
+      "text": "He accepted the beads, and the robe changed hands.",
+      "scene": {
+        "kind": "real",
+        "src": "1151-sacagawea-s-beads-bought-a-sea-otter-robe-3.jpg",
+        "fit": "card",
+        "label": "Sacagawea, in a Russell painting",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Clark gave Sacagawea a blue cloth coat in return.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "A coat in return",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The captains' journals record the trade.",
+      "scene": {
+        "kind": "real",
+        "src": "1151-sacagawea-s-beads-bought-a-sea-otter-robe-4.jpg",
+        "fit": "card",
+        "label": "A page of Clark's elkskin journal",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A belt of blue beads bought that robe.",
+      "scene": {
+        "kind": "real",
+        "src": "1151-sacagawea-s-beads-bought-a-sea-otter-robe-5.jpg",
+        "fit": "card",
+        "label": "A sea otter, swimming",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Sacagawea's beads bought a sea otter robe. Lewis and Clark camped near the Pacific in November 1805. A visitor wore a robe made of two sea otter skins. He refused every offer, even a blanket and a coat. Then the captains pointed to Sacagawea's belt of blue beads. She wore that belt around her waist. He accepted the beads, and the robe changed hands. Clark gave Sacagawea a blue cloth coat in return. The captains' journals record the trade. A belt of blue beads bought that robe.",
+    "hashtags": [
+      "#sacagawea",
+      "#lewisandclark",
+      "#beads",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://lewisandclarkjournals.unl.edu/item/lc.jrn.1805-11-20",
+    "https://lewisandclarkjournals.unl.edu/item/lc.jrn.1805-11-21",
+    "https://www.nps.gov/articles/000/chinook-clothing.htm",
+    "https://lewis-clark.org/people/sacagawea/sacagawea-in-the-journals/",
+    "https://www.historylink.org/file/5383"
+  ],
+  "images": [
+    {
+      "src": "1151-sacagawea-s-beads-bought-a-sea-otter-robe-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "United States Coast Guard, photographer not specified",
+      "page": "https://commons.wikimedia.org/wiki/File:USCG_Cape_Disappointment1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1151-sacagawea-s-beads-bought-a-sea-otter-robe-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "U.S. Fish and Wildlife Service",
+      "page": "https://commons.wikimedia.org/wiki/File:Fast_swimming_sea_otter_enhydra_lutris.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1151-sacagawea-s-beads-bought-a-sea-otter-robe-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Charles Willson Peale",
+      "page": "https://commons.wikimedia.org/wiki/File:Lewis_and_Clark,_side_by_side.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1151-sacagawea-s-beads-bought-a-sea-otter-robe-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Charles Marion Russell",
+      "page": "https://commons.wikimedia.org/wiki/File:Lewis_and_Clark_Reach_Shoshone_Camp_Led_by_Sacajawea.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1151-sacagawea-s-beads-bought-a-sea-otter-robe-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Clark, William, 1770-1838",
+      "page": "https://commons.wikimedia.org/wiki/File:Clark_Family_Collection-_Volume_6._Elkskin_Journal,_page_27,_October_10,_1805.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1151-sacagawea-s-beads-bought-a-sea-otter-robe-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "U.S. Fish and Wildlife Service",
+      "page": "https://commons.wikimedia.org/wiki/File:Enhydra_lutris_sea_oter_swimming.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

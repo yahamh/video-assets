@@ -1,0 +1,186 @@
+{
+  "id": "1153-leonardo-drew-a-gold-beating-machine",
+  "number": 1153,
+  "title": "Leonardo drew a gold beating machine",
+  "style": "jewelbox",
+  "topic": "leonardo da vinci gold beating machine codex atlanticus ambrosiana milan wheel cam hammer strip gears weights several hammers one power source goldbeating models",
+  "music": "music-1153.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "ruby",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Leonardo drew a gold beating machine.",
+    "gold": [
+      "Leonardo",
+      "machine."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Leonardo drew a gold beating machine.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Gold beaters hammer gold into thin sheets by hand.",
+      "scene": {
+        "kind": "real",
+        "src": "1153-leonardo-drew-a-gold-beating-machine-0.jpg",
+        "fit": "card",
+        "label": "A Dutch goldbeater, in a 1694 print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Leonardo wanted a turning wheel to do the hammering.",
+      "scene": {
+        "kind": "real",
+        "src": "1153-leonardo-drew-a-gold-beating-machine-1.jpg",
+        "fit": "card",
+        "label": "Leonardo, in a Melzi portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In his sketch, the wheel drives a cam.",
+      "scene": {
+        "kind": "real",
+        "src": "1153-leonardo-drew-a-gold-beating-machine-2.jpg",
+        "fit": "card",
+        "label": "The sketch, in the Codex Atlanticus",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The cam lifts the hammer, and each blow moves the strip along.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "One blow, one step"
+      }
+    },
+    {
+      "text": "Gears and weights keep the whole motion in step.",
+      "scene": {
+        "kind": "real",
+        "src": "1153-leonardo-drew-a-gold-beating-machine-3.jpg",
+        "fit": "card",
+        "label": "A gear drawing by Leonardo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One power source could run several hammers at once.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Several hammers, one source",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The drawing sits in his Codex Atlanticus, in Milan.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "A page in Milan",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Museums have since built models of the machine.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A model, built later",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A wheel and a cam would replace the beater's arm.",
+      "scene": {
+        "kind": "real",
+        "src": "1153-leonardo-drew-a-gold-beating-machine-4.jpg",
+        "fit": "card",
+        "label": "A gold leaf maker, in a Jost Amman print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Leonardo drew a gold beating machine. Gold beaters hammer gold into thin sheets by hand. Leonardo wanted a turning wheel to do the hammering. In his sketch, the wheel drives a cam. The cam lifts the hammer, and each blow moves the strip along. Gears and weights keep the whole motion in step. One power source could run several hammers at once. The drawing sits in his Codex Atlanticus, in Milan. Museums have since built models of the machine. A wheel and a cam would replace the beater's arm.",
+    "hashtags": [
+      "#leonardodavinci",
+      "#goldbeating",
+      "#invention",
+      "#jewelrystory",
+      "#gold"
+    ]
+  },
+  "sources": [
+    "https://museoleonardiano.it/en/opera/gold-beater",
+    "https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST070-00062",
+    "https://www.manetti.com/en/da-vinci-gold-beating-machine/",
+    "https://www.britannica.com/technology/goldbeating",
+    "https://www.britannica.com/topic/Codex-Atlanticus"
+  ],
+  "images": [
+    {
+      "src": "1153-leonardo-drew-a-gold-beating-machine-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rijksmuseum",
+      "page": "https://commons.wikimedia.org/wiki/File:Goudslager,_RP-P-OB-44.533.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1153-leonardo-drew-a-gold-beating-machine-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Attributed to Francesco Melzi",
+      "page": "https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1153-leonardo-drew-a-gold-beating-machine-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Leonardo da Vinci",
+      "page": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Ambrosiana-Codice-Atlantico-Codex-Atlanticus-f-29-recto.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1153-leonardo-drew-a-gold-beating-machine-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Leonardo da Vinci",
+      "page": "https://commons.wikimedia.org/wiki/File:Leonardo_da_vinci,_argano_a_tre_velocità_di_Brunelleschi,_1480_circa,_biblioteca_ambrosiana,_CA,_c._1083_v.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1153-leonardo-drew-a-gold-beating-machine-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jost Amman",
+      "page": "https://commons.wikimedia.org/wiki/File:Bractearius._Der_Goltschlager._(The_Gold_Leaf_Maker)_(BM_1904,0206.103.32).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

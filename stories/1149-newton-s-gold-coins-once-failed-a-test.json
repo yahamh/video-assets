@@ -1,0 +1,186 @@
+{
+  "id": "1149-newton-s-gold-coins-once-failed-a-test",
+  "number": 1149,
+  "title": "Newton's gold coins once failed a test",
+  "style": "gouache",
+  "topic": "isaac newton master of the royal mint 1699 trial of the pyx goldsmiths jury sample coins 1710 below standard reference trial plate too much gold coin passed",
+  "music": "music-1149.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Newton's gold coins once failed a test.",
+    "gold": [
+      "Newton's",
+      "failed"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Newton's gold coins once failed a test.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Isaac Newton became Master of the Royal Mint in 1699.",
+      "say": "Isaac Newton became Master of the Royal Mint in sixteen ninety nine.",
+      "scene": {
+        "kind": "real",
+        "src": "1149-newton-s-gold-coins-once-failed-a-test-0.jpg",
+        "fit": "card",
+        "label": "Isaac Newton, by Kneller",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Each year, a Goldsmiths' jury tests coins from the Mint.",
+      "scene": {
+        "kind": "real",
+        "src": "1149-newton-s-gold-coins-once-failed-a-test-1.jpg",
+        "fit": "card",
+        "label": "The Mint, in Rowlandson's 1809 print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The sample coins ride in a box called the pyx.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Sample coins, boxed"
+      }
+    },
+    {
+      "text": "That trial has run in London for over 700 years.",
+      "say": "That trial has run in London for over seven hundred years.",
+      "scene": {
+        "kind": "real",
+        "src": "1149-newton-s-gold-coins-once-failed-a-test-2.jpg",
+        "fit": "card",
+        "label": "The Trial of the Pix, in an 1887 print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Jurors weigh the coins and test their gold against a plate.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Weighed and tested",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "In 1710, the jury judged Newton's gold coins below standard.",
+      "say": "In seventeen ten, the jury judged Newton's gold coins below standard.",
+      "scene": {
+        "kind": "real",
+        "src": "1149-newton-s-gold-coins-once-failed-a-test-3.jpg",
+        "fit": "card",
+        "label": "A Queen Anne guinea, at the Met",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "But Newton showed the reference plate held too much gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Too much gold",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "That plate was finer than standard, and his coin was passed.",
+      "scene": {
+        "kind": "real",
+        "src": "1149-newton-s-gold-coins-once-failed-a-test-4.jpg",
+        "fit": "card",
+        "label": "The other side of the guinea",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The test still runs every year in London.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Still tested every year",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Newton's gold coins once failed a test. Isaac Newton became Master of the Royal Mint in 1699. Each year, a Goldsmiths' jury tests coins from the Mint. The sample coins ride in a box called the pyx. That trial has run in London for over 700 years. Jurors weigh the coins and test their gold against a plate. In 1710, the jury judged Newton's gold coins below standard. But Newton showed the reference plate held too much gold. That plate was finer than standard, and his coin was passed. The test still runs every year in London.",
+    "hashtags": [
+      "#isaacnewton",
+      "#royalmint",
+      "#pyx",
+      "#jewelrystory",
+      "#gold"
+    ]
+  },
+  "sources": [
+    "https://blog.sciencemuseum.org.uk/isaac-newton-and-the-royal-mint/",
+    "https://www.newtonproject.ox.ac.uk/catalogue/record/MINT00173",
+    "https://www.royalmintmuseum.org.uk/journal/history/trial-of-the-pyx/",
+    "https://www.bankofengland.co.uk/museum/online-collections/blog/the-trial-of-pyx-testing-the-purity-of-gold",
+    "https://www.thegoldsmiths.co.uk/the-trial-of-the-pyx"
+  ],
+  "images": [
+    {
+      "src": "1149-newton-s-gold-coins-once-failed-a-test-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Godfrey Kneller",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1149-newton-s-gold-coins-once-failed-a-test-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Thomas Rowlandson (1756–1827) and Augustus Charles Pugin (1762–1832) (after) John Bluck (fl. 1791–1819), Joseph Constant",
+      "page": "https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_055_-_The_Mint.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1149-newton-s-gold-coins-once-failed-a-test-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "William H. Prior",
+      "page": "https://commons.wikimedia.org/wiki/File:ONL_(1887)_1.355_-_Trial_of_the_Pix.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1149-newton-s-gold-coins-once-failed-a-test-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Queen_Anne_(r._1702–14)_guinea_MET_DP-232-002.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1149-newton-s-gold-coins-once-failed-a-test-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Queen_Anne_(r._1702–14)_guinea_MET_DP-232-001.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
