@@ -1,0 +1,187 @@
+{
+  "id": "1175-gingerbread-once-wore-gold",
+  "number": 1175,
+  "title": "Gingerbread once wore gold",
+  "style": "deco",
+  "topic": "gingerbread gilded gold leaf medieval fairs fairings carved wooden molds queen elizabeth i gingerbread guests take the gilt off the gingerbread dutch gold",
+  "music": "music-1175.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "morganite",
+    "cut": "cushion",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "Gingerbread once wore gold.",
+    "gold": [
+      "Gingerbread",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Gingerbread once wore gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Medieval fairs sold spiced gingerbread shaped like kings and animals.",
+      "scene": {
+        "kind": "real",
+        "src": "1175-gingerbread-once-wore-gold-0.jpg",
+        "fit": "card",
+        "label": "A fair stall in Vilnius, 1935",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Bakers pressed the dough into carved wooden molds.",
+      "scene": {
+        "kind": "real",
+        "src": "1175-gingerbread-once-wore-gold-1.jpg",
+        "fit": "card",
+        "label": "Gingerbread molds in Prague",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Some pieces were gilded, so they glittered like gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "Some pieces were gilded",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Buyers took them home as keepsakes called fairings.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A keepsake from the fair",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Queen Elizabeth the First served guests gingerbread copies of themselves.",
+      "scene": {
+        "kind": "real",
+        "src": "1175-gingerbread-once-wore-gold-2.jpg",
+        "fit": "card",
+        "label": "Elizabeth I, in coronation robes",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Rub off the gilding and it was only a cookie.",
+      "scene": {
+        "kind": "real",
+        "src": "1175-gingerbread-once-wore-gold-3.jpg",
+        "fit": "card",
+        "label": "Gingerbread men, a modern batch",
+        "credit": "Photo: Gaetan Lee, CC BY 2.0"
+      }
+    },
+    {
+      "text": "So people said, take the gilt off the gingerbread.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Take the gilt off the gingerbread",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "It means to spoil the very thing that made something shine.",
+      "scene": {
+        "kind": "real",
+        "src": "1175-gingerbread-once-wore-gold-4.jpg",
+        "fit": "card",
+        "label": "Elizabeth I, the Darnley portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "We still say it about anything whose shine fades.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "The shine that fades",
+        "stones": 9
+      }
+    }
+  ],
+  "post": {
+    "caption": "Gingerbread once wore gold. Medieval fairs sold spiced gingerbread shaped like kings and animals. Bakers pressed the dough into carved wooden molds. Some pieces were gilded, so they glittered like gold. Buyers took them home as keepsakes called fairings. Queen Elizabeth the First served guests gingerbread copies of themselves. Rub off the gilding and it was only a cookie. So people said, take the gilt off the gingerbread. It means to spoil the very thing that made something shine. We still say it about anything whose shine fades. Photo: Gaetan Lee, CC BY 2.0.",
+    "hashtags": [
+      "#gingerbread",
+      "#elizabethi",
+      "#goldleaf",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.pbs.org/food/the-history-kitchen/history-gingerbread/",
+    "https://www.tastingtable.com/1721687/medieval-gingerbread-gold/",
+    "https://www.english-heritage.org.uk/visit/inspire-me/5-things-you-might-not-know-about-gingerbread",
+    "https://www.phrases.org.uk/meanings/take-the-gilt-off-the-gingerbread.html",
+    "https://art.thewalters.org/object/48.2329"
+  ],
+  "images": [
+    {
+      "src": "1175-gingerbread-once-wore-gold-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Walenty Dobrowolski",
+      "page": "https://commons.wikimedia.org/wiki/File:Obwarzanki_Pierniki_Kaziuko.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1175-gingerbread-once-wore-gold-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Mojmir Churavy",
+      "page": "https://commons.wikimedia.org/wiki/File:Gingerbread_molds_and_cookies_Prague_2026.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1175-gingerbread-once-wore-gold-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "After Levina Teerlinc",
+      "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_I_in_coronation_robes.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1175-gingerbread-once-wore-gold-3.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Gaetan Lee",
+      "page": "https://commons.wikimedia.org/wiki/File:Gingerbread_men.jpg",
+      "credit": "Photo: Gaetan Lee, CC BY 2.0"
+    },
+    {
+      "src": "1175-gingerbread-once-wore-gold-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unidentified painter",
+      "page": "https://commons.wikimedia.org/wiki/File:Darnley_stage_3.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

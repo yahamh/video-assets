@@ -1,0 +1,201 @@
+{
+  "id": "1174-one-portrait-took-ingres-twelve-years",
+  "number": 1174,
+  "title": "One portrait took Ingres twelve years",
+  "style": "jewelbox",
+  "topic": "ingres madame moitessier portrait 1844 1851 1856 brooch bracelets garnets renaissance byzantine jewelry from life national gallery of art national gallery london twelve years",
+  "music": "music-1174.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "ruby",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "One portrait took Ingres twelve years.",
+    "gold": [
+      "Ingres",
+      "years."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "One portrait took Ingres twelve years.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1844, it was ordered to celebrate Madame Moitessier's marriage.",
+      "say": "In eighteen forty four, it was ordered to celebrate Madame Moitessier's marriage.",
+      "scene": {
+        "kind": "real",
+        "src": "1174-one-portrait-took-ingres-twelve-years-0.jpg",
+        "fit": "card",
+        "label": "An Ingres sketch of her portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She wears a large brooch and heavy bracelets on her wrists.",
+      "scene": {
+        "kind": "real",
+        "src": "1174-one-portrait-took-ingres-twelve-years-1.jpg",
+        "fit": "card",
+        "label": "A detail of the seated portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Huge stones sit in thick gold settings.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Huge stones in gold settings",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Ingres insisted on painting every detail from life.",
+      "scene": {
+        "kind": "real",
+        "src": "1174-one-portrait-took-ingres-twelve-years-2.jpg",
+        "fit": "card",
+        "label": "A study for the portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The jewelry copies Renaissance and Byzantine styles.",
+      "scene": {
+        "kind": "real",
+        "src": "1174-one-portrait-took-ingres-twelve-years-3.jpg",
+        "fit": "card",
+        "label": "A study for her right hand",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Red garnets glow among the stones.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "rose",
+        "label": "Red garnets",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "He painted her twice, standing in 1851, then seated.",
+      "say": "He painted her twice, standing in eighteen fifty one, then seated.",
+      "scene": {
+        "kind": "real",
+        "src": "1174-one-portrait-took-ingres-twelve-years-4.jpg",
+        "fit": "card",
+        "label": "The standing portrait, 1851",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The seated one took twelve years, finished in 1856.",
+      "say": "The seated one took twelve years, finished in eighteen fifty six.",
+      "scene": {
+        "kind": "real",
+        "src": "1174-one-portrait-took-ingres-twelve-years-5.jpg",
+        "fit": "card",
+        "label": "The seated portrait, 1856",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Today the two portraits hang in Washington and London.",
+      "scene": {
+        "kind": "real",
+        "src": "1174-one-portrait-took-ingres-twelve-years-6.jpg",
+        "fit": "card",
+        "label": "More studies for the portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "One portrait took Ingres twelve years. In 1844, it was ordered to celebrate Madame Moitessier's marriage. She wears a large brooch and heavy bracelets on her wrists. Huge stones sit in thick gold settings. Ingres insisted on painting every detail from life. The jewelry copies Renaissance and Byzantine styles. Red garnets glow among the stones. He painted her twice, standing in 1851, then seated. The seated one took twelve years, finished in 1856. Today the two portraits hang in Washington and London.",
+    "hashtags": [
+      "#ingres",
+      "#madamemoitessier",
+      "#portrait",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://www.nga.gov/artworks/32696-madame-moitessier",
+    "https://www.nationalgallery.org.uk/paintings/jean-auguste-dominique-ingres-madame-moitessier",
+    "https://fashionhistory.fitnyc.edu/?p=56410",
+    "https://www.thehistoryofart.org/jean-auguste-dominique-ingres/portrait-of-madame-moitessier/"
+  ],
+  "images": [
+    {
+      "src": "1174-one-portrait-took-ingres-twelve-years-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Jean-Auguste-Dominique Ingres",
+      "page": "https://commons.wikimedia.org/wiki/File:Jean-Auguste-Dominique_Ingres,_Sketch_for_Madame_Moitessier,_NGA_41313.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1174-one-portrait-took-ingres-twelve-years-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jean-Auguste-Dominique Ingres",
+      "page": "https://commons.wikimedia.org/wiki/File:Jean_auguste_dominique_ingres_madame_paul-sigisbert_moitessier_detail.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1174-one-portrait-took-ingres-twelve-years-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jean-Auguste-Dominique Ingres",
+      "page": "https://commons.wikimedia.org/wiki/File:Ingres_-_Study_for_the_Portrait_of_Madame_Moitessier,_1964.82.jpeg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1174-one-portrait-took-ingres-twelve-years-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jean-Auguste-Dominique Ingres",
+      "page": "https://commons.wikimedia.org/wiki/File:Ingres_-_Study_for_the_right_hand_of_Madame_Moitessier_(in_the_National_Gallery),_2689.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1174-one-portrait-took-ingres-twelve-years-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jean-Auguste-Dominique Ingres",
+      "page": "https://commons.wikimedia.org/wiki/File:Moitessier_(Ingres,_1851)_NGA.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1174-one-portrait-took-ingres-twelve-years-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jean-Auguste-Dominique Ingres",
+      "page": "https://commons.wikimedia.org/wiki/File:Dominique_Ingres_-_Mme_Moitessier.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1174-one-portrait-took-ingres-twelve-years-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jean-Auguste-Dominique Ingres",
+      "page": "https://commons.wikimedia.org/wiki/File:Ingres_-_Study_for_the_Dress_and_the_Hands_of_Madame_Moitessier,_91.GG.79.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

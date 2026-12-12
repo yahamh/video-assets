@@ -1,0 +1,194 @@
+{
+  "id": "1169-this-blue-is-not-a-pigment",
+  "number": 1169,
+  "title": "This blue is not a pigment",
+  "style": "deco",
+  "topic": "kingfisher feather hair ornaments chinese qing tian-tsui blue structural color not pigment gilded metal pearls phoenix butterflies empresses consorts weddings birthdays 2026 study screen",
+  "music": "music-1169.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "This blue is not a pigment.",
+    "gold": [
+      "blue",
+      "pigment."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This blue is not a pigment.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "These Chinese hair ornaments are covered in kingfisher feathers.",
+      "scene": {
+        "kind": "real",
+        "src": "1169-this-blue-is-not-a-pigment-0.jpg",
+        "fit": "card",
+        "label": "Kingfisher feather ornament",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Makers cut each feather to shape and pasted it onto gilded metal.",
+      "scene": {
+        "kind": "real",
+        "src": "1169-this-blue-is-not-a-pigment-1.jpg",
+        "fit": "card",
+        "label": "The gilded metal back",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The blue comes from tiny structures that bend light.",
+      "scene": {
+        "kind": "real",
+        "src": "1169-this-blue-is-not-a-pigment-2.jpg",
+        "fit": "card",
+        "label": "A common kingfisher",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 2026, a study of a Chinese screen confirmed it.",
+      "say": "In twenty twenty six, a study of a Chinese screen confirmed it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "A 2026 study confirmed it",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Pearls and gemstones were set among the feathers.",
+      "scene": {
+        "kind": "real",
+        "src": "1169-this-blue-is-not-a-pigment-3.jpg",
+        "fit": "card",
+        "label": "Pearls and stones among feathers",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Phoenixes and butterflies promised good fortune to the wearer.",
+      "scene": {
+        "kind": "real",
+        "src": "1169-this-blue-is-not-a-pigment-4.jpg",
+        "fit": "card",
+        "label": "Headdress ornaments, at the Met",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Wealthy women wore them for weddings and birthdays.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Worn at weddings and birthdays",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The grandest ones crowned empresses and imperial consorts.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "rose",
+        "label": "Crowns for empresses",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The shimmer comes from the bird's own feathers.",
+      "scene": {
+        "kind": "real",
+        "src": "1169-this-blue-is-not-a-pigment-5.jpg",
+        "fit": "card",
+        "label": "A kingfisher, in Japan",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This blue is not a pigment. These Chinese hair ornaments are covered in kingfisher feathers. Makers cut each feather to shape and pasted it onto gilded metal. The blue comes from tiny structures that bend light. In 2026, a study of a Chinese screen confirmed it. Pearls and gemstones were set among the feathers. Phoenixes and butterflies promised good fortune to the wearer. Wealthy women wore them for weddings and birthdays. The grandest ones crowned empresses and imperial consorts. The shimmer comes from the bird's own feathers.",
+    "hashtags": [
+      "#kingfisher",
+      "#qing",
+      "#structuralcolor",
+      "#jewelrystory",
+      "#china"
+    ]
+  },
+  "sources": [
+    "https://www.artic.edu/exhibitions/9703/kingfisher-headdresses-from-china",
+    "https://art.thewalters.org/detail/38193/hair-ornament-3/",
+    "https://www.eurekalert.org/news-releases/1127897",
+    "https://axial.acs.org/materials-science/decoding-color-in-historic-featherwork-art"
+  ],
+  "images": [
+    {
+      "src": "1169-this-blue-is-not-a-pigment-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( China ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Chinese_-_Hair_Ornament_-_Walters_8614.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1169-this-blue-is-not-a-pigment-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( China ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Chinese_-_Hair_Ornament_-_Walters_8614_-_Back.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1169-this-blue-is-not-a-pigment-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Frank-2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Eisvogel_kingfisher.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1169-this-blue-is-not-a-pigment-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( China ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Chinese_-_Hair_Ornament_-_Walters_861.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1169-this-blue-is-not-a-pigment-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:MET_15_95_182_99521.jpeg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1169-this-blue-is-not-a-pigment-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "谷崎かおる",
+      "page": "https://commons.wikimedia.org/wiki/File:Common_kingfisher_in_Japan,_January_2019_-_谷崎7303.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

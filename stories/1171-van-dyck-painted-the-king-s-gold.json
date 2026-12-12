@@ -1,0 +1,203 @@
+{
+  "id": "1171-van-dyck-painted-the-king-s-gold",
+  "number": 1171,
+  "title": "Van Dyck painted the king's gold",
+  "style": "jewelbox",
+  "topic": "anthony van dyck self portrait with a sunflower gold chain charles i knighted 1632 flemish painter royal academy 2018 devotion sunflower rare american import",
+  "music": "music-1171.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "citrine",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Van Dyck painted the king's gold.",
+    "gold": [
+      "king's",
+      "gold."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Van Dyck painted the king's gold.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Anthony van Dyck was a Flemish painter.",
+      "scene": {
+        "kind": "real",
+        "src": "1171-van-dyck-painted-the-king-s-gold-0.jpg",
+        "fit": "card",
+        "label": "A Van Dyck portrait of Charles I",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1632, King Charles knighted him in England.",
+      "say": "In sixteen thirty two, King Charles knighted him in England.",
+      "scene": {
+        "kind": "real",
+        "src": "1171-van-dyck-painted-the-king-s-gold-1.jpg",
+        "fit": "card",
+        "label": "Charles I at the Hunt, by Van Dyck",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Around 1633, Van Dyck painted himself holding a gold chain.",
+      "say": "Around sixteen thirty three, Van Dyck painted himself holding a gold chain.",
+      "scene": {
+        "kind": "real",
+        "src": "1171-van-dyck-painted-the-king-s-gold-2.jpg",
+        "fit": "card",
+        "label": "Van Dyck, in a self-portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Experts think the chain was a gift from the king.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Maybe a gift from the king",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "His other hand points to an enormous sunflower.",
+      "scene": {
+        "kind": "real",
+        "src": "1171-van-dyck-painted-the-king-s-gold-3.jpg",
+        "fit": "card",
+        "label": "Etched after his self-portrait, 1644",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In the 1630s, sunflowers were still a rare American import.",
+      "say": "In the sixteen thirties, sunflowers were still a rare American import.",
+      "scene": {
+        "kind": "real",
+        "src": "1171-van-dyck-painted-the-king-s-gold-4.jpg",
+        "fit": "card",
+        "label": "A sunflower, in Besler's garden book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A sunflower could stand for devotion to a king.",
+      "scene": {
+        "kind": "real",
+        "src": "1171-van-dyck-painted-the-king-s-gold-5.jpg",
+        "fit": "card",
+        "label": "A sunflower, painted by Marshal",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Scholars still debate what Van Dyck meant by it.",
+      "scene": {
+        "kind": "real",
+        "src": "1171-van-dyck-painted-the-king-s-gold-6.jpg",
+        "fit": "card",
+        "label": "A sunflower, by Holtzbecker",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 2018, London's Royal Academy showed a version of it.",
+      "say": "In twenty eighteen, London's Royal Academy showed a version of it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "Shown in London in 2018"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Van Dyck painted the king's gold. Anthony van Dyck was a Flemish painter. In 1632, King Charles knighted him in England. Around 1633, Van Dyck painted himself holding a gold chain. Experts think the chain was a gift from the king. His other hand points to an enormous sunflower. In the 1630s, sunflowers were still a rare American import. A sunflower could stand for devotion to a king. Scholars still debate what Van Dyck meant by it. In 2018, London's Royal Academy showed a version of it.",
+    "hashtags": [
+      "#vandyck",
+      "#charlesi",
+      "#goldchain",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://www.sothebys.com/en/buy/auction/2021/old-master-paintings/self-portrait-with-a-sunflower",
+    "https://theartssociety.org/arts-news-features/sunflowers-symbol-summer",
+    "http://www.caareviews.org/reviews/1098",
+    "https://frick.org/exhibitions/van_dyck/36",
+    "https://metmuseum.org/en/art/collection/search/360837"
+  ],
+  "images": [
+    {
+      "src": "1171-van-dyck-painted-the-king-s-gold-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anthony van Dyck",
+      "page": "https://commons.wikimedia.org/wiki/File:Triple_portrait_of_Charles_I.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1171-van-dyck-painted-the-king-s-gold-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anthony van Dyck",
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_I_of_England.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1171-van-dyck-painted-the-king-s-gold-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anthony van Dyck",
+      "page": "https://commons.wikimedia.org/wiki/File:Anthony_van_Dyck_-_Self-portrait_with_a_Sunflower_-_WGA07405.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1171-van-dyck-painted-the-king-s-gold-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Wenceslaus Hollar / After Anthony van Dyck",
+      "page": "https://commons.wikimedia.org/wiki/File:Sir_Anthony_van_Dyck_with_a_sunflower_MET_DP823393.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1171-van-dyck-painted-the-king-s-gold-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Basilius Besler",
+      "page": "https://commons.wikimedia.org/wiki/File:Unidentified_artist_-_Large_Sunflower_(Flos_Solis_Maior),_plate_1_from_part_5,_B._Besler,_\"Hortus_Eystettensis\",_1713_edit..._-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1171-van-dyck-painted-the-king-s-gold-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Alexander Marshal (c. 1620-82) (artist)",
+      "page": "https://commons.wikimedia.org/wiki/File:Common_sunflower_and_greyhound_(RCIN_924404).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1171-van-dyck-painted-the-king-s-gold-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Hans-Simon Holtzbecker",
+      "page": "https://commons.wikimedia.org/wiki/File:Gc4_helianthus_annuus.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
