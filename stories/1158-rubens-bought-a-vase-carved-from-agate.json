@@ -1,0 +1,207 @@
+{
+  "id": "1158-rubens-bought-a-vase-carved-from-agate",
+  "number": 1158,
+  "title": "Rubens bought a vase carved from agate",
+  "style": "gouache",
+  "topic": "rubens vase agate byzantine walters art museum baltimore peter paul rubens flemish baroque ancient carved gems cameos bought paris 1619 drawing",
+  "music": "music-1158.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "topaz",
+    "cut": "emerald",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Rubens bought a vase carved from agate.",
+    "gold": [
+      "Rubens",
+      "agate."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Rubens bought a vase carved from agate.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Peter Paul Rubens was a famous Flemish painter of the Baroque.",
+      "scene": {
+        "kind": "real",
+        "src": "1158-rubens-bought-a-vase-carved-from-agate-0.jpg",
+        "fit": "card",
+        "label": "Rubens and his wife, painted by him",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He loved ancient carved gems and cameos.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Carved gems and cameos"
+      }
+    },
+    {
+      "text": "In 1619, he bought this agate vase in Paris.",
+      "say": "In sixteen nineteen, he bought this agate vase in Paris.",
+      "scene": {
+        "kind": "real",
+        "src": "1158-rubens-bought-a-vase-carved-from-agate-1.jpg",
+        "fit": "card",
+        "label": "The Rubens Vase, front view",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It is carved from a single piece of agate.",
+      "scene": {
+        "kind": "real",
+        "src": "1158-rubens-bought-a-vase-carved-from-agate-2.jpg",
+        "fit": "card",
+        "label": "Carved from one piece of agate",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Experts date it to around the year 400, long before Rubens.",
+      "say": "Experts date it to around the year four hundred, long before Rubens.",
+      "scene": {
+        "kind": "real",
+        "src": "1158-rubens-bought-a-vase-carved-from-agate-3.jpg",
+        "fit": "card",
+        "label": "Made around the year 400",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was probably made for a Byzantine patron, maybe an emperor.",
+      "scene": {
+        "kind": "real",
+        "src": "1158-rubens-bought-a-vase-carved-from-agate-4.jpg",
+        "fit": "card",
+        "label": "Probably made in Byzantium",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Rubens made a drawing of the vase.",
+      "scene": {
+        "kind": "real",
+        "src": "1158-rubens-bought-a-vase-carved-from-agate-5.jpg",
+        "fit": "card",
+        "label": "Two views, in a print after Rubens",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Today it belongs to the Walters Art Museum in Baltimore.",
+      "scene": {
+        "kind": "real",
+        "src": "1158-rubens-bought-a-vase-carved-from-agate-6.jpg",
+        "fit": "card",
+        "label": "At the Walters Art Museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It is still called the Rubens Vase.",
+      "scene": {
+        "kind": "real",
+        "src": "1158-rubens-bought-a-vase-carved-from-agate-7.jpg",
+        "fit": "card",
+        "label": "Rubens, in an old engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Rubens bought a vase carved from agate. Peter Paul Rubens was a famous Flemish painter of the Baroque. He loved ancient carved gems and cameos. In 1619, he bought this agate vase in Paris. It is carved from a single piece of agate. Experts date it to around the year 400, long before Rubens. It was probably made for a Byzantine patron, maybe an emperor. Rubens made a drawing of the vase. Today it belongs to the Walters Art Museum in Baltimore. It is still called the Rubens Vase.",
+    "hashtags": [
+      "#rubens",
+      "#agate",
+      "#byzantine",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://art.thewalters.org/detail/10284/",
+    "https://norwichuni.repository.guildhe.ac.uk/id/eprint/17234/1/Pointon_Rubens_gems.pdf",
+    "https://www.getty.edu/art/exhibitions/rubens_antiquity/explore.html",
+    "https://www.teachercurator.com/art/the-so-called-rubens-vase/"
+  ],
+  "images": [
+    {
+      "src": "1158-rubens-bought-a-vase-carved-from-agate-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Peter Paul Rubens",
+      "page": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_Peter_Paul_Rubens_-_The_Artist_and_His_First_Wife,_Isabella_Brant,_in_the_Honeysuckle_Bower.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1158-rubens-bought-a-vase-carved-from-agate-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Byzantine Empire ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Byzantine_-_The_\"Rubens_Vase\"_-_Walters_42562.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1158-rubens-bought-a-vase-carved-from-agate-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Byzantine Empire ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Byzantine_-_The_\"Rubens_Vase\"_-_Walters_42562_-_Bottom.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1158-rubens-bought-a-vase-carved-from-agate-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Byzantine Empire ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Byzantine_-_The_\"Rubens_Vase\"_-_Walters_42562_-_Back.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1158-rubens-bought-a-vase-carved-from-agate-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Byzantine Empire ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Byzantine_-_The_\"Rubens_Vase\"_-_Walters_42562_-_Right.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1158-rubens-bought-a-vase-carved-from-agate-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Print made by: Paulus Pontius After: Peter Paul Rubens",
+      "page": "https://commons.wikimedia.org/wiki/File:Drawing_Book_after_Rubens_(BM_1874,0808.2121_1).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1158-rubens-bought-a-vase-carved-from-agate-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Byzantine Empire ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Byzantine_-_The_\"Rubens_Vase\"_-_Walters_42562_-_Three_Quarter_Left.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1158-rubens-bought-a-vase-carved-from-agate-7.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Charles Townley / After Peter Paul Rubens",
+      "page": "https://commons.wikimedia.org/wiki/File:Rubens_-Charles_Townley.jpeg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

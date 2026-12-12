@@ -1,0 +1,194 @@
+{
+  "id": "1165-this-gold-box-holds-a-singing-bird",
+  "number": 1165,
+  "title": "This gold box holds a singing bird",
+  "style": "jewelbox",
+  "topic": "singing bird box gold enamel diamonds geneva 1800 1820 automaton hummingbird feathers lid lifts wings beak sings met museum imperial family china",
+  "music": "music-1165.wav",
+  "piece": {
+    "piece": "pearl",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "This gold box holds a singing bird.",
+    "gold": [
+      "gold",
+      "bird."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This gold box holds a singing bird.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "One at the Met is about three and a half inches long.",
+      "scene": {
+        "kind": "real",
+        "src": "1165-this-gold-box-holds-a-singing-bird-0.jpg",
+        "fit": "card",
+        "label": "A later gold box, by Griesbaum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Wind it up, and the little lid lifts.",
+      "scene": {
+        "kind": "real",
+        "src": "1165-this-gold-box-holds-a-singing-bird-1.jpg",
+        "fit": "card",
+        "label": "A later bird box, lid closed",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Out pops a tiny bird, flapping its wings.",
+      "scene": {
+        "kind": "real",
+        "src": "1165-this-gold-box-holds-a-singing-bird-2.jpg",
+        "fit": "card",
+        "label": "A later box, with its bird out",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It turns its head, opens its beak and sings.",
+      "scene": {
+        "kind": "real",
+        "src": "1165-this-gold-box-holds-a-singing-bird-3.jpg",
+        "fit": "card",
+        "label": "Mechanical birds, at Bayernhof",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Some of these birds wear real hummingbird feathers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "Real hummingbird feathers",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Makers in Geneva built boxes like this around 1800.",
+      "say": "Makers in Geneva built boxes like this around eighteen hundred.",
+      "scene": {
+        "kind": "real",
+        "src": "1165-this-gold-box-holds-a-singing-bird-4.jpg",
+        "fit": "card",
+        "label": "An enamel bird box, by Bruguier",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That Met box from about 1820 is gold with diamonds.",
+      "say": "That Met box from about eighteen twenty is gold with diamonds.",
+      "scene": {
+        "kind": "real",
+        "src": "1165-this-gold-box-holds-a-singing-bird-5.jpg",
+        "fit": "card",
+        "label": "A gold snuffbox, set with diamonds",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The Met says these boxes were especially popular in the East.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Popular in the East",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "China's imperial family adored these little singing automata.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Adored in China",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This gold box holds a singing bird. One at the Met is about three and a half inches long. Wind it up, and the little lid lifts. Out pops a tiny bird, flapping its wings. It turns its head, opens its beak and sings. Some of these birds wear real hummingbird feathers. Makers in Geneva built boxes like this around 1800. That Met box from about 1820 is gold with diamonds. The Met says these boxes were especially popular in the East. China's imperial family adored these little singing automata.",
+    "hashtags": [
+      "#automaton",
+      "#singingbird",
+      "#gold",
+      "#jewelrystory",
+      "#geneva"
+    ]
+  },
+  "sources": [
+    "https://www.metmuseum.org/art/collection/search/191140",
+    "https://www.sothebys.com/en/articles/an-exquisite-songbird-in-a-silver-box",
+    "https://www.phillips.com/detail/georges-r%C3%A9mond-%26-compagnie/222268",
+    "https://rauantiques.com/blogs/canvases-carats-and-curiosities/bird-boxes-2",
+    "https://gutenberg.org/cache/epub/63983/pg63983-images.html"
+  ],
+  "images": [
+    {
+      "src": "1165-this-gold-box-holds-a-singing-bird-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Singing_bird_box,_by_Karl_Griesbaum_for_Tiffany_&_Company,_c._1910,_gilt_brass,_feathers,_wire_-_Peabody_Essex_Museum_-_DSC07636.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1165-this-gold-box-holds-a-singing-bird-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Raphael Cole",
+      "page": "https://commons.wikimedia.org/wiki/File:Singing_bird_box_by_Bontems_(2).JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1165-this-gold-box-holds-a-singing-bird-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Raphael Cole",
+      "page": "https://commons.wikimedia.org/wiki/File:Singing_Bird_Box_by_Bontems.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1165-this-gold-box-holds-a-singing-bird-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Mechanical_birds_in_cage_-_Bayernhof_Museum_-_DSC06224.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1165-this-gold-box-holds-a-singing-bird-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Jafd88",
+      "page": "https://commons.wikimedia.org/wiki/File:Singing_bird_box_by_Charles_Bruguier.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1165-this-gold-box-holds-a-singing-bird-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Wmpearl",
+      "page": "https://commons.wikimedia.org/wiki/File:Gold,_enamel_and_diamond_snuffbox_by_Jean_Marie_Tiron,_1767-8,_Metropolitan_Museum_of_Art,_17.190.1110.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

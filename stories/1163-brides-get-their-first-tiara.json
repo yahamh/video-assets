@@ -1,0 +1,192 @@
+{
+  "id": "1163-brides-get-their-first-tiara",
+  "number": 1163,
+  "title": "Brides get their first tiara",
+  "style": "deco",
+  "topic": "tiara custom brides married women first tiara wedding day family collection borrow husband scandinavia eighteenth birthday denmark norway royal brides europe",
+  "music": "music-1163.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Brides get their first tiara.",
+    "gold": [
+      "Brides",
+      "tiara."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Brides get their first tiara.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In old British custom, tiaras were for brides and married women.",
+      "scene": {
+        "kind": "real",
+        "src": "1163-brides-get-their-first-tiara-0.jpg",
+        "fit": "card",
+        "label": "Queen Alexandra, in a tiara",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A woman's very first one came on her wedding day.",
+      "scene": {
+        "kind": "real",
+        "src": "1163-brides-get-their-first-tiara-1.jpg",
+        "fit": "card",
+        "label": "Princess Irene of Hesse's tiara",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A bride wore a tiara from her own family's collection.",
+      "scene": {
+        "kind": "real",
+        "src": "1163-brides-get-their-first-tiara-2.jpg",
+        "fit": "card",
+        "label": "A diamond tiara, in its box",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "After the wedding, she could borrow from her husband's family.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "From her husband's family",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Traditionally, unmarried royal women were expected to wait.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Unmarried royals waited",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In Scandinavia, princesses get their first tiara at eighteen.",
+      "scene": {
+        "kind": "real",
+        "src": "1163-brides-get-their-first-tiara-3.jpg",
+        "fit": "card",
+        "label": "The Duchess of York, in a tiara",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Denmark and Norway follow that tradition too.",
+      "scene": {
+        "kind": "real",
+        "src": "1163-brides-get-their-first-tiara-4.jpg",
+        "fit": "card",
+        "label": "Alexandra of Denmark, in a tiara",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Many royal brides in Europe wore their first tiara that day.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "Many wore it that day"
+      }
+    },
+    {
+      "text": "Rules differ by country, but the wedding tiara is a classic.",
+      "scene": {
+        "kind": "real",
+        "src": "1163-brides-get-their-first-tiara-5.jpg",
+        "fit": "card",
+        "label": "A Berlin iron tiara, in a museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Brides get their first tiara. In old British custom, tiaras were for brides and married women. A woman's very first one came on her wedding day. A bride wore a tiara from her own family's collection. After the wedding, she could borrow from her husband's family. Traditionally, unmarried royal women were expected to wait. In Scandinavia, princesses get their first tiara at eighteen. Denmark and Norway follow that tradition too. Many royal brides in Europe wore their first tiara that day. Rules differ by country, but the wedding tiara is a classic.",
+    "hashtags": [
+      "#tiara",
+      "#bride",
+      "#royal",
+      "#jewelrystory",
+      "#diamonds"
+    ]
+  },
+  "sources": [
+    "https://www.countrylife.co.uk/country-life/the-traditions-of-tiaras-18045",
+    "https://thediamondcollective.world/historic-diamonds/tiara-rules/",
+    "https://www.marieclaire.com/celebrity/a23063704/meghan-markle-kate-middleton-tiara-rule",
+    "https://thecourtjeweller.com/page/1706?m=0",
+    "https://marieclaire.com/celebrity/royals/princess-isabella-tiara-debut-18th-birthday-heirloom"
+  ],
+  "images": [
+    {
+      "src": "1163-brides-get-their-first-tiara-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "W. & D. Downey / J. Russell and Sons",
+      "page": "https://commons.wikimedia.org/wiki/File:Queen_Alexandra_(1844-1925).png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1163-brides-get-their-first-tiara-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown",
+      "page": "https://commons.wikimedia.org/wiki/File:Princess_Irene_of_Hesse’s_Diamond_Tiara.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1163-brides-get-their-first-tiara-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Queen_Geraldine_of_Albania_Diamond_Tiara.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1163-brides-get-their-first-tiara-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Speiaght Ltd",
+      "page": "https://commons.wikimedia.org/wiki/File:Elizabeth,_Duchess_of_York_in_a_tiara_(retouched).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1163-brides-get-their-first-tiara-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown photographer",
+      "page": "https://commons.wikimedia.org/wiki/File:Queen_Alexandra,_the_Princess_of_Wales.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1163-brides-get-their-first-tiara-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "{Artist / Designer /Maker :} Johann Conrad Philipp Geiss (attrib)",
+      "page": "https://commons.wikimedia.org/wiki/File:BERLIN_IRONWORK_TIARA_(Hunt_museum).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

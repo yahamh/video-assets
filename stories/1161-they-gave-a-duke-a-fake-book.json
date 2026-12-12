@@ -1,0 +1,188 @@
+{
+  "id": "1161-they-gave-a-duke-a-fake-book",
+  "number": 1161,
+  "title": "They gave a duke a fake book",
+  "style": "gouache",
+  "topic": "limbourg brothers duke of berry fake book painted block of wood new year gift herman jean goldsmith paris jewel collector tres riches heures chantilly jean colombe finished gold illuminated",
+  "music": "music-1161.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "emerald",
+    "cut": "emerald",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "They gave a duke a fake book.",
+    "gold": [
+      "duke",
+      "book."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "They gave a duke a fake book.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The givers were the Limbourg brothers, famous medieval painters.",
+      "scene": {
+        "kind": "real",
+        "src": "1161-they-gave-a-duke-a-fake-book-0.jpg",
+        "fit": "card",
+        "label": "A book on the Limbourg brothers",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Herman and Jean trained with a goldsmith in Paris as boys.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Trained as goldsmiths",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Their patron, the Duke of Berry, was an avid jewel collector.",
+      "scene": {
+        "kind": "real",
+        "src": "1161-they-gave-a-duke-a-fake-book-1.jpg",
+        "fit": "card",
+        "label": "The duke at his New Year feast",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His collection was full of jewels and goldsmiths' work.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "Jewels and goldwork",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "One New Year's Day, they gave him a splendid illuminated book.",
+      "scene": {
+        "kind": "real",
+        "src": "1161-they-gave-a-duke-a-fake-book-2.jpg",
+        "fit": "card",
+        "label": "A page they painted for the duke",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "But it was only a painted block of wood.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A block of painted wood",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Their real books for him shine with paint and real gold.",
+      "scene": {
+        "kind": "real",
+        "src": "1161-they-gave-a-duke-a-fake-book-3.jpg",
+        "fit": "card",
+        "label": "A Belles Heures page, for the duke",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Their best known book, the Très Riches Heures, is at Chantilly.",
+      "say": "Their best known book, the Tray Reesh Ur, is at Chantilly.",
+      "scene": {
+        "kind": "real",
+        "src": "1161-they-gave-a-duke-a-fake-book-4.jpg",
+        "fit": "card",
+        "label": "June, from their Book of Hours",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was left unfinished, and another painter completed it decades later.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "Finished decades later",
+        "stones": 9
+      }
+    }
+  ],
+  "post": {
+    "caption": "They gave a duke a fake book. The givers were the Limbourg brothers, famous medieval painters. Herman and Jean trained with a goldsmith in Paris as boys. Their patron, the Duke of Berry, was an avid jewel collector. His collection was full of jewels and goldsmiths' work. One New Year's Day, they gave him a splendid illuminated book. But it was only a painted block of wood. Their real books for him shine with paint and real gold. Their best known book, the Très Riches Heures, is at Chantilly. It was left unfinished, and another painter completed it decades later.",
+    "hashtags": [
+      "#limbourg",
+      "#medieval",
+      "#illuminatedmanuscript",
+      "#jewelrystory",
+      "#gold"
+    ]
+  },
+  "sources": [
+    "https://www.metmuseum.org/essays/patronage-of-jean-de-berry-1340-1416",
+    "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/limbourg-brothers",
+    "https://smarthistory.org/limbourg-brothers-tres-riches-heures-du-duc-de-berry",
+    "http://wb.britishmuseum.org/MCN341",
+    "https://www.historyofinformation.com/detail.php?id=1484"
+  ],
+  "images": [
+    {
+      "src": "1161-they-gave-a-duke-a-fake-book-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Ambre Troizat",
+      "page": "https://commons.wikimedia.org/wiki/File:Henri_Malo,_Frères_Limbourg.-_Les_Très_riches_heures_du_duc_de_Berry,_Une_de_couverture,_1945.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1161-they-gave-a-duke-a-fake-book-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Limbourg brothers",
+      "page": "https://commons.wikimedia.org/wiki/File:Les_Très_Riches_Heures_du_duc_de_Berry_-_Janvier.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1161-they-gave-a-duke-a-fake-book-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Limbourg brothers",
+      "page": "https://commons.wikimedia.org/wiki/File:Anatomical_Man.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1161-they-gave-a-duke-a-fake-book-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Limbourg brothers",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Belles_Heures_of_Jean_de_France,_duc_de_Berry_MET_DP313153.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1161-they-gave-a-duke-a-fake-book-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Limbourg brothers / Barthélemy d'Eyck / Jean Colombe",
+      "page": "https://commons.wikimedia.org/wiki/File:Les_Très_Riches_Heures_du_duc_de_Berry_juin.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

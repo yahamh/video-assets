@@ -1,0 +1,200 @@
+{
+  "id": "1162-nova-scotia-amethyst-went-to-a-king",
+  "number": 1162,
+  "title": "Nova Scotia amethyst went to a king",
+  "style": "jewelbox",
+  "topic": "nova scotia amethyst partridge island acadia 1604 de monts champlain henri iv king of france crown jewels tradition basalt cliffs rockhounds blomidon",
+  "music": "music-1162.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "amethyst",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Nova Scotia amethyst went to a king.",
+    "gold": [
+      "amethyst",
+      "king."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Nova Scotia amethyst went to a king.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1604, French explorers reached Acadia, now Nova Scotia.",
+      "say": "In sixteen oh four, French explorers reached Acadia, now Nova Scotia.",
+      "scene": {
+        "kind": "real",
+        "src": "1162-nova-scotia-amethyst-went-to-a-king-0.jpg",
+        "fit": "card",
+        "label": "Partridge Island, in a Des Barres view",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Samuel de Champlain sailed along on that voyage.",
+      "scene": {
+        "kind": "real",
+        "src": "1162-nova-scotia-amethyst-went-to-a-king-1.jpg",
+        "fit": "card",
+        "label": "Champlain, in a Quebec monument",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The story goes that they found amethyst on Partridge Island.",
+      "scene": {
+        "kind": "real",
+        "src": "1162-nova-scotia-amethyst-went-to-a-king-2.jpg",
+        "fit": "card",
+        "label": "West Bay near Partridge Island",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Amethyst is quartz in a deep purple color.",
+      "scene": {
+        "kind": "real",
+        "src": "1162-nova-scotia-amethyst-went-to-a-king-3.jpg",
+        "fit": "card",
+        "label": "Amethyst crystals, in close view",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Sieur de Monts carried some home to King Henri the Fourth.",
+      "scene": {
+        "kind": "real",
+        "src": "1162-nova-scotia-amethyst-went-to-a-king-4.jpg",
+        "fit": "card",
+        "label": "King Henri IV, painted by Pourbus",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One crystal reportedly joined the French crown jewels.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A royal jewel, in the tale",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The story has no firm date, so it stays a tradition.",
+      "scene": {
+        "kind": "real",
+        "src": "1162-nova-scotia-amethyst-went-to-a-king-5.jpg",
+        "fit": "card",
+        "label": "A medal of Henri IV, at the Met",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Nova Scotia has no history of mining gemstones commercially.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "No commercial gem mining"
+      }
+    },
+    {
+      "text": "Rockhounds still search those basalt cliffs for amethyst.",
+      "scene": {
+        "kind": "real",
+        "src": "1162-nova-scotia-amethyst-went-to-a-king-6.jpg",
+        "fit": "card",
+        "label": "Another view of Partridge Island",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Nova Scotia amethyst went to a king. In 1604, French explorers reached Acadia, now Nova Scotia. Samuel de Champlain sailed along on that voyage. The story goes that they found amethyst on Partridge Island. Amethyst is quartz in a deep purple color. Sieur de Monts carried some home to King Henri the Fourth. One crystal reportedly joined the French crown jewels. The story has no firm date, so it stays a tradition. Nova Scotia has no history of mining gemstones commercially. Rockhounds still search those basalt cliffs for amethyst.",
+    "hashtags": [
+      "#amethyst",
+      "#novascotia",
+      "#champlain",
+      "#jewelrystory",
+      "#gemstones"
+    ]
+  },
+  "sources": [
+    "https://thecanadianencyclopedia.ca/en/article/gemstone",
+    "https://notyourgrandfathersmining.ca/amethyst",
+    "https://www.acadian.org/history/acadian-historical-timeline/1604-fur-trade-monopoly/",
+    "https://www.biographi.ca/en/bio/du_gua_de_monts_pierre_1E.html",
+    "https://museum.novascotia.ca/node/3019"
+  ],
+  "images": [
+    {
+      "src": "1162-nova-scotia-amethyst-went-to-a-king-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Des Barres; Joseph Frederick Wallet Des Barres",
+      "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Partridge_Island,_from_the_west_RMG_K0074.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1162-nova-scotia-amethyst-went-to-a-king-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Neurdein",
+      "page": "https://commons.wikimedia.org/wiki/File:Monument_à_Samuel_de_Champlain,_Québec,_vers_1908.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1162-nova-scotia-amethyst-went-to-a-king-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Abraham Gesner, 1849",
+      "page": "https://commons.wikimedia.org/wiki/File:GESNER(1849)_WEST_BAY_NEAR_PARTRIDGE_ISLAND.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1162-nova-scotia-amethyst-went-to-a-king-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Lisa Ann Yount",
+      "page": "https://commons.wikimedia.org/wiki/File:Amethyst_crystals_close.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1162-nova-scotia-amethyst-went-to-a-king-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Frans Pourbus the Younger",
+      "page": "https://commons.wikimedia.org/wiki/File:Henri_IV,_roi_de_France_-_Frans_Pourbus_le_Jeune.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1162-nova-scotia-amethyst-went-to-a-king-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Guillaume Dupré",
+      "page": "https://commons.wikimedia.org/wiki/File:Henry_IV,_King_of_France_(b._1553,_r._1589–1610)_MET_109175.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1162-nova-scotia-amethyst-went-to-a-king-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Des Barres; Joseph Frederick Wallet Des Barres",
+      "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Partridge_Island,_from_the_west_RMG_K0075.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
