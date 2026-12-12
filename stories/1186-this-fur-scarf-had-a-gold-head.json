@@ -1,0 +1,213 @@
+{
+  "id": "1186-this-fur-scarf-had-a-gold-head",
+  "number": 1186,
+  "title": "This fur scarf had a gold head",
+  "style": "jewelbox",
+  "topic": "marten's head zibellino venetian goldsmith about 1550 gold enamel rubies pearls hammered chased fur chain girdle waist wealth rank portraits modern pelt whiskers walters art museum",
+  "music": "music-1186.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "ruby",
+    "cut": "oval",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "This fur scarf had a gold head.",
+    "gold": [
+      "fur",
+      "gold"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This fur scarf had a gold head.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A Venetian goldsmith made it around 1550, in Italy.",
+      "say": "A Venetian goldsmith made it around fifteen fifty, in Italy.",
+      "scene": {
+        "kind": "real",
+        "src": "1186-this-fur-scarf-had-a-gold-head-0.jpg",
+        "fit": "card",
+        "label": "The Marten's Head, Walters Art Museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The head is gold and enamel, set with rubies and pearls.",
+      "scene": {
+        "kind": "real",
+        "src": "1186-this-fur-scarf-had-a-gold-head-1.jpg",
+        "fit": "card",
+        "label": "Gold, enamel, rubies and pearls",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It is only about seven centimeters long.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "About 7 centimeters"
+      }
+    },
+    {
+      "text": "The gold was hammered and tooled to look like fur.",
+      "scene": {
+        "kind": "real",
+        "src": "1186-this-fur-scarf-had-a-gold-head-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.317,
+          "k": 2.2
+        },
+        "label": "Gold tooled to look like fur",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A loop at its mouth held a chain from the waist.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "A chain from the waist",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Furs like this were a sign of wealth and rank.",
+      "scene": {
+        "kind": "real",
+        "src": "1186-this-fur-scarf-had-a-gold-head-3.jpg",
+        "fit": "card",
+        "label": "Veronese's countess, holding a fur",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Renaissance portraits show wealthy ladies holding them in their hands.",
+      "scene": {
+        "kind": "real",
+        "src": "1186-this-fur-scarf-had-a-gold-head-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.013,
+          "y": 0.532,
+          "k": 2.6
+        },
+        "label": "The fur in her hand",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The pelt and whiskers on this one are modern.",
+      "scene": {
+        "kind": "real",
+        "src": "1186-this-fur-scarf-had-a-gold-head-5.jpg",
+        "fit": "card",
+        "label": "Marten pelts, in a modern photo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The original fur is gone, but the golden head survived.",
+      "scene": {
+        "kind": "real",
+        "src": "1186-this-fur-scarf-had-a-gold-head-6.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.15,
+          "k": 1.4
+        },
+        "label": "The golden head, around 1550",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This fur scarf had a gold head. A Venetian goldsmith made it around 1550, in Italy. The head is gold and enamel, set with rubies and pearls. It is only about seven centimeters long. The gold was hammered and tooled to look like fur. A loop at its mouth held a chain from the waist. Furs like this were a sign of wealth and rank. Renaissance portraits show wealthy ladies holding them in their hands. The pelt and whiskers on this one are modern. The original fur is gone, but the golden head survived.",
+    "hashtags": [
+      "#renaissance",
+      "#walters",
+      "#venice",
+      "#jewelrystory",
+      "#fur"
+    ]
+  },
+  "sources": [
+    "https://art.thewalters.org/detail/20181/martens-head/",
+    "https://frick.org/exhibitions/moroni/32",
+    "https://www.cambridge.org/core/books/medieval-clothing-and-textiles-2/fleas-fur-and-fashion-zibellini-as-luxury-accessories-of-the-renaissance/64660186C42AC8AF569D93AA96ECF744"
+  ],
+  "images": [
+    {
+      "src": "1186-this-fur-scarf-had-a-gold-head-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Italy ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Italian_-_Marten's_Head_-_Walters_571982_-_View_B.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1186-this-fur-scarf-had-a-gold-head-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous (Italian artist) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Italian_-_Marten's_Head_-_Walters_571982_-_Profile.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1186-this-fur-scarf-had-a-gold-head-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Italy ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Italian_-_Marten's_Head_-_Walters_571982_-_View_B.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1186-this-fur-scarf-had-a-gold-head-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Paolo Veronese",
+      "page": "https://commons.wikimedia.org/wiki/File:Paolo_Veronese_-_Portrait_of_Countess_Livia_da_Porto_Thiene_and_her_Daughter_Deidamia_-_Walters_37541.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1186-this-fur-scarf-had-a-gold-head-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Paolo Veronese",
+      "page": "https://commons.wikimedia.org/wiki/File:Paolo_Veronese_-_Portrait_of_Countess_Livia_da_Porto_Thiene_and_her_Daughter_Deidamia_-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1186-this-fur-scarf-had-a-gold-head-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Mickey Bohnacker, Presse-Fotograf, Frankfurt/Main",
+      "page": "https://commons.wikimedia.org/wiki/File:Martes_martes_(Pine_marten)_&_Martes_foina_(Beach_marten)_fur_skins.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1186-this-fur-scarf-had-a-gold-head-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous (Italian artist) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Italian_-_Marten's_Head_-_Walters_571982_-_Profile.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
