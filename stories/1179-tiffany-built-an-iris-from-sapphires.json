@@ -1,0 +1,206 @@
+{
+  "id": "1179-tiffany-built-an-iris-from-sapphires",
+  "number": 1179,
+  "title": "Tiffany built an iris from sapphires",
+  "style": "gouache",
+  "topic": "tiffany iris corsage ornament paris exposition 1900 paulding farnham montana sapphires demantoid garnets diamonds george kunz henry walters walters art museum baltimore design sketch",
+  "music": "music-1179.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Tiffany built an iris from sapphires.",
+    "gold": [
+      "iris",
+      "sapphires."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Tiffany built an iris from sapphires.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It was made for the 1900 World's Fair in Paris.",
+      "say": "It was made for the nineteen hundred World's Fair in Paris.",
+      "scene": {
+        "kind": "real",
+        "src": "1179-tiffany-built-an-iris-from-sapphires-0.jpg",
+        "fit": "card",
+        "label": "The Tiffany iris, from 1900",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Tiffany's designer Paulding Farnham made the flower for the fair.",
+      "scene": {
+        "kind": "real",
+        "src": "1179-tiffany-built-an-iris-from-sapphires-1.jpg",
+        "fit": "card",
+        "label": "Farnham's Adams Vase, for Tiffany",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its blue petals are real sapphires from Montana.",
+      "scene": {
+        "kind": "real",
+        "src": "1179-tiffany-built-an-iris-from-sapphires-2.jpg",
+        "fit": "card",
+        "label": "Blue petals of Montana sapphires",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Green demantoid garnets and diamonds finish the flower.",
+      "scene": {
+        "kind": "real",
+        "src": "1179-tiffany-built-an-iris-from-sapphires-3.jpg",
+        "fit": "card",
+        "label": "Green garnets on the stem",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Tiffany's gem expert George Kunz helped supply the stones.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Tiffany's gem expert",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Railroad tycoon Henry Walters bought the finished flower in 1900.",
+      "say": "Railroad tycoon Henry Walters bought the finished flower in nineteen hundred.",
+      "scene": {
+        "kind": "real",
+        "src": "1179-tiffany-built-an-iris-from-sapphires-4.jpg",
+        "fit": "card",
+        "label": "The finished flower, in 1900",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Today it belongs to his museum, the Walters, in Baltimore.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "The Walters, Baltimore",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The museum also keeps Farnham's original design sketch for the piece.",
+      "scene": {
+        "kind": "real",
+        "src": "1179-tiffany-built-an-iris-from-sapphires-5.jpg",
+        "fit": "card",
+        "label": "Farnham's design sketch",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That is a whole spring flower, grown entirely from gems.",
+      "scene": {
+        "kind": "real",
+        "src": "1179-tiffany-built-an-iris-from-sapphires-6.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.257,
+          "k": 1.7
+        },
+        "label": "A spring flower, made of gems",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Tiffany built an iris from sapphires. It was made for the 1900 World's Fair in Paris. Tiffany's designer Paulding Farnham made the flower for the fair. Its blue petals are real sapphires from Montana. Green demantoid garnets and diamonds finish the flower. Tiffany's gem expert George Kunz helped supply the stones. Railroad tycoon Henry Walters bought the finished flower in 1900. Today it belongs to his museum, the Walters, in Baltimore. The museum also keeps Farnham's original design sketch for the piece. That is a whole spring flower, grown entirely from gems.",
+    "hashtags": [
+      "#tiffany",
+      "#sapphire",
+      "#walters",
+      "#jewelrystory",
+      "#worldsfair"
+    ]
+  },
+  "sources": [
+    "https://art.thewalters.org/detail/30663",
+    "https://rapaport.com/magazine-article/quintessential-flowers/",
+    "https://art.thewalters.org/detail/7603/sketch-for-the-tiffany-iris-corsage-ornament/",
+    "https://thewalters.org/news/removes-copyright"
+  ],
+  "images": [
+    {
+      "src": "1179-tiffany-built-an-iris-from-sapphires-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Tiffany & Co.",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiffany_and_Company_-_Iris_Corsage_Ornament_-_Walters_57939_-_Detail.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1179-tiffany-built-an-iris-from-sapphires-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Paulding Farnham / Tiffany & Co.",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Adams_Vase_MET_DT943.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1179-tiffany-built-an-iris-from-sapphires-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Walters Art Museum derivative work: Br'er Rabbit",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiffany_and_Company_-_Iris_Corsage_Ornament_-_Walters_57939_-_Detail_(portrait).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1179-tiffany-built-an-iris-from-sapphires-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Walters Art Museum derivative work: Br'er Rabbit",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiffany_and_Company_Iris_Corsage_Ornament_Walters_57939_Detail_croped.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1179-tiffany-built-an-iris-from-sapphires-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Tiffany & Co.",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiffany_and_Company_-_Iris_Corsage_Ornament_-_Walters_57939.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1179-tiffany-built-an-iris-from-sapphires-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Tiffany & Co.",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiffany_and_Company_-_Sketch_for_the_Tiffany_Iris_Corsage_Ornament_-_Walters_372632.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1179-tiffany-built-an-iris-from-sapphires-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Tiffany & Co.",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiffany_and_Company_-_Iris_Corsage_Ornament_-_Walters_57939_-_Detail.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

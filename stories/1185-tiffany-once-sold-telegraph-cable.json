@@ -1,0 +1,212 @@
+{
+  "id": "1185-tiffany-once-sold-telegraph-cable",
+  "number": 1185,
+  "title": "Tiffany once sold telegraph cable",
+  "style": "gouache",
+  "topic": "tiffany atlantic telegraph cable 1858 souvenir leftover cable cut short pieces brass collar stamped guaranteed by tiffany and co broadway henry ford met museum",
+  "music": "music-1185.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "citrine",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Tiffany once sold telegraph cable.",
+    "gold": [
+      "Tiffany",
+      "cable."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Tiffany once sold telegraph cable.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1858, a new Atlantic cable sent its first message.",
+      "say": "In eighteen fifty eight, a new Atlantic cable sent its first message.",
+      "scene": {
+        "kind": "real",
+        "src": "1185-tiffany-once-sold-telegraph-cable-0.jpg",
+        "fit": "card",
+        "label": "The Agamemnon, laying the cable",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It failed soon after, and cable was left over.",
+      "scene": {
+        "kind": "real",
+        "src": "1185-tiffany-once-sold-telegraph-cable-1.jpg",
+        "fit": "card",
+        "label": "Cable coiled aboard the Agamemnon",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Tiffany bought the leftover cable and cut it into short pieces.",
+      "scene": {
+        "kind": "real",
+        "src": "1185-tiffany-once-sold-telegraph-cable-2.jpg",
+        "fit": "card",
+        "label": "A piece of the 1858 cable",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Each piece got a brass collar stamped with Tiffany's name.",
+      "scene": {
+        "kind": "real",
+        "src": "1185-tiffany-once-sold-telegraph-cable-3.jpg",
+        "fit": "card",
+        "label": "A Tiffany piece of the cable",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It read, Atlantic Telegraph Cable, Guaranteed by Tiffany and Company.",
+      "scene": {
+        "kind": "real",
+        "src": "1185-tiffany-once-sold-telegraph-cable-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.451,
+          "k": 2.6
+        },
+        "label": "The brass collar, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Customers kept them as souvenirs of speed and progress.",
+      "scene": {
+        "kind": "real",
+        "src": "1185-tiffany-once-sold-telegraph-cable-5.jpg",
+        "fit": "card",
+        "label": "The cable jubilee, on Broadway",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Museums still hold them, in the Met and the Henry Ford.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Met and Henry Ford",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "A jeweler had turned a failed cable into a keepsake.",
+      "scene": {
+        "kind": "real",
+        "src": "1185-tiffany-once-sold-telegraph-cable-6.jpg",
+        "fit": "card",
+        "label": "The cable, in Harper's Weekly",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Even a broken wire sparkled with the Tiffany name.",
+      "scene": {
+        "kind": "real",
+        "src": "1185-tiffany-once-sold-telegraph-cable-7.jpg",
+        "fit": "card",
+        "label": "A print of the cable, 1858",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Tiffany once sold telegraph cable. In 1858, a new Atlantic cable sent its first message. It failed soon after, and cable was left over. Tiffany bought the leftover cable and cut it into short pieces. Each piece got a brass collar stamped with Tiffany's name. It read, Atlantic Telegraph Cable, Guaranteed by Tiffany and Company. Customers kept them as souvenirs of speed and progress. Museums still hold them, in the Met and the Henry Ford. A jeweler had turned a failed cable into a keepsake. Even a broken wire sparkled with the Tiffany name.",
+    "hashtags": [
+      "#tiffany",
+      "#telegraph",
+      "#atlanticcable",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.smithsonianmag.com/history/to-make-tiffany-co-a-household-name-the-luxury-brands-founder-cashed-in-on-the-trans-atlantic-telegraph-craze-180983782/",
+    "https://www.thehenryford.org/collections/explore/artifact/214711",
+    "https://www.thehenryford.org/collections/explore/artifact/102290",
+    "https://www.mainememory.net/artifact/74510"
+  ],
+  "images": [
+    {
+      "src": "1185-tiffany-once-sold-telegraph-cable-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Robert Charles Dudley",
+      "page": "https://commons.wikimedia.org/wiki/File:H.M.S._Agamemnon_Laying_the_Atlantic_Telegraph_Cable_in_1858-_a_Whale_Crosses_the_Line_MET_DP801262.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1185-tiffany-once-sold-telegraph-cable-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Henry Clifford",
+      "page": "https://commons.wikimedia.org/wiki/File:Displacement_of_the_Cable_on_Board_the_'Agamemnon'_ILN_1858.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1185-tiffany-once-sold-telegraph-cable-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:First_trans-Atlantic_cable,_c._1858_-_Bennington_Museum_-_Bennington,_VT_-_DSC08635.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1185-tiffany-once-sold-telegraph-cable-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Tiffany & Co.",
+      "page": "https://commons.wikimedia.org/wiki/File:Length_of_Atlantic_Cable_MET_DP119135.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1185-tiffany-once-sold-telegraph-cable-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Tiffany & Co.",
+      "page": "https://commons.wikimedia.org/wiki/File:Length_of_Atlantic_Cable_MET_DP119135.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1185-tiffany-once-sold-telegraph-cable-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "William England",
+      "page": "https://commons.wikimedia.org/wiki/File:41_William_England_-_Atlantic_telegraph_jubilee_on_Broadway,_New_York.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1185-tiffany-once-sold-telegraph-cable-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Edward Forbes (artist)",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Atlantic_Telegraph_Cable_-_Harper's_weekly_(1865).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1185-tiffany-once-sold-telegraph-cable-7.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Atlantic_Telegraph_LCCN99614178.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

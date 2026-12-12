@@ -1,0 +1,199 @@
+{
+  "id": "1180-the-medici-logo-was-a-diamond-ring",
+  "number": 1180,
+  "title": "The Medici logo was a diamond ring",
+  "style": "jewelbox",
+  "topic": "medici emblem diamond ring three feathers semper always lorenzo the magnificent piero birth tray lav r med initials gems vases botticelli pallas and the centaur linked rings 1482",
+  "music": "music-1180.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "The Medici logo was a diamond ring.",
+    "gold": [
+      "Medici",
+      "diamond"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The Medici logo was a diamond ring.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It showed a diamond ring threaded with three feathers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A ring, three feathers",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "A scroll beside it read Semper, Latin for always.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Semper means always"
+      }
+    },
+    {
+      "text": "The family used it from the middle of the 1400s.",
+      "say": "The family used it from the middle of the fourteen hundreds.",
+      "scene": {
+        "kind": "real",
+        "src": "1180-the-medici-logo-was-a-diamond-ring-0.jpg",
+        "fit": "card",
+        "label": "A bronze medal of Lorenzo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Lorenzo the Magnificent used the same emblem too.",
+      "scene": {
+        "kind": "real",
+        "src": "1180-the-medici-logo-was-a-diamond-ring-1.jpg",
+        "fit": "card",
+        "label": "Lorenzo the Magnificent, by Vasari",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He marked his finest gems and vases with his initials.",
+      "scene": {
+        "kind": "real",
+        "src": "1180-the-medici-logo-was-a-diamond-ring-2.jpg",
+        "fit": "card",
+        "label": "Lorenzo, by Bronzino's workshop",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Botticelli painted the goddess Pallas in a gown of linked rings.",
+      "scene": {
+        "kind": "real",
+        "src": "1180-the-medici-logo-was-a-diamond-ring-3.jpg",
+        "fit": "card",
+        "label": "Botticelli's Pallas and the Centaur",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Those rings are the Medici emblem, painted around 1482.",
+      "say": "Those rings are the Medici emblem, painted around fourteen eighty two.",
+      "scene": {
+        "kind": "real",
+        "src": "1180-the-medici-logo-was-a-diamond-ring-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.811,
+          "y": 0.376,
+          "k": 2.8
+        },
+        "label": "The gown's linked rings",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A diamond ring means forever, and so did their motto.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "A ring for always",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "A ring and the word always became the family's signature.",
+      "scene": {
+        "kind": "real",
+        "src": "1180-the-medici-logo-was-a-diamond-ring-5.jpg",
+        "fit": "card",
+        "label": "Bertoldo's medal of Lorenzo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The Medici logo was a diamond ring. It showed a diamond ring threaded with three feathers. A scroll beside it read Semper, Latin for always. The family used it from the middle of the 1400s. Lorenzo the Magnificent used the same emblem too. He marked his finest gems and vases with his initials. Botticelli painted the goddess Pallas in a gown of linked rings. Those rings are the Medici emblem, painted around 1482. A diamond ring means forever, and so did their motto. A ring and the word always became the family's signature.",
+    "hashtags": [
+      "#medici",
+      "#botticelli",
+      "#florence",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.uffizi.it/en/artworks/vase-lorenzo-the-magnificent",
+    "https://www.metmuseum.org/toah/works-of-art/1995.7",
+    "https://artsandculture.google.com/story/5QVh8kv2qQrBLw",
+    "https://www.uffizi.it/en/artworks/pallas-and-the-centaur",
+    "https://exhibits.library.brocku.ca/s/botticelli-savonarola-and-the-politics-of-late-quattrocento-florence/page/pallas-and-the-centaur-1482"
+  ],
+  "images": [
+    {
+      "src": "1180-the-medici-logo-was-a-diamond-ring-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Niccolò di Forzore Spinelli",
+      "page": "https://commons.wikimedia.org/wiki/File:Niccolò_Fiorentino,_Lorenzo_de'_Medici,_il_Magnifico,_1449-1492,_NGA_44793.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1180-the-medici-logo-was-a-diamond-ring-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Giorgio Vasari",
+      "page": "https://commons.wikimedia.org/wiki/File:Lorenzo_el_Magnífico,_por_Giorgio_Vasari.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1180-the-medici-logo-was-a-diamond-ring-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Workshop of Bronzino",
+      "page": "https://commons.wikimedia.org/wiki/File:Bottega_di_Agnolo_di_Cosimo,_detto_il_Bronzino_(Firenze_1503-1572)_-_Ritratto_di_Lorenzo_il_Magnifico_-_865_-_Uffizi_Gallery_(cropped).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1180-the-medici-logo-was-a-diamond-ring-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Sandro Botticelli",
+      "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Pallade_e_il_centauro_-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1180-the-medici-logo-was-a-diamond-ring-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Sandro Botticelli",
+      "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Pallade_e_il_centauro_-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1180-the-medici-logo-was-a-diamond-ring-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Bertoldo di Giovanni",
+      "page": "https://commons.wikimedia.org/wiki/File:Bertoldo_di_Giovanni,_Lorenzo_de'_Medici,_il_Magnifico,_1449-1492_(obverse),_NGA_44785.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

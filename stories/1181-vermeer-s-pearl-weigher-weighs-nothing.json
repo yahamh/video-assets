@@ -1,0 +1,222 @@
+{
+  "id": "1181-vermeer-s-pearl-weigher-weighs-nothing",
+  "number": 1181,
+  "title": "Vermeer's pearl weigher weighs nothing",
+  "style": "deco",
+  "topic": "vermeer woman holding a balance girl weighing pearls empty scale pans reflections window light pearls gold chain last judgment national gallery of art washington delft 1664",
+  "music": "music-1181.wav",
+  "piece": {
+    "piece": "pearl",
+    "tone": "white",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Vermeer's pearl weigher weighs nothing.",
+    "gold": [
+      "pearl",
+      "nothing."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Vermeer's pearl weigher weighs nothing.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A woman stands at a table, holding up a small balance.",
+      "scene": {
+        "kind": "real",
+        "src": "1181-vermeer-s-pearl-weigher-weighs-nothing-0.jpg",
+        "fit": "card",
+        "label": "Woman Holding a Balance, c. 1664",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "On the table beside her lie pearls and a gold chain.",
+      "scene": {
+        "kind": "real",
+        "src": "1181-vermeer-s-pearl-weigher-weighs-nothing-1.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.157,
+          "y": 0.637,
+          "k": 2.4
+        },
+        "label": "Pearls and a chain, on the table",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "For years, people called it a woman weighing pearls.",
+      "scene": {
+        "kind": "real",
+        "src": "1181-vermeer-s-pearl-weigher-weighs-nothing-2.jpg",
+        "fit": "card",
+        "label": "De Hooch, Woman Weighing Gold",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Close study suggests the pans of her balance are empty.",
+      "scene": {
+        "kind": "real",
+        "src": "1181-vermeer-s-pearl-weigher-weighs-nothing-3.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.53,
+          "y": 0.38,
+          "k": 3.0
+        },
+        "label": "The balance, close up",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The bright spots in them look like reflections of window light.",
+      "scene": {
+        "kind": "real",
+        "src": "1181-vermeer-s-pearl-weigher-weighs-nothing-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.0,
+          "y": 0.0,
+          "k": 1.7
+        },
+        "label": "Window light, at the left",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Behind her hangs a painting of the Last Judgment.",
+      "scene": {
+        "kind": "real",
+        "src": "1181-vermeer-s-pearl-weigher-weighs-nothing-5.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.94,
+          "y": 0.0,
+          "k": 2.0
+        },
+        "label": "The Last Judgment, on the wall",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Vermeer painted it in Delft around 1664.",
+      "say": "Vermeer painted it in Delft around sixteen sixty four.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Painted in Delft"
+      }
+    },
+    {
+      "text": "Today it hangs in Washington, at the National Gallery of Art.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "In Washington, D.C.",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The table holds the pearls, and the scale holds light.",
+      "scene": {
+        "kind": "real",
+        "src": "1181-vermeer-s-pearl-weigher-weighs-nothing-6.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.82,
+          "y": 0.0,
+          "k": 1.6
+        },
+        "label": "Pearls below, light above",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Vermeer's pearl weigher weighs nothing. A woman stands at a table, holding up a small balance. On the table beside her lie pearls and a gold chain. For years, people called it a woman weighing pearls. Close study suggests the pans of her balance are empty. The bright spots in them look like reflections of window light. Behind her hangs a painting of the Last Judgment. Vermeer painted it in Delft around 1664. Today it hangs in Washington, at the National Gallery of Art. The table holds the pearls, and the scale holds light.",
+    "hashtags": [
+      "#vermeer",
+      "#pearls",
+      "#painting",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://www.nga.gov/research/publications/online-editions/dutch-paintings-seventeenth-century-woman-holding-balance-c",
+    "https://www.nga.gov/artworks/1236-woman-holding-balance",
+    "https://www.essentialvermeer.com/cat_about/balance.html"
+  ],
+  "images": [
+    {
+      "src": "1181-vermeer-s-pearl-weigher-weighs-nothing-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Johannes Vermeer",
+      "page": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer,_Woman_Holding_a_Balance,_c._1664,_NGA_1236.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1181-vermeer-s-pearl-weigher-weighs-nothing-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Johannes Vermeer",
+      "page": "https://commons.wikimedia.org/wiki/File:Jan_Vermeer_van_Delft_015.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1181-vermeer-s-pearl-weigher-weighs-nothing-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Pieter de Hooch",
+      "page": "https://commons.wikimedia.org/wiki/File:Woman_Weighing_Gold_-_Pieter_de_Hooch.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1181-vermeer-s-pearl-weigher-weighs-nothing-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Johannes Vermeer",
+      "page": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Woman_Holding_a_Balance_-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1181-vermeer-s-pearl-weigher-weighs-nothing-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Johannes Vermeer",
+      "page": "https://commons.wikimedia.org/wiki/File:Woman_Holding_a_Balance_(Vermeer).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1181-vermeer-s-pearl-weigher-weighs-nothing-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Johannes Vermeer",
+      "page": "https://commons.wikimedia.org/wiki/File:Vrouw_met_weegschaal_van_Vermeer.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1181-vermeer-s-pearl-weigher-weighs-nothing-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Johannes Vermeer",
+      "page": "https://commons.wikimedia.org/wiki/File:Woman-with-a-balance-by-Vermeer.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

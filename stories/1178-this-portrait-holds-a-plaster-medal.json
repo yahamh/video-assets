@@ -1,0 +1,209 @@
+{
+  "id": "1178-this-portrait-holds-a-plaster-medal",
+  "number": 1178,
+  "title": "This portrait holds a plaster medal",
+  "style": "deco",
+  "topic": "botticelli portrait of a man with a medal of cosimo the elder medici pastiglia gesso gilded plaster uffizi florence 1475 father of the country vasari goldsmith apprentice",
+  "music": "music-1178.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "topaz",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "This portrait holds a plaster medal.",
+    "gold": [
+      "portrait",
+      "medal."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This portrait holds a plaster medal.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Botticelli painted it in Florence around 1475.",
+      "say": "Botticelli painted it in Florence around fourteen seventy five.",
+      "scene": {
+        "kind": "real",
+        "src": "1178-this-portrait-holds-a-plaster-medal-0.jpg",
+        "fit": "card",
+        "label": "Portrait of a Man with a Medal",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A young man holds a medal of Cosimo de' Medici.",
+      "scene": {
+        "kind": "real",
+        "src": "1178-this-portrait-holds-a-plaster-medal-1.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.74,
+          "k": 1.5
+        },
+        "label": "He holds a medal of Cosimo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Nobody is sure who the young man is.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Nobody knows his name"
+      }
+    },
+    {
+      "text": "Look closer, and the medal is not metal at all.",
+      "scene": {
+        "kind": "real",
+        "src": "1178-this-portrait-holds-a-plaster-medal-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.963,
+          "k": 2.4
+        },
+        "label": "The medal, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It is pastiglia, gesso built up into low relief.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "rose",
+        "label": "Gesso in low relief",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Then it was gilded, so it shines like real gold.",
+      "scene": {
+        "kind": "real",
+        "src": "1178-this-portrait-holds-a-plaster-medal-3.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.893,
+          "k": 3.2
+        },
+        "label": "Gilded, so it shines",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It copies a real medal calling Cosimo father of his country.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Father of his country",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Vasari says Botticelli's father first apprenticed him to a goldsmith.",
+      "scene": {
+        "kind": "real",
+        "src": "1178-this-portrait-holds-a-plaster-medal-4.jpg",
+        "fit": "card",
+        "label": "Botticelli, in his own painting",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So even his painted gold came from a goldsmith's eye.",
+      "scene": {
+        "kind": "real",
+        "src": "1178-this-portrait-holds-a-plaster-medal-5.jpg",
+        "fit": "card",
+        "label": "Botticelli's roundel portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This portrait holds a plaster medal. Botticelli painted it in Florence around 1475. A young man holds a medal of Cosimo de' Medici. Nobody is sure who the young man is. Look closer, and the medal is not metal at all. It is pastiglia, gesso built up into low relief. Then it was gilded, so it shines like real gold. It copies a real medal calling Cosimo father of his country. Vasari says Botticelli's father first apprenticed him to a goldsmith. So even his painted gold came from a goldsmith's eye.",
+    "hashtags": [
+      "#botticelli",
+      "#medici",
+      "#florence",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://smarthistory.org/?p=49962",
+    "https://www.uffizi.it/en/artworks/ritratto-di-giovane-con-medaglia",
+    "https://apollo-magazine.com/?p=977350",
+    "https://www.nationalgeographic.com/history/history-magazine/article/italian-painter-sandro-botticelli",
+    "https://nationalgallery.org.uk/artists/sandro-botticelli"
+  ],
+  "images": [
+    {
+      "src": "1178-this-portrait-holds-a-plaster-medal-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Sandro Botticelli",
+      "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Portrait_of_a_Man_with_a_Medal_of_Cosimo_the_Elder.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1178-this-portrait-holds-a-plaster-medal-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Sandro Botticelli",
+      "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Portrait_of_a_Man_with_a_Medal_of_Cosimo_the_Elder_-_WGA2792.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1178-this-portrait-holds-a-plaster-medal-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Sandro Botticelli",
+      "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Portrait_of_a_Man_with_a_Medal_of_Cosimo_the_Elder.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1178-this-portrait-holds-a-plaster-medal-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Sandro Botticelli",
+      "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Portrait_of_a_Man_with_a_Medal_of_Cosimo_the_Elder_-_WGA2792.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1178-this-portrait-holds-a-plaster-medal-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Sandro Botticelli",
+      "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_Self-portrait_ca_1475.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1178-this-portrait-holds-a-plaster-medal-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Sandro Botticelli",
+      "page": "https://commons.wikimedia.org/wiki/File:Botticelli_-_Portrait_of_a_Young_Man_Holding_a_Roundel.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

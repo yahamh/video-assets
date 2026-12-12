@@ -1,0 +1,218 @@
+{
+  "id": "1184-rembrandt-s-aristotle-wears-a-gold-chain",
+  "number": 1184,
+  "title": "Rembrandt's Aristotle wears a gold chain",
+  "style": "deco",
+  "topic": "rembrandt aristotle with a bust of homer gold chain medallion alexander the great don antonio ruffo sicily messina 1653 metropolitan museum",
+  "music": "music-1184.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "amethyst",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Rembrandt's Aristotle wears a gold chain.",
+    "gold": [
+      "Aristotle",
+      "chain."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Rembrandt's Aristotle wears a gold chain.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The medallion carries a portrait of Alexander the Great.",
+      "scene": {
+        "kind": "real",
+        "src": "1184-rembrandt-s-aristotle-wears-a-gold-chain-0.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.743,
+          "y": 0.864,
+          "k": 1.7
+        },
+        "label": "The chain, with its medallion",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Aristotle taught Alexander, so the chain honors a pupil.",
+      "scene": {
+        "kind": "real",
+        "src": "1184-rembrandt-s-aristotle-wears-a-gold-chain-1.jpg",
+        "fit": "card",
+        "label": "Aristotle with a Bust of Homer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Rembrandt painted it in 1653 for a Sicilian nobleman.",
+      "say": "Rembrandt painted it in sixteen fifty three for a Sicilian nobleman.",
+      "scene": {
+        "kind": "real",
+        "src": "1184-rembrandt-s-aristotle-wears-a-gold-chain-2.jpg",
+        "fit": "card",
+        "label": "Rembrandt, in a gold chain",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Don Antonio Ruffo ordered it, and it sailed to Messina.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Shipped to Messina",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "The philosopher rests a hand on a bust of Homer.",
+      "scene": {
+        "kind": "real",
+        "src": "1184-rembrandt-s-aristotle-wears-a-gold-chain-3.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.0,
+          "y": 0.5,
+          "k": 2.2
+        },
+        "label": "The bust of Homer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Gold chains were a mark of honor in his day.",
+      "scene": {
+        "kind": "real",
+        "src": "1184-rembrandt-s-aristotle-wears-a-gold-chain-4.jpg",
+        "fit": "card",
+        "label": "Rembrandt, self-portrait, 1654",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Rembrandt painted the links with thick, glowing strokes.",
+      "scene": {
+        "kind": "real",
+        "src": "1184-rembrandt-s-aristotle-wears-a-gold-chain-5.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.419,
+          "y": 0.581,
+          "k": 2.6
+        },
+        "label": "The links, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Today the painting hangs in the Metropolitan Museum.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "The Met, in New York",
+        "stones": 9
+      }
+    },
+    {
+      "text": "A chain of gold shows what the old man values.",
+      "scene": {
+        "kind": "real",
+        "src": "1184-rembrandt-s-aristotle-wears-a-gold-chain-6.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.54,
+          "y": 0.04,
+          "k": 2.0
+        },
+        "label": "Aristotle, thinking",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Rembrandt's Aristotle wears a gold chain. The medallion carries a portrait of Alexander the Great. Aristotle taught Alexander, so the chain honors a pupil. Rembrandt painted it in 1653 for a Sicilian nobleman. Don Antonio Ruffo ordered it, and it sailed to Messina. The philosopher rests a hand on a bust of Homer. Gold chains were a mark of honor in his day. Rembrandt painted the links with thick, glowing strokes. Today the painting hangs in the Metropolitan Museum. A chain of gold shows what the old man values.",
+    "hashtags": [
+      "#rembrandt",
+      "#goldchain",
+      "#painting",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://www.metmuseum.org/art/collection/search/437394",
+    "https://smarthistory.org/?p=10685"
+  ],
+  "images": [
+    {
+      "src": "1184-rembrandt-s-aristotle-wears-a-gold-chain-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rembrandt",
+      "page": "https://commons.wikimedia.org/wiki/File:Aristotle_with_a_Bust_of_Homer_MET_DP319026.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1184-rembrandt-s-aristotle-wears-a-gold-chain-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Rembrandt",
+      "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Aristotle_with_a_Bust_of_Homer_-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1184-rembrandt-s-aristotle-wears-a-gold-chain-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Rembrandt",
+      "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Self-Portrait_Wearing_a_Toque_and_a_Gold_Chain_-_WGA19210.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1184-rembrandt-s-aristotle-wears-a-gold-chain-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Rembrandt",
+      "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_013.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1184-rembrandt-s-aristotle-wears-a-gold-chain-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Rembrandt",
+      "page": "https://commons.wikimedia.org/wiki/File:Self-portrait,_Rembrandt_van_Rijn,_1654,_Gemäldegalerie_Alte_Meister,_Kassel.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1184-rembrandt-s-aristotle-wears-a-gold-chain-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Rembrandt",
+      "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Aristotle_with_a_Bust_of_Homer_-_WGA19232.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1184-rembrandt-s-aristotle-wears-a-gold-chain-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Rembrandt",
+      "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_013.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
