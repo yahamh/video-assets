@@ -1,0 +1,156 @@
+{
+  "id": "lesson-057-three-stone-ring",
+  "series": "lesson",
+  "number": 57,
+  "title": "What a three stone ring is",
+  "topic": "three stone ring trilogy center stone side stones same size or smaller round pear marquise prong bezel match color past present future de beers 2000 width impact meaning optional",
+  "music": "music-lesson-057.wav",
+  "hook": {
+    "text": "Why a ring wears three stones.",
+    "gold": [
+      "three",
+      "stones"
+    ]
+  },
+  "end": {
+    "line": "Renders made with",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Why a ring wears three stones.",
+      "scene": {
+        "kind": "photo",
+        "src": "bridal-render.webp",
+        "label": "A center stone and side stones, here a row of them",
+        "focus": {
+          "x": 0.45,
+          "y": 0.4,
+          "k": 1.25
+        }
+      }
+    },
+    {
+      "text": "It's a center stone with another stone on each side.",
+      "scene": {
+        "kind": "title",
+        "text": "Three stones",
+        "sub": "One center, one on each side"
+      }
+    },
+    {
+      "text": "The center is usually the largest stone, and it leads.",
+      "scene": {
+        "kind": "photo",
+        "src": "matthew-front-white-render.webp",
+        "label": "The center stone, here in a solitaire",
+        "focus": {
+          "x": 0.5,
+          "y": 0,
+          "k": 1.8
+        }
+      }
+    },
+    {
+      "text": "Side stones are usually smaller, on purpose, to keep it the star.",
+      "scene": {
+        "kind": "title",
+        "text": "Smaller sides",
+        "sub": "The center stays the star"
+      }
+    },
+    {
+      "text": "Round sides are common, but some rings mix shapes for contrast.",
+      "scene": {
+        "kind": "photo",
+        "src": "bridal-render.webp",
+        "label": "Mixed shapes, here marquise and round",
+        "focus": {
+          "x": 0.38,
+          "y": 0.58,
+          "k": 1.6
+        }
+      }
+    },
+    {
+      "text": "Jewelers often match the sides to the center's color.",
+      "scene": {
+        "kind": "title",
+        "text": "Matched color",
+        "sub": "Sides close to the center"
+      }
+    },
+    {
+      "text": "Prongs are the most common setting, and bezels are also used.",
+      "scene": {
+        "kind": "photo",
+        "src": "cad-render.webp",
+        "label": "Prongs hold a stone, here a sapphire",
+        "focus": {
+          "x": 0.38,
+          "y": 0,
+          "k": 1.7
+        }
+      }
+    },
+    {
+      "text": "Many say the center is the present, the sides past and future.",
+      "scene": {
+        "kind": "title",
+        "text": "Past, present, future",
+        "sub": "Many say"
+      }
+    },
+    {
+      "text": "De Beers ads leaned on that meaning from about 2000.",
+      "say": "De Beers ads leaned on that meaning from about the year two thousand.",
+      "scene": {
+        "kind": "title",
+        "text": "About 2000",
+        "sub": "De Beers ads"
+      }
+    },
+    {
+      "text": "So the sides add width and impact, and the meaning is optional.",
+      "scene": {
+        "kind": "photo",
+        "src": "bridal-render.webp",
+        "label": "Side stones add width, here a row",
+        "focus": {
+          "x": 0.4,
+          "y": 0.55,
+          "k": 1.35
+        }
+      }
+    },
+    {
+      "text": "A render shows each stone's size and spacing before anything is cast.",
+      "scene": {
+        "kind": "compare",
+        "before": "mix585-front-input.webp",
+        "after": "mix585-front-render.webp",
+        "beforeLabel": "3D file",
+        "afterLabel": "Render"
+      }
+    }
+  ],
+  "post": {
+    "youtube_title": "Jewelry render basics: what a three stone ring is",
+    "caption": "A three stone ring has a center stone with another stone on each side. The center is usually the largest, the sides are usually smaller, and the rings use prongs or bezels. Many say the stones stand for past, present and future, a meaning De Beers ads leaned on from about 2000. The renders in this video were made with HeyGema.",
+    "hashtags": [
+      "#jewelrymaking",
+      "#threestonering",
+      "#diamondrings",
+      "#jewelrydesign",
+      "#jewelryrendering"
+    ]
+  },
+  "sources": [
+    "https://4cs.gia.edu/en-us/blog/how-to-buy-three-stone-engagement-ring/",
+    "https://sothebys.com/en/articles/luxury-bridal-guide-to-buying-a-three-stone-engagement-ring",
+    "https://www.jckonline.com/magazine-article/de-beers-04-mula-three-stone-jewelry-and-right-hand-rings/",
+    "https://www.jewelersmutual.com/resources/individuals/rings/three-stone-ring-meaning",
+    "https://www.gabrielny.com/blog/how-do-you-choose-side-stones-for-a-three-stone-engagement-ring/",
+    "https://frankdarling.com/blog/7-things-no-one-tells-you-about-the-three-stone-engagement-ring/"
+  ]
+}
