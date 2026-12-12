@@ -1,0 +1,187 @@
+{
+  "id": "1196-faraday-made-gold-you-could-pour",
+  "number": 1196,
+  "title": "Faraday made gold you could pour",
+  "style": "deco",
+  "topic": "michael faraday 1856 gold colloid ruby fluid royal institution first metallic colloids light beam particles bakerian 1857 surviving bottles faraday museum",
+  "music": "music-1196.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "ruby",
+    "cut": "oval",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "Faraday made gold you could pour.",
+    "gold": [
+      "Faraday",
+      "pour."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Faraday made gold you could pour.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Michael Faraday worked at the Royal Institution in London.",
+      "scene": {
+        "kind": "real",
+        "src": "1196-faraday-made-gold-you-could-pour-0.jpg",
+        "fit": "card",
+        "label": "Michael Faraday, seated",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1856, he studied how gold behaves in light.",
+      "say": "In eighteen fifty six, he studied how gold behaves in light.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Gold, in light"
+      }
+    },
+    {
+      "text": "His experiments produced a faint ruby colored liquid.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "A faint ruby liquid",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "It was gold, in pieces far too small to see.",
+      "scene": {
+        "kind": "real",
+        "src": "1196-faraday-made-gold-you-could-pour-1.jpg",
+        "fit": "card",
+        "label": "Modern gold nanoparticles",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They are among the first gold colloids ever made.",
+      "scene": {
+        "kind": "real",
+        "src": "1196-faraday-made-gold-you-could-pour-2.jpg",
+        "fit": "card",
+        "label": "Faraday, in an old engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Shining a beam through the liquid reveals the hidden particles.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A beam shows them",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Faraday read his paper on the work in 1857.",
+      "say": "Faraday read his paper on the work in eighteen fifty seven.",
+      "scene": {
+        "kind": "real",
+        "src": "1196-faraday-made-gold-you-could-pour-3.jpg",
+        "fit": "card",
+        "label": "Faraday, in a later portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A few of his bottles survive at the Royal Institution.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Bottles in London",
+        "stones": 9
+      }
+    },
+    {
+      "text": "So ruby colored gold from 1856 is still around today.",
+      "say": "So ruby colored gold from eighteen fifty six is still around today.",
+      "scene": {
+        "kind": "real",
+        "src": "1196-faraday-made-gold-you-could-pour-4.jpg",
+        "fit": "card",
+        "label": "Michael Faraday, by Richmond",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Faraday made gold you could pour. Michael Faraday worked at the Royal Institution in London. In 1856, he studied how gold behaves in light. His experiments produced a faint ruby colored liquid. It was gold, in pieces far too small to see. They are among the first gold colloids ever made. Shining a beam through the liquid reveals the hidden particles. Faraday read his paper on the work in 1857. A few of his bottles survive at the Royal Institution. So ruby colored gold from 1856 is still around today.",
+    "hashtags": [
+      "#faraday",
+      "#gold",
+      "#science",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.rigb.org/node/3130",
+    "https://unige.ch/sphn/Publications/ArchivesSciences/AdS%202004-2015/AdS%202005%20Vol%2058%20Fasc%202/137-148_58_2.pdf",
+    "https://makingscience.royalsociety.org/items/pt_57_2/paper-experimental-relations-of-gold-and-other-metals-to-light-by-michael-faraday"
+  ],
+  "images": [
+    {
+      "src": "1196-faraday-made-gold-you-could-pour-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Michael_Faraday_sitting.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1196-faraday-made-gold-you-could-pour-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "National Institute of Standards and Technology",
+      "page": "https://commons.wikimedia.org/wiki/File:Nanoparticles_(5940478291).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1196-faraday-made-gold-you-could-pour-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Author William Bates, Illustrator Daniel Maclise",
+      "page": "https://commons.wikimedia.org/wiki/File:Michael_Faraday_-_AUTHOR_OF_CHEMICAL_MANIPULATION.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1196-faraday-made-gold-you-could-pour-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Michael_Faraday_Millikan-Gale-1906.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1196-faraday-made-gold-you-could-pour-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "George Richmond / Michael Faraday",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Michael_Faraday_MET_DP829484.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
