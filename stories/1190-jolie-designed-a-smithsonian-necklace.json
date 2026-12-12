@@ -1,0 +1,191 @@
+{
+  "id": "1190-jolie-designed-a-smithsonian-necklace",
+  "number": 1190,
+  "title": "Jolie designed a Smithsonian necklace",
+  "style": "deco",
+  "topic": "angelina jolie designed citrine necklace smithsonian national gem collection robert procop style of jolie 18 karat gold 64 citrines 177 carat pear drop donated december 2015",
+  "music": "music-1190.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "citrine",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Jolie designed a Smithsonian necklace.",
+    "gold": [
+      "Jolie",
+      "necklace."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Jolie designed a Smithsonian necklace.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Angelina Jolie worked with American jeweler Robert Procop.",
+      "scene": {
+        "kind": "real",
+        "src": "1190-jolie-designed-a-smithsonian-necklace-0.jpg",
+        "fit": "card",
+        "label": "Angelina Jolie, in 2014",
+        "credit": "Photo: Foreign and Commonwealth Office, CC BY 2.0"
+      }
+    },
+    {
+      "text": "It came from her Style of Jolie collection.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Her Style of Jolie line",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "It is 18 karat gold set with 64 citrines.",
+      "say": "It is eighteen karat gold set with sixty four citrines.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "18 karat gold"
+      }
+    },
+    {
+      "text": "A pear shaped citrine hangs below, over 177 carats.",
+      "say": "A pear shaped citrine hangs below, over one hundred seventy seven carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "Over 177 carats",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The curator called it the first citrine jewelry in the collection.",
+      "scene": {
+        "kind": "real",
+        "src": "1190-jolie-designed-a-smithsonian-necklace-1.jpg",
+        "fit": "card",
+        "label": "Visitors in the Hall of Gems",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Jolie gave it to the museum in December 2015.",
+      "say": "Jolie gave it to the museum in December twenty fifteen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "rose",
+        "label": "Given in December 2015",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It went on display the very next day.",
+      "scene": {
+        "kind": "real",
+        "src": "1190-jolie-designed-a-smithsonian-necklace-2.jpg",
+        "fit": "card",
+        "label": "Another Smithsonian necklace",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Proceeds from her jewelry line help build children's schools.",
+      "scene": {
+        "kind": "real",
+        "src": "1190-jolie-designed-a-smithsonian-necklace-3.jpg",
+        "fit": "card",
+        "label": "Jolie, as a UN envoy",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a film star's design sits in the national gem collection.",
+      "scene": {
+        "kind": "real",
+        "src": "1190-jolie-designed-a-smithsonian-necklace-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.05,
+          "k": 1.5
+        },
+        "label": "Jolie, in 2014",
+        "credit": "Photo: Foreign and Commonwealth Office, CC BY 2.0"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Jolie designed a Smithsonian necklace. Angelina Jolie worked with American jeweler Robert Procop. It came from her Style of Jolie collection. It is 18 karat gold set with 64 citrines. A pear shaped citrine hangs below, over 177 carats. The curator called it the first citrine jewelry in the collection. Jolie gave it to the museum in December 2015. It went on display the very next day. Proceeds from her jewelry line help build children's schools. So a film star's design sits in the national gem collection. Photo: Foreign and Commonwealth Office, CC BY 2.0.",
+    "hashtags": [
+      "#angelinajolie",
+      "#citrine",
+      "#smithsonian",
+      "#jewelrystory",
+      "#gems"
+    ]
+  },
+  "sources": [
+    "https://www.si.edu/newsdesk/releases/yellow-citrine-necklace-donated-smithsonian-angelina-jolie-pitt",
+    "https://nationaljeweler.com/articles/8785-smithsonian-gets-its-first-piece-of-citrine-jewelry",
+    "https://naturalhistory.si.edu/explore/collections/geogallery/10026500"
+  ],
+  "images": [
+    {
+      "src": "1190-jolie-designed-a-smithsonian-necklace-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Foreign and Commonwealth Office",
+      "page": "https://commons.wikimedia.org/wiki/File:Angelina_Jolie_2_June_2014_(cropped).jpg",
+      "credit": "Photo: Foreign and Commonwealth Office, CC BY 2.0"
+    },
+    {
+      "src": "1190-jolie-designed-a-smithsonian-necklace-1.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Smithsonian Institution from United States",
+      "page": "https://commons.wikimedia.org/wiki/File:School_Children_Visiting_Hall_of_Gems_&_Minerals_(8723822066).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1190-jolie-designed-a-smithsonian-necklace-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Chip Clark, Smithsonian staff",
+      "page": "https://commons.wikimedia.org/wiki/File:Hall_Sapphire_and_Diamond_Necklace.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1190-jolie-designed-a-smithsonian-necklace-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "U.S. Department of State",
+      "page": "https://commons.wikimedia.org/wiki/File:UNHCR_Special_Envoy_Jolie_Delivers_Virtual_Remarks_at_the_UN-Hosted_High-Level_Yemen_Pledging_Event.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1190-jolie-designed-a-smithsonian-necklace-4.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Foreign and Commonwealth Office",
+      "page": "https://commons.wikimedia.org/wiki/File:Angelina_Jolie_2_June_2014_(cropped).jpg",
+      "credit": "Photo: Foreign and Commonwealth Office, CC BY 2.0"
+    }
+  ]
+}

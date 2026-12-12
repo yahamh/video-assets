@@ -1,0 +1,192 @@
+{
+  "id": "1194-queen-victoria-gave-buffalo-bill-diamonds",
+  "number": 1194,
+  "title": "Queen Victoria gave Buffalo Bill diamonds",
+  "style": "gouache",
+  "topic": "buffalo bill cody wild west england 1892 windsor queen victoria diamonds gold pendant watch fob buffalo bill center of the west wyoming",
+  "music": "music-1194.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "morganite",
+    "cut": "pear",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "Queen Victoria gave Buffalo Bill diamonds.",
+    "gold": [
+      "Victoria",
+      "diamonds."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Queen Victoria gave Buffalo Bill diamonds.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Buffalo Bill's Wild West show toured England in 1892.",
+      "say": "Buffalo Bill's Wild West show toured England in eighteen ninety two.",
+      "scene": {
+        "kind": "real",
+        "src": "1194-queen-victoria-gave-buffalo-bill-diamonds-0.jpg",
+        "fit": "card",
+        "label": "Buffalo Bill Cody, with his rifle",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "On June 25, he performed for Queen Victoria at Windsor.",
+      "say": "On June twenty fifth, he performed for Queen Victoria at Windsor.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "Windsor, June 25, 1892",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The show was staged in Windsor Home Park.",
+      "scene": {
+        "kind": "real",
+        "src": "1194-queen-victoria-gave-buffalo-bill-diamonds-1.jpg",
+        "fit": "card",
+        "label": "Cody on horseback, by Rosa Bonheur",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One magazine that August said she gave Cody and his partners diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Presents of diamonds",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "A gold pendant ringed with diamonds sits in a Wyoming museum.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "In a Wyoming museum",
+        "stones": 9
+      }
+    },
+    {
+      "text": "The museum says Queen Victoria gave it to Buffalo Bill.",
+      "scene": {
+        "kind": "real",
+        "src": "1194-queen-victoria-gave-buffalo-bill-diamonds-2.jpg",
+        "fit": "card",
+        "label": "Buffalo Bill Cody, studio portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its back is engraved with the date of that Windsor show.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Engraved on the back",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The museum calls it a pendant, or a watch fob.",
+      "scene": {
+        "kind": "real",
+        "src": "1194-queen-victoria-gave-buffalo-bill-diamonds-3.jpg",
+        "fit": "card",
+        "label": "Buffalo Bill Cody, around 1909",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a souvenir from a queen is part of his museum's collection.",
+      "scene": {
+        "kind": "real",
+        "src": "1194-queen-victoria-gave-buffalo-bill-diamonds-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.317,
+          "y": 0.133,
+          "k": 2.2
+        },
+        "label": "Rosa Bonheur's Cody, close up",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Queen Victoria gave Buffalo Bill diamonds. Buffalo Bill's Wild West show toured England in 1892. On June 25, he performed for Queen Victoria at Windsor. The show was staged in Windsor Home Park. One magazine that August said she gave Cody and his partners diamonds. A gold pendant ringed with diamonds sits in a Wyoming museum. The museum says Queen Victoria gave it to Buffalo Bill. Its back is engraved with the date of that Windsor show. The museum calls it a pendant, or a watch fob. So a souvenir from a queen is part of his museum's collection.",
+    "hashtags": [
+      "#buffalobill",
+      "#queenvictoria",
+      "#diamonds",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://centerofthewest.org/2015/06/13/treasures-from-our-west-pendant-given-by-queen-victoria-to-buffalo-bill/",
+    "https://codyarchive.org/texts/wfc.nsp12706.html",
+    "https://www.rct.uk/collection/920825",
+    "https://codyarchive.org/texts/wfc.nsp12912.html"
+  ],
+  "images": [
+    {
+      "src": "1194-queen-victoria-gave-buffalo-bill-diamonds-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Union View Co",
+      "page": "https://commons.wikimedia.org/wiki/File:William_F._\"Buffalo_Bill\"_Cody_studio_portrait_in_western_gear,_circa_1875_-_DPLA_-_d7e8d0698a5c6db57cf8e7f38e572748_(page_1).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1194-queen-victoria-gave-buffalo-bill-diamonds-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Rosa Bonheur",
+      "page": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Portrait_de_Col._William_F._Cody.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1194-queen-victoria-gave-buffalo-bill-diamonds-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Moffett, Chicago",
+      "page": "https://commons.wikimedia.org/wiki/File:Cody-Buffalo-Bill-LOC.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1194-queen-victoria-gave-buffalo-bill-diamonds-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Lumiere Studio",
+      "page": "https://commons.wikimedia.org/wiki/File:William_F._\"Buffalo_Bill\"_Cody_studio_portrait,_circa_1909_-_DPLA_-_8c33b9975707d238fe518073862dceb7.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1194-queen-victoria-gave-buffalo-bill-diamonds-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Rosa Bonheur",
+      "page": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Portrait_de_Col._William_F._Cody.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

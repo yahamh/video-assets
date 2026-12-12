@@ -1,0 +1,172 @@
+{
+  "id": "1191-a-scientist-buried-a-diamond-in-radium",
+  "number": 1191,
+  "title": "A scientist buried a diamond in radium",
+  "style": "gouache",
+  "topic": "william crookes radium bromide diamond turned bluish green first irradiation royal society 1904 gia lab note radioactive treated colored diamonds",
+  "music": "music-1191.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A scientist buried a diamond in radium.",
+    "gold": [
+      "diamond",
+      "radium."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A scientist buried a diamond in radium.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The scientist Sir William Crookes did it in the early 1900s.",
+      "say": "The scientist Sir William Crookes did it in the early nineteen hundreds.",
+      "scene": {
+        "kind": "real",
+        "src": "1191-a-scientist-buried-a-diamond-in-radium-0.jpg",
+        "fit": "card",
+        "label": "Sir William Crookes, before 1919",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He packed a clear diamond in radium bromide powder, a radioactive salt.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A clear diamond",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "The radiation slowly changed the color of the stone.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A slow change in color",
+        "stones": 9
+      }
+    },
+    {
+      "text": "After some months, the clear stone had turned bluish green.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "rose",
+        "label": "Turned bluish green"
+      }
+    },
+    {
+      "text": "It was the first known irradiation of a diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "rose",
+        "label": "The first of its kind",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The green color did not fade, even years later.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Green, years later",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "But the stone also stayed radioactive.",
+      "scene": {
+        "kind": "real",
+        "src": "1191-a-scientist-buried-a-diamond-in-radium-1.jpg",
+        "fit": "card",
+        "label": "Crookes, at age 79, in 1911",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So makers today use other methods to color diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Other methods today",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "That one experiment opened the door to treated colored diamonds.",
+      "scene": {
+        "kind": "real",
+        "src": "1191-a-scientist-buried-a-diamond-in-radium-2.jpg",
+        "fit": "card",
+        "label": "Crookes, at age 57, in 1889",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A scientist buried a diamond in radium. The scientist Sir William Crookes did it in the early 1900s. He packed a clear diamond in radium bromide powder, a radioactive salt. The radiation slowly changed the color of the stone. After some months, the clear stone had turned bluish green. It was the first known irradiation of a diamond. The green color did not fade, even years later. But the stone also stayed radioactive. So makers today use other methods to color diamonds. That one experiment opened the door to treated colored diamonds.",
+    "hashtags": [
+      "#crookes",
+      "#diamond",
+      "#science",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.gia.edu/gems-gemology/spring-2013-labnotes-green-radioactive-salt",
+    "https://www.jewellerybusiness.com/features/behind-the-facets-diamond-colour-treatments/",
+    "https://spark.iop.org/gamma-gems",
+    "https://time.com/archive/6659690/science-radium-diamonds/"
+  ],
+  "images": [
+    {
+      "src": "1191-a-scientist-buried-a-diamond-in-radium-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unidentified photographer",
+      "page": "https://commons.wikimedia.org/wiki/File:Sir_William_Crookes.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1191-a-scientist-buried-a-diamond-in-radium-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Fournier d'Albe, E. E. (Edmund Edward), 1868-1933",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_William_Crookes,_O.M.,_age_79_-_DPLA_-_4bca6eeb83ce3d9e20bd328a4e17c39c.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1191-a-scientist-buried-a-diamond-in-radium-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Fournier d'Albe, E. E. (Edmund Edward), 1868-1933",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_William_Crookes,_age_57_-_DPLA_-_5dc8cde7f11861435aa43ad59261313c.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

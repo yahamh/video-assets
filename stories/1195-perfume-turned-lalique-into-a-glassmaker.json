@@ -1,0 +1,200 @@
+{
+  "id": "1195-perfume-turned-lalique-into-a-glassmaker",
+  "number": 1195,
+  "title": "Perfume turned Lalique into a glassmaker",
+  "style": "jewelbox",
+  "topic": "rene lalique jeweler glassmaker francois coty perfume bottles 1908 1910 wellcome houston museum of fine arts ambre antique cyclamen leading perfume bottle maker",
+  "music": "music-1195.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "tanzanite",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Perfume turned Lalique into a glassmaker.",
+    "gold": [
+      "Lalique",
+      "glassmaker."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Perfume turned Lalique into a glassmaker.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "René Lalique was a star Paris jeweler around 1900.",
+      "say": "René Lalique was a star Paris jeweler around nineteen hundred.",
+      "scene": {
+        "kind": "real",
+        "src": "1195-perfume-turned-lalique-into-a-glassmaker-0.jpg",
+        "fit": "card",
+        "label": "A Lalique medal of Sarah Bernhardt",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Perfumer François Coty asked him to bring his talent to perfume.",
+      "scene": {
+        "kind": "real",
+        "src": "1195-perfume-turned-lalique-into-a-glassmaker-1.jpg",
+        "fit": "card",
+        "label": "François Coty, about 1910",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They began working together around 1908.",
+      "say": "They began working together around nineteen oh eight.",
+      "scene": {
+        "kind": "real",
+        "src": "1195-perfume-turned-lalique-into-a-glassmaker-2.jpg",
+        "fit": "card",
+        "label": "A statuette of René Lalique",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Lalique designed richly decorated glass bottles for Coty.",
+      "scene": {
+        "kind": "real",
+        "src": "1195-perfume-turned-lalique-into-a-glassmaker-3.jpg",
+        "fit": "card",
+        "label": "Cyclamen, a Lalique bottle for Coty",
+        "credit": "Photo: veronikab, CC BY 2.5"
+      }
+    },
+    {
+      "text": "Some of his bottles for Coty date from about 1910.",
+      "say": "Some of his bottles for Coty date from about nineteen ten.",
+      "scene": {
+        "kind": "real",
+        "src": "1195-perfume-turned-lalique-into-a-glassmaker-4.jpg",
+        "fit": "card",
+        "label": "A Lalique bottle for Coty, c. 1910",
+        "credit": "Photo: Wellcome Collection, CC BY 4.0"
+      }
+    },
+    {
+      "text": "Museums in Houston and London keep some of them today.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Houston and London"
+      }
+    },
+    {
+      "text": "Lalique became the leading maker of perfume bottles.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Leading bottle maker",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "A jeweler's eye for detail suited tiny glass sculptures.",
+      "scene": {
+        "kind": "real",
+        "src": "1195-perfume-turned-lalique-into-a-glassmaker-5.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.2,
+          "k": 2.0
+        },
+        "label": "The stopper, up close",
+        "credit": "Photo: veronikab, CC BY 2.5"
+      }
+    },
+    {
+      "text": "So a perfumer's request changed a jeweler's whole career.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "He began as a jeweler",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Perfume turned Lalique into a glassmaker. René Lalique was a star Paris jeweler around 1900. Perfumer François Coty asked him to bring his talent to perfume. They began working together around 1908. Lalique designed richly decorated glass bottles for Coty. Some of his bottles for Coty date from about 1910. Museums in Houston and London keep some of them today. Lalique became the leading maker of perfume bottles. A jeweler's eye for detail suited tiny glass sculptures. So a perfumer's request changed a jeweler's whole career. Photo: veronikab, CC BY 2.5. Photo: Wellcome Collection, CC BY 4.0.",
+    "hashtags": [
+      "#lalique",
+      "#coty",
+      "#perfume",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://journalofantiques.com/features/rene-lalique-master-jeweler-turned-glassmaker/",
+    "https://www.irishtimes.com/life-and-style/homes-and-property/interiors/the-man-who-created-the-perfume-bottle-as-we-know-it-1.3145804",
+    "https://wellcomecollection.org/works/wrkv6ra7",
+    "https://emuseum.mfah.org/objects/61372/ambre-antique",
+    "https://www.musee-lalique.com/en/?p=1585"
+  ],
+  "images": [
+    {
+      "src": "1195-perfume-turned-lalique-into-a-glassmaker-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Lalique, René (Ay, 06–04–1860 - Paris, 05–05–1945), bijoutier - Joaillier",
+      "page": "https://commons.wikimedia.org/wiki/File:Sarah_Bernhardt,_ODUT1907.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1195-perfume-turned-lalique-into-a-glassmaker-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "André Taponier",
+      "page": "https://commons.wikimedia.org/wiki/File:François_Coty.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1195-perfume-turned-lalique-into-a-glassmaker-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rivière, Théodore Louis Auguste (Toulouse, 13–09–1857 - Paris, 08–11–1912), sculpteur",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_de_René_Lalique_(1860-1945),_maître_verrier_et_bijoutier,_S1735.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1195-perfume-turned-lalique-into-a-glassmaker-3.jpg",
+      "license": "CC BY 2.5",
+      "cls": "by",
+      "artist": "veronikab",
+      "page": "https://commons.wikimedia.org/wiki/File:WLA_vanda_Scent_bottle_Cyclamen.jpg",
+      "credit": "Photo: veronikab, CC BY 2.5"
+    },
+    {
+      "src": "1195-perfume-turned-lalique-into-a-glassmaker-4.jpg",
+      "license": "CC BY 4.0",
+      "cls": "by",
+      "artist": "Wellcome Collection",
+      "page": "https://commons.wikimedia.org/wiki/File:Perfume_bottle,_Lalique,_c._1910_Wellcome_L0008607.jpg",
+      "credit": "Photo: Wellcome Collection, CC BY 4.0"
+    },
+    {
+      "src": "1195-perfume-turned-lalique-into-a-glassmaker-5.jpg",
+      "license": "CC BY 2.5",
+      "cls": "by",
+      "artist": "veronikab",
+      "page": "https://commons.wikimedia.org/wiki/File:WLA_vanda_Scent_bottle_Cyclamen.jpg",
+      "credit": "Photo: veronikab, CC BY 2.5"
+    }
+  ]
+}

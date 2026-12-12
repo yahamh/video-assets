@@ -1,0 +1,189 @@
+{
+  "id": "1187-conan-doyle-gave-away-a-gold-statue",
+  "number": 1187,
+  "title": "Conan Doyle gave away a gold statue",
+  "style": "deco",
+  "topic": "arthur conan doyle sherlock holmes judged first bodybuilding contest eugen sandow great competition royal albert hall 1901 gold statuette sir charles lawes william murray guinness world records",
+  "music": "music-1187.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "topaz",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Conan Doyle gave away a gold statue.",
+    "gold": [
+      "Doyle",
+      "statue."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Conan Doyle gave away a gold statue.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The Sherlock Holmes author judged a bodybuilding contest in 1901.",
+      "say": "The Sherlock Holmes author judged a bodybuilding contest in nineteen oh one.",
+      "scene": {
+        "kind": "real",
+        "src": "1187-conan-doyle-gave-away-a-gold-statue-0.jpg",
+        "fit": "card",
+        "label": "Arthur Conan Doyle, around 1900",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was held at London's Royal Albert Hall.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Royal Albert Hall",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Strongman Eugen Sandow ran it, and sat on the panel too.",
+      "scene": {
+        "kind": "real",
+        "src": "1187-conan-doyle-gave-away-a-gold-statue-1.jpg",
+        "fit": "card",
+        "label": "Eugen Sandow, strongman",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The third judge was sculptor and athlete Sir Charles Lawes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "Sculptor Charles Lawes"
+      }
+    },
+    {
+      "text": "The top prize was a gold statuette of Sandow himself.",
+      "scene": {
+        "kind": "real",
+        "src": "1187-conan-doyle-gave-away-a-gold-statue-2.jpg",
+        "fit": "card",
+        "label": "Sandow, around 1895",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Silver and bronze models of Sandow went to runners-up.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Silver and bronze",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The judges narrowed the men down to three.",
+      "scene": {
+        "kind": "real",
+        "src": "1187-conan-doyle-gave-away-a-gold-statue-3.jpg",
+        "fit": "card",
+        "label": "A Sandow show poster, 1894",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "William Murray won the gold statue that day.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "William Murray, winner"
+      }
+    },
+    {
+      "text": "Guinness World Records calls it the first bodybuilding contest.",
+      "scene": {
+        "kind": "real",
+        "src": "1187-conan-doyle-gave-away-a-gold-statue-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.0,
+          "k": 1.8
+        },
+        "label": "Sandow's name, on a poster",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Conan Doyle gave away a gold statue. The Sherlock Holmes author judged a bodybuilding contest in 1901. It was held at London's Royal Albert Hall. Strongman Eugen Sandow ran it, and sat on the panel too. The third judge was sculptor and athlete Sir Charles Lawes. The top prize was a gold statuette of Sandow himself. Silver and bronze models of Sandow went to runners-up. The judges narrowed the men down to three. William Murray won the gold statue that day. Guinness World Records calls it the first bodybuilding contest.",
+    "hashtags": [
+      "#conandoyle",
+      "#sandow",
+      "#gold",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.guinnessworldrecords.com/world-records/764545-first-bodybuilding-contest",
+    "https://www.arthur-conan-doyle.com/wiki/Sandow_Great_Competition_and_Physical_Culture_Display",
+    "https://conandoyleestate.com/news/conan-doyle-hosts-worlds-first-bodybuilding-contest-at-royal-albert-hall",
+    "https://www.mentalfloss.com/article/63418/when-arthur-conan-doyle-judged-bodybuilding-contest"
+  ],
+  "images": [
+    {
+      "src": "1187-conan-doyle-gave-away-a-gold-statue-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bain News Service, publisher",
+      "page": "https://commons.wikimedia.org/wiki/File:ConanDoyle1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1187-conan-doyle-gave-away-a-gold-statue-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Benjamin J. Falk (1853-1925)",
+      "page": "https://commons.wikimedia.org/wiki/File:Falk,_Benjamin_J._(1853-1925)_-_Eugen_Sandow_(1867-1925).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1187-conan-doyle-gave-away-a-gold-statue-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+      "page": "https://commons.wikimedia.org/wiki/File:Eugen_Sandow,_1867-1925_LCCN2002697564.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1187-conan-doyle-gave-away-a-gold-statue-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Adam Cuerden",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Sandow_Trocadero_Vaudevilles,_Sandow_lifting_the_human_dumbell,_1894.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1187-conan-doyle-gave-away-a-gold-statue-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Adam Cuerden",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Sandow_Trocadero_Vaudevilles,_Sandow_lifting_the_human_dumbell,_1894.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

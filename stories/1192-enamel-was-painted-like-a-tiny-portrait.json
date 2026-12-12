@@ -1,0 +1,206 @@
+{
+  "id": "1192-enamel-was-painted-like-a-tiny-portrait",
+  "number": 1192,
+  "title": "Enamel was painted like a tiny portrait",
+  "style": "jewelbox",
+  "topic": "painted enamel miniature portrait gold watch cases pendants jean toutin chateaudun blois 1630 jean petitot louis xiv diamond portrait pendants ambassadors gifts walters met",
+  "music": "music-1192.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Enamel was painted like a tiny portrait.",
+    "gold": [
+      "Enamel",
+      "portrait."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Enamel was painted like a tiny portrait.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Around 1630, French makers found a new way to use enamel.",
+      "say": "Around sixteen thirty, French makers found a new way to use enamel.",
+      "scene": {
+        "kind": "real",
+        "src": "1192-enamel-was-painted-like-a-tiny-portrait-0.jpg",
+        "fit": "card",
+        "label": "A painted enamel portrait, Walters",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They painted colors on a smooth white enamel ground.",
+      "scene": {
+        "kind": "real",
+        "src": "1192-enamel-was-painted-like-a-tiny-portrait-1.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.05,
+          "k": 1.8
+        },
+        "label": "Painted enamel, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The result looked like a miniature painting on gold.",
+      "scene": {
+        "kind": "real",
+        "src": "1192-enamel-was-painted-like-a-tiny-portrait-2.jpg",
+        "fit": "card",
+        "label": "Enamel, framed in gold",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Jean Toutin of Chateaudun is generally credited with the idea.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Toutin of Chateaudun",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Blois became a center for painted enamel on watches and jewelry.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Blois, a center",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Jean Petitot painted enamel portraits of Louis XIV.",
+      "say": "Jean Petitot painted enamel portraits of Louis the Fourteenth.",
+      "scene": {
+        "kind": "real",
+        "src": "1192-enamel-was-painted-like-a-tiny-portrait-3.jpg",
+        "fit": "card",
+        "label": "Louis XIV, by Jean Petitot",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The king gave diamond set portrait pendants to departing ambassadors.",
+      "scene": {
+        "kind": "real",
+        "src": "1192-enamel-was-painted-like-a-tiny-portrait-4.jpg",
+        "fit": "card",
+        "label": "Another Petitot portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Only three of those jeweled portrait pendants are known to survive.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Only three survive",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Museums like the Walters show the painted enamel up close.",
+      "scene": {
+        "kind": "real",
+        "src": "1192-enamel-was-painted-like-a-tiny-portrait-5.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.2,
+          "k": 2.0
+        },
+        "label": "Painted enamel, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Enamel was painted like a tiny portrait. Around 1630, French makers found a new way to use enamel. They painted colors on a smooth white enamel ground. The result looked like a miniature painting on gold. Jean Toutin of Chateaudun is generally credited with the idea. Blois became a center for painted enamel on watches and jewelry. Jean Petitot painted enamel portraits of Louis XIV. The king gave diamond set portrait pendants to departing ambassadors. Only three of those jeweled portrait pendants are known to survive. Museums like the Walters show the painted enamel up close.",
+    "hashtags": [
+      "#enamel",
+      "#petitot",
+      "#louisxiv",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://www.metmuseum.org/essays/seventeenth-century-european-watches",
+    "https://www.vam.ac.uk/articles/huguenot-enamellers",
+    "https://art.thewalters.org/object/58.190/",
+    "https://www.clevelandart.org/art/1940.1216",
+    "https://www.gazette-drouot.com/en/article/miniature-enamel-painting-in-the-17th-century/44263"
+  ],
+  "images": [
+    {
+      "src": "1192-enamel-was-painted-like-a-tiny-portrait-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jean Petitot",
+      "page": "https://commons.wikimedia.org/wiki/File:Jean_Petitot_-_Portrait_of_a_Lady_-_Walters_38235.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1192-enamel-was-painted-like-a-tiny-portrait-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jean Petitot",
+      "page": "https://commons.wikimedia.org/wiki/File:Jean_Petitot_-_Portrait_of_a_lady_identified_as_Madame_de_Montespan.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1192-enamel-was-painted-like-a-tiny-portrait-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Attributed to Jean Petitot",
+      "page": "https://commons.wikimedia.org/wiki/File:Attributed_to_Jean_Petitot_-_Portrait_d’Anne_de_Rohan_Chabot,_Princesse_de_Soubise.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1192-enamel-was-painted-like-a-tiny-portrait-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Jean Petitot",
+      "page": "https://commons.wikimedia.org/wiki/File:Lodewijk_XIV_(1638-1715),_koning_van_Frankrijk,_SK-A-4354.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1192-enamel-was-painted-like-a-tiny-portrait-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jean Petitot",
+      "page": "https://commons.wikimedia.org/wiki/File:Petitot_-_So-caled_portrait_of_Louis_Joseph_de_Lorraine,_Duc_de_Guise_and_Prince_de_Joinville_-_VAM.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1192-enamel-was-painted-like-a-tiny-portrait-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Manner of Jean Petitot",
+      "page": "https://commons.wikimedia.org/wiki/File:Style_of_Petitot_-_Portrait_of_a_Lady,_possibly_Charlotte_Marie_de_Lorraine_-_Royal_Collection.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

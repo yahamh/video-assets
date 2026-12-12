@@ -1,0 +1,200 @@
+{
+  "id": "1189-real-lizards-became-a-silver-sculpture",
+  "number": 1189,
+  "title": "Real lizards became a silver sculpture",
+  "style": "jewelbox",
+  "topic": "wenzel jamnitzer nuremberg goldsmith silver table centerpiece rijksmuseum life casts real animals plants molds cleveland mortar met wunderkammer",
+  "music": "music-1189.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "aquamarine",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Real lizards became a silver sculpture.",
+    "gold": [
+      "lizards",
+      "silver"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Real lizards became a silver sculpture.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Wenzel Jamnitzer of Nuremberg was the most famous goldsmith of his day.",
+      "scene": {
+        "kind": "real",
+        "src": "1189-real-lizards-became-a-silver-sculpture-0.jpg",
+        "fit": "card",
+        "label": "Wenzel Jamnitzer, about 1562",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Around 1550, he finished a silver table centerpiece.",
+      "say": "Around fifteen fifty, he finished a silver table centerpiece.",
+      "scene": {
+        "kind": "real",
+        "src": "1189-real-lizards-became-a-silver-sculpture-1.jpg",
+        "fit": "card",
+        "label": "The case for his centerpiece, 1549",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its small animals and plants were cast from real ones.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Cast from life",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Molds were taken from creatures found outdoors.",
+      "scene": {
+        "kind": "real",
+        "src": "1189-real-lizards-became-a-silver-sculpture-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 1.0,
+          "y": 0.675,
+          "k": 1.4
+        },
+        "label": "Jamnitzer drawing, by Jost Amman",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The casts copied tiny scales and delicate petals.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Tiny scales and petals",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Cleveland's museum has a mortar from his workshop with cast reptiles.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "A mortar in Cleveland",
+        "stones": 9
+      }
+    },
+    {
+      "text": "The Met says much of his fame rested on life casts.",
+      "scene": {
+        "kind": "real",
+        "src": "1189-real-lizards-became-a-silver-sculpture-3.jpg",
+        "fit": "card",
+        "label": "A Jamnitzer silver plate, in Padua",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Some of those casts are still admired in museums today.",
+      "scene": {
+        "kind": "real",
+        "src": "1189-real-lizards-became-a-silver-sculpture-4.jpg",
+        "fit": "card",
+        "label": "A Jamnitzer design, in Washington",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A real lizard once became a goldsmith's model.",
+      "scene": {
+        "kind": "real",
+        "src": "1189-real-lizards-became-a-silver-sculpture-5.jpg",
+        "fit": "card",
+        "label": "A cup design by Jamnitzer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Real lizards became a silver sculpture. Wenzel Jamnitzer of Nuremberg was the most famous goldsmith of his day. Around 1550, he finished a silver table centerpiece. Its small animals and plants were cast from real ones. Molds were taken from creatures found outdoors. The casts copied tiny scales and delicate petals. Cleveland's museum has a mortar from his workshop with cast reptiles. The Met says much of his fame rested on life casts. Some of those casts are still admired in museums today. A real lizard once became a goldsmith's model.",
+    "hashtags": [
+      "#jamnitzer",
+      "#goldsmith",
+      "#renaissance",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://www.rijksmuseum.nl/en/collection/BK-17040-A",
+    "https://www.clevelandart.org/art/1951.444",
+    "https://www.metmuseum.org/art/collection/search/193593",
+    "https://daily.jstor.org/how-renaissance-artisans-turned-live-animals-into-silver",
+    "https://www.cabinet.ox.ac.uk/node/4065"
+  ],
+  "images": [
+    {
+      "src": "1189-real-lizards-became-a-silver-sculpture-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Nicolas Neufchatel",
+      "page": "https://commons.wikimedia.org/wiki/File:Wenzel_Jamnitzer-ca1562.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1189-real-lizards-became-a-silver-sculpture-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rijksmuseum",
+      "page": "https://commons.wikimedia.org/wiki/File:Foedraal_van_het_tafelstuk_van_Wenzel_Jamnitzer,_BK-17040-B.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1189-real-lizards-became-a-silver-sculpture-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Jost Amman",
+      "page": "https://commons.wikimedia.org/wiki/File:Wenzel_Jamnitzer_MET_DP816681.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1189-real-lizards-became-a-silver-sculpture-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "User:Archaeodontosaurus",
+      "page": "https://commons.wikimedia.org/wiki/File:(Padova)_Piatto_(Argento,_oro)_di_Wenzel_Jamnitzer.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1189-real-lizards-became-a-silver-sculpture-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Wenzel Jamnitzer I",
+      "page": "https://commons.wikimedia.org/wiki/File:Wenzel_Jamnitzer_I,_Jar_with_Neptune,_NGA_30265.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1189-real-lizards-became-a-silver-sculpture-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Wenzel Jamnitzer I",
+      "page": "https://commons.wikimedia.org/wiki/File:Wenzel_Jamnitzer_I,_Cup,_NGA_30264.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
