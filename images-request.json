@@ -1,62 +1,115 @@
 {
  "queries": [
   {
-   "key": "r103-music",
+   "key": "r103-neuber",
    "commons": [
-    "Cylinder musical boxes",
-    "Musical box Sainte-Croix Switzerland",
-    "Musical box comb cylinder mechanism",
-    "Swiss musical pendant watch Geneva",
-    "musical automaton jewelry Geneva 1800"
+    "Johann Christian Neuber snuffbox",
+    "Neuber hardstone box Saxony",
+    "Neuber Rijksmuseum BK-1965-26",
+    "Neuber snuff box Cleveland Museum of Art",
+    "Dresden 18th century view Bellotto",
+    "Saxon agate jasper hardstone"
    ],
    "met": [
-    "music box",
-    "musical watch",
-    "musical pendant",
-    "music box Swiss Geneva"
-   ],
-   "files": [
-    "File:Junod Ballerina Cylinder Music Box, Sainte Croix, Switzerland, 1885-1890 - Nethercutt Collection - Los Angeles, CA - DSC02379.jpg",
-    "File:Harp Harmonique Piccolo Cylinder Music Box, Troll & Baker Co., Geneva, Switzerland, c. 1886-1888 - Franklin Institute - DSC06642.JPG"
+    "Neuber snuffbox",
+    "Neuber box",
+    "snuffbox hardstone Saxon"
    ],
    "max": 16
   },
   {
-   "key": "r103-roebling",
+   "key": "r103-keys",
    "commons": [
-    "Washington Roebling portrait",
-    "Washington Augustus Roebling",
-    "Brooklyn Bridge 1883 print opening",
-    "Currier and Ives Brooklyn Bridge",
-    "Roebling Opal Smithsonian",
-    "Roeblingite mineral",
-    "Frank Leslie's Brooklyn Bridge 1883"
+    "Phi Beta Kappa key",
+    "Phi Beta Kappa key pin",
+    "Tau Beta Pi Bent",
+    "Raleigh Tavern Williamsburg",
+    "Lehigh University Packer Memorial Church 1896",
+    "Linderman Library Lehigh",
+    "clock key winding key"
+   ],
+   "met": [
+    "Watch and key",
+    "watch key"
    ],
    "files": [
-    "File:WashingtonAugustusRoebling.jpg",
-    "File:Currier and Ives Brooklyn Bridge2.jpg"
+    "File:Phi Beta Kappa Key.JPG",
+    "File:Phi Beta Kappa key pin.jpg",
+    "File:TBP Bent MST.jpg",
+    "File:Williamsburg - Raleigh Tavern.jpg",
+    "File:Packer Memorial Church 1896.jpg",
+    "File:Linderman Library 1896.jpg"
+   ],
+   "max": 16
+  },
+  {
+   "key": "r103-cuthbert",
+   "commons": [
+    "Crinoid beads",
+    "St Cuthbert's beads crinoid",
+    "Crinoid stem fossil columnals",
+    "Cuthbert of Lindisfarne",
+    "Lindisfarne Holy Island",
+    "Marmion Walter Scott 1808",
+    "crinoid fossil rosary"
    ],
    "max": 14
   },
   {
-   "key": "r103-wang",
+   "key": "r103-lei",
    "commons": [
-    "Wang Ximeng A Thousand Li of Rivers and Mountains",
-    "Thousand Li of Rivers and Mountains section Palace Museum",
-    "azurite specimen",
-    "malachite specimen",
-    "azurite malachite pigment mineral"
+    "Hawaiin Lei Flower Woman 1899",
+    "Lei Hawaii flower garland historical",
+    "Honolulu 1920s street",
+    "Lei seller Honolulu",
+    "Haku lei",
+    "Don Blanding"
+   ],
+   "files": [
+    "File:Hawaiin \"Lei\" Flower Woman (1899).jpg"
    ],
    "max": 14
   },
   {
-   "key": "r103-roosevelt",
+   "key": "r103-egyptblue",
    "commons": [
-    "Theodore Roosevelt portrait 1904",
-    "Theodore Roosevelt official portrait",
-    "Theodore Roosevelt president 1906 photograph"
+    "Egyptian blue pigment",
+    "Egyptian blue artifact",
+    "Egyptian faience blue beads",
+    "Vitruvius De architectura",
+    "Pozzuoli Roman harbor",
+    "Humphry Davy portrait"
    ],
-   "max": 8
+   "met": [
+    "Egyptian blue",
+    "faience blue beads",
+    "Egyptian faience necklace"
+   ],
+   "files": [
+    "File:Egyptian blue.jpg"
+   ],
+   "max": 16
+  },
+  {
+   "key": "r103-swan",
+   "commons": [
+    "Silver Swan automaton Bowes Museum",
+    "James Cox automaton",
+    "Mark Twain 1867 portrait",
+    "Exposition universelle 1867 Paris",
+    "The Innocents Abroad 1869 Mark Twain",
+    "Cox's Museum Spring Gardens"
+   ],
+   "met": [
+    "James Cox automaton",
+    "James Cox jewel cabinet",
+    "James Cox watch"
+   ],
+   "files": [
+    "File:Mark Twain by Abdullah Fr\u00e8res, 1867.jpg",
+    "File:Palais du Champ-de-Mars, Exposition universelle de 1867.jpg"
+   ],
+   "max": 16
   }
  ]
 }
