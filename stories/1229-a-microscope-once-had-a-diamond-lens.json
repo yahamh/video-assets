@@ -1,0 +1,187 @@
+{
+  "id": "1229-a-microscope-once-had-a-diamond-lens",
+  "number": 1229,
+  "title": "A microscope once had a diamond lens",
+  "style": "deco",
+  "topic": "diamond microscope lens david brewster 1813 andrew pritchard 1824 doctor goring jewel microscope plano convex diamond lenses flawed stones william wollaston glass doublet",
+  "music": "music-1229.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A microscope once had a diamond lens.",
+    "gold": [
+      "microscope",
+      "lens."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A microscope once had a diamond lens.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Early lenses were glass, and they smeared colors at the edges.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Gems, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Around 1813, David Brewster said a gem would work better.",
+      "say": "Around eighteen thirteen, David Brewster said a gem would work better.",
+      "scene": {
+        "kind": "real",
+        "src": "1229-a-microscope-once-had-a-diamond-lens-0.jpg",
+        "fit": "card",
+        "label": "David Brewster, painted",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A diamond bends light far more than glass does.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A gem, a stand-in"
+      }
+    },
+    {
+      "text": "In 1824, Doctor Goring asked Andrew Pritchard to try one.",
+      "say": "In eighteen twenty four, Doctor Goring asked Andrew Pritchard to try one.",
+      "scene": {
+        "kind": "real",
+        "src": "1229-a-microscope-once-had-a-diamond-lens-1.jpg",
+        "fit": "card",
+        "label": "A sketch of Brewster",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Pritchard, a London optician, cut two tiny diamond lenses.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A cut gem, stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Natural diamonds had flaws, so good lens stones were hard to find.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "His 1832 book showed his jewel microscope in engraved plates.",
+      "say": "His eighteen thirty two book showed his jewel microscope in engraved plates.",
+      "scene": {
+        "kind": "real",
+        "src": "1229-a-microscope-once-had-a-diamond-lens-2.jpg",
+        "fit": "card",
+        "label": "David Brewster, photographed",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Soon William Wollaston's glass doublet beat the gem lenses.",
+      "scene": {
+        "kind": "real",
+        "src": "1229-a-microscope-once-had-a-diamond-lens-3.jpg",
+        "fit": "card",
+        "label": "William Wollaston, engraved",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Glass won, and the diamond lens faded away.",
+      "scene": {
+        "kind": "real",
+        "src": "1229-a-microscope-once-had-a-diamond-lens-4.jpg",
+        "fit": "card",
+        "label": "Wollaston, another portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A microscope once had a diamond lens. Early lenses were glass, and they smeared colors at the edges. Around 1813, David Brewster said a gem would work better. A diamond bends light far more than glass does. In 1824, Doctor Goring asked Andrew Pritchard to try one. Pritchard, a London optician, cut two tiny diamond lenses. Natural diamonds had flaws, so good lens stones were hard to find. His 1832 book showed his jewel microscope in engraved plates. Soon William Wollaston's glass doublet beat the gem lenses. Glass won, and the diamond lens faded away.",
+    "hashtags": [
+      "#microscope",
+      "#diamond",
+      "#optics",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.whipplelib.hps.cam.ac.uk/special/exhibitions-and-displays/exhibitions-archive/19th-century-natural-history",
+    "https://www.gutenberg.org/files/61233/61233-h/61233-h.htm",
+    "https://archive.org/details/microscopiccabin00prit"
+  ],
+  "images": [
+    {
+      "src": "1229-a-microscope-once-had-a-diamond-lens-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Watson Gordon",
+      "page": "https://commons.wikimedia.org/wiki/File:Sir_David_Brewster_by_Sir_John_Watson-Gordon.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1229-a-microscope-once-had-a-diamond-lens-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Author William Bates Illustrator Daniel Maclise",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Maclise_Portrait-Gallery-_Sir_David_Brewster.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1229-a-microscope-once-had-a-diamond-lens-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "David Octavius Hill Hill Adamson Robert Adamson Sir David Brewster",
+      "page": "https://commons.wikimedia.org/wiki/File:Sir_David_Brewster_(IA_mma_sir_david_brewster_282012).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1229-a-microscope-once-had-a-diamond-lens-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Engraved by J. Thomson, scanned by Clare83",
+      "page": "https://commons.wikimedia.org/wiki/File:William_Hyde_Wollaston,_portrait_(jpeg).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1229-a-microscope-once-had-a-diamond-lens-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Skelton, William, 1763-1848",
+      "page": "https://commons.wikimedia.org/wiki/File:William_Hyde_Wollaston_-_DPLA_-_bac483590597ebbff5f760ede7e81f35.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

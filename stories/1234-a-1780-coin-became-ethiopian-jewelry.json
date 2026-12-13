@@ -1,0 +1,202 @@
+{
+  "id": "1234-a-1780-coin-became-ethiopian-jewelry",
+  "number": 1234,
+  "title": "A 1780 coin became Ethiopian jewelry",
+  "style": "jewelbox",
+  "topic": "maria theresa thaler 1780 silver coin ethiopia silversmiths melted coins into jewelry neck crosses necklaces edge lettering forgery cleveland museum of art met smithsonian british museum aramco world",
+  "music": "music-1234.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "aquamarine",
+    "cut": "pear",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A 1780 coin became Ethiopian jewelry.",
+    "gold": [
+      "1780",
+      "coin"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A 1780 coin became Ethiopian jewelry.",
+      "say": "A seventeen eighty coin became Ethiopian jewelry.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Austria kept stamping that year on one silver coin.",
+      "scene": {
+        "kind": "real",
+        "src": "1234-a-1780-coin-became-ethiopian-jewelry-0.jpg",
+        "fit": "card",
+        "label": "A Maria Theresa thaler, 1780",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It shows Empress Maria Theresa, so it is called a thaler.",
+      "scene": {
+        "kind": "real",
+        "src": "1234-a-1780-coin-became-ethiopian-jewelry-1.jpg",
+        "fit": "card",
+        "label": "Empress Maria Theresa, painted",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its silver was reliable, and its edge lettering made forgery hard.",
+      "scene": {
+        "kind": "real",
+        "src": "1234-a-1780-coin-became-ethiopian-jewelry-2.jpg",
+        "fit": "card",
+        "label": "A thaler's eagle side, the Met",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Traders trusted it across Africa and Arabia.",
+      "scene": {
+        "kind": "real",
+        "src": "1234-a-1780-coin-became-ethiopian-jewelry-3.jpg",
+        "fit": "card",
+        "label": "A thaler, another view",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In Ethiopia, silversmiths often melted thalers into jewelry.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "They made neck crosses and necklaces from the coin silver.",
+      "scene": {
+        "kind": "real",
+        "src": "1234-a-1780-coin-became-ethiopian-jewelry-4.jpg",
+        "fit": "card",
+        "label": "A necklace, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Cleveland keeps a late 1800s necklace of box shaped amulets.",
+      "say": "Cleveland keeps a late eighteen hundreds necklace of box shaped amulets.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "A jewel, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The Met holds a thaler dated 1780.",
+      "say": "The Met holds a thaler dated seventeen eighty.",
+      "scene": {
+        "kind": "real",
+        "src": "1234-a-1780-coin-became-ethiopian-jewelry-5.jpg",
+        "fit": "card",
+        "label": "A thaler dated 1780, the Met",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So one coin kept its date, and its silver became jewelry.",
+      "scene": {
+        "kind": "real",
+        "src": "1234-a-1780-coin-became-ethiopian-jewelry-6.jpg",
+        "fit": "card",
+        "label": "Maria Theresa, a Met medal",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A 1780 coin became Ethiopian jewelry. Austria kept stamping that year on one silver coin. It shows Empress Maria Theresa, so it is called a thaler. Its silver was reliable, and its edge lettering made forgery hard. Traders trusted it across Africa and Arabia. In Ethiopia, silversmiths often melted thalers into jewelry. They made neck crosses and necklaces from the coin silver. Cleveland keeps a late 1800s necklace of box shaped amulets. The Met holds a thaler dated 1780. So one coin kept its date, and its silver became jewelry.",
+    "hashtags": [
+      "#thaler",
+      "#silver",
+      "#ethiopia",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://clevelandart.org/art/2025.152",
+    "https://www.si.edu/object/coin:nmafa_89-4-2",
+    "https://archive.aramcoworld.com/issue/200301/tales.of.a.thaler.htm",
+    "https://www.metmuseum.org/art/collection/search/237844"
+  ],
+  "images": [
+    {
+      "src": "1234-a-1780-coin-became-ethiopian-jewelry-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Windrain",
+      "page": "https://commons.wikimedia.org/wiki/File:1_thaler_of_Austria_Maria_Theresia_-_1780MS.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1234-a-1780-coin-became-ethiopian-jewelry-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Matthias de Visch / After Martin van Meytens",
+      "page": "https://commons.wikimedia.org/wiki/File:Empress_Maria-Theresia_De_Visch.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1234-a-1780-coin-became-ethiopian-jewelry-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Creator:Günzburg Mint",
+      "page": "https://commons.wikimedia.org/wiki/File:Thaler_of_Empress_Maria_Theresa_MET_SF2010_266_img2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1234-a-1780-coin-became-ethiopian-jewelry-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Hannes Grobe",
+      "page": "https://commons.wikimedia.org/wiki/File:Maria-Theresien-Taler-A_hg.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1234-a-1780-coin-became-ethiopian-jewelry-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Jeremyida002",
+      "page": "https://commons.wikimedia.org/wiki/File:A_traditional_Bead_2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1234-a-1780-coin-became-ethiopian-jewelry-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Creator:Günzburg Mint",
+      "page": "https://commons.wikimedia.org/wiki/File:Thaler_of_Empress_Maria_Theresa_MET_SF2010_266_img1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1234-a-1780-coin-became-ethiopian-jewelry-6.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Giovanni Battista Nini",
+      "page": "https://commons.wikimedia.org/wiki/File:Empress_Maria_Theresa_(1717–1780)_MET_154395.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

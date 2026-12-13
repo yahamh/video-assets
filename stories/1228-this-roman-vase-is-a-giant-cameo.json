@@ -1,0 +1,215 @@
+{
+  "id": "1228-this-roman-vase-is-a-giant-cameo",
+  "number": 1228,
+  "title": "This Roman vase is a giant cameo",
+  "style": "jewelbox",
+  "topic": "portland vase roman cameo glass dark blue white glass british museum duchess of portland josiah wedgwood 1786 jasperware copies 1790 john northwood glass copy 1876 revived cameo glass",
+  "music": "music-1228.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "sapphire",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "This Roman vase is a giant cameo.",
+    "gold": [
+      "giant",
+      "cameo."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This Roman vase is a giant cameo.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Makers layered white glass over deep blue glass.",
+      "scene": {
+        "kind": "real",
+        "src": "1228-this-roman-vase-is-a-giant-cameo-0.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.0,
+          "k": 1.7
+        },
+        "label": "The vase's white glass figures",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Carvers then cut the white away, leaving figures on blue.",
+      "scene": {
+        "kind": "real",
+        "src": "1228-this-roman-vase-is-a-giant-cameo-1.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.0,
+          "y": 0.2,
+          "k": 3.0
+        },
+        "label": "A face cut from white glass",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A gem cameo is carved in much the same way.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Cameos in jewelry",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "This one is about two thousand years old.",
+      "scene": {
+        "kind": "real",
+        "src": "1228-this-roman-vase-is-a-giant-cameo-2.jpg",
+        "fit": "card",
+        "label": "The vase, an 1832 engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It sits in the British Museum, named for a duchess of Portland.",
+      "scene": {
+        "kind": "real",
+        "src": "1228-this-roman-vase-is-a-giant-cameo-3.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.175,
+          "y": 0.0,
+          "k": 2.6
+        },
+        "label": "The vase, British Museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1786, Josiah Wedgwood borrowed it to copy in clay.",
+      "say": "In seventeen eighty six, Josiah Wedgwood borrowed it to copy in clay.",
+      "scene": {
+        "kind": "real",
+        "src": "1228-this-roman-vase-is-a-giant-cameo-4.jpg",
+        "fit": "card",
+        "label": "A Wedgwood copy, the Met",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His dark clay copies with white figures were ready by 1790.",
+      "say": "His dark clay copies with white figures were ready by seventeen ninety.",
+      "scene": {
+        "kind": "real",
+        "src": "1228-this-roman-vase-is-a-giant-cameo-5.jpg",
+        "fit": "card",
+        "label": "A Wedgwood copy, about 1795",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "By 1876, John Northwood had carved a glass copy.",
+      "say": "By eighteen seventy six, John Northwood had carved a glass copy.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "Carving, a stand-in"
+      }
+    },
+    {
+      "text": "Copies like these helped revive cameo glass in England.",
+      "scene": {
+        "kind": "real",
+        "src": "1228-this-roman-vase-is-a-giant-cameo-6.jpg",
+        "fit": "card",
+        "label": "A blue copy, about 1880",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This Roman vase is a giant cameo. Makers layered white glass over deep blue glass. Carvers then cut the white away, leaving figures on blue. A gem cameo is carved in much the same way. This one is about two thousand years old. It sits in the British Museum, named for a duchess of Portland. In 1786, Josiah Wedgwood borrowed it to copy in clay. His dark clay copies with white figures were ready by 1790. By 1876, John Northwood had carved a glass copy. Copies like these helped revive cameo glass in England.",
+    "hashtags": [
+      "#portlandvase",
+      "#cameo",
+      "#romanglass",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.britishmuseum.org/collection/object/G_1945-0927-1",
+    "https://www.vam.ac.uk/articles/josiah-wedgwoods-portland-vase",
+    "https://www.metmuseum.org/essays/roman-cameo-glass",
+    "https://www.fitzmuseum.cam.ac.uk/explore-our-collection/highlights/C201984"
+  ],
+  "images": [
+    {
+      "src": "1228-this-roman-vase-is-a-giant-cameo-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown artist Unknown artist",
+      "page": "https://commons.wikimedia.org/wiki/File:Portland_Vase_BM_Gem4036_n6.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1228-this-roman-vase-is-a-giant-cameo-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown artist Unknown artist",
+      "page": "https://commons.wikimedia.org/wiki/File:Portland_Vase_BM_Gem4036_n3.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1228-this-roman-vase-is-a-giant-cameo-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Penny_Magazine_1832_249_Barberini_Vase.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1228-this-roman-vase-is-a-giant-cameo-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown artist Unknown artist",
+      "page": "https://commons.wikimedia.org/wiki/File:Portland_Vase_BM_Gem4036_n6.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1228-this-roman-vase-is-a-giant-cameo-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Wedgwood",
+      "page": "https://commons.wikimedia.org/wiki/File:Portland_vase_MET_DP104584.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1228-this-roman-vase-is-a-giant-cameo-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "object: Josiah Wedgwood & Sons photo: user:Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Portland_Vase,_Josiah_Wedgwood_&_Sons,_c._1795,_No._9_of_a_limited_edition,_blue-black_and_white_jasperware,_view_3_-_Fogg_Art_Museum,_Harvard_University_-_DSC01281_resized_white-balanced_white_bg.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1228-this-roman-vase-is-a-giant-cameo-6.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Portland_Vase_Replica,_Josiah_Wedgwood_and_Sons,_c._1880,_blue_jasperware_-_Chazen_Museum_of_Art_-_DSC01973.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

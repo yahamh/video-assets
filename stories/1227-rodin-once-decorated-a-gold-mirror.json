@@ -1,0 +1,226 @@
+{
+  "id": "1227-rodin-once-decorated-a-gold-mirror",
+  "number": 1227,
+  "title": "Rodin once decorated a gold mirror",
+  "style": "gouache",
+  "topic": "rodin gold hand mirror around 1900 baron joseph vitta felix bracquemond design venus relief alexandre riquet plique a jour enamel gold ivory cleveland museum of art 1978",
+  "music": "music-1227.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "peridot",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Rodin once decorated a gold mirror.",
+    "gold": [
+      "Rodin",
+      "mirror."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Rodin once decorated a gold mirror.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A banker, Baron Joseph Vitta, ordered it around 1900.",
+      "say": "A banker, Baron Joseph Vitta, ordered it around nineteen hundred.",
+      "scene": {
+        "kind": "real",
+        "src": "1227-rodin-once-decorated-a-gold-mirror-0.jpg",
+        "fit": "card",
+        "label": "Bracquemond's design drawing",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Felix Bracquemond, a French artist, drew the design.",
+      "say": "Fay leeks Brack mond, a French artist, drew the design.",
+      "scene": {
+        "kind": "real",
+        "src": "1227-rodin-once-decorated-a-gold-mirror-1.jpg",
+        "fit": "card",
+        "label": "Two design drawings, Cleveland",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Rodin's relief of Venus sits in the middle.",
+      "scene": {
+        "kind": "real",
+        "src": "1227-rodin-once-decorated-a-gold-mirror-2.jpg",
+        "fit": "card",
+        "label": "A design with Venus in the middle",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Alexandre Riquet added enamel that light shines through.",
+      "scene": {
+        "kind": "real",
+        "src": "1227-rodin-once-decorated-a-gold-mirror-3.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.06,
+          "k": 2.0
+        },
+        "label": "The enamel pattern, in the design",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The materials are gold and ivory, plus enamel.",
+      "scene": {
+        "kind": "real",
+        "src": "1227-rodin-once-decorated-a-gold-mirror-4.jpg",
+        "fit": "card",
+        "label": "Another mirror, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Vitta was one of Rodin's most important patrons around 1900.",
+      "say": "Vitta was one of Rodin's most important patrons around nineteen hundred.",
+      "scene": {
+        "kind": "real",
+        "src": "1227-rodin-once-decorated-a-gold-mirror-5.jpg",
+        "fit": "card",
+        "label": "Auguste Rodin, 1891",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Cleveland's museum says it may be the only ornament Rodin ever made.",
+      "scene": {
+        "kind": "real",
+        "src": "1227-rodin-once-decorated-a-gold-mirror-6.jpg",
+        "fit": "card",
+        "label": "Auguste Rodin, 1893",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Three artists worked together to make one small mirror.",
+      "scene": {
+        "kind": "real",
+        "src": "1227-rodin-once-decorated-a-gold-mirror-7.jpg",
+        "fit": "card",
+        "label": "Félix Bracquemond, portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It has been in Cleveland since 1978.",
+      "say": "It has been in Cleveland since nineteen seventy eight.",
+      "scene": {
+        "kind": "real",
+        "src": "1227-rodin-once-decorated-a-gold-mirror-8.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.275,
+          "y": 0.05,
+          "k": 1.8
+        },
+        "label": "The designs, now in Cleveland",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Rodin once decorated a gold mirror. A banker, Baron Joseph Vitta, ordered it around 1900. Felix Bracquemond, a French artist, drew the design. Rodin's relief of Venus sits in the middle. Alexandre Riquet added enamel that light shines through. The materials are gold and ivory, plus enamel. Vitta was one of Rodin's most important patrons around 1900. Cleveland's museum says it may be the only ornament Rodin ever made. Three artists worked together to make one small mirror. It has been in Cleveland since 1978.",
+    "hashtags": [
+      "#rodin",
+      "#gold",
+      "#enamel",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://clevelandart.org/art/1978.43",
+    "https://19thc-artworldwide.org/autumn14/nimmen-reviews-joseph-vitta-passion-de-collection",
+    "https://www.clevelandart.org/art/2000.22"
+  ],
+  "images": [
+    {
+      "src": "1227-rodin-once-decorated-a-gold-mirror-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Félix Bracquemond",
+      "page": "https://commons.wikimedia.org/wiki/File:Félix_Bracquemond_-_Designs_for_a_Hand_Mirror_-_2009.11_-_Cleveland_Museum_of_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1227-rodin-once-decorated-a-gold-mirror-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Félix Bracquemond",
+      "page": "https://commons.wikimedia.org/wiki/File:Félix_Bracquemond_-_Design_for_a_Hand_Mirror_-_2009.11.3_-_Cleveland_Museum_of_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1227-rodin-once-decorated-a-gold-mirror-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Félix Bracquemond",
+      "page": "https://commons.wikimedia.org/wiki/File:Félix_Bracquemond_(French,_1833-1914)_-_Design_for_a_Hand_Mirror_-_2009.11.4_-_Cleveland_Museum_of_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1227-rodin-once-decorated-a-gold-mirror-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Félix Bracquemond",
+      "page": "https://commons.wikimedia.org/wiki/File:Félix_Bracquemond_-_Designs_for_a_Hand_Mirror_-_2009.11_-_Cleveland_Museum_of_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1227-rodin-once-decorated-a-gold-mirror-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Creator:Eda Lord Dixon",
+      "page": "https://commons.wikimedia.org/wiki/File:Hand_mirror_MET_DP331118.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1227-rodin-once-decorated-a-gold-mirror-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Nadar",
+      "page": "https://commons.wikimedia.org/wiki/File:Auguste_Rodin_fotografato_da_Nadar_nel_1891.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1227-rodin-once-decorated-a-gold-mirror-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Nadar",
+      "page": "https://commons.wikimedia.org/wiki/File:Auguste_Rodin_1893_Nadar.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1227-rodin-once-decorated-a-gold-mirror-7.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Scan by NYPL",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_de_M._Félix_Bracquemond_(NYPL_b13476027-483387).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1227-rodin-once-decorated-a-gold-mirror-8.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Félix Bracquemond",
+      "page": "https://commons.wikimedia.org/wiki/File:Félix_Bracquemond_-_Design_for_a_Hand_Mirror_-_2009.11.3_-_Cleveland_Museum_of_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

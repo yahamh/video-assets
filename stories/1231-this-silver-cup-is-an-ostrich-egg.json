@@ -1,0 +1,224 @@
+{
+  "id": "1231-this-silver-cup-is-an-ostrich-egg",
+  "number": 1231,
+  "title": "This silver cup is an ostrich egg",
+  "style": "jewelbox",
+  "topic": "ostrich egg cup whitfield cup john spilman queen elizabeth jeweler 1590 gilded silver dartford paper mill art institute of chicago still life ostrich egg cup estrich cup",
+  "music": "music-1231.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "citrine",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "This silver cup is an ostrich egg.",
+    "gold": [
+      "ostrich",
+      "egg."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This silver cup is an ostrich egg.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In Elizabeth's England, ostrich eggs were rare and exotic.",
+      "scene": {
+        "kind": "real",
+        "src": "1231-this-silver-cup-is-an-ostrich-egg-0.jpg",
+        "fit": "card",
+        "label": "Elizabeth I, the Armada portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1590, Queen Elizabeth's jeweler, John Spilman, mounted one in silver.",
+      "say": "In fifteen ninety, Queen Elizabeth's jeweler, John Spilman, mounted one in silver.",
+      "scene": {
+        "kind": "real",
+        "src": "1231-this-silver-cup-is-an-ostrich-egg-1.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.646,
+          "y": 0.175,
+          "k": 2.6
+        },
+        "label": "The cup, in a later painting",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Spilman came from Germany and served the Queen.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Gilded, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In the 1580s, he also built a paper mill at Dartford.",
+      "say": "In the fifteen eighties, he also built a paper mill at Dartford.",
+      "scene": {
+        "kind": "real",
+        "src": "1231-this-silver-cup-is-an-ostrich-egg-2.jpg",
+        "fit": "card",
+        "label": "A paper mill, 1568 print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "About eighty years later, a painter in London painted the cup.",
+      "scene": {
+        "kind": "real",
+        "src": "1231-this-silver-cup-is-an-ostrich-egg-3.jpg",
+        "fit": "card",
+        "label": "The painting, about 1670",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The painting shows it beside other family treasures.",
+      "scene": {
+        "kind": "real",
+        "src": "1231-this-silver-cup-is-an-ostrich-egg-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.133,
+          "y": 0.5,
+          "k": 2.2
+        },
+        "label": "Beside other heirlooms",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "An owner's will listed it as the Estrich cup.",
+      "scene": {
+        "kind": "real",
+        "src": "1231-this-silver-cup-is-an-ostrich-egg-5.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.67,
+          "y": 0.188,
+          "k": 3.4
+        },
+        "label": "The cup, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Today the Spilman cup belongs to the Art Institute of Chicago.",
+      "scene": {
+        "kind": "real",
+        "src": "1231-this-silver-cup-is-an-ostrich-egg-6.jpg",
+        "fit": "card",
+        "label": "The painting, also in Chicago",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A queen's jeweler had turned an egg into treasure.",
+      "scene": {
+        "kind": "real",
+        "src": "1231-this-silver-cup-is-an-ostrich-egg-7.jpg",
+        "fit": "card",
+        "label": "Elizabeth I, English School",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This silver cup is an ostrich egg. In Elizabeth's England, ostrich eggs were rare and exotic. In 1590, Queen Elizabeth's jeweler, John Spilman, mounted one in silver. Spilman came from Germany and served the Queen. In the 1580s, he also built a paper mill at Dartford. About eighty years later, a painter in London painted the cup. The painting shows it beside other family treasures. An owner's will listed it as the Estrich cup. Today the Spilman cup belongs to the Art Institute of Chicago. A queen's jeweler had turned an egg into treasure.",
+    "hashtags": [
+      "#ostrichegg",
+      "#goldsmith",
+      "#elizabethan",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.artic.edu/artworks/198902/ostrich-cup",
+    "https://www.christies.com.cn/lot/lot-5149489",
+    "https://www.folger.edu/blogs/collation/an-example-of-early-modern-english-writing-paper/",
+    "https://www.gracesguide.co.uk/John_Spilman",
+    "https://www.artic.edu/artworks/198905/still-life-with-ostrich-egg-cup-and-the-whitfield-heirlooms"
+  ],
+  "images": [
+    {
+      "src": "1231-this-silver-cup-is-an-ostrich-egg-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Formerly attributed to George Gower",
+      "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_I_(Armada_Portrait).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1231-this-silver-cup-is-an-ostrich-egg-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Pieter Gerritsz van Roestraten",
+      "page": "https://commons.wikimedia.org/wiki/File:Pieter_Gerritsz._van_Roestraeten_-_Still_Life_with_Ostrich_Egg_Cup_and_the_Whitfield_Heirlooms_-_2009.114_-_Art_Institute_of_Chicago.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1231-this-silver-cup-is-an-ostrich-egg-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jost Amman",
+      "page": "https://commons.wikimedia.org/wiki/File:Paper_production.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1231-this-silver-cup-is-an-ostrich-egg-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Pieter Gerritsz van Roestraten",
+      "page": "https://commons.wikimedia.org/wiki/File:Pieter_Gerritsz._van_Roestraeten_-_Still_Life_with_Ostrich_Egg_Cup_and_the_Whitfield_Heirlooms_-_2009.114_-_Art_Institute_of_Chicago.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1231-this-silver-cup-is-an-ostrich-egg-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Pieter Gerritsz van Roestraten",
+      "page": "https://commons.wikimedia.org/wiki/File:Pieter_Gerritsz._van_Roestraeten_-_Still_Life_with_Ostrich_Egg_Cup_and_the_Whitfield_Heirlooms_-_2009.114_-_Art_Institute_of_Chicago.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1231-this-silver-cup-is-an-ostrich-egg-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Pieter Gerritsz van Roestraten",
+      "page": "https://commons.wikimedia.org/wiki/File:Pieter_Gerritsz._van_Roestraeten_-_Still_Life_with_Ostrich_Egg_Cup_and_the_Whitfield_Heirlooms_-_2009.114_-_Art_Institute_of_Chicago.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1231-this-silver-cup-is-an-ostrich-egg-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Pieter Gerritsz van Roestraten",
+      "page": "https://commons.wikimedia.org/wiki/File:Pieter_Gerritsz._van_Roestraeten_-_Still_Life_with_Ostrich_Egg_Cup_and_the_Whitfield_Heirlooms_-_2009.114_-_Art_Institute_of_Chicago.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1231-this-silver-cup-is-an-ostrich-egg-7.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown Unknown , English School / Unidentified painter",
+      "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_I_of_England_Ampleforth_Abbey.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

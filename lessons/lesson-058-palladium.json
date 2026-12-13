@@ -1,0 +1,167 @@
+{
+ "id": "lesson-058-palladium",
+ "series": "lesson",
+ "number": 58,
+ "title": "What palladium is in jewelry",
+ "topic": "palladium white platinum group metal wollaston 1803 950 palladium 95 percent ruthenium naturally white no rhodium plating weight almost half of platinum close to 14 karat white gold uk hallmark law 2009",
+ "music": "music-lesson-058.wav",
+ "hook": {
+  "text": "Palladium is white all the way through.",
+  "gold": [
+   "Palladium",
+   "white"
+  ]
+ },
+ "end": {
+  "line": "Renders made with",
+  "handle": "HeyGema"
+ },
+ "lines": [
+  {
+   "text": "Palladium is white all the way through.",
+   "scene": {
+    "kind": "photo",
+    "src": "ring-1d-render.webp",
+    "label": "A white metal ring, here a render",
+    "focus": {
+     "x": 0.5,
+     "y": 0.45,
+     "k": 1.1
+    }
+   }
+  },
+  {
+   "text": "It's a platinum group metal, found by William Wollaston in 1803.",
+   "say": "It's a platinum group metal, found by William Wollaston in eighteen oh three.",
+   "scene": {
+    "kind": "title",
+    "text": "1803",
+    "sub": "William Wollaston found it"
+   }
+  },
+  {
+   "text": "Most palladium jewelry is 950, meaning 95 percent palladium.",
+   "say": "Most palladium jewelry is nine fifty, meaning ninety-five percent palladium.",
+   "scene": {
+    "kind": "mix",
+    "parts": [
+     {
+      "name": "Palladium",
+      "pct": 95
+     },
+     {
+      "name": "Other metals",
+      "pct": 5
+     }
+    ],
+    "src": "eternity-render.webp",
+    "label": "The parts of 950 palladium"
+   }
+  },
+  {
+   "text": "The other five percent is often ruthenium.",
+   "scene": {
+    "kind": "title",
+    "text": "Ruthenium",
+    "sub": "Often the other five percent"
+   }
+  },
+  {
+   "text": "White gold gets a rhodium coat to look whiter.",
+   "scene": {
+    "kind": "photo",
+    "src": "matthew-front-white-render.webp",
+    "label": "White gold, usually coated, here a render",
+    "focus": {
+     "x": 0.5,
+     "y": 0.5,
+     "k": 1.2
+    }
+   }
+  },
+  {
+   "text": "Palladium is naturally white, so it needs no plating.",
+   "scene": {
+    "kind": "photo",
+    "src": "eternity-render.webp",
+    "label": "A white metal, here a render",
+    "focus": {
+     "x": 0.45,
+     "y": 0.4,
+     "k": 1.35
+    }
+   }
+  },
+  {
+   "text": "It's light, almost half the weight of platinum.",
+   "scene": {
+    "kind": "title",
+    "text": "Almost half",
+    "sub": "Platinum's weight"
+   }
+  },
+  {
+   "text": "That's close to the weight of 14 karat white gold.",
+   "say": "That's close to the weight of fourteen karat white gold.",
+   "scene": {
+    "kind": "photo",
+    "src": "bridal-render.webp",
+    "label": "White gold, close in weight, here a render",
+    "focus": {
+     "x": 0.45,
+     "y": 0.55,
+     "k": 1.3
+    }
+   }
+  },
+  {
+   "text": "Britain added palladium to its hallmark law in 2009.",
+   "say": "Britain added palladium to its hallmark law in two thousand nine.",
+   "scene": {
+    "kind": "title",
+    "text": "2009",
+    "sub": "Britain's hallmark law"
+   }
+  },
+  {
+   "text": "So its white is the metal itself, with no coating to renew.",
+   "scene": {
+    "kind": "photo",
+    "src": "mix585-render-three-quarter.webp",
+    "label": "A white metal, here a render",
+    "focus": {
+     "x": 0.5,
+     "y": 0.45,
+     "k": 1.15
+    }
+   }
+  },
+  {
+   "text": "A render shows the finished white metal before anything is cast.",
+   "scene": {
+    "kind": "compare",
+    "before": "mix585-front-input.webp",
+    "after": "mix585-front-render.webp",
+    "beforeLabel": "3D file",
+    "afterLabel": "Render"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "What palladium is, shown in a jewelry render",
+  "caption": "Palladium is white all the way through. It is a platinum group metal that William Wollaston found in 1803. Most palladium jewelry is 950, which means 95 percent palladium, and the other five percent is often ruthenium. It is naturally white, so unlike white gold it needs no rhodium plating. It weighs almost half as much as platinum, close to 14 karat white gold, and Britain added palladium to its hallmark law in 2009. The renders in this video were made with HeyGema.",
+  "hashtags": [
+   "#palladium",
+   "#palladiumjewelry",
+   "#whitegold",
+   "#jewelrymaking",
+   "#jewelryrendering"
+  ]
+ },
+ "sources": [
+  "https://www.jewelersmutual.com/resources/individuals/colored-gemstones/palladium",
+  "https://www.gov.uk/government/news/palladium-hallmark-becomes-compulsory",
+  "https://www.assayofficelondon.co.uk/media/2595/palladium-an-introduction.pdf",
+  "https://ganoksin.com/article/950-palladium-selling-points"
+ ]
+}

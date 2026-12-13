@@ -1,0 +1,227 @@
+{
+  "id": "1232-gilbert-and-sullivan-signed-this-piano",
+  "number": 1232,
+  "title": "Gilbert and Sullivan signed this piano",
+  "style": "deco",
+  "topic": "alma-tadema steinway piano 1880s henry marquand new york mansion mother of pearl coral inlay names of apollo and the muses parchment signed gilbert and sullivan victor herbert andres segovia clark art institute williamstown",
+  "music": "music-1232.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "pink",
+    "cut": "cushion",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "Gilbert and Sullivan signed this piano.",
+    "gold": [
+      "Gilbert",
+      "piano."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Gilbert and Sullivan signed this piano.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A painter designed it in the 1880s.",
+      "say": "A painter designed it in the eighteen eighties.",
+      "scene": {
+        "kind": "real",
+        "src": "1232-gilbert-and-sullivan-signed-this-piano-0.jpg",
+        "fit": "card",
+        "label": "Lawrence Alma-Tadema, painter",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Lawrence Alma-Tadema made it for a New York mansion.",
+      "say": "Lawrence Alma Tadema made it for a New York mansion.",
+      "scene": {
+        "kind": "real",
+        "src": "1232-gilbert-and-sullivan-signed-this-piano-1.jpg",
+        "fit": "card",
+        "label": "A bed from that mansion, Met",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its case is inlaid with mother of pearl and coral.",
+      "scene": {
+        "kind": "real",
+        "src": "1232-gilbert-and-sullivan-signed-this-piano-2.jpg",
+        "fit": "card",
+        "label": "The piano, Clark Art Institute",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Apollo's name and the Muses' names are inlaid on the lid.",
+      "scene": {
+        "kind": "real",
+        "src": "1232-gilbert-and-sullivan-signed-this-piano-3.jpg",
+        "fit": "card",
+        "label": "Greek names inlaid on the lid",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Under the lid, parchment waited for players to sign.",
+      "scene": {
+        "kind": "real",
+        "src": "1232-gilbert-and-sullivan-signed-this-piano-4.jpg",
+        "fit": "card",
+        "label": "The piano, seen from the side",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Gilbert and Sullivan signed it, and Victor Herbert too.",
+      "scene": {
+        "kind": "real",
+        "src": "1232-gilbert-and-sullivan-signed-this-piano-5.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.05,
+          "y": 0.388,
+          "k": 1.8
+        },
+        "label": "The piano, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So did the guitarist Andres Segovia.",
+      "say": "So did the guitarist Andrace Segovia.",
+      "scene": {
+        "kind": "real",
+        "src": "1232-gilbert-and-sullivan-signed-this-piano-6.jpg",
+        "fit": "card",
+        "label": "Henry Marquand, its first owner",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In the 1920s, it moved into a Broadway theater lobby.",
+      "say": "In the nineteen twenties, it moved into a Broadway theater lobby.",
+      "scene": {
+        "kind": "real",
+        "src": "1232-gilbert-and-sullivan-signed-this-piano-7.jpg",
+        "fit": "card",
+        "label": "Marquand, an 1893 etching",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Today it sits in a museum in Williamstown, Massachusetts.",
+      "scene": {
+        "kind": "real",
+        "src": "1232-gilbert-and-sullivan-signed-this-piano-8.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.8,
+          "k": 1.5
+        },
+        "label": "Now at the Clark, Williamstown",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Gilbert and Sullivan signed this piano. A painter designed it in the 1880s. Lawrence Alma-Tadema made it for a New York mansion. Its case is inlaid with mother of pearl and coral. Apollo's name and the Muses' names are inlaid on the lid. Under the lid, parchment waited for players to sign. Gilbert and Sullivan signed it, and Victor Herbert too. So did the guitarist Andres Segovia. In the 1920s, it moved into a Broadway theater lobby. Today it sits in a museum in Williamstown, Massachusetts.",
+    "hashtags": [
+      "#piano",
+      "#almatadema",
+      "#motherofpearl",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://www.clarkart.edu/artpiece/detail/Model-D-Pianoforte-and-Stools",
+    "https://clarkart.edu/microsites/orchestrating-elegance/about/the-musical-life-of-the-piano",
+    "https://recorder.com/?p=44931",
+    "https://resources.metmuseum.org/resources/metpublications/pdf/The_Marquand_Mansion_The_Metropolitan_Museum_Journal_v_29_1994.pdf"
+  ],
+  "images": [
+    {
+      "src": "1232-gilbert-and-sullivan-signed-this-piano-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Joseph Parkin Mayall",
+      "page": "https://commons.wikimedia.org/wiki/File:Lawrence_Alma-Tadema_by_J._P._Mayall.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1232-gilbert-and-sullivan-signed-this-piano-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Bedstead_from_the_Henry_Gurdon_Marquand_House,_New_York_City_MET_DT8281.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1232-gilbert-and-sullivan-signed-this-piano-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Piano built in the 1880s by Steinway & Sons for Alma-Tadema; I took this photograph.",
+      "page": "https://commons.wikimedia.org/wiki/File:Clark_Art_Institute_-_piano_a.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1232-gilbert-and-sullivan-signed-this-piano-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Piano built in the 1880s by Steinway & Sons for Alma-Tadema; I took this photograph.",
+      "page": "https://commons.wikimedia.org/wiki/File:Clark_Art_Institute_-_piano_c.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1232-gilbert-and-sullivan-signed-this-piano-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Piano built in the 1880s by Steinway & Sons for Alma-Tadema; I took this photograph.",
+      "page": "https://commons.wikimedia.org/wiki/File:Clark_Art_Institute_-_piano_b.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1232-gilbert-and-sullivan-signed-this-piano-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Piano built in the 1880s by Steinway & Sons for Alma-Tadema; I took this photograph.",
+      "page": "https://commons.wikimedia.org/wiki/File:Clark_Art_Institute_-_piano_a.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1232-gilbert-and-sullivan-signed-this-piano-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John White Alexander",
+      "page": "https://commons.wikimedia.org/wiki/File:Henry_G._Marquand.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1232-gilbert-and-sullivan-signed-this-piano-7.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anders Zorn",
+      "page": "https://commons.wikimedia.org/wiki/File:Henry_Marquand_by_Anders_Zorn_1893_-_UA_188.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1232-gilbert-and-sullivan-signed-this-piano-8.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Piano built in the 1880s by Steinway & Sons for Alma-Tadema; I took this photograph.",
+      "page": "https://commons.wikimedia.org/wiki/File:Clark_Art_Institute_-_piano_b.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
