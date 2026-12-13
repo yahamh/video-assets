@@ -1,75 +1,131 @@
 {
  "queries": [
   {
-   "key": "r103-swan2",
+   "key": "r104-chime",
    "commons": [
-    "Silver Swan automaton Bowes Museum",
-    "Bowes Museum Barnard Castle",
-    "Jos\u00e9phine Bowes",
-    "John Bowes Streatlam"
+    "jade chime qing Qianlong",
+    "Walters Art Museum jade chime",
+    "Qing dynasty jade chime bianqing",
+    "Chime Qing for Linzhong",
+    "stone chime lithophone China"
    ],
-   "files": [
-    "File:Silver Swan.jpg",
-    "File:Bowes Museum's Swan Automaton.jpg",
-    "File:The Silver Swan, Bowes Museum - geograph.org.uk - 1467117.jpg",
-    "File:Bowes Museum.jpg",
-    "File:Jos\u00e9phine Bowes (1825\u20131874).jpg"
+   "met": [
+    "chime qing jade",
+    "Chime (Qing) for Linzhong",
+    "jade chime"
    ],
    "max": 14
   },
   {
-   "key": "r103-keys2",
+   "key": "r104-portland",
    "commons": [
-    "watch winder post-medieval",
-    "carriage clock with winding key",
-    "pocket watch key wind 1870s",
-    "Raleigh Tavern Apollo Room",
-    "College of William and Mary Wren Building"
+    "Portland Vase",
+    "Wedgwood Portland Vase copy",
+    "John Northwood Elgin Vase cameo glass",
+    "Roman cameo glass",
+    "Sardonyx banded agate cameo"
+   ],
+   "met": [
+    "Roman cameo glass",
+    "glass cameo head",
+    "Wedgwood Portland vase"
    ],
    "files": [
-    "File:Packer Memorial Church 1896.jpg",
-    "File:Linderman Library 1896.jpg",
-    "File:Post-Medieval watch winder (FindID 1029090).jpg",
-    "File:Matthew Norman carriage clock with winding key.jpg",
-    "File:LEHIGH UNIVERSITY, NORTHAMPTON COUNTY, PA.jpg"
+    "File:Portland Vase BM Gem4036 n4.jpg",
+    "File:Portland Vase BM Gem4036 n1.jpg",
+    "File:Portland Vase BM Gem4036 n3.jpg",
+    "File:Portland Vase BM Gem4036 n5.jpg",
+    "File:Portland Vase BM Gem4036 n6.jpg",
+    "File:Portland Vase BM Gem4036 n8.jpg",
+    "File:Portland Vase V&A.jpg",
+    "File:The Portland Vase, by Euheli Del Dosso, 1890.jpg"
    ],
    "max": 16
   },
   {
-   "key": "r103-lapis",
+   "key": "r104-lens",
    "commons": [
-    "lapis lazuli raw Afghanistan",
-    "Lump of raw lapis lazuli",
-    "Egyptian blue pigment ancient",
-    "Pompeii wall painting blue Egyptian blue"
+    "Andrew Pritchard microscope 1832",
+    "David Brewster portrait",
+    "William Hyde Wollaston portrait",
+    "rough diamond octahedron crystal",
+    "19th century compound microscope engraving"
+   ],
+   "met": [
+    "microscope"
    ],
    "files": [
-    "File:Lump of raw lapis lazuli.jpg",
-    "File:Lapis Lazuli from Afghanistan.jpg",
-    "File:Lapis-lazuli hg.jpg",
-    "File:Lapislazuli afghanistan-b.jpg"
+    "File:Sir David Brewster by Sir John Watson-Gordon.jpg"
    ],
-   "max": 12
+   "max": 14
   },
   {
-   "key": "r103-crinoid",
+   "key": "r104-xray",
    "commons": [
-    "Neocrinus decorus stalked crinoid NOAA",
-    "sea lily living crinoid deep sea",
-    "feather star crinoid",
-    "crinoid stem fossil discs rosary beads"
+    "Elihu Thomson",
+    "Wilhelm R\u00f6ntgen portrait",
+    "Roentgen ray apparatus 1896 engraving",
+    "fluorescent screen fluoroscope 1896",
+    "paste imitation diamonds strass glass"
    ],
-   "max": 12
+   "met": [
+    "X-Ray of Jewelry",
+    "Radiguet X-ray",
+    "paste stones"
+   ],
+   "files": [
+    "File:Wilhelm Conrad R\u00f6ntgen (1888-1900), 88374 p.jpg",
+    "File:Roentgen2.jpg"
+   ],
+   "max": 14
   },
   {
-   "key": "r103-lei2",
+   "key": "r104-buckle",
    "commons": [
-    "Bank of Hawaii Honolulu 1920s",
-    "Honolulu 1928",
-    "Lei Day Hawaii children",
-    "plumeria lei Hawaii"
+    "Samuel Pepys portrait Hayls",
+    "shoe buckles 18th century",
+    "Birmingham 18th century engraving",
+    "men's shoes 1770s buckle fashion plate",
+    "shoelaces"
    ],
-   "max": 12
+   "met": [
+    "shoe buckles",
+    "shoe buckle paste steel",
+    "shoe buckle silver"
+   ],
+   "max": 14
+  },
+  {
+   "key": "r104-steinway",
+   "commons": [
+    "Alma-Tadema Steinway piano Clark",
+    "Henry Gurdon Marquand",
+    "Gilbert and Sullivan",
+    "Victor Herbert composer",
+    "Andr\u00e9s Segovia"
+   ],
+   "files": [
+    "File:Clark Art Institute - piano a.JPG",
+    "File:Clark Art Institute - piano b.JPG",
+    "File:Lawrence Alma-Tadema by J. P. Mayall.jpg",
+    "File:A Alma-Tadema Drawing Room 1887.jpg"
+   ],
+   "max": 14
+  },
+  {
+   "key": "r104-qin",
+   "commons": [
+    "guqin",
+    "qin Chinese zither mother of pearl hui",
+    "Qin zither Cleveland Museum of Art",
+    "guqin inlay hui markers"
+   ],
+   "met": [
+    "qin zither",
+    "guqin",
+    "Chinese zither"
+   ],
+   "max": 14
   }
  ]
 }
