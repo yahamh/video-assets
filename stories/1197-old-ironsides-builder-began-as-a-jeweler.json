@@ -1,0 +1,187 @@
+{
+  "id": "1197-old-ironsides-builder-began-as-a-jeweler",
+  "number": 1197,
+  "title": "Old Ironsides' builder began as a jeweler",
+  "style": "gouache",
+  "topic": "matthias baldwin jeweler apprentice philadelphia bookbinders tools calico rollers museum small locomotive old ironsides 1832 baldwin locomotive works",
+  "music": "music-1197.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "amethyst",
+    "cut": "round",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "Old Ironsides' builder began as a jeweler.",
+    "gold": [
+      "Ironsides'",
+      "jeweler."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Old Ironsides' builder began as a jeweler.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Matthias Baldwin was born in 1795.",
+      "say": "Matthias Baldwin was born in seventeen ninety five.",
+      "scene": {
+        "kind": "real",
+        "src": "1197-old-ironsides-builder-began-as-a-jeweler-0.jpg",
+        "fit": "card",
+        "label": "Matthias Baldwin, in an old engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "At sixteen, he became a jeweler's apprentice near Philadelphia.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A jeweler's apprentice",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "By 1819 he had his own small jewelry shop.",
+      "say": "By eighteen nineteen he had his own small jewelry shop.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "His own jewelry shop"
+      }
+    },
+    {
+      "text": "Later, jewelry sales slumped, so he looked for other work.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Jewelry sales slumped",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "In 1825 he began making bookbinders' tools and printing rollers.",
+      "say": "In eighteen twenty five he began making bookbinders' tools and printing rollers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Bookbinders' tools"
+      }
+    },
+    {
+      "text": "A Philadelphia museum asked him to build a small locomotive.",
+      "scene": {
+        "kind": "real",
+        "src": "1197-old-ironsides-builder-began-as-a-jeweler-1.jpg",
+        "fit": "card",
+        "label": "A railroad depot, Philadelphia, 1832",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Old Ironsides, his first full-size engine, ran in November 1832.",
+      "say": "Old Ironsides, his first full-size engine, ran in November eighteen thirty two.",
+      "scene": {
+        "kind": "real",
+        "src": "1197-old-ironsides-builder-began-as-a-jeweler-2.jpg",
+        "fit": "card",
+        "label": "Old Ironsides, in a museum model",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The Baldwin Locomotive Works grew out of that success.",
+      "scene": {
+        "kind": "real",
+        "src": "1197-old-ironsides-builder-began-as-a-jeweler-3.jpg",
+        "fit": "card",
+        "label": "A Baldwin engine, 1871",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So the story of Old Ironsides starts at a jeweler's bench.",
+      "scene": {
+        "kind": "real",
+        "src": "1197-old-ironsides-builder-began-as-a-jeweler-4.jpg",
+        "fit": "card",
+        "label": "Baldwin's statue, Philadelphia",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Old Ironsides' builder began as a jeweler. Matthias Baldwin was born in 1795. At sixteen, he became a jeweler's apprentice near Philadelphia. By 1819 he had his own small jewelry shop. Later, jewelry sales slumped, so he looked for other work. In 1825 he began making bookbinders' tools and printing rollers. A Philadelphia museum asked him to build a small locomotive. Old Ironsides, his first full-size engine, ran in November 1832. The Baldwin Locomotive Works grew out of that success. So the story of Old Ironsides starts at a jeweler's bench.",
+    "hashtags": [
+      "#baldwin",
+      "#locomotive",
+      "#jeweler",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.nrrhof.org/matthias-baldwin",
+    "https://hsp.org/node/2632",
+    "https://invent.org/inductees/matthias-baldwin",
+    "https://lindahall.org/matthias-baldwin"
+  ],
+  "images": [
+    {
+      "src": "1197-old-ironsides-builder-began-as-a-jeweler-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown, Additional digital editing by Tim Davenport ( Carrite )",
+      "page": "https://commons.wikimedia.org/wiki/File:Baldwin-Matthias-1899.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1197-old-ironsides-builder-began-as-a-jeweler-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "William L. Breton, artist; Kennedy & Lucas, publisher",
+      "page": "https://commons.wikimedia.org/wiki/File:Breton_Railroad_Depot_at_Philadelphia_1832.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1197-old-ironsides-builder-began-as-a-jeweler-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Old_Ironsides_locomotive_model,_Matthias_Baldwin,_1832_-_Franklin_Institute_-_DSC06721.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1197-old-ironsides-builder-began-as-a-jeweler-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Carbutt",
+      "page": "https://commons.wikimedia.org/wiki/File:Baldwin_2-4-0,_Denver_&_Rio_Grande_Montezuma,_1871.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1197-old-ironsides-builder-began-as-a-jeweler-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Matthias_William_Baldwin_by_Herbert_Adams_-_DSC06826.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

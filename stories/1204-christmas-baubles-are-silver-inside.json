@@ -1,0 +1,175 @@
+{
+  "id": "1204-christmas-baubles-are-silver-inside",
+  "number": 1204,
+  "title": "Christmas baubles are silver inside",
+  "style": "jewelbox",
+  "topic": "christmas baubles silvered inside thin film silver solution justus von liebig 1835 mirror silvering tin mercury before lauscha glassblowers glass fruit and nuts",
+  "music": "music-1204.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "emerald",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Christmas baubles are silver inside.",
+    "gold": [
+      "baubles",
+      "inside."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Christmas baubles are silver inside.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A thin film of real silver lines the glass.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "A film of real silver",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It goes in as a liquid silver solution.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "A silver solution",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "German chemist Justus von Liebig found the trick around 1835.",
+      "say": "German chemist Justus von Liebig found the trick around eighteen thirty five.",
+      "scene": {
+        "kind": "real",
+        "src": "1204-christmas-baubles-are-silver-inside-0.jpg",
+        "fit": "card",
+        "label": "Justus von Liebig, chemist",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Before him, mirrors were backed with tin and mercury.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "Tin and mercury before",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "His silver coating was safer than mercury.",
+      "scene": {
+        "kind": "real",
+        "src": "1204-christmas-baubles-are-silver-inside-1.jpg",
+        "fit": "card",
+        "label": "Liebig's laboratory in Giessen",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Glassblowers in Lauscha, Germany, silvered ornaments in a similar way.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Lauscha, Germany",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "They first blew mirrored glass fruit and nuts.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Glass fruit and nuts",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The same silver trick still backs many mirrors today.",
+      "scene": {
+        "kind": "real",
+        "src": "1204-christmas-baubles-are-silver-inside-2.jpg",
+        "fit": "card",
+        "label": "Justus von Liebig, in oils",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a simple tree ornament holds a bit of old mirror history.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "Mirror history inside",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "Christmas baubles are silver inside. A thin film of real silver lines the glass. It goes in as a liquid silver solution. German chemist Justus von Liebig found the trick around 1835. Before him, mirrors were backed with tin and mercury. His silver coating was safer than mercury. Glassblowers in Lauscha, Germany, silvered ornaments in a similar way. They first blew mirrored glass fruit and nuts. The same silver trick still backs many mirrors today. So a simple tree ornament holds a bit of old mirror history.",
+    "hashtags": [
+      "#christmas",
+      "#silver",
+      "#liebig",
+      "#jewelrystory",
+      "#science"
+    ]
+  },
+  "sources": [
+    "https://www.mcgill.ca/oss/article/you-asked/how-are-mirrors-made",
+    "https://familytreemagazine.com/history/history-matters-mirror-mirror",
+    "https://oldblog.cmog.org/?p=11126",
+    "https://phys.org/news/2021-12-chemistry-christmas-baublesand-great-scientist.pdf",
+    "https://time.com/archive/6762810/manufacturing-done-with-mirrors/"
+  ],
+  "images": [
+    {
+      "src": "1204-christmas-baubles-are-silver-inside-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Franz Hanfstaengl",
+      "page": "https://commons.wikimedia.org/wiki/File:Justus_von_Liebig_2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1204-christmas-baubles-are-silver-inside-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Baron_Gustus_von_Liebig_and_the_Giessen_Laboratory_in_1840.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1204-christmas-baubles-are-silver-inside-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Wilhelm Trautschold (1815-1877), oil painting",
+      "page": "https://commons.wikimedia.org/wiki/File:Justus_von_Liebig_by_Trautschold.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

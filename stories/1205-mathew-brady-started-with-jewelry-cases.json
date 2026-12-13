@@ -1,0 +1,172 @@
+{
+  "id": "1205-mathew-brady-started-with-jewelry-cases",
+  "number": 1205,
+  "title": "Mathew Brady started with jewelry cases",
+  "style": "deco",
+  "topic": "mathew brady photographer began as a jewel case maker new york 1843 directory embossed miniature boxes daguerreotype cases silver plates own daguerreotype gallery 1844 famous sitters abraham lincoln",
+  "music": "music-1205.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "sapphire",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Mathew Brady started with jewelry cases.",
+    "gold": [
+      "Brady",
+      "cases."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Mathew Brady started with jewelry cases.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "He came to New York City around 1839.",
+      "say": "He came to New York City around eighteen thirty nine.",
+      "scene": {
+        "kind": "real",
+        "src": "1205-mathew-brady-started-with-jewelry-cases-0.jpg",
+        "fit": "card",
+        "label": "Mathew Brady, in 1875",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1843, a directory called him a jewel case maker.",
+      "say": "In eighteen forty three, a directory called him a jewel case maker.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A jewel case maker",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "His small boxes had fancy embossed tops.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "Embossed box tops",
+        "stones": 9
+      }
+    },
+    {
+      "text": "That year he also began making cases for daguerreotypes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Daguerreotype cases",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Daguerreotypes were early photographs on silver coated plates.",
+      "scene": {
+        "kind": "real",
+        "src": "1205-mathew-brady-started-with-jewelry-cases-1.jpg",
+        "fit": "card",
+        "label": "A Brady studio portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A year later, he opened his own daguerreotype gallery.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "His own gallery"
+      }
+    },
+    {
+      "text": "Many famous sitters later came to his busy New York studio.",
+      "scene": {
+        "kind": "real",
+        "src": "1205-mathew-brady-started-with-jewelry-cases-2.jpg",
+        "fit": "card",
+        "label": "Painter William S. Mount, by Brady",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Later, he photographed Abraham Lincoln.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Photographed Lincoln",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "So a maker of little cases became a famous portrait photographer.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "rose",
+        "label": "Cases to portraits",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Mathew Brady started with jewelry cases. He came to New York City around 1839. In 1843, a directory called him a jewel case maker. His small boxes had fancy embossed tops. That year he also began making cases for daguerreotypes. Daguerreotypes were early photographs on silver coated plates. A year later, he opened his own daguerreotype gallery. Many famous sitters later came to his busy New York studio. Later, he photographed Abraham Lincoln. So a maker of little cases became a famous portrait photographer.",
+    "hashtags": [
+      "#mathewbrady",
+      "#daguerreotype",
+      "#photography",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://ebsco.com/research-starters/history/mathew-b-brady",
+    "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/mathew-b-brady",
+    "https://npg.si.edu/exh/brady/timeli2.htm",
+    "https://www.mentalfloss.com/article/549333/facts-about-photographer-mathew-brady-civil-war-abraham-lincoln"
+  ],
+  "images": [
+    {
+      "src": "1205-mathew-brady-started-with-jewelry-cases-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Levin Handy",
+      "page": "https://commons.wikimedia.org/wiki/File:Mathew_Brady_1875_cropped.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1205-mathew-brady-started-with-jewelry-cases-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Mathew Benjamin Brady / Adam Cuerden",
+      "page": "https://commons.wikimedia.org/wiki/File:George_N._Barnard_by_Mathew_Brady.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1205-mathew-brady-started-with-jewelry-cases-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Mathew Benjamin Brady / Adam Cuerden",
+      "page": "https://commons.wikimedia.org/wiki/File:Mathew_B._Brady_-_William_Sidney_Mount.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

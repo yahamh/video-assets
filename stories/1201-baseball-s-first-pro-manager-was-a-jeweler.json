@@ -1,0 +1,195 @@
+{
+  "id": "1201-baseball-s-first-pro-manager-was-a-jeweler",
+  "number": 1201,
+  "title": "Baseball's first pro manager was a jeweler",
+  "style": "jewelbox",
+  "topic": "harry wright baseball first professional manager cincinnati red stockings 1869 sheffield cricketer father left school at 14 jeweler hall of fame 1953",
+  "music": "music-1201.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "ruby",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Baseball's first pro manager was a jeweler.",
+    "gold": [
+      "Baseball's",
+      "jeweler."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Baseball's first pro manager was a jeweler.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Harry Wright was born in Sheffield, England, in 1835.",
+      "say": "Harry Wright was born in Sheffield, England, in eighteen thirty five.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Born in Sheffield",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "His father was a professional cricketer.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "A cricketer's son",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "At fourteen, Harry left school to work for a jeweler.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A jeweler's apprentice",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "He played cricket for a local club before he played baseball.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Cricket first",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "In 1869 he organized the Cincinnati Red Stockings.",
+      "say": "In eighteen sixty nine he organized the Cincinnati Red Stockings.",
+      "scene": {
+        "kind": "real",
+        "src": "1201-baseball-s-first-pro-manager-was-a-jeweler-0.jpg",
+        "fit": "card",
+        "label": "The 1869 Cincinnati Red Stockings",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They were baseball's first openly all professional team.",
+      "scene": {
+        "kind": "real",
+        "src": "1201-baseball-s-first-pro-manager-was-a-jeweler-1.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.394,
+          "k": 1.9
+        },
+        "label": "The first all pro team, 1869",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That team went undefeated that season.",
+      "scene": {
+        "kind": "real",
+        "src": "1201-baseball-s-first-pro-manager-was-a-jeweler-2.jpg",
+        "fit": "card",
+        "label": "Harry Wright, on an 1872 card",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The Hall of Fame elected him in 1953.",
+      "say": "The Hall of Fame elected him in nineteen fifty three.",
+      "scene": {
+        "kind": "real",
+        "src": "1201-baseball-s-first-pro-manager-was-a-jeweler-3.jpg",
+        "fit": "card",
+        "label": "Harry Wright, on a manager's card",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So baseball's first paid team came from a jeweler's apprentice.",
+      "scene": {
+        "kind": "real",
+        "src": "1201-baseball-s-first-pro-manager-was-a-jeweler-4.jpg",
+        "fit": "card",
+        "label": "Harry Wright, in 1888",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Baseball's first pro manager was a jeweler. Harry Wright was born in Sheffield, England, in 1835. His father was a professional cricketer. At fourteen, Harry left school to work for a jeweler. He played cricket for a local club before he played baseball. In 1869 he organized the Cincinnati Red Stockings. They were baseball's first openly all professional team. That team went undefeated that season. The Hall of Fame elected him in 1953. So baseball's first paid team came from a jeweler's apprentice.",
+    "hashtags": [
+      "#harrywright",
+      "#baseball",
+      "#redstockings",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://sabr.org/bioproj/person/harry-wright",
+    "https://www.baseball-reference.com/bullpen/Harry_Wright",
+    "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/wright-harry",
+    "https://baseballhall.org/hall-of-famers/wright-harry",
+    "https://baseballhall.org/discover-more/stories/inside-pitch/hall-of-fame-weekend-1953"
+  ],
+  "images": [
+    {
+      "src": "1201-baseball-s-first-pro-manager-was-a-jeweler-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Tuchfarber, Walkley & Moellmann, Cincinnati, Ohio.",
+      "page": "https://commons.wikimedia.org/wiki/File:1869_Cincinnati_Red_Stockings_lithograph.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1201-baseball-s-first-pro-manager-was-a-jeweler-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Tuchfarber, Walkley & Moellmann, Cincinnati, Ohio.",
+      "page": "https://commons.wikimedia.org/wiki/File:1869_Cincinnati_Red_Stockings_lithograph.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1201-baseball-s-first-pro-manager-was-a-jeweler-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Mort Rogers scorecard",
+      "page": "https://commons.wikimedia.org/wiki/File:1872_Harry_Wright_card.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1201-baseball-s-first-pro-manager-was-a-jeweler-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+      "page": "https://commons.wikimedia.org/wiki/File:Harry_Wright,_man'g,_Phila._LCCN2008676674.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1201-baseball-s-first-pro-manager-was-a-jeweler-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Goodwin & Co., NY",
+      "page": "https://commons.wikimedia.org/wiki/File:Harry_Wright_by_Old_Judge,_1888.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

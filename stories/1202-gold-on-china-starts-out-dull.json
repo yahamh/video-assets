@@ -1,0 +1,190 @@
+{
+  "id": "1202-gold-on-china-starts-out-dull",
+  "number": 1202,
+  "title": "Gold on china starts out dull",
+  "style": "deco",
+  "topic": "gold on china plate dull out of the kiln burnishers silver sand bloodstone agate tools royal worcester women burnishers minton acid gilding 1863 royal crown derby",
+  "music": "music-1202.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "citrine",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Gold on china starts out dull.",
+    "gold": [
+      "Gold",
+      "dull."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Gold on china starts out dull.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Gilders paint the gold on, and the plate goes into a kiln.",
+      "scene": {
+        "kind": "real",
+        "src": "1202-gold-on-china-starts-out-dull-0.jpg",
+        "fit": "card",
+        "label": "A Minton plate, Met Museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It comes out of the kiln with a dull, matt finish.",
+      "scene": {
+        "kind": "real",
+        "src": "1202-gold-on-china-starts-out-dull-1.jpg",
+        "fit": "card",
+        "label": "A gilded Russian plate",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Burnishers then polish it by hand.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Polished by hand",
+        "stones": 9
+      }
+    },
+    {
+      "text": "First they scour it with fine silver sand.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Fine silver sand",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Then they rub it with tools set with bloodstone or agate.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "Bloodstone and agate"
+      }
+    },
+    {
+      "text": "At Royal Worcester, women worked as burnishers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Royal Worcester",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "In 1863, Minton pioneered etching patterns with acid before gilding.",
+      "say": "In eighteen sixty three, Minton pioneered etching patterns with acid before gilding.",
+      "scene": {
+        "kind": "real",
+        "src": "1202-gold-on-china-starts-out-dull-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.133,
+          "k": 2.2
+        },
+        "label": "A Minton plate, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Burnishers then brightened only the raised parts.",
+      "scene": {
+        "kind": "real",
+        "src": "1202-gold-on-china-starts-out-dull-3.jpg",
+        "fit": "card",
+        "label": "A plate with a gold border",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So on fine plates, the gold shine is hand made.",
+      "scene": {
+        "kind": "real",
+        "src": "1202-gold-on-china-starts-out-dull-4.jpg",
+        "fit": "card",
+        "label": "A gilded plate, Imperial Russia",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Gold on china starts out dull. Gilders paint the gold on, and the plate goes into a kiln. It comes out of the kiln with a dull, matt finish. Burnishers then polish it by hand. First they scour it with fine silver sand. Then they rub it with tools set with bloodstone or agate. At Royal Worcester, women worked as burnishers. In 1863, Minton pioneered etching patterns with acid before gilding. Burnishers then brightened only the raised parts. So on fine plates, the gold shine is hand made.",
+    "hashtags": [
+      "#gold",
+      "#china",
+      "#porcelain",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://www.museumofroyalworcester.org/discover-learn/archive/lady-burnishers-2/",
+    "https://www.wmoda.com/midas-touch/",
+    "https://www.gentlerattleofchina.com/single-post/gilding-on-acid",
+    "https://www.metmuseum.org/art/collection/search/208031"
+  ],
+  "images": [
+    {
+      "src": "1202-gold-on-china-starts-out-dull-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Mintons",
+      "page": "https://commons.wikimedia.org/wiki/File:Plate_MET_DT6729.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1202-gold-on-china-starts-out-dull-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "a painting by Tarachkov after Charlemagne",
+      "page": "https://commons.wikimedia.org/wiki/File:A_porcelain_plate_from_a_military_service,_Imperial_Porcelain_Manufactury,_1886_(20th_Infantry_Division).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1202-gold-on-china-starts-out-dull-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Mintons",
+      "page": "https://commons.wikimedia.org/wiki/File:Plate_MET_DT6729.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1202-gold-on-china-starts-out-dull-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Vas. Midin",
+      "page": "https://commons.wikimedia.org/wiki/File:A_porcelain_plate_from_a_military_service,_Imperial_Porcelain_Manufactury,_(Pavlovsk_Life_Guards_Regiment).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1202-gold-on-china-starts-out-dull-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "a painting by Tarachkov after Charlemagne",
+      "page": "https://commons.wikimedia.org/wiki/File:A_porcelain_plate_from_a_military_service,_Imperial_Porcelain_Manufactury,_1887_(27th_Infantry_Division).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

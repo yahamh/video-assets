@@ -1,0 +1,164 @@
+{
+  "id": "1199-henry-ford-had-a-jeweler-s-night-job",
+  "number": 1199,
+  "title": "Henry Ford had a jeweler's night job",
+  "style": "deco",
+  "topic": "henry ford repaired watches thirteen magill jewelry shop detroit machinist apprentice night job cheap watch factory idea model t",
+  "music": "music-1199.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "peridot",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Henry Ford had a jeweler's night job.",
+    "gold": [
+      "Ford",
+      "job."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Henry Ford had a jeweler's night job.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "At thirteen, he made his first successful watch repair.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "A first watch repair",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Friends and neighbors soon brought him their broken watches.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "Watches from neighbors",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "At sixteen, he left the family farm for Detroit.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Off to Detroit",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "By day he worked as a machinist's apprentice.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Machinist's apprentice",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "At night he repaired watches in Magill's jewelry shop.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "Magill's jewelry shop",
+        "stones": 9
+      }
+    },
+    {
+      "text": "He nearly started a factory to make cheap watches.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A cheap watch factory",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Instead, he dropped the idea and turned to engines.",
+      "scene": {
+        "kind": "real",
+        "src": "1199-henry-ford-had-a-jeweler-s-night-job-0.jpg",
+        "fit": "card",
+        "label": "Henry Ford, in 1919",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Today the Henry Ford museum still keeps his watch repair screwdriver.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "His watch screwdriver"
+      }
+    },
+    {
+      "text": "The Model T's maker began with tiny gears.",
+      "scene": {
+        "kind": "real",
+        "src": "1199-henry-ford-had-a-jeweler-s-night-job-1.jpg",
+        "fit": "card",
+        "label": "The Model T's maker, in 1919",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Henry Ford had a jeweler's night job. At thirteen, he made his first successful watch repair. Friends and neighbors soon brought him their broken watches. At sixteen, he left the family farm for Detroit. By day he worked as a machinist's apprentice. At night he repaired watches in Magill's jewelry shop. He nearly started a factory to make cheap watches. Instead, he dropped the idea and turned to engines. Today the Henry Ford museum still keeps his watch repair screwdriver. The Model T's maker began with tiny gears.",
+    "hashtags": [
+      "#henryford",
+      "#watches",
+      "#detroit",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.thehenryford.org/collections/explore/sets/detail/henry-ford-youth",
+    "https://gutenberg.org/cache/epub/7213/pg7213-images.html",
+    "https://gutenberg.org/cache/epub/57117/pg57117-images.html",
+    "https://gutenberg.org/files/46121/old/46121-h/46121-h.htm"
+  ],
+  "images": [
+    {
+      "src": "1199-henry-ford-had-a-jeweler-s-night-job-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Fred Hartsook",
+      "page": "https://commons.wikimedia.org/wiki/File:Henry_ford_1919.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1199-henry-ford-had-a-jeweler-s-night-job-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Hartsook, photographer.",
+      "page": "https://commons.wikimedia.org/wiki/File:Henry_ford_1919_(cropped_square).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

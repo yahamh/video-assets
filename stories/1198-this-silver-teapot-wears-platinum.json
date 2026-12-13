@@ -1,0 +1,200 @@
+{
+  "id": "1198-this-silver-teapot-wears-platinum",
+  "number": 1198,
+  "title": "This silver teapot wears platinum",
+  "style": "jewelbox",
+  "topic": "silver lustre teapot jug platinum dissolved in acid english potters 1805 staffordshire first and largest earthenware fitzwilliam v&a cleveland creamer",
+  "music": "music-1198.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "aquamarine",
+    "cut": null,
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "This silver teapot wears platinum.",
+    "gold": [
+      "silver",
+      "platinum."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This silver teapot wears platinum.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "English potters made silver looking teapots from about 1805.",
+      "say": "English potters made silver looking teapots from about eighteen oh five.",
+      "scene": {
+        "kind": "real",
+        "src": "1198-this-silver-teapot-wears-platinum-0.jpg",
+        "fit": "card",
+        "label": "A silver lustre creamer, Cleveland",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Under the shine, the pot itself is plain pottery.",
+      "scene": {
+        "kind": "real",
+        "src": "1198-this-silver-teapot-wears-platinum-1.jpg",
+        "fit": "card",
+        "label": "A lustre pitcher, LACMA",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Potters dissolved platinum in acid to make a liquid.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Platinum, in acid",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "They painted it onto teapots and jugs by hand.",
+      "scene": {
+        "kind": "real",
+        "src": "1198-this-silver-teapot-wears-platinum-2.jpg",
+        "fit": "card",
+        "label": "Lustre jugs, in a 1913 book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Firing left a thin, shiny coat that looked like silver.",
+      "scene": {
+        "kind": "real",
+        "src": "1198-this-silver-teapot-wears-platinum-3.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.1,
+          "k": 2.0
+        },
+        "label": "The shiny coat, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Staffordshire was the first and largest place to make it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Staffordshire, England",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Museums call that finish silver lustre.",
+      "scene": {
+        "kind": "real",
+        "src": "1198-this-silver-teapot-wears-platinum-4.jpg",
+        "fit": "card",
+        "label": "More lustre jugs, in a 1913 photo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Some makers used silver oxide instead, but platinum was common.",
+      "scene": {
+        "kind": "real",
+        "src": "1198-this-silver-teapot-wears-platinum-5.jpg",
+        "fit": "card",
+        "label": "A copper lustre pitcher, Cleveland",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So that silver jug on the shelf may be platinum.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "Maybe platinum",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This silver teapot wears platinum. English potters made silver looking teapots from about 1805. Under the shine, the pot itself is plain pottery. Potters dissolved platinum in acid to make a liquid. They painted it onto teapots and jugs by hand. Firing left a thin, shiny coat that looked like silver. Staffordshire was the first and largest place to make it. Museums call that finish silver lustre. Some makers used silver oxide instead, but platinum was common. So that silver jug on the shelf may be platinum.",
+    "hashtags": [
+      "#silverlustre",
+      "#platinum",
+      "#pottery",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://data.fitzmuseum.cam.ac.uk/id/object/71454",
+    "https://api.vam.ac.uk/v2/object/O77841",
+    "https://api.vam.ac.uk/v2/object/O149603",
+    "https://americanhistory.si.edu/collections/object/nmah_578395",
+    "https://clevelandart.org/art/1949.468"
+  ],
+  "images": [
+    {
+      "src": "1198-this-silver-teapot-wears-platinum-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Cleveland Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Unknown_artist_-_Silver_Lustre_Creamer_-_1949.468_-_Cleveland_Museum_of_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1198-this-silver-teapot-wears-platinum-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Attributed to Leeds Pottery (England, Yorkshire, circa 1760-1878)",
+      "page": "https://commons.wikimedia.org/wiki/File:Pitcher_LACMA_M.73.28.7.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1198-this-silver-teapot-wears-platinum-2.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:American_homes_and_gardens_(1913)_(14598254517).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1198-this-silver-teapot-wears-platinum-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Cleveland Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Unknown_artist_-_Silver_Lustre_Creamer_-_1949.468_-_Cleveland_Museum_of_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1198-this-silver-teapot-wears-platinum-4.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:American_homes_and_gardens_(1913)_(14598061780).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1198-this-silver-teapot-wears-platinum-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Cleveland Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Unknown_artist_-_Copper-lustre_Pitcher_-_1938.286_-_Cleveland_Museum_of_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

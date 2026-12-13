@@ -1,0 +1,166 @@
+{
+  "id": "1200-a-shoemaker-found-the-first-glowing-rock",
+  "number": 1200,
+  "title": "A shoemaker found the first glowing rock",
+  "style": "gouache",
+  "topic": "bologna stone shoemaker vincenzo cascariolo alchemist barite heated with coal glows in the dark after sunlight galileo fortunio liceti litheosphorus 1640 copper study 2012 first documented persistent luminescence",
+  "music": "music-1200.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "topaz",
+    "cut": "emerald",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A shoemaker found the first glowing rock.",
+    "gold": [
+      "shoemaker",
+      "rock."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A shoemaker found the first glowing rock.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Vincenzo Cascariolo of Bologna was a shoemaker and part time alchemist.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A shoemaker in Bologna",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "He found a heavy stone, now called barite, and hoped for gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Barite, a heavy stone"
+      }
+    },
+    {
+      "text": "In the early 1600s, he heated it with coal.",
+      "say": "In the early sixteen hundreds, he heated it with coal.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "Heated with coal",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "No gold came out, but the powder did something strange.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "No gold, but a glow"
+      }
+    },
+    {
+      "text": "After sitting in sunlight, it glowed in the dark.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Glowing in the dark",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "People called it the Bologna stone, or a sponge of light.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "A sponge of light",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Galileo took notice, and a scholar wrote a whole book on it.",
+      "scene": {
+        "kind": "real",
+        "src": "1200-a-shoemaker-found-the-first-glowing-rock-0.jpg",
+        "fit": "card",
+        "label": "Liceti's book on the stone, 1640",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 2012, scientists traced the glow to copper inside it.",
+      "say": "In twenty twelve, scientists traced the glow to copper inside it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Copper inside it",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Researchers call it the first documented material to glow after light.",
+      "scene": {
+        "kind": "real",
+        "src": "1200-a-shoemaker-found-the-first-glowing-rock-1.jpg",
+        "fit": "card",
+        "label": "Fortunio Liceti, 1639 print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A shoemaker found the first glowing rock. Vincenzo Cascariolo of Bologna was a shoemaker and part time alchemist. He found a heavy stone, now called barite, and hoped for gold. In the early 1600s, he heated it with coal. No gold came out, but the powder did something strange. After sitting in sunlight, it glowed in the dark. People called it the Bologna stone, or a sponge of light. Galileo took notice, and a scholar wrote a whole book on it. In 2012, scientists traced the glow to copper inside it. Researchers call it the first documented material to glow after light.",
+    "hashtags": [
+      "#bolognastone",
+      "#glow",
+      "#alchemy",
+      "#jewelrystory",
+      "#science"
+    ]
+  },
+  "sources": [
+    "https://www.aip.org/history/the-mysteries-of-the-bologna-stone-the-first-artificially-produced-phosphorescent-material-september-18-2024",
+    "https://gizmodo.com/the-bologna-stone-was-a-glowing-mystery-for-400-years-1724589932",
+    "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/vincenzo-cascariolo",
+    "https://www.lunduniversity.lu.se/lup/publication/a7e3b253-9f54-4fd1-a94e-30a6ce89aca0",
+    "https://www.lindahall.org/about/news/scientist-of-the-day/fortunio-liceti/"
+  ],
+  "images": [
+    {
+      "src": "1200-a-shoemaker-found-the-first-glowing-rock-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Fortunio Liceti",
+      "page": "https://commons.wikimedia.org/wiki/File:Liceti,_Fortunio_–_Litheosphorus,_1640_–_BEIC_IE7022672_Liceti_Fortunio.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1200-a-shoemaker-found-the-first-glowing-rock-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rijksmuseum",
+      "page": "https://commons.wikimedia.org/wiki/File:Portret_van_wetenschapper_Fortunio_Liceti_Fortunius_Licetus_Genuensis_(titel_op_object),_RP-P-1906-2276.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
