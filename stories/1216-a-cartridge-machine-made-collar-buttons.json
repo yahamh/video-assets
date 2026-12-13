@@ -1,0 +1,196 @@
+{
+  "id": "1216-a-cartridge-machine-made-collar-buttons",
+  "number": 1216,
+  "title": "A cartridge machine made collar buttons",
+  "style": "jewelbox",
+  "topic": "george krementz newark new jersey jewelry 1876 centennial exposition cartridge shell machines one piece collar button patent 1884 gold overlay guarantee newark made most american collar buttons",
+  "music": "music-1216.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A cartridge machine made collar buttons.",
+    "gold": [
+      "cartridge",
+      "collar"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A cartridge machine made collar buttons.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "George Krementz ran a jewelry shop in Newark, New Jersey.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A Newark jewelry shop",
+        "stones": 9
+      }
+    },
+    {
+      "text": "In 1876, he visited the Centennial fair in Philadelphia.",
+      "say": "In eighteen seventy six, he visited the Centennial fair in Philadelphia.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "Philadelphia, 1876",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "There he saw machines drawing cartridge shells from flat metal.",
+      "scene": {
+        "kind": "real",
+        "src": "1216-a-cartridge-machine-made-collar-buttons-0.jpg",
+        "fit": "card",
+        "label": "A cartridge machine, in a patent",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He wondered if that trick could make a collar button.",
+      "scene": {
+        "kind": "real",
+        "src": "1216-a-cartridge-machine-made-collar-buttons-1.jpg",
+        "fit": "card",
+        "label": "Another cartridge machine drawing",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Men's shirts then had detachable collars held by buttons.",
+      "scene": {
+        "kind": "real",
+        "src": "1216-a-cartridge-machine-made-collar-buttons-2.jpg",
+        "fit": "card",
+        "label": "When Papa lost his collar button",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1884, he patented a one piece gold collar button.",
+      "say": "In eighteen eighty four, he patented a one piece gold collar button.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "A one piece button",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Newark made most American collar buttons for a while.",
+      "scene": {
+        "kind": "real",
+        "src": "1216-a-cartridge-machine-made-collar-buttons-3.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.995,
+          "y": 0.656,
+          "k": 2.2
+        },
+        "label": "A Krementz ad, 1909",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its ads promised a free new button if one broke.",
+      "scene": {
+        "kind": "real",
+        "src": "1216-a-cartridge-machine-made-collar-buttons-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.995,
+          "y": 0.867,
+          "k": 2.2
+        },
+        "label": "The Krementz promise, 1909",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So ammunition machines inspired a gold shirt button.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A gold shirt button",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "A cartridge machine made collar buttons. George Krementz ran a jewelry shop in Newark, New Jersey. In 1876, he visited the Centennial fair in Philadelphia. There he saw machines drawing cartridge shells from flat metal. He wondered if that trick could make a collar button. Men's shirts then had detachable collars held by buttons. In 1884, he patented a one piece gold collar button. Newark made most American collar buttons for a while. Its ads promised a free new button if one broke. So ammunition machines inspired a gold shirt button.",
+    "hashtags": [
+      "#krementz",
+      "#newark",
+      "#collarbutton",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://sites.udel.edu/materialmatters/?p=1526",
+    "https://www.jckonline.com/magazine-article/krementz-co-an-american-story/",
+    "https://knowingnewark.npl.org/citys-industrial-past-shines-with-jewelry-of-gold-and-gems/"
+  ],
+  "images": [
+    {
+      "src": "1216-a-cartridge-machine-made-collar-buttons-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Franklin, Edward A",
+      "page": "https://commons.wikimedia.org/wiki/File:Cartridge-Loading_Machine_-_DPLA_-_105486c7297cd32427b2917ba9b88bef_(page_7).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1216-a-cartridge-machine-made-collar-buttons-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Franklin, Edward A",
+      "page": "https://commons.wikimedia.org/wiki/File:Cartridge-Loading_Machine_-_DPLA_-_105486c7297cd32427b2917ba9b88bef_(page_6).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1216-a-cartridge-machine-made-collar-buttons-2.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "VCU Libraries Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:When_Papa_lost_his_collar_button_(16241374524).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1216-a-cartridge-machine-made-collar-buttons-3.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:Lincoln_centennial_number_(1909)_(14592454570).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1216-a-cartridge-machine-made-collar-buttons-4.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:Lincoln_centennial_number_(1909)_(14592454570).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
