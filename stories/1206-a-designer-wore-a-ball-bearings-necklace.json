@@ -1,0 +1,200 @@
+{
+  "id": "1206-a-designer-wore-a-ball-bearings-necklace",
+  "number": 1206,
+  "title": "A designer wore a ball bearings necklace",
+  "style": "gouache",
+  "topic": "charlotte perriand ball bearings necklace machine age 1920s paris salon d automne 1927 le corbusier studio chaise longue l inhumaine design museum",
+  "music": "music-1206.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "aquamarine",
+    "cut": "pear",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A designer wore a ball bearings necklace.",
+    "gold": [
+      "bearings",
+      "necklace."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A designer wore a ball bearings necklace.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Charlotte Perriand was a young designer in 1920s Paris.",
+      "say": "Charlotte Perriand was a young designer in nineteen twenties Paris.",
+      "scene": {
+        "kind": "real",
+        "src": "1206-a-designer-wore-a-ball-bearings-necklace-0.jpg",
+        "fit": "card",
+        "label": "A Perriand chair, V&A London",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She made a necklace from shiny metal balls.",
+      "scene": {
+        "kind": "real",
+        "src": "1206-a-designer-wore-a-ball-bearings-necklace-1.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.379,
+          "y": 1.0,
+          "k": 1.7
+        },
+        "label": "Ball bearings, as a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She called it her ball bearings necklace.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "A ball bearings look"
+      }
+    },
+    {
+      "text": "She said it showed she belonged to the machine age.",
+      "scene": {
+        "kind": "real",
+        "src": "1206-a-designer-wore-a-ball-bearings-necklace-2.jpg",
+        "fit": "card",
+        "label": "A ball bearing, in a drawing",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Local children nicknamed her the inhuman one.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "The inhuman one",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "In 1927, she showed steel furniture at the Salon d'Automne.",
+      "say": "In nineteen twenty seven, she showed steel furniture at the Salon d'Automne.",
+      "scene": {
+        "kind": "real",
+        "src": "1206-a-designer-wore-a-ball-bearings-necklace-3.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.136,
+          "k": 1.7
+        },
+        "label": "Steel tube, in her chair design",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Soon she was working in Le Corbusier's studio.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Le Corbusier's studio"
+      }
+    },
+    {
+      "text": "She wore the necklace in photos of their chaise longue.",
+      "scene": {
+        "kind": "real",
+        "src": "1206-a-designer-wore-a-ball-bearings-necklace-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.873,
+          "k": 1.6
+        },
+        "label": "More ball bearings, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A scholarly essay calls it a symbol of the machine age.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A machine age symbol",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A designer wore a ball bearings necklace. Charlotte Perriand was a young designer in 1920s Paris. She made a necklace from shiny metal balls. She called it her ball bearings necklace. She said it showed she belonged to the machine age. Local children nicknamed her the inhuman one. In 1927, she showed steel furniture at the Salon d'Automne. Soon she was working in Le Corbusier's studio. She wore the necklace in photos of their chaise longue. A scholarly essay calls it a symbol of the machine age.",
+    "hashtags": [
+      "#perriand",
+      "#lecorbusier",
+      "#design",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://designmuseum.org/designers/charlotte-perriand",
+    "https://wmagazine.com/story/charlotte-perriand-design-fondation-louis-vuitton-exhibit",
+    "https://research.brighton.ac.uk/en/publications/charlotte-perriand-ball-bearings-and-modernist-jewelry/",
+    "https://arte.womenslegacyproject.eu/catalog/5286824_en"
+  ],
+  "images": [
+    {
+      "src": "1206-a-designer-wore-a-ball-bearings-necklace-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "14GTR",
+      "page": "https://commons.wikimedia.org/wiki/File:Revolving_armchair_by_Charlotte_Perriand,_V&A_London.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1206-a-designer-wore-a-ball-bearings-necklace-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author or not provided",
+      "page": "https://commons.wikimedia.org/wiki/File:BALL_BEARINGS_WITH_PLANE_BACKGROUNDS_-_NARA_-_17468972.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1206-a-designer-wore-a-ball-bearings-necklace-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Pearson Scott Foresman",
+      "page": "https://commons.wikimedia.org/wiki/File:Ball_Bearing_(PSF).png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1206-a-designer-wore-a-ball-bearings-necklace-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "14GTR",
+      "page": "https://commons.wikimedia.org/wiki/File:Revolving_armchair_by_Charlotte_Perriand,_V&A_London.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1206-a-designer-wore-a-ball-bearings-necklace-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author or not provided",
+      "page": "https://commons.wikimedia.org/wiki/File:BALL_BEARINGS_WITH_PLANE_BACKGROUNDS_-_NARA_-_17468973.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
