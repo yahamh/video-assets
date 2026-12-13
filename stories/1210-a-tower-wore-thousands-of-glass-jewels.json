@@ -1,0 +1,201 @@
+{
+  "id": "1210-a-tower-wore-thousands-of-glass-jewels",
+  "number": 1210,
+  "title": "A tower wore thousands of glass jewels",
+  "style": "jewelbox",
+  "topic": "tower of jewels panama pacific international exposition san francisco 1915 novagems cut glass gems carrere hastings searchlights world's fair souvenirs",
+  "music": "music-1210.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "emerald",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A tower wore thousands of glass jewels.",
+    "gold": [
+      "thousands",
+      "jewels."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A tower wore thousands of glass jewels.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "San Francisco held a world's fair in 1915.",
+      "say": "San Francisco held a world's fair in nineteen fifteen.",
+      "scene": {
+        "kind": "real",
+        "src": "1210-a-tower-wore-thousands-of-glass-jewels-0.jpg",
+        "fit": "card",
+        "label": "Avenue of Palms, San Francisco",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its tallest tower was called the Tower of Jewels.",
+      "scene": {
+        "kind": "real",
+        "src": "1210-a-tower-wore-thousands-of-glass-jewels-1.jpg",
+        "fit": "card",
+        "label": "The Tower of Jewels, 1915",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It stood about 435 feet high.",
+      "say": "It stood about four hundred thirty five feet high.",
+      "scene": {
+        "kind": "real",
+        "src": "1210-a-tower-wore-thousands-of-glass-jewels-2.jpg",
+        "fit": "card",
+        "label": "The tower, in a 1915 book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Tens of thousands of cut glass gems covered it.",
+      "scene": {
+        "kind": "real",
+        "src": "1210-a-tower-wore-thousands-of-glass-jewels-3.jpg",
+        "fit": "card",
+        "label": "The tower, in a colored view",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They were called Novagems, and every one was faceted.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A faceted glass gem",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Each hung loose, so it could move and catch the light.",
+      "scene": {
+        "kind": "real",
+        "src": "1210-a-tower-wore-thousands-of-glass-jewels-4.jpg",
+        "fit": "card",
+        "label": "The tower, glittering at night",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "At night, searchlights from every side made it glitter.",
+      "scene": {
+        "kind": "real",
+        "src": "1210-a-tower-wore-thousands-of-glass-jewels-5.jpg",
+        "fit": "card",
+        "label": "Searchlights at the fair, 1915",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The architects were Carrere and Hastings of New York.",
+      "scene": {
+        "kind": "real",
+        "src": "1210-a-tower-wore-thousands-of-glass-jewels-6.jpg",
+        "fit": "card",
+        "label": "A trip photo of the tower, 1915",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "After the fair, some Novagems were sold as souvenirs.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "A souvenir glass gem",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A tower wore thousands of glass jewels. San Francisco held a world's fair in 1915. Its tallest tower was called the Tower of Jewels. It stood about 435 feet high. Tens of thousands of cut glass gems covered it. They were called Novagems, and every one was faceted. Each hung loose, so it could move and catch the light. At night, searchlights from every side made it glitter. The architects were Carrere and Hastings of New York. After the fair, some Novagems were sold as souvenirs.",
+    "hashtags": [
+      "#towerofjewels",
+      "#sanfrancisco",
+      "#worldsfair",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://archive.org/stream/architectureland00mullg/architectureland00mullg_djvu.txt",
+    "https://dn790003.ca.archive.org/0/items/offguidepanama00wahlrich/offguidepanama00wahlrich.pdf",
+    "https://calisphere.org/item/e920ba9d4dd37f406b69a5923af0f815/",
+    "https://www.collectorsweekly.com/stories/169379-1915-pan-pacific-international-expo-nova"
+  ],
+  "images": [
+    {
+      "src": "1210-a-tower-wore-thousands-of-glass-jewels-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Tower_jewels_avenue_palms.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1210-a-tower-wore-thousands-of-glass-jewels-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:TowerofJewels.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1210-a-tower-wore-thousands-of-glass-jewels-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Tower_of_Jewels_by_Thomas_Hastings.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1210-a-tower-wore-thousands-of-glass-jewels-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "book the Jewel City in Natural Colours, pub 1915 (Life time: pub 1915)",
+      "page": "https://commons.wikimedia.org/wiki/File:Jewel_Tower_at_the_PPIE,_1915.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1210-a-tower-wore-thousands-of-glass-jewels-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Tower_jewels_night.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1210-a-tower-wore-thousands-of-glass-jewels-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Tower_jewels_lighted.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1210-a-tower-wore-thousands-of-glass-jewels-6.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Mississippi Department of Archives and History",
+      "page": "https://commons.wikimedia.org/wiki/File:Pictures_taken_on_trip_to_Canada_and_west_1915_(17498590614).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

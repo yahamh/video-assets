@@ -1,0 +1,209 @@
+{
+  "id": "1208-a-jeweler-s-japanese-prints-went-home",
+  "number": 1208,
+  "title": "A jeweler's Japanese prints went home",
+  "style": "deco",
+  "topic": "henri vever paris jeweler art nouveau grand prix 1889 1900 japanese art influence collected ukiyo-e woodblock prints about 8000 sold to matsukata kojiro now in tokyo national museum",
+  "music": "music-1208.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "amethyst",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A jeweler's Japanese prints went home.",
+    "gold": [
+      "Japanese",
+      "prints"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A jeweler's Japanese prints went home.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Henri Vever was a Paris jeweler in the Art Nouveau years.",
+      "scene": {
+        "kind": "real",
+        "src": "1208-a-jeweler-s-japanese-prints-went-home-0.jpg",
+        "fit": "card",
+        "label": "A Vever cape clasp, Rijksmuseum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His firm won the top prize in Paris in 1889.",
+      "say": "His firm won the top prize in Paris in eighteen eighty nine.",
+      "scene": {
+        "kind": "real",
+        "src": "1208-a-jeweler-s-japanese-prints-went-home-1.jpg",
+        "fit": "card",
+        "label": "A Vever design, in a 1902 book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It won the top prize again in 1900.",
+      "say": "It won the top prize again in nineteen hundred.",
+      "scene": {
+        "kind": "real",
+        "src": "1208-a-jeweler-s-japanese-prints-went-home-2.jpg",
+        "fit": "card",
+        "label": "Art Nouveau jewelry, 1903",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Japanese art shaped many of his jewelry designs.",
+      "scene": {
+        "kind": "real",
+        "src": "1208-a-jeweler-s-japanese-prints-went-home-3.jpg",
+        "fit": "card",
+        "label": "A Japanese art club card, 1911",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He also collected Japanese woodblock prints, thousands of them.",
+      "scene": {
+        "kind": "real",
+        "src": "1208-a-jeweler-s-japanese-prints-went-home-4.jpg",
+        "fit": "card",
+        "label": "A woodblock print by Utamaro",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A Japanese collector, Matsukata, bought about 8,000 of them.",
+      "say": "A Japanese collector, Matsukata, bought about eight thousand of them.",
+      "scene": {
+        "kind": "real",
+        "src": "1208-a-jeweler-s-japanese-prints-went-home-5.jpg",
+        "fit": "card",
+        "label": "Vever's Japanese studio card",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Those prints then went home to Japan.",
+      "scene": {
+        "kind": "real",
+        "src": "1208-a-jeweler-s-japanese-prints-went-home-6.jpg",
+        "fit": "card",
+        "label": "A Japanese drawing of Mount Fuji",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Today they are a major part of the Tokyo National Museum.",
+      "scene": {
+        "kind": "real",
+        "src": "1208-a-jeweler-s-japanese-prints-went-home-7.jpg",
+        "fit": "card",
+        "label": "More Japanese drawings of Fuji",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a Paris jeweler's prints now belong to Tokyo.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "From Paris to Tokyo"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A jeweler's Japanese prints went home. Henri Vever was a Paris jeweler in the Art Nouveau years. His firm won the top prize in Paris in 1889. It won the top prize again in 1900. Japanese art shaped many of his jewelry designs. He also collected Japanese woodblock prints, thousands of them. A Japanese collector, Matsukata, bought about 8,000 of them. Those prints then went home to Japan. Today they are a major part of the Tokyo National Museum. So a Paris jeweler's prints now belong to Tokyo.",
+    "hashtags": [
+      "#henrivever",
+      "#artnouveau",
+      "#ukiyoe",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://asia.si.edu/wp-content/uploads/2024/08/VEVER_Henri.pdf",
+    "https://rapaport.com/magazine-article/an-experts-eye/",
+    "https://www.ritsumei.ac.jp/ir/isaru/assets/file/journal/12-3_wasserman.pdf",
+    "https://www.spectator.co.uk/article/these-rediscovered-drawings-by-hokusai-are-extraordinary/",
+    "https://www.sothebys.com/en/digital-catalogues/masters-of-the-woodblock-important-japanese-prints"
+  ],
+  "images": [
+    {
+      "src": "1208-a-jeweler-s-japanese-prints-went-home-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rijksmuseum",
+      "page": "https://commons.wikimedia.org/wiki/File:Cape-gesp_in_origineel_etui_Vever,_BK-2019-47.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1208-a-jeweler-s-japanese-prints-went-home-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Vever",
+      "page": "https://commons.wikimedia.org/wiki/File:Moderndesigninje00holmuoft_0049.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1208-a-jeweler-s-japanese-prints-went-home-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Lamiot",
+      "page": "https://commons.wikimedia.org/wiki/File:Art_nouveau_Art1903_1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1208-a-jeweler-s-japanese-prints-went-home-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Chadel, Jules (1870-1941). Graveur Société des amis de l'art japonais. Commanditaire du contenu",
+      "page": "https://commons.wikimedia.org/wiki/File:Amis_de_l'Art_Japonais._Dîner_le_Mardi_10_Janvier_1911_-_carton_d'invitation_-_Cogo_de_la_collection_Henri_Vever_-_J._Ch._(Jules_Chadel)_(monogr.)_-_btv1b10510238x.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1208-a-jeweler-s-japanese-prints-went-home-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Print artist: Kitagawa Utamaro (喜多川歌麿) Published by: Wakasaya Yoichi (若狭屋与市)",
+      "page": "https://commons.wikimedia.org/wiki/File:Print_(BM_1937,0710,0.70).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1208-a-jeweler-s-japanese-prints-went-home-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Vever, Henri (1854-1942). Commanditaire du contenu",
+      "page": "https://commons.wikimedia.org/wiki/File:Carte_de_l'atelier_japonais_d'Henri_Vever_-_carton_d'invitation_-_btv1b10510208p.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1208-a-jeweler-s-japanese-prints-went-home-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Marie-Lan Nguyen",
+      "page": "https://commons.wikimedia.org/wiki/File:Artists_preparing_to_draw_Mount_Fuji_Guimet_EO1455b.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1208-a-jeweler-s-japanese-prints-went-home-7.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Marie-Lan Nguyen",
+      "page": "https://commons.wikimedia.org/wiki/File:Artists_preparing_to_draw_Mount_Fuji_Guimet_EO1455a.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

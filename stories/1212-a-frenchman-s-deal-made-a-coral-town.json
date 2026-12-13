@@ -1,0 +1,194 @@
+{
+  "id": "1212-a-frenchman-s-deal-made-a-coral-town",
+  "number": 1212,
+  "title": "A Frenchman's deal made a coral town",
+  "style": "gouache",
+  "topic": "torre del greco italy red coral harvest fifteenth century 1805 paolo bartolomeo martin marseille king of naples ten year deal train local people workshops carved coral jewelry",
+  "music": "music-1212.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "pink",
+    "cut": "cushion",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "A Frenchman's deal made a coral town.",
+    "gold": [
+      "Frenchman's",
+      "coral"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A Frenchman's deal made a coral town.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Fishermen of Torre del Greco harvested red coral by the 1400s.",
+      "say": "Fishermen of Torre del Greco harvested red coral by the fourteen hundreds.",
+      "scene": {
+        "kind": "real",
+        "src": "1212-a-frenchman-s-deal-made-a-coral-town-0.jpg",
+        "fit": "card",
+        "label": "Torre del Greco, painted c. 1898",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Making coral jewelry there began much later.",
+      "scene": {
+        "kind": "real",
+        "src": "1212-a-frenchman-s-deal-made-a-coral-town-1.jpg",
+        "fit": "card",
+        "label": "Red coral from the sea",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "In 1805, Paolo Bartolomeo Martin arrived from Marseille.",
+      "say": "In eighteen oh five, Paolo Bartolomeo Martin arrived from Marseille.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "From Marseille",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He came to buy coral, then opened a workshop.",
+      "scene": {
+        "kind": "real",
+        "src": "1212-a-frenchman-s-deal-made-a-coral-town-2.jpg",
+        "fit": "card",
+        "label": "Polished red coral",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "The King of Naples gave him a ten year deal.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "A ten year deal",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "In return, he had to train local people in the craft.",
+      "scene": {
+        "kind": "real",
+        "src": "1212-a-frenchman-s-deal-made-a-coral-town-3.jpg",
+        "fit": "card",
+        "label": "Cut pieces of red coral",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "They learned, then opened workshops of their own.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Workshops of their own",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The town became famous for carved coral jewelry.",
+      "scene": {
+        "kind": "real",
+        "src": "1212-a-frenchman-s-deal-made-a-coral-town-4.jpg",
+        "fit": "card",
+        "label": "Torre del Greco's harbor",
+        "credit": "Photo: Gennaro Visciano, CC BY 2.0"
+      }
+    },
+    {
+      "text": "So one foreign deal shaped a whole town's craft.",
+      "scene": {
+        "kind": "real",
+        "src": "1212-a-frenchman-s-deal-made-a-coral-town-5.jpg",
+        "fit": "card",
+        "label": "A branch of red coral",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A Frenchman's deal made a coral town. Fishermen of Torre del Greco harvested red coral by the 1400s. Making coral jewelry there began much later. In 1805, Paolo Bartolomeo Martin arrived from Marseille. He came to buy coral, then opened a workshop. The King of Naples gave him a ten year deal. In return, he had to train local people in the craft. They learned, then opened workshops of their own. The town became famous for carved coral jewelry. So one foreign deal shaped a whole town's craft. Photo: James St. John, CC BY 2.0. Photo: Gennaro Visciano, CC BY 2.0.",
+    "hashtags": [
+      "#coral",
+      "#torredelgreco",
+      "#italy",
+      "#jewelrystory",
+      "#craft"
+    ]
+  },
+  "sources": [
+    "https://www.jckonline.com/magazine-article/torre-del-greco-and-the-fruit-of-the-sea/",
+    "https://www.aucella.com/blog/coral-torre-del-greco",
+    "https://news.jewellerynet.com/en/jnanews/features/23284/072219-Discovering-Torre-Del-Grecos-coral-heritage"
+  ],
+  "images": [
+    {
+      "src": "1212-a-frenchman-s-deal-made-a-coral-town-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Marie Egner",
+      "page": "https://commons.wikimedia.org/wiki/File:Marie_Egner_Torre_del_Greco_c1898.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1212-a-frenchman-s-deal-made-a-coral-town-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Corallium_rubrum_(red_coral)_1_(15691074776).jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "1212-a-frenchman-s-deal-made-a-coral-town-2.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Corallium_rubrum_(polished_precious_red_coral)_2.jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "1212-a-frenchman-s-deal-made-a-coral-town-3.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Corallium_rubrum_(polished_precious_red_coral)_(offshore_Morocco)_2.jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "1212-a-frenchman-s-deal-made-a-coral-town-4.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Gennaro Visciano",
+      "page": "https://commons.wikimedia.org/wiki/File:Il_Porto_di_Torre_del_Greco_(25018612).jpg",
+      "credit": "Photo: Gennaro Visciano, CC BY 2.0"
+    },
+    {
+      "src": "1212-a-frenchman-s-deal-made-a-coral-town-5.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Corallium_rubrum_(red_coral)_2_(15529370228).jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    }
+  ]
+}

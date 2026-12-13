@@ -1,0 +1,192 @@
+{
+  "id": "1214-victorian-jewelry-ran-on-batteries",
+  "number": 1214,
+  "title": "Victorian jewelry ran on batteries",
+  "style": "deco",
+  "topic": "gustave trouve pocket battery electric jewelry cadet picard 1867 paris exposition moving pins la nature 1879 miniature lamps diadems brooches 1884 luminous tiaras walking sticks theaters",
+  "music": "music-1214.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "ruby",
+    "cut": "round",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "Victorian jewelry ran on batteries.",
+    "gold": [
+      "Victorian",
+      "batteries."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Victorian jewelry ran on batteries.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Paris inventor Gustave Trouvé made a battery small enough for a pocket.",
+      "say": "Paris inventor Gustave Troovay made a battery small enough for a pocket.",
+      "scene": {
+        "kind": "real",
+        "src": "1214-victorian-jewelry-ran-on-batteries-0.jpg",
+        "fit": "card",
+        "label": "Trouvé's electric tricycle, 1881",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A hidden wire ran from it to a pin on the chest.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "rose",
+        "label": "A hidden wire to a pin",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "In 1867, jeweler Cadet Picard showed moving pins in Paris.",
+      "say": "In eighteen sixty seven, jeweler Cadet Picard showed moving pins in Paris.",
+      "scene": {
+        "kind": "real",
+        "src": "1214-victorian-jewelry-ran-on-batteries-1.jpg",
+        "fit": "card",
+        "label": "The 1867 Paris fair, bird's eye",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One gold pin rolled its glittering eyes and snapped its jaw.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A pin with moving parts",
+        "stones": 9
+      }
+    },
+    {
+      "text": "In 1879, La Nature magazine showed another battery jewel.",
+      "say": "In eighteen seventy nine, La Nature magazine showed another battery jewel.",
+      "scene": {
+        "kind": "real",
+        "src": "1214-victorian-jewelry-ran-on-batteries-2.jpg",
+        "fit": "card",
+        "label": "A Trouvé mechanical bird",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "By 1884, tiny lamps lit brooches and diadems from within.",
+      "say": "By eighteen eighty four, tiny lamps lit brooches and diadems from within.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Tiny lamps in a brooch",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Those lamps sat in little gold or silver cases.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "Gold and silver cases",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Trouvé's catalog sold glowing tiaras and walking sticks for theaters.",
+      "say": "Troovay's catalog sold glowing tiaras and walking sticks for theaters.",
+      "scene": {
+        "kind": "real",
+        "src": "1214-victorian-jewelry-ran-on-batteries-3.jpg",
+        "fit": "card",
+        "label": "A stage show, 1890s, stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So Victorian jewelry could move and glow.",
+      "scene": {
+        "kind": "real",
+        "src": "1214-victorian-jewelry-ran-on-batteries-4.jpg",
+        "fit": "card",
+        "label": "Paris in 1867, by Manet",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Victorian jewelry ran on batteries. Paris inventor Gustave Trouvé made a battery small enough for a pocket. A hidden wire ran from it to a pin on the chest. In 1867, jeweler Cadet Picard showed moving pins in Paris. One gold pin rolled its glittering eyes and snapped its jaw. In 1879, La Nature magazine showed another battery jewel. By 1884, tiny lamps lit brooches and diadems from within. Those lamps sat in little gold or silver cases. Trouvé's catalog sold glowing tiaras and walking sticks for theaters. So Victorian jewelry could move and glow.",
+    "hashtags": [
+      "#electricjewelry",
+      "#victorian",
+      "#paris",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.alvr.com/?p=5461",
+    "https://www.messynessychic.com/2023/05/16/electric-jewellery-and-the-forgotten-genius-who-lit-up-paris/",
+    "https://hofer-antikschmuck.de/en/magazine/jewellery-stories/the-world-of-antique-novelty-jewellery",
+    "https://daily.jstor.org/electrical-fashions",
+    "https://paperspast.natlib.govt.nz/newspapers/WT18840913.2.51.5"
+  ],
+  "images": [
+    {
+      "src": "1214-victorian-jewelry-ran-on-batteries-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Raoul Marquis",
+      "page": "https://commons.wikimedia.org/wiki/File:1881_a_tricycle_électrique_electropolis.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1214-victorian-jewelry-ran-on-batteries-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Eugène Ciceri / Philippe Benoist",
+      "page": "https://commons.wikimedia.org/wiki/File:Vue_officielle_a_vol_d'oiseau_de_l'exposition_universelle_de_1867.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1214-victorian-jewelry-ran-on-batteries-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Raoul Marquis",
+      "page": "https://commons.wikimedia.org/wiki/File:Oiseau_mécanique_1891.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1214-victorian-jewelry-ran-on-batteries-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:La_danse_serpentine,_Loïe_Fuller_et_ses_transformations.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1214-victorian-jewelry-ran-on-batteries-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Édouard Manet",
+      "page": "https://commons.wikimedia.org/wiki/File:Édouard_Manet_-_View_of_the_1867_Exposition_Universelle_-_NG.M.01293_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

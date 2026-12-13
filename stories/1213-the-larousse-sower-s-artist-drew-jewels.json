@@ -1,0 +1,205 @@
+{
+  "id": "1213-the-larousse-sower-s-artist-drew-jewels",
+  "number": 1213,
+  "title": "The Larousse sower's artist drew jewels",
+  "style": "jewelbox",
+  "topic": "eugene grasset larousse sower la semeuse dandelion dictionary 1890 swiss designer paris posters henri vever jewelry designs 1900 paris exposition nymph comb cooper hewitt",
+  "music": "music-1213.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "morganite",
+    "cut": "pear",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "The Larousse sower's artist drew jewels.",
+    "gold": [
+      "Larousse",
+      "jewels."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The Larousse sower's artist drew jewels.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A girl blowing dandelion seeds appears on old Larousse dictionaries.",
+      "scene": {
+        "kind": "real",
+        "src": "1213-the-larousse-sower-s-artist-drew-jewels-0.jpg",
+        "fit": "card",
+        "label": "Nouveau Larousse illustré, 1897",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Eugène Grasset drew her around 1890 for the publisher.",
+      "say": "Eugene Grasset drew her around eighteen ninety for the publisher.",
+      "scene": {
+        "kind": "real",
+        "src": "1213-the-larousse-sower-s-artist-drew-jewels-1.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.388,
+          "y": 0.5,
+          "k": 1.8
+        },
+        "label": "The sower, drawn by Grasset",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He was Swiss, and he worked in Paris for many years.",
+      "scene": {
+        "kind": "real",
+        "src": "1213-the-larousse-sower-s-artist-drew-jewels-2.jpg",
+        "fit": "card",
+        "label": "A Grasset poster, Paris",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He designed posters and stained glass windows.",
+      "scene": {
+        "kind": "real",
+        "src": "1213-the-larousse-sower-s-artist-drew-jewels-3.jpg",
+        "fit": "card",
+        "label": "A Grasset poster, Werther",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Jewelry was not his main trade.",
+      "scene": {
+        "kind": "real",
+        "src": "1213-the-larousse-sower-s-artist-drew-jewels-4.jpg",
+        "fit": "card",
+        "label": "A Grasset poster, Montmartre",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Jeweler Henri Vever asked him for jewelry designs.",
+      "scene": {
+        "kind": "real",
+        "src": "1213-the-larousse-sower-s-artist-drew-jewels-5.jpg",
+        "fit": "card",
+        "label": "A Grasset comb for Vever, 1900",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1900, they showed the results at the Paris Exposition.",
+      "say": "In nineteen hundred, they showed the results at the Paris Exposition.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Shown in Paris, 1900",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "A Smithsonian museum still keeps his drawing for a nymph comb.",
+      "scene": {
+        "kind": "real",
+        "src": "1213-the-larousse-sower-s-artist-drew-jewels-6.jpg",
+        "fit": "card",
+        "label": "Grasset's nymph comb drawing",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So the artist behind the dictionary's sower also designed things to wear.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "Things to wear",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The Larousse sower's artist drew jewels. A girl blowing dandelion seeds appears on old Larousse dictionaries. Eugène Grasset drew her around 1890 for the publisher. He was Swiss, and he worked in Paris for many years. He designed posters and stained glass windows. Jewelry was not his main trade. Jeweler Henri Vever asked him for jewelry designs. In 1900, they showed the results at the Paris Exposition. A Smithsonian museum still keeps his drawing for a nymph comb. So the artist behind the dictionary's sower also designed things to wear.",
+    "hashtags": [
+      "#grasset",
+      "#larousse",
+      "#artnouveau",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://hls-dhs-dss.ch/fr/articles/021884/2007-07-17/",
+    "https://productiontype.com/article/eugene-grasset-and-editions-larousse",
+    "https://www.cooperhewitt.org/2013/08/30/grassets-nymph/"
+  ],
+  "images": [
+    {
+      "src": "1213-the-larousse-sower-s-artist-drew-jewels-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Eugène Grasset [EG]",
+      "page": "https://commons.wikimedia.org/wiki/File:Nouveau_Larousse_illustré_1897-1904.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1213-the-larousse-sower-s-artist-drew-jewels-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Eugène Grasset [EG]",
+      "page": "https://commons.wikimedia.org/wiki/File:Nouveau_Larousse_illustré_1897-1904.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1213-the-larousse-sower-s-artist-drew-jewels-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Eugène Grasset / Adam Cuerden",
+      "page": "https://commons.wikimedia.org/wiki/File:Eugène_Grasset_-_A_La_Place_Clichy.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1213-the-larousse-sower-s-artist-drew-jewels-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Eugène Grasset / Adam Cuerden",
+      "page": "https://commons.wikimedia.org/wiki/File:Eugène_Grasset_-_Jules_Massenet_-_Werther.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1213-the-larousse-sower-s-artist-drew-jewels-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Didier Descouens",
+      "page": "https://commons.wikimedia.org/wiki/File:(Albi)_Nuit_étoilée_à_Montmartre_(1897)_Eugène_Grasset.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1213-the-larousse-sower-s-artist-drew-jewels-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Vassil",
+      "page": "https://commons.wikimedia.org/wiki/File:Peigne_Naïade_Maison_Vever_Eugène_Grasset_1900_Petit_Palais_29122017.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1213-the-larousse-sower-s-artist-drew-jewels-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Eugène Samuel Grasset (1841 - 1917) Details on Google Art Project",
+      "page": "https://commons.wikimedia.org/wiki/File:Eugène_Samuel_Grasset_-_Design_for_a_Nymph_Comb_-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

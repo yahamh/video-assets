@@ -1,0 +1,195 @@
+{
+  "id": "1209-an-unfinished-mansion-became-diamond-row",
+  "number": 1209,
+  "title": "An unfinished mansion became diamond row",
+  "style": "gouache",
+  "topic": "philadelphia jewelers row sansom street robert morris unfinished mansion 1794 pierre l'enfant william birch 1800 william sansom 1798 thomas carstairs engravers printers jewelers oldest diamond district in the united states",
+  "music": "music-1209.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "An unfinished mansion became diamond row.",
+    "gold": [
+      "unfinished",
+      "diamond"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "An unfinished mansion became diamond row.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1794, Robert Morris began a giant mansion in Philadelphia.",
+      "say": "In seventeen ninety four, Robert Morris began a giant mansion in Philadelphia.",
+      "scene": {
+        "kind": "real",
+        "src": "1209-an-unfinished-mansion-became-diamond-row-0.jpg",
+        "fit": "card",
+        "label": "Robert Morris, painted by Peale",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Pierre L'Enfant designed it, and it was never finished.",
+      "scene": {
+        "kind": "real",
+        "src": "1209-an-unfinished-mansion-became-diamond-row-1.jpg",
+        "fit": "card",
+        "label": "The unfinished house, 1800 print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "William Birch drew the empty shell in 1800.",
+      "say": "William Birch drew the empty shell in eighteen hundred.",
+      "scene": {
+        "kind": "real",
+        "src": "1209-an-unfinished-mansion-became-diamond-row-2.jpg",
+        "fit": "card",
+        "label": "The same print, in color",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1798, developer William Sansom bought the whole lot.",
+      "say": "In seventeen ninety eight, developer William Sansom bought the whole lot.",
+      "scene": {
+        "kind": "real",
+        "src": "1209-an-unfinished-mansion-became-diamond-row-3.jpg",
+        "fit": "card",
+        "label": "State House and Chestnut Street",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He cut a new street through it and named it after himself.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A new street",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Around 1800, builder Thomas Carstairs put up rows of matching houses.",
+      "say": "Around eighteen hundred, builder Thomas Carstairs put up rows of matching houses.",
+      "scene": {
+        "kind": "real",
+        "src": "1209-an-unfinished-mansion-became-diamond-row-4.jpg",
+        "fit": "card",
+        "label": "A Birch view of Philadelphia",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Printers and engravers moved in, and their skills carried over to jewelry.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "An engraver's skills"
+      }
+    },
+    {
+      "text": "Jewelers followed, and the block filled with diamond dealers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "rose",
+        "label": "Diamond dealers",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Today it is called America's oldest diamond district.",
+      "scene": {
+        "kind": "real",
+        "src": "1209-an-unfinished-mansion-became-diamond-row-5.jpg",
+        "fit": "card",
+        "label": "Old Philadelphia, a pocket guide",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "An unfinished mansion became diamond row. In 1794, Robert Morris began a giant mansion in Philadelphia. Pierre L'Enfant designed it, and it was never finished. William Birch drew the empty shell in 1800. In 1798, developer William Sansom bought the whole lot. He cut a new street through it and named it after himself. Around 1800, builder Thomas Carstairs put up rows of matching houses. Printers and engravers moved in, and their skills carried over to jewelry. Jewelers followed, and the block filled with diamond dealers. Today it is called America's oldest diamond district.",
+    "hashtags": [
+      "#philadelphia",
+      "#jewelersrow",
+      "#diamond",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.ushistory.org/birch/plates/plate14.htm",
+    "https://philadelphiaencyclopedia.org/?p=29031",
+    "https://www.inquirer.com/news/philadelphia/jewelers-row-philadelphia-history-sansom-street-20240513.html",
+    "https://www.phila.gov/media/20190328145056/Historic-District-Jewelers-Row.pdf"
+  ],
+  "images": [
+    {
+      "src": "1209-an-unfinished-mansion-became-diamond-row-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Charles Willson Peale",
+      "page": "https://commons.wikimedia.org/wiki/File:Robert_Morris_by_Charles_Willson_Peale,_c._1782_(New_Orleans_Mus_of_Art_78.2).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1209-an-unfinished-mansion-became-diamond-row-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Birch, William Russell, 1755-1834, artist; Charles Desilver (Firm)",
+      "page": "https://commons.wikimedia.org/wiki/File:An_unfinished_house,_in_Chesnut_Street_Philadelphia._Built_for_the_late_Robert_Morris_Esqr._-_designed_&_published_by_W._Birch_enamel_painter,_1800_;_republished_by_Desilver_1841._LCCN2013650034.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1209-an-unfinished-mansion-became-diamond-row-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+      "page": "https://commons.wikimedia.org/wiki/File:An_Unfinished_House,_in_Chestnut_Street,_Philadelphia_LCCN2002718876.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1209-an-unfinished-mansion-became-diamond-row-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+      "page": "https://commons.wikimedia.org/wiki/File:State-House,_With_a_View_of_Chestnut_Street,_Philadelphia_LCCN2002718884.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1209-an-unfinished-mansion-became-diamond-row-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "William Birch & Son.",
+      "page": "https://commons.wikimedia.org/wiki/File:Birch's_Views_Plate_23.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1209-an-unfinished-mansion-became-diamond-row-5.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:The_stranger's_illustrated_pocket_guide_to_Philadelphia,_embracing_a_description_of_the_principal_objects_of_interest_in_and_around_the_city,_with_directions_how_to_reach_them_(1876)_(14776976694).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

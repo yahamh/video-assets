@@ -1,0 +1,183 @@
+{
+  "id": "1211-a-lead-cast-solved-a-diamond-puzzle",
+  "number": 1211,
+  "title": "A lead cast solved a diamond puzzle",
+  "style": "deco",
+  "topic": "french blue diamond lead cast paris natural history museum mineralogist francois farges laser scan computer model hope diamond recut louis xiv",
+  "music": "music-1211.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A lead cast solved a diamond puzzle.",
+    "gold": [
+      "lead",
+      "puzzle."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A lead cast solved a diamond puzzle.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A Paris natural history museum owned a lump of lead.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A lead stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Staff had filed it with the lead specimens.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Filed with the lead"
+      }
+    },
+    {
+      "text": "A mineralogist there compared it with old drawings.",
+      "scene": {
+        "kind": "real",
+        "src": "1211-a-lead-cast-solved-a-diamond-puzzle-0.jpg",
+        "fit": "card",
+        "label": "An old diamond engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was a lead cast of the French Blue.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "A lead cast, stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "That was a blue diamond once owned by King Louis XIV.",
+      "say": "That was a blue diamond once owned by King Louis the Fourteenth.",
+      "scene": {
+        "kind": "real",
+        "src": "1211-a-lead-cast-solved-a-diamond-puzzle-1.jpg",
+        "fit": "card",
+        "label": "The Hope, once the French Blue",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Scientists laser scanned the cast and built a computer model.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "A computer model"
+      }
+    },
+    {
+      "text": "The Hope Diamond fit inside that model.",
+      "scene": {
+        "kind": "real",
+        "src": "1211-a-lead-cast-solved-a-diamond-puzzle-2.jpg",
+        "fit": "card",
+        "label": "The Hope Diamond, Smithsonian",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So the Hope had been cut from the French Blue.",
+      "scene": {
+        "kind": "real",
+        "src": "1211-a-lead-cast-solved-a-diamond-puzzle-3.jpg",
+        "fit": "card",
+        "label": "The Hope Diamond, on display",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A plain lump of lead had kept the clue.",
+      "scene": {
+        "kind": "real",
+        "src": "1211-a-lead-cast-solved-a-diamond-puzzle-4.jpg",
+        "fit": "card",
+        "label": "The Hope, in a 1959 report",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A lead cast solved a diamond puzzle. A Paris natural history museum owned a lump of lead. Staff had filed it with the lead specimens. A mineralogist there compared it with old drawings. It was a lead cast of the French Blue. That was a blue diamond once owned by King Louis XIV. Scientists laser scanned the cast and built a computer model. The Hope Diamond fit inside that model. So the Hope had been cut from the French Blue. A plain lump of lead had kept the clue.",
+    "hashtags": [
+      "#hopediamond",
+      "#frenchblue",
+      "#diamond",
+      "#jewelrystory",
+      "#science"
+    ]
+  },
+  "sources": [
+    "https://www.smithsonianmag.com/science-nature/hope-diamond-was-once-symbol-louis-xiv-sun-king-180949482/",
+    "https://www.gia.edu/gems-gemology/spring-2009-french-blue-hope-diamond-farges",
+    "https://www.nationalgeographic.com/history/history-magazine/article/science-solved-mystery-stolen-french-blue-diamond"
+  ],
+  "images": [
+    {
+      "src": "1211-a-lead-cast-solved-a-diamond-puzzle-0.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Science_record;_a_compendium_of_scientific_progress_and_discovery_(1874)_(14595669609).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1211-a-lead-cast-solved-a-diamond-puzzle-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Moskey71 at English Wikipedia",
+      "page": "https://commons.wikimedia.org/wiki/File:HopeDiamond.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1211-a-lead-cast-solved-a-diamond-puzzle-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Hope_Diamond_-_SIA.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1211-a-lead-cast-solved-a-diamond-puzzle-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Gary Todd from Xinzheng, China",
+      "page": "https://commons.wikimedia.org/wiki/File:Hope_Diamond,_45.52_Carats,_South_Africa_(10436497285).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1211-a-lead-cast-solved-a-diamond-puzzle-4.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:Annual_report_for_the_year_ended_June_30_..._(1959)_(18242859868).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
