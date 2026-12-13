@@ -1,0 +1,209 @@
+{
+  "id": "1220-a-whole-forest-turned-to-quartz",
+  "number": 1220,
+  "title": "A whole forest turned to quartz",
+  "style": "deco",
+  "topic": "petrified forest arizona petrified wood 200 million years silica volcanic ash quartz amethyst crystals iron manganese colors national monument 1906 national park 1962",
+  "music": "music-1220.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "amethyst",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A whole forest turned to quartz.",
+    "gold": [
+      "forest",
+      "quartz."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A whole forest turned to quartz.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Over 200 million years ago, trees fell in Arizona.",
+      "say": "Over two hundred million years ago, trees fell in Arizona.",
+      "scene": {
+        "kind": "real",
+        "src": "1220-a-whole-forest-turned-to-quartz-0.jpg",
+        "fit": "card",
+        "label": "Blue Mesa, Petrified Forest",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Rivers buried them quickly, before they could rot.",
+      "scene": {
+        "kind": "real",
+        "src": "1220-a-whole-forest-turned-to-quartz-1.jpg",
+        "fit": "card",
+        "label": "The park's badlands, NPS",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Silica from volcanic ash soaked deep into the wood.",
+      "scene": {
+        "kind": "real",
+        "src": "1220-a-whole-forest-turned-to-quartz-2.jpg",
+        "fit": "card",
+        "label": "Petrified wood, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Slowly, crystal took the place of the wood.",
+      "scene": {
+        "kind": "real",
+        "src": "1220-a-whole-forest-turned-to-quartz-3.jpg",
+        "fit": "card",
+        "label": "A petrified log, stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Iron and manganese painted much of the stone red.",
+      "scene": {
+        "kind": "real",
+        "src": "1220-a-whole-forest-turned-to-quartz-4.jpg",
+        "fit": "card",
+        "label": "Colorful petrified wood, NPS",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In cracks, jewel-like crystals of quartz and amethyst formed.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "Crystals, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "In 1906, the forest became a national monument.",
+      "say": "In nineteen oh six, the forest became a national monument.",
+      "scene": {
+        "kind": "real",
+        "src": "1220-a-whole-forest-turned-to-quartz-5.jpg",
+        "fit": "card",
+        "label": "The park in color, NPS",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Congress made it a national park in 1962.",
+      "say": "Congress made it a national park in nineteen sixty two.",
+      "scene": {
+        "kind": "real",
+        "src": "1220-a-whole-forest-turned-to-quartz-6.jpg",
+        "fit": "card",
+        "label": "Badlands, Petrified Forest",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a forest of trees became a forest of stone.",
+      "scene": {
+        "kind": "real",
+        "src": "1220-a-whole-forest-turned-to-quartz-7.jpg",
+        "fit": "card",
+        "label": "The park, from above",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A whole forest turned to quartz. Over 200 million years ago, trees fell in Arizona. Rivers buried them quickly, before they could rot. Silica from volcanic ash soaked deep into the wood. Slowly, crystal took the place of the wood. Iron and manganese painted much of the stone red. In cracks, jewel-like crystals of quartz and amethyst formed. In 1906, the forest became a national monument. Congress made it a national park in 1962. So a forest of trees became a forest of stone.",
+    "hashtags": [
+      "#petrifiedforest",
+      "#arizona",
+      "#quartz",
+      "#jewelrystory",
+      "#nature"
+    ]
+  },
+  "sources": [
+    "https://www.nps.gov/pefo/learn/nature/petrified-wood.htm",
+    "https://www.earthdate.org/files/000/003/294/EarthDate_325_C.pdf",
+    "https://www.usgs.gov/media/images/petrified-forest-history-petrified-forest-national-park",
+    "https://gutenberg.org/cache/epub/51068/pg51068-images.html"
+  ],
+  "images": [
+    {
+      "src": "1220-a-whole-forest-turned-to-quartz-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "VALOHAZ",
+      "page": "https://commons.wikimedia.org/wiki/File:Blue_Mesa,_Painted_Desert,_Petrified_Forest_National_Park,_Arizona.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1220-a-whole-forest-turned-to-quartz-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "National Park Service Digital Image Archives",
+      "page": "https://commons.wikimedia.org/wiki/File:Petrified_Forest_National_Park_PEFO2108.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1220-a-whole-forest-turned-to-quartz-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "PenNamePicasso",
+      "page": "https://commons.wikimedia.org/wiki/File:Petrified_wood_2024.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1220-a-whole-forest-turned-to-quartz-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jon Sullivan",
+      "page": "https://commons.wikimedia.org/wiki/File:PetrifiedWood.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1220-a-whole-forest-turned-to-quartz-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "National Park Service Digital Image Archives",
+      "page": "https://commons.wikimedia.org/wiki/File:Petrified_Forest_National_Park_PEFO4500.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1220-a-whole-forest-turned-to-quartz-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "National Park Service Digital Image Archives",
+      "page": "https://commons.wikimedia.org/wiki/File:Petrified_Forest_National_Park_PEFO2102.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1220-a-whole-forest-turned-to-quartz-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "National Park Service Digital Image Archives",
+      "page": "https://commons.wikimedia.org/wiki/File:Petrified_Forest_National_Park_PEFO2101.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1220-a-whole-forest-turned-to-quartz-7.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Dexter Perkins",
+      "page": "https://commons.wikimedia.org/wiki/File:Petrified_Forest_National_Park_(GeoDIL_number_-_2873).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

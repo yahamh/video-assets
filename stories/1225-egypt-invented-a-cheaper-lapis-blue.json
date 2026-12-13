@@ -1,0 +1,206 @@
+{
+  "id": "1225-egypt-invented-a-cheaper-lapis-blue",
+  "number": 1225,
+  "title": "Egypt invented a cheaper lapis blue",
+  "style": "jewelbox",
+  "topic": "egyptian blue first synthetic pigment cheaper alternative lapis lazuli sand copper calcium soda fired 1000 degrees celsius romans forgotten renaissance glows infrared",
+  "music": "music-1225.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "tanzanite",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Egypt invented a cheaper lapis blue.",
+    "gold": [
+      "cheaper",
+      "lapis"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Egypt invented a cheaper lapis blue.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Real lapis lazuli was rare and very expensive.",
+      "scene": {
+        "kind": "real",
+        "src": "1225-egypt-invented-a-cheaper-lapis-blue-0.jpg",
+        "fit": "card",
+        "label": "Raw lapis lazuli",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So Egyptians made a bright blue of their own.",
+      "scene": {
+        "kind": "real",
+        "src": "1225-egypt-invented-a-cheaper-lapis-blue-1.jpg",
+        "fit": "card",
+        "label": "Egyptian blue pigment, Turin",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They fired sand and copper with calcium and soda.",
+      "scene": {
+        "kind": "real",
+        "src": "1225-egypt-invented-a-cheaper-lapis-blue-2.jpg",
+        "fit": "card",
+        "label": "Blue pigment fragments, Turin",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Researchers recently recreated it at about 1,000 degrees Celsius.",
+      "say": "Researchers recently recreated it at about one thousand degrees Celsius.",
+      "scene": {
+        "kind": "real",
+        "src": "1225-egypt-invented-a-cheaper-lapis-blue-3.jpg",
+        "fit": "card",
+        "label": "A scribe's palette, Turin",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Egyptians painted it on wood and on stone.",
+      "scene": {
+        "kind": "real",
+        "src": "1225-egypt-invented-a-cheaper-lapis-blue-4.jpg",
+        "fit": "card",
+        "label": "A painted relief fragment",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Romans used the same blue long after the Egyptians.",
+      "scene": {
+        "kind": "real",
+        "src": "1225-egypt-invented-a-cheaper-lapis-blue-5.jpg",
+        "fit": "card",
+        "label": "A blue faience bowl, Walters",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "By the Renaissance, the recipe was largely forgotten.",
+      "scene": {
+        "kind": "real",
+        "src": "1225-egypt-invented-a-cheaper-lapis-blue-6.jpg",
+        "fit": "card",
+        "label": "An old book on Egyptian art",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Under an infrared camera, its blue seems almost to glow.",
+      "scene": {
+        "kind": "real",
+        "src": "1225-egypt-invented-a-cheaper-lapis-blue-7.jpg",
+        "fit": "card",
+        "label": "Egyptian blue, in plain light",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a cheap stand-in for a gem outlasted its own recipe.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A blue stand-in gem",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Egypt invented a cheaper lapis blue. Real lapis lazuli was rare and very expensive. So Egyptians made a bright blue of their own. They fired sand and copper with calcium and soda. Researchers recently recreated it at about 1,000 degrees Celsius. Egyptians painted it on wood and on stone. Romans used the same blue long after the Egyptians. By the Renaissance, the recipe was largely forgotten. Under an infrared camera, its blue seems almost to glow. So a cheap stand-in for a gem outlasted its own recipe.",
+    "hashtags": [
+      "#egyptianblue",
+      "#lapislazuli",
+      "#pigment",
+      "#jewelrystory",
+      "#science"
+    ]
+  },
+  "sources": [
+    "https://news.harvard.edu/gazette/story/2026/04/when-egyptians-made-blue/",
+    "https://research.wsu.edu/?p=17590",
+    "https://ceramics.org/ceramic-tech-today/egyptian-blue-recreated/"
+  ],
+  "images": [
+    {
+      "src": "1225-egypt-invented-a-cheaper-lapis-blue-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "The Central Intelligence Agency",
+      "page": "https://commons.wikimedia.org/wiki/File:Lapis_Lazuli_-_Flickr_-_The_Central_Intelligence_Agency.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1225-egypt-invented-a-cheaper-lapis-blue-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Museo Egizio, Turin",
+      "page": "https://commons.wikimedia.org/wiki/File:Fragments_of_blue_pigment,_mineral_-_Museo_Egizio_Turin_S_9929_p01.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1225-egypt-invented-a-cheaper-lapis-blue-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Museo Egizio, Turin",
+      "page": "https://commons.wikimedia.org/wiki/File:Fragments_of_blue_pigment,_mineral_-_Museo_Egizio_(Turin)_S_9929_bis_p01.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1225-egypt-invented-a-cheaper-lapis-blue-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Museo Egizio, Turin",
+      "page": "https://commons.wikimedia.org/wiki/File:Fragment_of_blue_pigment,_mineral_-_Museo_Egizio,_Turin_S_9927_ND_p01.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1225-egypt-invented-a-cheaper-lapis-blue-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Egypt ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Egyptian_-_Fragment_in_Sunk_Relief_of_Female_Deity_Bearing_Offerings_-_Walters_2293.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1225-egypt-invented-a-cheaper-lapis-blue-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Egypt ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Egyptian_-_Bowl_with_Fish_and_Lotuses_-_Walters_48400_-_Interior.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1225-egypt-invented-a-cheaper-lapis-blue-6.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:Handbook_of_archaeology,_Egyptian_-_Greek_-_Etruscan_-_Roman_(1867)_(14594764720).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1225-egypt-invented-a-cheaper-lapis-blue-7.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Museo Egizio, Turin",
+      "page": "https://commons.wikimedia.org/wiki/File:Fragments_of_blue_pigment,_mineral_-_Museo_Egizio_Turin_S_9929_bis_p02.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

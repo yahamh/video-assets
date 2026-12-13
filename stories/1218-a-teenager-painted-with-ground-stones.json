@@ -1,0 +1,220 @@
+{
+  "id": "1218-a-teenager-painted-with-ground-stones",
+  "number": 1218,
+  "title": "A teenager painted with ground stones",
+  "style": "gouache",
+  "topic": "wang ximeng a thousand li of rivers and mountains 1113 silk scroll azurite malachite ground mineral pigments blue and green landscape palace museum beijing eighteen years old",
+  "music": "music-1218.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "aquamarine",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A teenager painted with ground stones.",
+    "gold": [
+      "teenager",
+      "ground"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A teenager painted with ground stones.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Wang Ximeng painted a long silk scroll in the year 1113.",
+      "say": "Wang Ximeng painted a long silk scroll in the year eleven thirteen.",
+      "scene": {
+        "kind": "real",
+        "src": "1218-a-teenager-painted-with-ground-stones-0.jpg",
+        "fit": "card",
+        "label": "A section of the scroll",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He was only eighteen years old when he finished it.",
+      "scene": {
+        "kind": "real",
+        "src": "1218-a-teenager-painted-with-ground-stones-1.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5,
+          "k": 1.8
+        },
+        "label": "A bridge in the scroll",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That silk scroll is nearly twelve meters long.",
+      "scene": {
+        "kind": "real",
+        "src": "1218-a-teenager-painted-with-ground-stones-2.jpg",
+        "fit": "card",
+        "label": "The scroll's first section",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The blue mountains in it are made of ground azurite.",
+      "scene": {
+        "kind": "real",
+        "src": "1218-a-teenager-painted-with-ground-stones-3.jpg",
+        "fit": "card",
+        "label": "Azurite, a blue copper mineral",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "The green valleys in it are made of ground malachite.",
+      "scene": {
+        "kind": "real",
+        "src": "1218-a-teenager-painted-with-ground-stones-4.jpg",
+        "fit": "card",
+        "label": "Azurite with green malachite",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Both are copper minerals that were dug from the earth.",
+      "scene": {
+        "kind": "real",
+        "src": "1218-a-teenager-painted-with-ground-stones-5.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.317,
+          "k": 2.2
+        },
+        "label": "Two copper minerals",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Today it is kept at the Palace Museum in Beijing.",
+      "scene": {
+        "kind": "real",
+        "src": "1218-a-teenager-painted-with-ground-stones-6.jpg",
+        "fit": "card",
+        "label": "The scroll, Palace Museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Minerals used in jewelry became paint for a brush.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Minerals in jewelry"
+      }
+    },
+    {
+      "text": "So the mountains in his painting are literally made of stone.",
+      "scene": {
+        "kind": "real",
+        "src": "1218-a-teenager-painted-with-ground-stones-7.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5,
+          "k": 2.2
+        },
+        "label": "Painted with ground stone",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A teenager painted with ground stones. Wang Ximeng painted a long silk scroll in the year 1113. He was only eighteen years old when he finished it. That silk scroll is nearly twelve meters long. The blue mountains in it are made of ground azurite. The green valleys in it are made of ground malachite. Both are copper minerals that were dug from the earth. Today it is kept at the Palace Museum in Beijing. Minerals used in jewelry became paint for a brush. So the mountains in his painting are literally made of stone. Photo: James St. John, CC BY 2.0.",
+    "hashtags": [
+      "#wangximeng",
+      "#azurite",
+      "#malachite",
+      "#jewelrystory",
+      "#art"
+    ]
+  },
+  "sources": [
+    "https://www.sothebys.com/en/articles/zhang-daqians-reinvention-of-wang-ximengs-singular-masterpiece",
+    "https://www.dailyartmagazine.com/one-thousand-li-of-rivers-and-mountains/",
+    "https://news.cgtn.com/news/2023-12-21/A-Thousand-Li-of-Mountains-and-Rivers-1pI6HTi7y6Y/p.html",
+    "https://www.inkston.com/stories/guides/thousand-lis-rivers-mountains/"
+  ],
+  "images": [
+    {
+      "src": "1218-a-teenager-painted-with-ground-stones-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Wang Ximeng (王希孟)",
+      "page": "https://commons.wikimedia.org/wiki/File:Wang_Ximeng_-_A_Thousand_Li_of_River_(Start).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1218-a-teenager-painted-with-ground-stones-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Wang Ximeng (王希孟)",
+      "page": "https://commons.wikimedia.org/wiki/File:Wang_Ximeng_-_A_Thousand_Li_of_River_(Bridge).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1218-a-teenager-painted-with-ground-stones-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Wang Ximeng (王希孟)",
+      "page": "https://commons.wikimedia.org/wiki/File:Wang_Ximeng_-_A_Thousand_Li_of_River_(End).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1218-a-teenager-painted-with-ground-stones-3.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Azurite-cemented_breccia,_Morenci_Mine,_Arizona.jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "1218-a-teenager-painted-with-ground-stones-4.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Azurite-malachite_on_gossan_(Morenci_Mine,_Arizona,_USA)_(27890565095).jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "1218-a-teenager-painted-with-ground-stones-5.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Azurite-malachite_on_gossan_(Morenci_Mine,_Arizona,_USA)_(27890565095).jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "1218-a-teenager-painted-with-ground-stones-6.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Wang Ximeng",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Thousand_Li_of_Rivers_and_Mountains_Section_1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1218-a-teenager-painted-with-ground-stones-7.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Wang Xi",
+      "page": "https://commons.wikimedia.org/wiki/File:1e_Wang_Ximeng._A_Thousand_Li_of_Rivers_and_Mountains._(51,3x1191,5cm)1113._(section)_Palace_museum,_Beijing.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": "1217-this-gold-box-is-a-rock-museum",
+  "number": 1217,
+  "title": "This gold box is a rock museum",
+  "style": "deco",
+  "topic": "johann christian neuber dresden saxony court jeweler gold box hardstones saxon agate jasper numbered stones handwritten booklet pocket mineral collection rijksmuseum cleveland museum of art",
+  "music": "music-1217.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "peridot",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "This gold box is a rock museum.",
+    "gold": [
+      "gold",
+      "rock"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This gold box is a rock museum.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Johann Neuber was a court jeweler in Dresden, Saxony.",
+      "scene": {
+        "kind": "real",
+        "src": "1217-this-gold-box-is-a-rock-museum-0.jpg",
+        "fit": "card",
+        "label": "Dresden, painted by Bellotto",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He made small gold boxes covered in colorful Saxon stones.",
+      "scene": {
+        "kind": "real",
+        "src": "1217-this-gold-box-is-a-rock-museum-1.jpg",
+        "fit": "card",
+        "label": "A Neuber box, the Met",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Each stone has a tiny number engraved on its gold rim.",
+      "scene": {
+        "kind": "real",
+        "src": "1217-this-gold-box-is-a-rock-museum-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5,
+          "k": 1.5
+        },
+        "label": "A gold rim, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A handwritten booklet named every stone by its number.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A stone, a number",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Some boxes held 67 kinds of stone, others 100.",
+      "say": "Some boxes held sixty seven kinds of stone, others a hundred.",
+      "scene": {
+        "kind": "real",
+        "src": "1217-this-gold-box-is-a-rock-museum-3.jpg",
+        "fit": "card",
+        "label": "A gold box, a hundred stones",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Each box worked like a pocket rock collection.",
+      "scene": {
+        "kind": "real",
+        "src": "1217-this-gold-box-is-a-rock-museum-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.586,
+          "y": 0.414,
+          "k": 2.4
+        },
+        "label": "A pocket rock collection",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Owners could learn the names of Saxony's agates and jaspers.",
+      "scene": {
+        "kind": "real",
+        "src": "1217-this-gold-box-is-a-rock-museum-5.jpg",
+        "fit": "card",
+        "label": "Hardstones set in gold",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Museums in Amsterdam and Cleveland keep his boxes.",
+      "scene": {
+        "kind": "real",
+        "src": "1217-this-gold-box-is-a-rock-museum-6.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.233,
+          "y": 0.5,
+          "k": 1.6
+        },
+        "label": "A box in Amsterdam",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A jeweler had turned a gold box into a tiny museum.",
+      "scene": {
+        "kind": "real",
+        "src": "1217-this-gold-box-is-a-rock-museum-7.jpg",
+        "fit": "card",
+        "label": "A tiny museum in gold",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This gold box is a rock museum. Johann Neuber was a court jeweler in Dresden, Saxony. He made small gold boxes covered in colorful Saxon stones. Each stone has a tiny number engraved on its gold rim. A handwritten booklet named every stone by its number. Some boxes held 67 kinds of stone, others 100. Each box worked like a pocket rock collection. Owners could learn the names of Saxony's agates and jaspers. Museums in Amsterdam and Cleveland keep his boxes. A jeweler had turned a gold box into a tiny museum.",
+    "hashtags": [
+      "#neuber",
+      "#dresden",
+      "#minerals",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.rijksmuseum.nl/en/collection/BK-1965-26",
+    "https://clevelandart.org/art/2009.35",
+    "https://frick.org/exhibitions/neuber/steinkabinettabatiere",
+    "https://collections.vam.ac.uk/item/O113565/box-neuber-johann-christian"
+  ],
+  "images": [
+    {
+      "src": "1217-this-gold-box-is-a-rock-museum-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bernardo Bellotto",
+      "page": "https://commons.wikimedia.org/wiki/File:Bellotto_View_of_Dresden.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1217-this-gold-box-is-a-rock-museum-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Johann Christian Neuber",
+      "page": "https://commons.wikimedia.org/wiki/File:Snuffbox_MET_SF17_190_1115_img1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1217-this-gold-box-is-a-rock-museum-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Johann Christian Neuber",
+      "page": "https://commons.wikimedia.org/wiki/File:Snuffbox_MET_DP262794.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1217-this-gold-box-is-a-rock-museum-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rijksmuseum",
+      "page": "https://commons.wikimedia.org/wiki/File:Etui_van_goud,_versierd_met_honderd_verschillende_stenen,_een_staalkaart_van_Saksische_gesteenten,_BK-1965-26.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1217-this-gold-box-is-a-rock-museum-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rijksmuseum",
+      "page": "https://commons.wikimedia.org/wiki/File:Etui_van_goud,_versierd_met_honderd_verschillende_stenen,_een_staalkaart_van_Saksische_gesteenten,_BK-1965-26.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1217-this-gold-box-is-a-rock-museum-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Johann Christian Neuber",
+      "page": "https://commons.wikimedia.org/wiki/File:Snuffbox_MET_SF17_190_1115_img7.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1217-this-gold-box-is-a-rock-museum-6.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rijksmuseum",
+      "page": "https://commons.wikimedia.org/wiki/File:Etui_van_goud,_versierd_met_honderd_verschillende_stenen,_een_staalkaart_van_Saksische_gesteenten,_BK-1965-26.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1217-this-gold-box-is-a-rock-museum-7.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Johann Christian Neuber",
+      "page": "https://commons.wikimedia.org/wiki/File:Snuffbox_MET_SF17_190_1115_img3.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

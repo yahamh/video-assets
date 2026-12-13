@@ -1,0 +1,214 @@
+{
+  "id": "1223-the-brooklyn-bridge-builder-loved-minerals",
+  "number": 1223,
+  "title": "The Brooklyn Bridge builder loved minerals",
+  "style": "deco",
+  "topic": "washington roebling brooklyn bridge 1883 mineral collection fifteen thousand specimens roeblingite 1897 smithsonian 1926 roebling opal buried tree limbs",
+  "music": "music-1223.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "The Brooklyn Bridge builder loved minerals.",
+    "gold": [
+      "Brooklyn",
+      "minerals."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The Brooklyn Bridge builder loved minerals.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Washington Roebling finished that bridge in 1883.",
+      "say": "Washington Roebling finished that bridge in eighteen eighty three.",
+      "scene": {
+        "kind": "real",
+        "src": "1223-the-brooklyn-bridge-builder-loved-minerals-0.jpg",
+        "fit": "card",
+        "label": "The Brooklyn Bridge, in a print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He also bought and swapped minerals by letter.",
+      "scene": {
+        "kind": "real",
+        "src": "1223-the-brooklyn-bridge-builder-loved-minerals-1.jpg",
+        "fit": "card",
+        "label": "Minerals in an old book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Dealers and museum curators wrote to him often.",
+      "scene": {
+        "kind": "real",
+        "src": "1223-the-brooklyn-bridge-builder-loved-minerals-2.jpg",
+        "fit": "card",
+        "label": "Washington Roebling, young",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His collection grew past fifteen thousand specimens.",
+      "scene": {
+        "kind": "real",
+        "src": "1223-the-brooklyn-bridge-builder-loved-minerals-3.jpg",
+        "fit": "card",
+        "label": "Crystals in an old museum guide",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1897, scientists named roeblingite in his honor.",
+      "say": "In eighteen ninety seven, scientists named robe ling ite in his honor.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A stone, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In 1926, his son gave the collection to the Smithsonian.",
+      "say": "In nineteen twenty six, his son gave the collection to the Smithsonian.",
+      "scene": {
+        "kind": "real",
+        "src": "1223-the-brooklyn-bridge-builder-loved-minerals-4.jpg",
+        "fit": "card",
+        "label": "The Smithsonian Castle, then",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Among its treasures is a huge opal.",
+      "scene": {
+        "kind": "real",
+        "src": "1223-the-brooklyn-bridge-builder-loved-minerals-5.jpg",
+        "fit": "card",
+        "label": "Wood opal, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That opal grew inside hollows left by buried tree limbs.",
+      "scene": {
+        "kind": "real",
+        "src": "1223-the-brooklyn-bridge-builder-loved-minerals-6.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5,
+          "k": 2.2
+        },
+        "label": "Opal in old wood, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So a bridge builder's rocks became a national treasure.",
+      "scene": {
+        "kind": "real",
+        "src": "1223-the-brooklyn-bridge-builder-loved-minerals-7.jpg",
+        "fit": "card",
+        "label": "The bridge, from above",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The Brooklyn Bridge builder loved minerals. Washington Roebling finished that bridge in 1883. He also bought and swapped minerals by letter. Dealers and museum curators wrote to him often. His collection grew past fifteen thousand specimens. In 1897, scientists named roeblingite in his honor. In 1926, his son gave the collection to the Smithsonian. Among its treasures is a huge opal. That opal grew inside hollows left by buried tree limbs. So a bridge builder's rocks became a national treasure.",
+    "hashtags": [
+      "#roebling",
+      "#brooklynbridge",
+      "#minerals",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://lindahall.org/about/news/scientist-of-the-day/washington-a-roebling",
+    "https://mineralogicalrecord.com/biographies_labels/roeblingwashington-a/",
+    "https://siarchives.si.edu/collections/siris_sic_694",
+    "https://naturalhistory.si.edu/explore/collections/geogallery/10002810"
+  ],
+  "images": [
+    {
+      "src": "1223-the-brooklyn-bridge-builder-loved-minerals-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Currier and Ives",
+      "page": "https://commons.wikimedia.org/wiki/File:Currier_and_Ives_Brooklyn_Bridge2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1223-the-brooklyn-bridge-builder-loved-minerals-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Kurr, J. G. (Johann Gottlob), 1798-1870",
+      "page": "https://commons.wikimedia.org/wiki/File:Plate_IV-_Quartz_and_Opal_-_DPLA_-_8c000fd0258fff88cf23f36d42caefb4.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1223-the-brooklyn-bridge-builder-loved-minerals-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "RPI Library Collection",
+      "page": "https://commons.wikimedia.org/wiki/File:WashingtonAugustusRoebling.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1223-the-brooklyn-bridge-builder-loved-minerals-3.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:Guide_to_the_nature_treasures_of_New_York_city;_American_museum_of_natural_history,_New_York_aquarium,_New_York_zoölogicl_park_and_Botanical_garden,_Brooklyn_museum,_Botanic_garden_and_Children's_(14594185388).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1223-the-brooklyn-bridge-builder-loved-minerals-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Detroit Publishing Co. , publisher",
+      "page": "https://commons.wikimedia.org/wiki/File:Smithsonian-castle-detroit5.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1223-the-brooklyn-bridge-builder-loved-minerals-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Szilas",
+      "page": "https://commons.wikimedia.org/wiki/File:Wooden_opal,_2018-05-24.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1223-the-brooklyn-bridge-builder-loved-minerals-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Szilas",
+      "page": "https://commons.wikimedia.org/wiki/File:Wooden_opal,_2018-05-24.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1223-the-brooklyn-bridge-builder-loved-minerals-7.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Creator:A. Major",
+      "page": "https://commons.wikimedia.org/wiki/File:Bird's-Eye_View_of_the_Great_New_York_and_Brooklyn_Bridge,_and_Grand_Display_of_Fireworks_on_Opening_Night...May_24,_1883_MET_DT212585.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

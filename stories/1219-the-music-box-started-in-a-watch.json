@@ -1,0 +1,206 @@
+{
+  "id": "1219-the-music-box-started-in-a-watch",
+  "number": 1219,
+  "title": "The music box started in a watch",
+  "style": "jewelbox",
+  "topic": "music box began in a watch antoine favre geneva watchmaker 1796 tuned steel teeth comb musical pendants finger ring sainte-croix swiss music box trade",
+  "music": "music-1219.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "ruby",
+    "cut": "pear",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "The music box started in a watch.",
+    "gold": [
+      "music",
+      "watch."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The music box started in a watch.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A Geneva watchmaker wanted his watches to sing.",
+      "scene": {
+        "kind": "real",
+        "src": "1219-the-music-box-started-in-a-watch-0.jpg",
+        "fit": "card",
+        "label": "A pendant watch with music",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His name was Antoine Favre, and the year was 1796.",
+      "say": "His name was Antoine Fahvr, and the year was seventeen ninety six.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "Geneva, 1796",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "He used tuned steel teeth, plucked by tiny pins.",
+      "scene": {
+        "kind": "real",
+        "src": "1219-the-music-box-started-in-a-watch-1.jpg",
+        "fit": "card",
+        "label": "A steel comb and pinned cylinder",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That tiny steel comb led to the music box.",
+      "scene": {
+        "kind": "real",
+        "src": "1219-the-music-box-started-in-a-watch-2.jpg",
+        "fit": "card",
+        "label": "A Geneva music box, 1880s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Geneva makers put tunes inside watches and pendants.",
+      "scene": {
+        "kind": "real",
+        "src": "1219-the-music-box-started-in-a-watch-3.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5,
+          "k": 2.0
+        },
+        "label": "Inside a musical pendant",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A few even fitted a tune inside a finger ring.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "rose",
+        "label": "A tune inside a ring",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Little gold boxes soon played music too.",
+      "scene": {
+        "kind": "real",
+        "src": "1219-the-music-box-started-in-a-watch-4.jpg",
+        "fit": "card",
+        "label": "A music box with dancers",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Later, firms in Sainte-Croix made music boxes a big trade.",
+      "say": "Later, firms in Sant Croix made music boxes a big trade.",
+      "scene": {
+        "kind": "real",
+        "src": "1219-the-music-box-started-in-a-watch-5.jpg",
+        "fit": "card",
+        "label": "A Sainte-Croix music box",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So the music in a jewelry box began inside a watch.",
+      "scene": {
+        "kind": "real",
+        "src": "1219-the-music-box-started-in-a-watch-6.jpg",
+        "fit": "card",
+        "label": "A very old Swiss music box",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The music box started in a watch. A Geneva watchmaker wanted his watches to sing. His name was Antoine Favre, and the year was 1796. He used tuned steel teeth, plucked by tiny pins. That tiny steel comb led to the music box. Geneva makers put tunes inside watches and pendants. A few even fitted a tune inside a finger ring. Little gold boxes soon played music too. Later, firms in Sainte-Croix made music boxes a big trade. So the music in a jewelry box began inside a watch.",
+    "hashtags": [
+      "#musicbox",
+      "#geneva",
+      "#watchmaking",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.musikautomaten.admin.ch/mma/en/home/sonderausstellung/all-special-exhibitions-at-one-glance/melodic-gold.html",
+    "https://www.museumspeelklok.nl/en/musical-boxes/",
+    "https://csmonitor.com/1996/1030/103096.feat.music.1.html",
+    "https://blog.nationalmuseum.ch/en/2022/12/jewels-of-love-and-romance/"
+  ],
+  "images": [
+    {
+      "src": "1219-the-music-box-started-in-a-watch-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown photographer",
+      "page": "https://commons.wikimedia.org/wiki/File:Sheaf-Shaped_Hunter-Cased_Pendant_Watch_with_a_Musical_Mechanism.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1219-the-music-box-started-in-a-watch-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Paillard_Mandolin-Piccolo_Cylinder_Music_Box,_Sainte_Croix,_Switzerland,_c._1885_detail_-_Nethercutt_Collection_-_Los_Angeles,_CA_-_DSC02092.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1219-the-music-box-started-in-a-watch-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Harp_Harmonique_Piccolo_Cylinder_Music_Box,_Troll_&_Baker_Co.,_Geneva,_Switzerland,_c._1886-1888_-_Franklin_Institute_-_DSC06642.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1219-the-music-box-started-in-a-watch-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Alf van Beem",
+      "page": "https://commons.wikimedia.org/wiki/File:Jewel_exhibition,_Hermitage_Amsterdam_pic09.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1219-the-music-box-started-in-a-watch-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Music_box_with_drum_and_dancers_-_Bayernhof_Museum_-_DSC06264.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1219-the-music-box-started-in-a-watch-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Junod_Ballerina_Cylinder_Music_Box,_Sainte_Croix,_Switzerland,_1885-1890_-_Nethercutt_Collection_-_Los_Angeles,_CA_-_DSC02379.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1219-the-music-box-started-in-a-watch-6.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Very_Rare_Old_Swiss_Music_Box_-_Musée_Mécanique_-_San_Francisco,_CA_-_DSC02916.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
