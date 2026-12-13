@@ -1,78 +1,62 @@
 {
  "queries": [
   {
-   "key": "r102-philly",
+   "key": "r103-music",
    "commons": [
-    "William Birch Unfinished House Chestnut Street Philadelphia",
-    "Birch Views of Philadelphia 1800 plate",
-    "Robert Morris financier portrait Peale",
-    "Robert Morris Peale portrait",
-    "Jewelers' Row Philadelphia Sansom Street",
-    "Sansom Street Philadelphia",
-    "Jewelers Row South 8th Street Philadelphia",
-    "Philadelphia Chestnut Street 1800 engraving",
-    "Pierre L'Enfant Robert Morris house"
-   ],
-   "max": 14
-  },
-  {
-   "key": "r102-pforz",
-   "commons": [
-    "Karl Friedrich Markgraf von Baden",
-    "Karl Friedrich Baden Kisling 1803",
-    "Marktplatz Pforzheim 19Jh",
-    "Pforzheim Merian engraving",
-    "Maps of Pforzheim old",
-    "Pforzheim Schmuck Goldschmied 19th century",
-    "Pforzheim Enz Waisenhaus",
-    "Pforzheim Schmuckmuseum"
-   ],
-   "max": 14
-  },
-  {
-   "key": "r102-coral",
-   "commons": [
-    "Marie Egner Torre del Greco",
-    "Torre del greco porto",
-    "Torre del Greco coral museum",
-    "Corallium rubrum red coral",
-    "coral fishing Naples 19th century",
-    "coral jewelry Naples 19th century",
-    "coral carving cameo Italian"
+    "Cylinder musical boxes",
+    "Musical box Sainte-Croix Switzerland",
+    "Musical box comb cylinder mechanism",
+    "Swiss musical pendant watch Geneva",
+    "musical automaton jewelry Geneva 1800"
    ],
    "met": [
-    "coral bracelet Naples",
-    "coral necklace Italian",
-    "coral cameo",
-    "coral parure"
+    "music box",
+    "musical watch",
+    "musical pendant",
+    "music box Swiss Geneva"
+   ],
+   "files": [
+    "File:Junod Ballerina Cylinder Music Box, Sainte Croix, Switzerland, 1885-1890 - Nethercutt Collection - Los Angeles, CA - DSC02379.jpg",
+    "File:Harp Harmonique Piccolo Cylinder Music Box, Troll & Baker Co., Geneva, Switzerland, c. 1886-1888 - Franklin Institute - DSC06642.JPG"
    ],
    "max": 16
   },
   {
-   "key": "r102-canada",
+   "key": "r103-roebling",
    "commons": [
-    "Order of Canada insignia",
-    "Order of Canada Companion badge",
-    "Order of Canada snowflake",
-    "Order of Canada circlet heraldry",
-    "Wilson Bentley snowflake photomicrograph",
-    "Snowflake Bentley",
-    "Ukichiro Nakaya snow crystal",
-    "Rideau Hall investiture"
+    "Washington Roebling portrait",
+    "Washington Augustus Roebling",
+    "Brooklyn Bridge 1883 print opening",
+    "Currier and Ives Brooklyn Bridge",
+    "Roebling Opal Smithsonian",
+    "Roeblingite mineral",
+    "Frank Leslie's Brooklyn Bridge 1883"
+   ],
+   "files": [
+    "File:WashingtonAugustusRoebling.jpg",
+    "File:Currier and Ives Brooklyn Bridge2.jpg"
    ],
    "max": 14
   },
   {
-   "key": "r102-palmer2",
+   "key": "r103-wang",
    "commons": [
-    "Woman's Building World's Columbian Exposition",
-    "Woman's Building Chicago 1893",
-    "Woman's Building Columbian Exposition interior",
-    "Board of Lady Managers Columbian Exposition",
-    "Montana Columbian Exposition 1893",
-    "Butte Montana 1890s"
+    "Wang Ximeng A Thousand Li of Rivers and Mountains",
+    "Thousand Li of Rivers and Mountains section Palace Museum",
+    "azurite specimen",
+    "malachite specimen",
+    "azurite malachite pigment mineral"
    ],
    "max": 14
+  },
+  {
+   "key": "r103-roosevelt",
+   "commons": [
+    "Theodore Roosevelt portrait 1904",
+    "Theodore Roosevelt official portrait",
+    "Theodore Roosevelt president 1906 photograph"
+   ],
+   "max": 8
   }
  ]
 }
