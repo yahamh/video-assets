@@ -1,0 +1,221 @@
+{
+  "id": "1226-twain-watched-a-silver-swan-eat",
+  "number": 1226,
+  "title": "Twain watched a silver swan eat",
+  "style": "deco",
+  "topic": "silver swan automaton james cox london jeweler 1770s clockwork glass rods fish paris exhibition 1867 mark twain innocents abroad morass john bowes 1872 bowes museum barnard castle",
+  "music": "music-1226.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "ruby",
+    "cut": "round",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "Twain watched a silver swan eat.",
+    "gold": [
+      "silver",
+      "swan"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Twain watched a silver swan eat.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "London jeweler James Cox showed jeweled machines in his museum.",
+      "scene": {
+        "kind": "real",
+        "src": "1226-twain-watched-a-silver-swan-eat-0.jpg",
+        "fit": "card",
+        "label": "A James Cox automaton, the Met",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One was a silver swan, built in the 1770s.",
+      "say": "One was a silver swan, built in the seventeen seventies.",
+      "scene": {
+        "kind": "real",
+        "src": "1226-twain-watched-a-silver-swan-eat-1.jpg",
+        "fit": "card",
+        "label": "Cox's Peacock Clock, stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Winding it set three clockwork mechanisms going.",
+      "scene": {
+        "kind": "real",
+        "src": "1226-twain-watched-a-silver-swan-eat-2.jpg",
+        "fit": "card",
+        "label": "A Cox clockwork piece",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Glass rods turned, so the swan seemed to float.",
+      "scene": {
+        "kind": "real",
+        "src": "1226-twain-watched-a-silver-swan-eat-3.jpg",
+        "fit": "card",
+        "label": "The Peacock Clock, close up",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It bent down and seemed to swallow a silver fish.",
+      "scene": {
+        "kind": "real",
+        "src": "1226-twain-watched-a-silver-swan-eat-4.jpg",
+        "fit": "card",
+        "label": "The Peacock Clock, Hermitage",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1867, it stood in Paris, and Twain watched.",
+      "say": "In eighteen sixty seven, it stood in Paris, and Twain watched.",
+      "scene": {
+        "kind": "real",
+        "src": "1226-twain-watched-a-silver-swan-eat-5.jpg",
+        "fit": "card",
+        "label": "Paris, the 1867 fair grounds",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Twain wrote that it seemed born in a morass.",
+      "scene": {
+        "kind": "real",
+        "src": "1226-twain-watched-a-silver-swan-eat-6.jpg",
+        "fit": "card",
+        "label": "Mark Twain in 1867",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1872, John Bowes bought it for his English museum.",
+      "say": "In eighteen seventy two, John Bowes bought it for his English museum.",
+      "scene": {
+        "kind": "real",
+        "src": "1226-twain-watched-a-silver-swan-eat-7.jpg",
+        "fit": "card",
+        "label": "The Bowes Museum",
+        "credit": "Photo: Alden Chadwick, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Today it belongs to the Bowes Museum, in Barnard Castle.",
+      "scene": {
+        "kind": "real",
+        "src": "1226-twain-watched-a-silver-swan-eat-8.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.388,
+          "k": 1.8
+        },
+        "label": "The Bowes Museum, Barnard Castle",
+        "credit": "Photo: Alden Chadwick, CC BY 2.0"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Twain watched a silver swan eat. London jeweler James Cox showed jeweled machines in his museum. One was a silver swan, built in the 1770s. Winding it set three clockwork mechanisms going. Glass rods turned, so the swan seemed to float. It bent down and seemed to swallow a silver fish. In 1867, it stood in Paris, and Twain watched. Twain wrote that it seemed born in a morass. In 1872, John Bowes bought it for his English museum. Today it belongs to the Bowes Museum, in Barnard Castle. Photo: Alden Chadwick, CC BY 2.0.",
+    "hashtags": [
+      "#silverswan",
+      "#marktwain",
+      "#automaton",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.smithsonianmag.com/smart-news/robotic-silver-swan-has-fascinated-fans-nearly-250-years-180962024/",
+    "https://thebowesmuseum.org.uk/the-silver-swan-story",
+    "https://blog.sciencemuseum.org.uk/the-silver-swan/",
+    "https://twain.lib.virginia.edu/innocent/text/chapter13.html"
+  ],
+  "images": [
+    {
+      "src": "1226-twain-watched-a-silver-swan-eat-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "James Cox",
+      "page": "https://commons.wikimedia.org/wiki/File:Automaton_in_the_form_of_a_chariot_pushed_by_a_Chinese_attendant_and_set_with_a_clock_MET_DP350585.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1226-twain-watched-a-silver-swan-eat-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Andrey Korzun",
+      "page": "https://commons.wikimedia.org/wiki/File:Peacock_clock_01.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1226-twain-watched-a-silver-swan-eat-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "James Cox",
+      "page": "https://commons.wikimedia.org/wiki/File:Automaton_in_the_form_of_a_chariot_pushed_by_a_Chinese_attendant_and_set_with_a_clock_MET_DP346439.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1226-twain-watched-a-silver-swan-eat-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Andrey Korzun",
+      "page": "https://commons.wikimedia.org/wiki/File:Peacock_clock_02.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1226-twain-watched-a-silver-swan-eat-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Volkov",
+      "page": "https://commons.wikimedia.org/wiki/File:Hermitage_peacock_clock.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1226-twain-watched-a-silver-swan-eat-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Eugène Ciceri",
+      "page": "https://commons.wikimedia.org/wiki/File:Palais_du_Champ-de-Mars,_Exposition_universelle_de_1867.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1226-twain-watched-a-silver-swan-eat-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Abdullah frères",
+      "page": "https://commons.wikimedia.org/wiki/File:Mark_Twain_by_Abdullah_Frères,_1867.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1226-twain-watched-a-silver-swan-eat-7.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Alden Chadwick",
+      "page": "https://commons.wikimedia.org/wiki/File:Bowes_Museum.jpg",
+      "credit": "Photo: Alden Chadwick, CC BY 2.0"
+    },
+    {
+      "src": "1226-twain-watched-a-silver-swan-eat-8.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Alden Chadwick",
+      "page": "https://commons.wikimedia.org/wiki/File:Bowes_Museum.jpg",
+      "credit": "Photo: Alden Chadwick, CC BY 2.0"
+    }
+  ]
+}
