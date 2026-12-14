@@ -1,21 +1,110 @@
 {
  "queries": [
   {
-   "key": "r104-rodin2",
+   "key": "r105-pharos",
    "commons": [
-    "specchio in oro smalto e avorio Bracquemond Rodin Riquet Falize",
-    "Rodin Venus Astarte Cleveland Museum of Art",
-    "Clevelandart 1978.43 hand mirror",
-    "Clevelandart 2000.22 Rodin Venus",
-    "Clevelandart 2009.11 Bracquemond design mirror",
-    "Villa La Sapini\u00e8re \u00c9vian",
-    "The Thinker Cleveland Museum of Art Rodin",
-    "Joseph Vitta collector"
+    "Pharos of Alexandria",
+    "Lighthouse of Alexandria reconstruction drawing",
+    "Alexandria lighthouse Roman coin Antoninus Pius",
+    "ancient Alexandria harbour map",
+    "Roman signet ring sealing wax impression"
+   ],
+   "met": [
+    "bronze signet ring",
+    "Roman bronze finger ring",
+    "Ptolemaic ring intaglio"
    ],
    "files": [
-    "File:F\u00e9lix bracquemond (dis.), auguste rodin (rilievi), alexandre riquet (smalti) e falize fr\u00e8res (orefici), specchio in oro, smalto e avorio, 1900-02 ca.jpg",
-    "File:Clevelandart 1978.43.jpg",
-    "File:Villa La Sapini\u00e8re 2.png"
+    "File:Philip Galle, after Maerten van Heemskerck, Pharos (The Lighthouse at Alexandria), 1572, NGA 156115.jpg",
+    "File:Lighthouse - Thiersch.png",
+    "File:Pharos Alexandria (Fischer von Erlach).jpg",
+    "File:Pharos of Alexandria.jpg",
+    "File:Roman coin alexandria lighthouse.gif",
+    "File:Pauly-Wissowa I1 1379-Map-Alexandria.png"
+   ],
+   "max": 16
+  },
+  {
+   "key": "r105-zois",
+   "commons": [
+    "\u017diga Zois",
+    "Zois Mansion Ljubljana",
+    "tanzanite Merelani Hills",
+    "zoisite crystal",
+    "Ljubljana 18th century engraving"
+   ],
+   "files": [
+    "File:Janez Andrej Herrlein - \u017diga Zois.jpg",
+    "File:ZoisovaPalaca-LJubljana.JPG",
+    "File:Tanzanite (Merelani Tanzanite Deposit, Merelani Hills, Arusha, Tanzania).JPG"
+   ],
+   "max": 14
+  },
+  {
+   "key": "r105-hilliard",
+   "commons": [
+    "Nicholas Hilliard miniature Elizabeth I",
+    "Nicholas Hilliard Young Man Among Roses",
+    "Isaac Oliver miniature portrait",
+    "Clevelandart 1949.547",
+    "Lucy Russell Countess of Bedford Isaac Oliver",
+    "miniature portrait pearl earrings Elizabethan"
+   ],
+   "met": [
+    "Nicholas Hilliard",
+    "portrait miniature Elizabethan",
+    "portrait miniature pearl"
+   ],
+   "files": [
+    "File:Elizabeth I by Nicholas Hilliard.jpg",
+    "File:Nicholas Hilliard - Young Man Among Roses - V&A P.163-1910.jpg",
+    "File:Nicholas Hilliard - Queen Elizabeth I - NPG 108.jpg",
+    "File:Isaac Oliver self-portrait detail.jpg",
+    "File:Clevelandart 1949.547.jpg"
+   ],
+   "max": 16
+  },
+  {
+   "key": "r105-passport",
+   "commons": [
+    "Italian gilded bronze ring papal arms 15th century",
+    "Walters ecclesiastical ring 54.433",
+    "Walters Art Museum Italian ring gilt bronze papal tiara",
+    "Pope Sixtus IV portrait",
+    "papal tiara crossed keys coat of arms",
+    "medieval courier messenger woodcut"
+   ],
+   "met": [
+    "Ring with the Name of Pope Paul II",
+    "Messenger Badge",
+    "papal ring gilt bronze",
+    "Italian ring gilt brass arms"
+   ],
+   "files": [
+    "File:Italian - Ecclesiastical Passport Ring - Walters 54433.jpg",
+    "File:Italian - Ecclesiastical Passport Ring - Walters 54432.jpg"
+   ],
+   "max": 16
+  },
+  {
+   "key": "r105-odin",
+   "commons": [
+    "Vindelev Hoard",
+    "Vindelev bracteate Odin runes",
+    "Migration Period gold bracteate",
+    "Odin Norse god illustration",
+    "Danish National Museum gold bracteate",
+    "Jelling Denmark"
+   ],
+   "met": [
+    "bracteate"
+   ],
+   "files": [
+    "File:W\u014d\u00f0nas inscription - Vindelev Hoard, bracteate X 13 - IMG 3633 (cropped).jpg",
+    "File:Vindelev samlet guldskat 01.jpg",
+    "File:Gold bracteate (FindID 80873).jpg",
+    "File:Germanic bracteate from Funen, Denmark (DR BR42).jpg",
+    "File:Guldbrakteat fr\u00e5n trakten av Vadstena.jpg"
    ],
    "max": 16
   }
