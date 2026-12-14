@@ -1,0 +1,209 @@
+{
+  "id": "1236-a-tiny-ring-shows-a-lost-wonder",
+  "number": 1236,
+  "title": "A tiny ring shows a lost wonder",
+  "style": "gouache",
+  "topic": "lighthouse of alexandria pharos signet ring bronze antirhodos portus magnus franck goddio european institute for underwater archaeology egypt ministry first signet ring wax clay seals second century coins earthquakes",
+  "music": "music-1236.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A tiny ring shows a lost wonder.",
+    "gold": [
+      "lost",
+      "wonder."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A tiny ring shows a lost wonder.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Underwater archaeologists found a small bronze ring in Alexandria's sunken harbor.",
+      "scene": {
+        "kind": "real",
+        "src": "1236-a-tiny-ring-shows-a-lost-wonder-0.jpg",
+        "fit": "card",
+        "label": "Ancient Alexandria, an old map",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It lay in a palace on the drowned island of Antirhodos.",
+      "scene": {
+        "kind": "real",
+        "src": "1236-a-tiny-ring-shows-a-lost-wonder-1.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.133,
+          "y": 0.317,
+          "k": 2.2
+        },
+        "label": "The harbor, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Carved on its face is the Lighthouse of Alexandria.",
+      "scene": {
+        "kind": "real",
+        "src": "1236-a-tiny-ring-shows-a-lost-wonder-2.jpg",
+        "fit": "card",
+        "label": "The lighthouse, a 1572 engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That tower was a wonder of the ancient world.",
+      "scene": {
+        "kind": "real",
+        "src": "1236-a-tiny-ring-shows-a-lost-wonder-3.jpg",
+        "fit": "card",
+        "label": "The tower, in a 1721 print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It stood over three hundred feet tall, guiding ships into port.",
+      "scene": {
+        "kind": "real",
+        "src": "1236-a-tiny-ring-shows-a-lost-wonder-4.jpg",
+        "fit": "card",
+        "label": "A 1909 reconstruction drawing",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A signet ring pressed its picture into wax or clay seals.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Jewelry, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Egypt's ministry says it is the first signet ring showing it.",
+      "scene": {
+        "kind": "real",
+        "src": "1236-a-tiny-ring-shows-a-lost-wonder-5.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.0,
+          "y": 0.1,
+          "k": 2.0
+        },
+        "label": "The tower, a coloured copy",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The worn image looks like the lighthouse on second century coins.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "A jewel, a stand-in"
+      }
+    },
+    {
+      "text": "Earthquakes toppled the tower, but this tiny ring still carries it.",
+      "scene": {
+        "kind": "real",
+        "src": "1236-a-tiny-ring-shows-a-lost-wonder-6.jpg",
+        "fit": "card",
+        "label": "The tower, painted",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A tiny ring shows a lost wonder. Underwater archaeologists found a small bronze ring in Alexandria's sunken harbor. It lay in a palace on the drowned island of Antirhodos. Carved on its face is the Lighthouse of Alexandria. That tower was a wonder of the ancient world. It stood over three hundred feet tall, guiding ships into port. A signet ring pressed its picture into wax or clay seals. Egypt's ministry says it is the first signet ring showing it. The worn image looks like the lighthouse on second century coins. Earthquakes toppled the tower, but this tiny ring still carries it.",
+    "hashtags": [
+      "#lighthouseofalexandria",
+      "#archaeology",
+      "#signetring",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://archaeology.org/news/2026/10/08/ring-with-lighthouse-of-alexandria-image-recovered/",
+    "https://www.livescience.com/archaeology/ancient-egyptians/bronze-ring-with-lighthouse-of-alexandria-engraving-discovered-at-palace-on-submerged-island-in-egypt",
+    "https://www.thenationalnews.com/news/mena/2026/10/07/new-image-of-an-ancient-wonder-divers-find-ring-showing-lighthouse-of-alexandria-at-sunken-palace/",
+    "https://www.smithsonianmag.com/smart-news/this-one-of-a-kind-bronze-ring-offers-a-tantalizing-glimpse-at-the-lighthouse-of-alexandria-a-lost-wonder-of-the-ancient-world-180989661/",
+    "https://www.nga.gov/artworks/156115-pharos-lighthouse-alexandria"
+  ],
+  "images": [
+    {
+      "src": "1236-a-tiny-ring-shows-a-lost-wonder-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Otto Puchstein (1856-1911)",
+      "page": "https://commons.wikimedia.org/wiki/File:Pauly-Wissowa_I1_1379-Map-Alexandria.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1236-a-tiny-ring-shows-a-lost-wonder-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Otto Puchstein (1856-1911)",
+      "page": "https://commons.wikimedia.org/wiki/File:Pauly-Wissowa_I1_1379-Map-Alexandria.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1236-a-tiny-ring-shows-a-lost-wonder-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Philip Galle, after Maerten van Heemskerck",
+      "page": "https://commons.wikimedia.org/wiki/File:Philip_Galle,_after_Maerten_van_Heemskerck,_Pharos_(The_Lighthouse_at_Alexandria),_1572,_NGA_156115.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1236-a-tiny-ring-shows-a-lost-wonder-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Johann Bernhard Fischer von Erlach",
+      "page": "https://commons.wikimedia.org/wiki/File:Pharos_Alexandria_(Fischer_von_Erlach).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1236-a-tiny-ring-shows-a-lost-wonder-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Prof. Hermann Thiersch (1874–1939)",
+      "page": "https://commons.wikimedia.org/wiki/File:Lighthouse_-_Thiersch.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1236-a-tiny-ring-shows-a-lost-wonder-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Philip Galle",
+      "page": "https://commons.wikimedia.org/wiki/File:Philip_Galle_-_Lighthouse_of_Alexandria_(Pharos_of_Alexandria)_-_1572.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1236-a-tiny-ring-shows-a-lost-wonder-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "William Harold Oakley",
+      "page": "https://commons.wikimedia.org/wiki/File:Pharos-Alexandria-William-Harold-Oakley.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

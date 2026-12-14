@@ -1,0 +1,221 @@
+{
+  "id": "1238-tudor-pearls-were-painted-with-real-silver",
+  "number": 1238,
+  "title": "Tudor pearls were painted with real silver",
+  "style": "deco",
+  "topic": "nicholas hilliard miniature painter goldsmith pearls raised white paint burnished silver ferret stoat tooth ruby resin tarnish isaac oliver 1612 cleveland museum elizabeth i",
+  "music": "music-1238.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "citrine",
+    "cut": "pear",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Tudor pearls were painted with real silver.",
+    "gold": [
+      "real",
+      "silver."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Tudor pearls were painted with real silver.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Nicholas Hilliard, Queen Elizabeth's painter, trained as a goldsmith.",
+      "scene": {
+        "kind": "real",
+        "src": "1238-tudor-pearls-were-painted-with-real-silver-0.jpg",
+        "fit": "card",
+        "label": "Elizabeth I, by Hilliard",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He painted tiny portraits, with jewels to match.",
+      "scene": {
+        "kind": "real",
+        "src": "1238-tudor-pearls-were-painted-with-real-silver-1.jpg",
+        "fit": "card",
+        "label": "A Hilliard miniature, with roses",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His pearls began as a raised dab of white paint.",
+      "scene": {
+        "kind": "real",
+        "src": "1238-tudor-pearls-were-painted-with-real-silver-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.157,
+          "k": 2.4
+        },
+        "label": "A Hilliard miniature, the Rijksmuseum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "On top went real silver, polished with an animal's tooth.",
+      "scene": {
+        "kind": "real",
+        "src": "1238-tudor-pearls-were-painted-with-real-silver-3.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.0,
+          "k": 2.8
+        },
+        "label": "Her hair ornaments, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Hilliard named the animal himself, a ferret or a stoat.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "A jewel, a stand-in"
+      }
+    },
+    {
+      "text": "His rubies used silver under a drop of tinted resin.",
+      "scene": {
+        "kind": "real",
+        "src": "1238-tudor-pearls-were-painted-with-real-silver-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.353,
+          "k": 2.2
+        },
+        "label": "Jewels in a royal portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Silver tarnishes, so many painted pearls have turned black.",
+      "scene": {
+        "kind": "real",
+        "src": "1238-tudor-pearls-were-painted-with-real-silver-5.jpg",
+        "fit": "card",
+        "label": "A Hilliard miniature, the Rijksmuseum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A 1612 portrait from Isaac Oliver's studio shows black pearl earrings.",
+      "say": "A sixteen twelve portrait from Isaac Oliver's studio shows black pearl earrings.",
+      "scene": {
+        "kind": "real",
+        "src": "1238-tudor-pearls-were-painted-with-real-silver-6.jpg",
+        "fit": "card",
+        "label": "An Isaac Oliver miniature, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Cleveland's museum still keeps that portrait, tarnish included.",
+      "scene": {
+        "kind": "real",
+        "src": "1238-tudor-pearls-were-painted-with-real-silver-7.jpg",
+        "fit": "card",
+        "label": "Another Oliver miniature, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Tudor pearls were painted with real silver. Nicholas Hilliard, Queen Elizabeth's painter, trained as a goldsmith. He painted tiny portraits, with jewels to match. His pearls began as a raised dab of white paint. On top went real silver, polished with an animal's tooth. Hilliard named the animal himself, a ferret or a stoat. His rubies used silver under a drop of tinted resin. Silver tarnishes, so many painted pearls have turned black. A 1612 portrait from Isaac Oliver's studio shows black pearl earrings. Cleveland's museum still keeps that portrait, tarnish included.",
+    "hashtags": [
+      "#nicholashilliard",
+      "#miniature",
+      "#pearls",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.clevelandart.org/art/1949.547",
+    "https://www.vam.ac.uk/articles/nicholas-hilliard-an-introduction",
+    "https://metmuseum.org/articles/complex-world-of-small-things-european-miniature-portraits",
+    "https://britishartstudies.ac.uk/issues/17/secrets-of-a-silent-miniaturist/"
+  ],
+  "images": [
+    {
+      "src": "1238-tudor-pearls-were-painted-with-real-silver-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Nicholas Hilliard",
+      "page": "https://commons.wikimedia.org/wiki/File:Nicholas_Hilliard,_Elizabeth_I.1586-7.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1238-tudor-pearls-were-painted-with-real-silver-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Nicholas Hilliard",
+      "page": "https://commons.wikimedia.org/wiki/File:Nicholas_Hilliard_013.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1238-tudor-pearls-were-painted-with-real-silver-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Nicholas Hilliard",
+      "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_I_(1533-1603),_koningin_van_Engeland_Rijksmuseum_SK-A-4321.jpeg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1238-tudor-pearls-were-painted-with-real-silver-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Nicholas Hilliard",
+      "page": "https://commons.wikimedia.org/wiki/File:Nicholas_Hilliard,_Elizabeth_I.1586-7.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1238-tudor-pearls-were-painted-with-real-silver-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "After Levina Teerlinc",
+      "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_I_in_coronation_robes.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1238-tudor-pearls-were-painted-with-real-silver-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Nicholas Hilliard",
+      "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_I_(1533-1603),_koningin_van_Engeland_Rijksmuseum_SK-A-4321.jpeg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1238-tudor-pearls-were-painted-with-real-silver-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Isaac Oliver",
+      "page": "https://commons.wikimedia.org/wiki/File:Edward_Herbert_1st_Baron_Herbert_of_Cherbury_by_Isaac_Oliver.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1238-tudor-pearls-were-painted-with-real-silver-7.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Isaac Oliver",
+      "page": "https://commons.wikimedia.org/wiki/File:Isaac_Oliver_-_Young_Man_Seated_under_a_Tree_-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": "1239-this-gilded-ring-was-a-passport",
+  "number": 1239,
+  "title": "This gilded ring was a passport",
+  "style": "gouache",
+  "topic": "gilded bronze passport ring 15th century italian papal tiara crossed keys coats of arms messengers couriers credentials about 100 survive walters v&a met pope paul ii",
+  "music": "music-1239.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "peridot",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "This gilded ring was a passport.",
+    "gold": [
+      "gilded",
+      "passport."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This gilded ring was a passport.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It looks like solid gold, but it is gilded bronze.",
+      "scene": {
+        "kind": "real",
+        "src": "1239-this-gilded-ring-was-a-passport-0.jpg",
+        "fit": "card",
+        "label": "A gilded bronze ring, Walters",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Italian workshops made rings like it in the 1400s.",
+      "say": "Italian workshops made rings like it in the fourteen hundreds.",
+      "scene": {
+        "kind": "real",
+        "src": "1239-this-gilded-ring-was-a-passport-1.jpg",
+        "fit": "card",
+        "label": "A 1400s papal medal, the Met",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "About a hundred of them survive in museums today.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "A jewel, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Some carry a papal tiara and a pair of crossed keys.",
+      "scene": {
+        "kind": "real",
+        "src": "1239-this-gilded-ring-was-a-passport-2.jpg",
+        "fit": "card",
+        "label": "A papal tiara and crossed keys",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Others show the coat of arms of a pope or a cardinal.",
+      "scene": {
+        "kind": "real",
+        "src": "1239-this-gilded-ring-was-a-passport-3.jpg",
+        "fit": "card",
+        "label": "A papal coat of arms",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Museums think messengers wore them as credentials.",
+      "scene": {
+        "kind": "real",
+        "src": "1239-this-gilded-ring-was-a-passport-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.329,
+          "k": 2.4
+        },
+        "label": "The ring, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A courier could flash the ring to prove who sent him.",
+      "scene": {
+        "kind": "real",
+        "src": "1239-this-gilded-ring-was-a-passport-5.jpg",
+        "fit": "card",
+        "label": "Pope Sixtus IV, Berruguete",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The Walters Art Museum even uses the word passport.",
+      "scene": {
+        "kind": "real",
+        "src": "1239-this-gilded-ring-was-a-passport-6.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.1,
+          "y": 0.5,
+          "k": 2.0
+        },
+        "label": "The ring, Walters Art Museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Nobody knows their exact job, so it is still a guess.",
+      "scene": {
+        "kind": "real",
+        "src": "1239-this-gilded-ring-was-a-passport-7.jpg",
+        "fit": "card",
+        "label": "Pope Sixtus IV, a 1400s portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This gilded ring was a passport. It looks like solid gold, but it is gilded bronze. Italian workshops made rings like it in the 1400s. About a hundred of them survive in museums today. Some carry a papal tiara and a pair of crossed keys. Others show the coat of arms of a pope or a cardinal. Museums think messengers wore them as credentials. A courier could flash the ring to prove who sent him. The Walters Art Museum even uses the word passport. Nobody knows their exact job, so it is still a guess.",
+    "hashtags": [
+      "#renaissance",
+      "#gildedbronze",
+      "#ring",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://art.thewalters.org/object/54.433/",
+    "https://www.metmuseum.org/art/collection/search/207789",
+    "https://collections.vam.ac.uk/item/O123212/ring-unknown/",
+    "https://www.christies.com.cn/lot/lot-6042811"
+  ],
+  "images": [
+    {
+      "src": "1239-this-gilded-ring-was-a-passport-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Italy ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Italian_-_\"Papal\"_Ring_-_Walters_54434_-_Profile.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1239-this-gilded-ring-was-a-passport-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Andrea Guazzalotti",
+      "page": "https://commons.wikimedia.org/wiki/File:Pope_Sixtus_IV_(Francesco_della_Rovere,_1471–1484)_MET_82405.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1239-this-gilded-ring-was-a-passport-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Wilfredo Rodríguez (Wilfredor)",
+      "page": "https://commons.wikimedia.org/wiki/File:Mosaic_of_papal_tiara_and_crossed_keys_at_St_Peter’s_Basilica,_Rome.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1239-this-gilded-ring-was-a-passport-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Wilfredo Rodríguez (Wilfredor)",
+      "page": "https://commons.wikimedia.org/wiki/File:Papal_coat_of_arms_with_dragon_and_allegorical_figures_at_Vatican_Museums.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1239-this-gilded-ring-was-a-passport-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Italy ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Italian_-_\"Papal\"_Ring_-_Walters_54434_-_Profile.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1239-this-gilded-ring-was-a-passport-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Pedro Berruguete",
+      "page": "https://commons.wikimedia.org/wiki/File:Pedro_Berruguete_-_Portrait_of_Pope_Sixtus_IV_della_Rovere_-_1916.815_-_Cleveland_Museum_of_ArtFXD.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1239-this-gilded-ring-was-a-passport-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Italy ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Italian_-_\"Papal\"_Ring_-_Walters_54434_-_Profile.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1239-this-gilded-ring-was-a-passport-7.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Sailko",
+      "page": "https://commons.wikimedia.org/wiki/File:Giusto_di_gand_e_pedro_berruguete,_uomini_illustri_dallo_studiolo_di_federico_da_montefeltro_a_urbino,_1473-76_ca.,_01,1_sisto_IV.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
