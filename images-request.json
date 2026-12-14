@@ -1,49 +1,143 @@
 {
  "queries": [
   {
-   "key": "r105-hilliard2",
+   "key": "r106-heriot",
    "commons": [
-    "Studio of Isaac Oliver Cleveland Museum of Art portrait miniature",
-    "Clevelandart 1949.547",
-    "Clevelandart portrait miniature Isaac Oliver Countess of Bedford",
-    "Isaac Oliver Lucy Harington Russell Countess of Bedford miniature",
-    "Nicholas Hilliard miniature detail pearls"
+    "George Heriot goldsmith",
+    "George Heriot's School Edinburgh",
+    "Heriot's Hospital Edinburgh engraving",
+    "Anne of Denmark Paul van Somer portrait",
+    "Heriot-Watt University",
+    "Fortunes of Nigel Walter Scott"
+   ],
+   "max": 16
+  },
+  {
+   "key": "r106-prayer",
+   "commons": [
+    "Walters W444 miniature manuscript pendant",
+    "Miniature Manuscript Used as a Pendant",
+    "Renaissance book pendant gold enamel",
+    "girdle book pendant",
+    "Renaissance gold enamel pendant Walters"
+   ],
+   "met": [
+    "book pendant",
+    "Renaissance enamel pendant",
+    "enameled gold pendant"
    ],
    "files": [
-    "File:Clevelandart 1949.547.jpg",
-    "File:Studio of Isaac Oliver - Portrait of Lucy Russell, Countess of Bedford - 1949.547 - Cleveland Museum of Art.jpg"
+    "File:Giulio Romano - Miniature Manuscript Used as a Pendant - Walters W444 - Closed.jpg"
+   ],
+   "max": 16
+  },
+  {
+   "key": "r106-tureen",
+   "commons": [
+    "Juste-Aurele Meissonnier",
+    "Meissonnier design tureen engraving",
+    "J. P. Morgan portrait Steichen",
+    "silver tureen Rococo Paris 1730s",
+    "Clevelandart 1977.182",
+    "Clevelandart 2000.76",
+    "Huquier Meissonnier etching"
+   ],
+   "met": [
+    "Meissonnier tureen",
+    "Design for a Surtout and a Tureen",
+    "rococo silver tureen"
+   ],
+   "files": [
+    "File:Clevelandart 1977.182.jpg",
+    "File:Clevelandart 2000.76.jpg"
+   ],
+   "max": 16
+  },
+  {
+   "key": "r106-mackay",
+   "commons": [
+    "Anna Case soprano",
+    "MacKay emerald",
+    "Edison tone test",
+    "Clarence Mackay",
+    "Cartier emerald necklace",
+    "Edison Diamond Disc phonograph"
+   ],
+   "files": [
+    "File:Edison Recording Studio New York 1916.jpg",
+    "File:EdisonRecordSleeveLivingArtist.jpg"
+   ],
+   "max": 16
+  },
+  {
+   "key": "r106-hiddensee",
+   "commons": [
+    "Hiddenseer Goldschmuck",
+    "Hiddensee gold hoard",
+    "Jelling stone Harald Bluetooth",
+    "Harald Bluetooth king",
+    "Hiddensee island Baltic beach",
+    "Haithabu Viking gold"
+   ],
+   "met": [
+    "Ottonian brooch",
+    "Viking round box brooch",
+    "Scandinavian gold bracteate"
+   ],
+   "files": [
+    "File:Hiddenseer Goldschmuck 002.jpg",
+    "File:Jelling stone.jpg",
+    "File:Runenstein Blauzahn 2.jpg"
+   ],
+   "max": 16
+  },
+  {
+   "key": "r106-swan",
+   "commons": [
+    "Dunstable Swan Jewel",
+    "Bohun swan badge",
+    "Wilton Diptych white hart badge",
+    "medieval livery badge"
+   ],
+   "files": [
+    "File:British Museum -Dunstable Swan Jewel -side cropped close.jpg",
+    "File:Britishmuseumdunstableswanjewelfront.jpg",
+    "File:British Museum - Room 40 The Dunstable Swan Jewel (20223876379).jpg"
    ],
    "max": 12
   },
   {
-   "key": "r105-passport2",
+   "key": "r106-dennison",
    "commons": [
-    "Walters 54433 Italian ring gilt bronze",
-    "Walters 54432 Italian ring gilt bronze",
-    "Italian \"Papal\" Ring Walters 54434",
-    "Italian ecclesiastical ring Walters Art Museum",
-    "gilt bronze ring pope arms 15th century"
+    "Dennison Manufacturing Company",
+    "Aaron Lufkin Dennison",
+    "19th century jewelry box leather",
+    "shipping tag paper",
+    "Brunswick Maine"
    ],
    "files": [
-    "File:Italian - \"Papal\" Ring - Walters 54434.jpg",
-    "File:Italian - \"Papal\" Ring - Walters 54434 - Front.jpg",
-    "File:Italian - \"Papal\" Ring - Walters 54434 - Top.jpg"
+    "File:Dennison, Aaron Lufkin, Portrait.jpg"
+   ],
+   "max": 12
+  },
+  {
+   "key": "r106-moser",
+   "commons": [
+    "Koloman Moser",
+    "Koloman Moser brooch",
+    "Wiener Werkstatte brooch",
+    "Austria 1908 stamp Koloman Moser",
+    "Vienna Secession building"
+   ],
+   "met": [
+    "Wiener Werkstatte brooch"
+   ],
+   "files": [
+    "File:Koloman Moser.jpg",
+    "File:Koloman Moser 003.jpg",
+    "File:Koloman Moser 006.jpg"
    ],
    "max": 14
-  },
-  {
-   "key": "r105-zois2",
-   "commons": [
-    "tanzanite gemstone faceted",
-    "tanzanite crystal Merelani",
-    "zoisite crystal mineral",
-    "tanzanite Tanzania gem Tiffany"
-   ],
-   "files": [
-    "File:Tanzanite (Merelani Tanzanite Deposit, Merelani Hills, Arusha, Tanzania).JPG",
-    "File:Tanzanite (Tanzanie) 2.JPG"
-   ],
-   "max": 12
   }
  ]
 }
