@@ -1,96 +1,29 @@
 {
  "queries": [
   {
-   "key": "r106-blackwork",
+   "key": "r106-case",
    "commons": [
-    "blackwork ornament print",
-    "Jean Toutin goldsmith print",
-    "champleve enamel",
-    "Hans van Ghemert ring print",
-    "ornament print goldsmith design 1600"
-   ],
-   "met": [
-    "blackwork",
-    "Designs for goldsmith's ornaments",
-    "Blackwork print",
-    "goldsmith ornament print"
+    "Anna Case",
+    "Anna Case soprano LCCN",
+    "Anna Case Metropolitan Opera",
+    "Bain News Service Anna Case",
+    "Edison tone test Carnegie Hall 1920",
+    "Edison Diamond Disc Phonograph advertisement Anna Case"
    ],
    "max": 16
   },
   {
-   "key": "r106-carlisle",
-   "commons": [
-    "Carlisle Roman bathhouse",
-    "Hadrian's Wall",
-    "Roman intaglio ring",
-    "Roman baths",
-    "Roman intaglio carnelian"
-   ],
-   "met": [
-    "Roman intaglio carnelian",
-    "Roman intaglio ring",
-    "Roman gem intaglio"
-   ],
-   "max": 16
-  },
-  {
-   "key": "r106-lindau",
+   "key": "r106-lindau2",
    "commons": [
     "Lindau Gospels",
-    "Lindau Gospels cover",
-    "treasure binding medieval book cover jeweled",
-    "Gospels of Judith of Flanders",
-    "Berthold Sacramentary"
-   ],
-   "met": [
-    "book cover jeweled",
-    "Gospel book cover"
-   ],
-   "max": 14
-  },
-  {
-   "key": "r106-maquech",
-   "commons": [
-    "Maquech beetle brooch",
-    "Zopherus chilensis",
-    "Zopheridae jewelry",
-    "beetle jewelry live",
-    "Yucatan Merida market"
+    "Lindau Gospels jeweled cover Morgan Library",
+    "Carolingian treasure binding"
    ],
    "files": [
-    "File:El makech.jpg",
-    "File:Maquech.jpg",
-    "File:Zopheridae jewelry sjh.jpg",
-    "File:Zopherus chilensis sjh.jpg"
+    "File:Lindau Gospels, jeweled cover, France, workshop of Charles the Bald, c. 870-880 AD, for a gospel book in Latin, Switzerland, St. Gall, late 800s AD - Morgan Library & Museum - New York City - DSC06591.jpg",
+    "File:Lindauer Evangeliar.JPG"
    ],
    "max": 14
-  },
-  {
-   "key": "r106-spoon",
-   "commons": [
-    "Salem souvenir spoon Daniel Low",
-    "Daniel Low catalog 1894",
-    "souvenir spoon 19th century",
-    "Salem Massachusetts Custom House",
-    "Durgin silver spoon"
-   ],
-   "met": [
-    "souvenir spoon"
-   ],
-   "max": 12
-  },
-  {
-   "key": "r106-hogarth",
-   "commons": [
-    "William Hogarth self portrait",
-    "Hogarth trade card 1720 Ellis Gamble",
-    "Ellis Gamble goldsmith Cranbourn Alley",
-    "Hogarth Rake's Progress"
-   ],
-   "files": [
-    "File:Hogarth's Trade-card 1720.png"
-   ],
-   "max": 12
   }
  ]
 }
