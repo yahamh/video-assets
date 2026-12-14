@@ -1,0 +1,223 @@
+{
+  "id": "1255-this-ancient-book-wears-real-jewels",
+  "number": 1255,
+  "title": "This ancient book wears real jewels",
+  "style": "jewelbox",
+  "topic": "lindau gospels treasure binding jeweled cover ninth century carolingian gold silver pearls star sapphires pierpont morgan library magnificent gems 2017 few survive",
+  "music": "music-1255.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "ruby",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "This ancient book wears real jewels.",
+    "gold": [
+      "ancient",
+      "book",
+      "wears",
+      "real",
+      "jewels."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This ancient book wears real jewels.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Medieval goldsmiths sometimes made covers for the most precious books.",
+      "scene": {
+        "kind": "real",
+        "src": "1255-this-ancient-book-wears-real-jewels-0.jpg",
+        "fit": "card",
+        "label": "The Lindau Gospels cover",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "These covers are called treasure bindings.",
+      "scene": {
+        "kind": "real",
+        "src": "1255-this-ancient-book-wears-real-jewels-1.jpg",
+        "fit": "card",
+        "label": "A treasure binding, the Codex Aureus",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Gold and silver were hammered into figures, then set with gems.",
+      "scene": {
+        "kind": "real",
+        "src": "1255-this-ancient-book-wears-real-jewels-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.414,
+          "k": 2.4
+        },
+        "label": "The center, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The Lindau Gospels cover dates to the ninth century.",
+      "scene": {
+        "kind": "real",
+        "src": "1255-this-ancient-book-wears-real-jewels-3.jpg",
+        "fit": "card",
+        "label": "The Lindau Gospels, an old photo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its gems include pearls and star sapphires.",
+      "scene": {
+        "kind": "real",
+        "src": "1255-this-ancient-book-wears-real-jewels-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.2,
+          "y": 0.155,
+          "k": 3.0
+        },
+        "label": "Gems, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Few such covers survive in the world.",
+      "scene": {
+        "kind": "real",
+        "src": "1255-this-ancient-book-wears-real-jewels-5.jpg",
+        "fit": "card",
+        "label": "A Lindau Gospels cover, an old photo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The Morgan Library ranks it among the world's two finest.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A jewel, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Pierpont Morgan bought many such treasures for his library in New York.",
+      "scene": {
+        "kind": "real",
+        "src": "1255-this-ancient-book-wears-real-jewels-6.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5,
+          "k": 2.4
+        },
+        "label": "The Codex Aureus, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 2017, the library showed them in the show Magnificent Gems.",
+      "say": "In twenty seventeen, the library showed them in the show Magnificent Gems.",
+      "scene": {
+        "kind": "real",
+        "src": "1255-this-ancient-book-wears-real-jewels-7.jpg",
+        "fit": "card",
+        "label": "The Lindau Gospels, Morgan Library",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This ancient book wears real jewels. Medieval goldsmiths sometimes made covers for the most precious books. These covers are called treasure bindings. Gold and silver were hammered into figures, then set with gems. The Lindau Gospels cover dates to the ninth century. Its gems include pearls and star sapphires. Few such covers survive in the world. The Morgan Library ranks it among the world's two finest. Pierpont Morgan bought many such treasures for his library in New York. In 2017, the library showed them in the show Magnificent Gems.",
+    "hashtags": [
+      "#treasurebinding",
+      "#lindaugospels",
+      "#carolingian",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.themorgan.org/exhibitions/magnificent-gems",
+    "https://www.atlasobscura.com/articles/medieval-luxury-books-pearls-jewels-gold-silver-manuscript-covers"
+  ],
+  "images": [
+    {
+      "src": "1255-this-ancient-book-wears-real-jewels-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Lindau_Gospels,_jeweled_cover,_France,_workshop_of_Charles_the_Bald,_c._870-880_AD,_for_a_gospel_book_in_Latin,_Switzerland,_St._Gall,_late_800s_AD_-_Morgan_Library_&_Museum_-_New_York_City_-_DSC06591.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1255-this-ancient-book-wears-real-jewels-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Image was made by the Bayerische Staatsbibliothek München and the work itself was made by Carolingian craftsmen in ca. 8",
+      "page": "https://commons.wikimedia.org/wiki/File:Codex_Aureus_Sankt_Emmeram.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1255-this-ancient-book-wears-real-jewels-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Lindau_Gospels,_jeweled_cover,_France,_workshop_of_Charles_the_Bald,_c._870-880_AD,_for_a_gospel_book_in_Latin,_Switzerland,_St._Gall,_late_800s_AD_-_Morgan_Library_&_Museum_-_New_York_City_-_DSC06591.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1255-this-ancient-book-wears-real-jewels-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Lindau_Gospels_Boekband_met_de_Kruisiging_(upper_cover),_GD009422.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1255-this-ancient-book-wears-real-jewels-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Lindau_Gospels,_jeweled_cover,_France,_workshop_of_Charles_the_Bald,_c._870-880_AD,_for_a_gospel_book_in_Latin,_Switzerland,_St._Gall,_late_800s_AD_-_Morgan_Library_&_Museum_-_New_York_City_-_DSC06591.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1255-this-ancient-book-wears-real-jewels-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Lindau_Gospels_Boekband_met_kruis_(lower_cover),_GD009430.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1255-this-ancient-book-wears-real-jewels-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Image was made by the Bayerische Staatsbibliothek München and the work itself was made by Carolingian craftsmen in ca. 8",
+      "page": "https://commons.wikimedia.org/wiki/File:Codex_Aureus_Sankt_Emmeram.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1255-this-ancient-book-wears-real-jewels-7.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Lindau_Gospels,_jeweled_cover,_France,_workshop_of_Charles_the_Bald,_c._870-880_AD,_for_a_gospel_book_in_Latin,_Switzerland,_St._Gall,_late_800s_AD_-_Morgan_Library_&_Museum_-_New_York_City_-_DSC06591.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
