@@ -1,0 +1,223 @@
+{
+  "id": "1249-a-prayer-book-you-could-wear",
+  "number": 1249,
+  "title": "A prayer book you could wear",
+  "style": "jewelbox",
+  "topic": "walters art museum w.444 miniature manuscript pendant italy about 1550 seven penitential psalms latin gold sheet engraved champleve enamel small chain book pendants mid sixteenth century portrait lockets",
+  "music": "music-1249.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "emerald",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A prayer book you could wear.",
+    "gold": [
+      "prayer",
+      "book",
+      "you",
+      "could",
+      "wear."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A prayer book you could wear.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In Italy, around 1550, someone made a book to wear.",
+      "say": "In Italy, around fifteen fifty, someone made a book to wear.",
+      "scene": {
+        "kind": "real",
+        "src": "1249-a-prayer-book-you-could-wear-0.jpg",
+        "fit": "card",
+        "label": "A wearable prayer book, Walters",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It holds the seven penitential psalms, in readable Latin.",
+      "scene": {
+        "kind": "real",
+        "src": "1249-a-prayer-book-you-could-wear-1.jpg",
+        "fit": "card",
+        "label": "A prayer book page, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Two tiny paintings show the Virgin Mary and Christ.",
+      "scene": {
+        "kind": "real",
+        "src": "1249-a-prayer-book-you-could-wear-2.jpg",
+        "fit": "card",
+        "label": "The Virgin and Child, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The cover is engraved gold filled with colored enamel.",
+      "scene": {
+        "kind": "real",
+        "src": "1249-a-prayer-book-you-could-wear-3.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.425,
+          "k": 3.0
+        },
+        "label": "The cover, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A small chain kept it hanging close to the body.",
+      "scene": {
+        "kind": "real",
+        "src": "1249-a-prayer-book-you-could-wear-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.0,
+          "k": 3.2
+        },
+        "label": "The chain, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Book pendants were fashionable in the middle of the sixteenth century.",
+      "scene": {
+        "kind": "real",
+        "src": "1249-a-prayer-book-you-could-wear-5.jpg",
+        "fit": "card",
+        "label": "A book pendant, V&A, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It joined a goldsmith's craft to a painter's and a scribe's.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "A jewel, a stand-in"
+      }
+    },
+    {
+      "text": "It was a prayer book and a jewel at once.",
+      "scene": {
+        "kind": "real",
+        "src": "1249-a-prayer-book-you-could-wear-6.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5,
+          "k": 1.7
+        },
+        "label": "The pendant, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The Walters Art Museum in Baltimore keeps this one.",
+      "scene": {
+        "kind": "real",
+        "src": "1249-a-prayer-book-you-could-wear-7.jpg",
+        "fit": "card",
+        "label": "The pendant, Walters Art Museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A prayer book you could wear. In Italy, around 1550, someone made a book to wear. It holds the seven penitential psalms, in readable Latin. Two tiny paintings show the Virgin Mary and Christ. The cover is engraved gold filled with colored enamel. A small chain kept it hanging close to the body. Book pendants were fashionable in the middle of the sixteenth century. It joined a goldsmith's craft to a painter's and a scribe's. It was a prayer book and a jewel at once. The Walters Art Museum in Baltimore keeps this one.",
+    "hashtags": [
+      "#bookpendant",
+      "#renaissance",
+      "#enamel",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://art.thewalters.org/object/W.444/",
+    "https://journal.thewalters.org/volume/76/essay/looking-through-books/",
+    "https://sites.courtauld.ac.uk/illuminating-objects/?p=1699"
+  ],
+  "images": [
+    {
+      "src": "1249-a-prayer-book-you-could-wear-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Style of Giulio Romano (Italian, probably 1499-1546) Jacobus Romanus (Italian, 1515-1560)",
+      "page": "https://commons.wikimedia.org/wiki/File:Giulio_Romano_-_Miniature_Manuscript_Used_as_a_Pendant_-_Walters_W444_-_Closed.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1249-a-prayer-book-you-could-wear-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jean Fouquet",
+      "page": "https://commons.wikimedia.org/wiki/File:Jean_Fouquet_-_Heures_d'Etienne_Chevalier,_n°_201_et_N°_202_-_Etienne_Chevalier_présenté_par_saint_Etienne_à_la_Vie..._-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1249-a-prayer-book-you-could-wear-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jean Fouquet",
+      "page": "https://commons.wikimedia.org/wiki/File:Vierge_à_l'enfant_-_Heures_d'Etienne_Chevalier_-_Musée_Condé.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1249-a-prayer-book-you-could-wear-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Style of Giulio Romano (Italian, probably 1499-1546) Jacobus Romanus (Italian, 1515-1560)",
+      "page": "https://commons.wikimedia.org/wiki/File:Giulio_Romano_-_Miniature_Manuscript_Used_as_a_Pendant_-_Walters_W444_-_Closed.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1249-a-prayer-book-you-could-wear-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Style of Giulio Romano (Italian, probably 1499-1546) Jacobus Romanus (Italian, 1515-1560)",
+      "page": "https://commons.wikimedia.org/wiki/File:Giulio_Romano_-_Miniature_Manuscript_Used_as_a_Pendant_-_Walters_W444_-_Closed.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1249-a-prayer-book-you-could-wear-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Wuselig",
+      "page": "https://commons.wikimedia.org/wiki/File:Wikimania_2014_-_Victoria_and_Albert_Museum_-_Book_Pendant22226.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1249-a-prayer-book-you-could-wear-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Style of Giulio Romano (Italian, probably 1499-1546) Jacobus Romanus (Italian, 1515-1560)",
+      "page": "https://commons.wikimedia.org/wiki/File:Giulio_Romano_-_Miniature_Manuscript_Used_as_a_Pendant_-_Walters_W444_-_Closed.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1249-a-prayer-book-you-could-wear-7.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Style of Giulio Romano (Italian, probably 1499-1546) Jacobus Romanus (Italian, 1515-1560)",
+      "page": "https://commons.wikimedia.org/wiki/File:Giulio_Romano_-_Miniature_Manuscript_Used_as_a_Pendant_-_Walters_W444_-_Closed.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

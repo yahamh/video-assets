@@ -1,0 +1,216 @@
+{
+  "id": "1253-the-stamp-designer-made-brooches",
+  "number": 1253,
+  "title": "The stamp designer made brooches",
+  "style": "deco",
+  "topic": "koloman moser jubilee postage stamps 1908 vienna secession wiener werkstatte 1903 josef hoffmann jewelry brooches enamel on copper hallmark mak leopold museum",
+  "music": "music-1253.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "sapphire",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "The stamp designer made brooches.",
+    "gold": [
+      "stamp",
+      "designer",
+      "made",
+      "brooches."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The stamp designer made brooches.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Koloman Moser designed Austria's 1908 jubilee stamps.",
+      "say": "Koh loh mahn Moh zer designed Austria's nineteen oh eight jubilee stamps.",
+      "scene": {
+        "kind": "real",
+        "src": "1253-the-stamp-designer-made-brooches-0.jpg",
+        "fit": "card",
+        "label": "A 1908 jubilee stamp design",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He was a painter who helped found Vienna's Secession.",
+      "scene": {
+        "kind": "real",
+        "src": "1253-the-stamp-designer-made-brooches-1.jpg",
+        "fit": "card",
+        "label": "The Secession building, Vienna",
+        "credit": "Photo: Gryffindor, CC BY 2.5"
+      }
+    },
+    {
+      "text": "In 1903, he started the Wiener Werkstatte.",
+      "say": "In nineteen oh three, he started the Vee ner Verk shteh teh.",
+      "scene": {
+        "kind": "real",
+        "src": "1253-the-stamp-designer-made-brooches-2.jpg",
+        "fit": "card",
+        "label": "A 1908 stamp proof",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Jewelry was among the workshop's very first products.",
+      "scene": {
+        "kind": "real",
+        "src": "1253-the-stamp-designer-made-brooches-3.jpg",
+        "fit": "card",
+        "label": "A Wiener Werkstatte brooch, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Moser drew brooches with clean lines and flowers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "Jewelry, a stand-in",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Two Vienna museums keep Moser brooches in enamel.",
+      "scene": {
+        "kind": "real",
+        "src": "1253-the-stamp-designer-made-brooches-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.408,
+          "k": 2.2
+        },
+        "label": "The stand-in brooch, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The small one is about an inch wide.",
+      "scene": {
+        "kind": "real",
+        "src": "1253-the-stamp-designer-made-brooches-5.jpg",
+        "fit": "card",
+        "label": "A 1908 jubilee postcard",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One carries the stamped hallmark Wiener Werkstatte.",
+      "say": "One carries the stamped hallmark Vee ner Verk shteh teh.",
+      "scene": {
+        "kind": "real",
+        "src": "1253-the-stamp-designer-made-brooches-6.jpg",
+        "fit": "card",
+        "label": "Moser's owls, the Secession",
+        "credit": "Photo: Alberto Fernandez Fernandez, CC BY 2.5"
+      }
+    },
+    {
+      "text": "The man who drew stamps also drew things to wear.",
+      "scene": {
+        "kind": "real",
+        "src": "1253-the-stamp-designer-made-brooches-7.jpg",
+        "fit": "card",
+        "label": "A 1908 stamp design",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The stamp designer made brooches. Koloman Moser designed Austria's 1908 jubilee stamps. He was a painter who helped found Vienna's Secession. In 1903, he started the Wiener Werkstatte. Jewelry was among the workshop's very first products. Moser drew brooches with clean lines and flowers. Two Vienna museums keep Moser brooches in enamel. The small one is about an inch wide. One carries the stamped hallmark Wiener Werkstatte. The man who drew stamps also drew things to wear. Photo: Gryffindor, CC BY 2.5. Photo: Alberto Fernandez Fernandez, CC BY 2.5.",
+    "hashtags": [
+      "#kolomanmoser",
+      "#wienerwerkstatte",
+      "#brooch",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.post.at/en/p/z/commemorative-stamp-march-postage-stamps1908",
+    "https://smarthistory.org/wiener-werkstaette/",
+    "https://onlinecollection.leopoldmuseum.org/en/object/4034-small-brooch",
+    "https://sammlung.mak.at/en/collect/brooch_23166"
+  ],
+  "images": [
+    {
+      "src": "1253-the-stamp-designer-made-brooches-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Koloman Moser",
+      "page": "https://commons.wikimedia.org/wiki/File:Kolo_Moser_-_Blick_auf_Payerbach_-_1908.jpeg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1253-the-stamp-designer-made-brooches-1.jpg",
+      "license": "CC BY 2.5",
+      "cls": "by",
+      "artist": "Gryffindor",
+      "page": "https://commons.wikimedia.org/wiki/File:Secession_Vienna_June_2006_017.jpg",
+      "credit": "Photo: Gryffindor, CC BY 2.5"
+    },
+    {
+      "src": "1253-the-stamp-designer-made-brooches-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Ferdinand Schirnböck / Koloman Moser / William Unger",
+      "page": "https://commons.wikimedia.org/wiki/File:Schirmböck_und_Kolo_Moser.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1253-the-stamp-designer-made-brooches-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Brooch_MET_DT230330.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1253-the-stamp-designer-made-brooches-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Brooch_MET_DT230330.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1253-the-stamp-designer-made-brooches-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Koloman Moser",
+      "page": "https://commons.wikimedia.org/wiki/File:Kolo_Moser_-_Jubiläumspostkarte_-_1908.jpeg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1253-the-stamp-designer-made-brooches-6.jpg",
+      "license": "CC BY 2.5",
+      "cls": "by",
+      "artist": "Alberto Fernandez Fernandez",
+      "page": "https://commons.wikimedia.org/wiki/File:Jugendstil_owls_-_Koloman_Moser_-_Detail_facade_of_Secession_Building_-_Vienna.jpg",
+      "credit": "Photo: Alberto Fernandez Fernandez, CC BY 2.5"
+    },
+    {
+      "src": "1253-the-stamp-designer-made-brooches-7.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Koloman Moser",
+      "page": "https://commons.wikimedia.org/wiki/File:Kolo_Moser_-_Maria_Theresia_-_1908.jpeg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

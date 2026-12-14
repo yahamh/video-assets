@@ -1,0 +1,224 @@
+{
+  "id": "1248-a-gold-swan-wore-a-crown",
+  "number": 1248,
+  "title": "A gold swan wore a crown",
+  "style": "gouache",
+  "topic": "dunstable swan jewel about 1400 white enamel on gold livery badge bohun family earls friary dunstable 1965 british museum room 40 gold crown chain pin medieval",
+  "music": "music-1248.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "pink",
+    "cut": "pear",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "A gold swan wore a crown.",
+    "gold": [
+      "swan",
+      "wore",
+      "a",
+      "crown."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A gold swan wore a crown.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "About 1400, a goldsmith made a swan to be worn.",
+      "say": "About fourteen hundred, a goldsmith made a swan to be worn.",
+      "scene": {
+        "kind": "real",
+        "src": "1248-a-gold-swan-wore-a-crown-0.jpg",
+        "fit": "card",
+        "label": "The Dunstable Swan Jewel, British Museum",
+        "credit": "Photo: Paul Hudson from United Kingdom, CC BY 2.0"
+      }
+    },
+    {
+      "text": "It is made of white enamel on gold.",
+      "scene": {
+        "kind": "real",
+        "src": "1248-a-gold-swan-wore-a-crown-1.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5,
+          "k": 2.4
+        },
+        "label": "White enamel, closer",
+        "credit": "Photo: Paul Hudson from United Kingdom, CC BY 2.0"
+      }
+    },
+    {
+      "text": "A gold crown and chain circle its neck.",
+      "scene": {
+        "kind": "real",
+        "src": "1248-a-gold-swan-wore-a-crown-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.275,
+          "k": 3.0
+        },
+        "label": "The crown, closer",
+        "credit": "Photo: Paul Hudson from United Kingdom, CC BY 2.0"
+      }
+    },
+    {
+      "text": "A pin on the back fastened it to clothing.",
+      "scene": {
+        "kind": "real",
+        "src": "1248-a-gold-swan-wore-a-crown-3.jpg",
+        "fit": "card",
+        "label": "A livery badge, a stand-in",
+        "credit": "Photo: North Lincolnshire Museum, Martin Foreman, 2015-04-10 16:14:50, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Followers wore such badges to show whom they served.",
+      "scene": {
+        "kind": "real",
+        "src": "1248-a-gold-swan-wore-a-crown-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.35,
+          "k": 1.5
+        },
+        "label": "The Wilton Diptych, badges",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was almost certainly a livery badge.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The swan was the emblem of the Bohun family of earls.",
+      "scene": {
+        "kind": "real",
+        "src": "1248-a-gold-swan-wore-a-crown-5.jpg",
+        "fit": "card",
+        "label": "Bohun swans, Exeter Cathedral",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1965, diggers found it at a Dunstable friary site.",
+      "say": "In nineteen sixty five, diggers found it at a Dunstable friary site.",
+      "scene": {
+        "kind": "real",
+        "src": "1248-a-gold-swan-wore-a-crown-6.jpg",
+        "fit": "card",
+        "label": "A swan emblem, carved",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Today it sits in the British Museum, in London.",
+      "scene": {
+        "kind": "real",
+        "src": "1248-a-gold-swan-wore-a-crown-7.jpg",
+        "fit": "card",
+        "label": "The Swan Jewel, in London",
+        "credit": "Photo: Paul Hudson from United Kingdom, CC BY 2.0"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A gold swan wore a crown. About 1400, a goldsmith made a swan to be worn. It is made of white enamel on gold. A gold crown and chain circle its neck. A pin on the back fastened it to clothing. Followers wore such badges to show whom they served. It was almost certainly a livery badge. The swan was the emblem of the Bohun family of earls. In 1965, diggers found it at a Dunstable friary site. Today it sits in the British Museum, in London. Photo: Paul Hudson from United Kingdom, CC BY 2.0. Photo: North Lincolnshire Museum, Martin Foreman, 2015-04-10 16:14:50, CC BY 2.0.",
+    "hashtags": [
+      "#swanjewel",
+      "#medieval",
+      "#enamel",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://archives.history.ac.uk/richardII/dunst_swan.html",
+    "https://artfund.org/supporting-museums/art-weve-helped-buy/artwork/3723/the-dunstable-swan-jewel",
+    "https://en.wikipedia.org/wiki/Dunstable_Swan_Jewel"
+  ],
+  "images": [
+    {
+      "src": "1248-a-gold-swan-wore-a-crown-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Paul Hudson from United Kingdom",
+      "page": "https://commons.wikimedia.org/wiki/File:British_Museum_-_Room_40_The_Dunstable_Swan_Jewel_(20223876379).jpg",
+      "credit": "Photo: Paul Hudson from United Kingdom, CC BY 2.0"
+    },
+    {
+      "src": "1248-a-gold-swan-wore-a-crown-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Paul Hudson from United Kingdom",
+      "page": "https://commons.wikimedia.org/wiki/File:British_Museum_-_Room_40_The_Dunstable_Swan_Jewel_(20223876379).jpg",
+      "credit": "Photo: Paul Hudson from United Kingdom, CC BY 2.0"
+    },
+    {
+      "src": "1248-a-gold-swan-wore-a-crown-2.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Paul Hudson from United Kingdom",
+      "page": "https://commons.wikimedia.org/wiki/File:British_Museum_-_Room_40_The_Dunstable_Swan_Jewel_(20223876379).jpg",
+      "credit": "Photo: Paul Hudson from United Kingdom, CC BY 2.0"
+    },
+    {
+      "src": "1248-a-gold-swan-wore-a-crown-3.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "North Lincolnshire Museum, Martin Foreman, 2015-04-10 16:14:50",
+      "page": "https://commons.wikimedia.org/wiki/File:Medieval_Livery_Badge_(FindID_715371).jpg",
+      "credit": "Photo: North Lincolnshire Museum, Martin Foreman, 2015-04-10 16:14:50, CC BY 2.0"
+    },
+    {
+      "src": "1248-a-gold-swan-wore-a-crown-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "anonymous",
+      "page": "https://commons.wikimedia.org/wiki/File:Wilton_diptych2.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1248-a-gold-swan-wore-a-crown-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "own photo",
+      "page": "https://commons.wikimedia.org/wiki/File:BohunSwansCourtenayEffigiesExeterCathedral.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1248-a-gold-swan-wore-a-crown-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "unknown sculptor",
+      "page": "https://commons.wikimedia.org/wiki/File:BishopPeterCourtenayChimneypieceExeterDetail2.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1248-a-gold-swan-wore-a-crown-7.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Paul Hudson from United Kingdom",
+      "page": "https://commons.wikimedia.org/wiki/File:British_Museum_-_Room_40_The_Dunstable_Swan_Jewel_(20223876379).jpg",
+      "credit": "Photo: Paul Hudson from United Kingdom, CC BY 2.0"
+    }
+  ]
+}

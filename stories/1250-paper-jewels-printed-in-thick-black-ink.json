@@ -1,0 +1,210 @@
+{
+  "id": "1250-paper-jewels-printed-in-thick-black-ink",
+  "number": 1250,
+  "title": "Paper jewels printed in thick black ink",
+  "style": "deco",
+  "topic": "blackwork prints goldsmith ornament designs 1585 hans van ghemert ring shoulder bezel champleve enamel copper plate ink jean toutin beetle pendant 1619 furnace goldsmith 1630s engraving metropolitan museum",
+  "music": "music-1250.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "amethyst",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Paper jewels printed in thick black ink.",
+    "gold": [
+      "thick",
+      "black",
+      "ink."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Paper jewels printed in thick black ink.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Around 1585, goldsmiths began printing their designs on paper.",
+      "say": "Around fifteen eighty five, goldsmiths began printing their designs on paper.",
+      "scene": {
+        "kind": "real",
+        "src": "1250-paper-jewels-printed-in-thick-black-ink-0.jpg",
+        "fit": "card",
+        "label": "A blackwork print, the Met",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The earliest known print shows a ring's shoulder and bezel.",
+      "scene": {
+        "kind": "real",
+        "src": "1250-paper-jewels-printed-in-thick-black-ink-1.jpg",
+        "fit": "card",
+        "label": "A bezel design, Carteron",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It is signed and dated by Hans van Ghemert.",
+      "say": "It is signed and dated by Hans van Hay mert.",
+      "scene": {
+        "kind": "real",
+        "src": "1250-paper-jewels-printed-in-thick-black-ink-2.jpg",
+        "fit": "card",
+        "label": "Eight motifs, a print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Enamel workers gouged troughs in metal and filled them with colored glass.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Jewelry, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Printmakers gouged the same troughs in copper and filled them with ink.",
+      "scene": {
+        "kind": "real",
+        "src": "1250-paper-jewels-printed-in-thick-black-ink-3.jpg",
+        "fit": "card",
+        "label": "Nine motifs, Visscher",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Pressed on paper, the ink printed as bold black lace and flowers.",
+      "scene": {
+        "kind": "real",
+        "src": "1250-paper-jewels-printed-in-thick-black-ink-4.jpg",
+        "fit": "card",
+        "label": "Birds and grotesques, a print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1619, Jean Toutin printed a pendant shaped like a beetle.",
+      "say": "In sixteen nineteen, Jean Toutin printed a pendant shaped like a beetle.",
+      "scene": {
+        "kind": "real",
+        "src": "1250-paper-jewels-printed-in-thick-black-ink-5.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.2,
+          "k": 2.0
+        },
+        "label": "Insects and fruits, an oval print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Another of his prints shows a goldsmith at a furnace.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "By the 1630s, goldsmiths had gone back to engraving.",
+      "say": "By the sixteen thirties, goldsmiths had gone back to engraving.",
+      "scene": {
+        "kind": "real",
+        "src": "1250-paper-jewels-printed-in-thick-black-ink-6.jpg",
+        "fit": "card",
+        "label": "An ornament print, van Hulsen",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Paper jewels printed in thick black ink. Around 1585, goldsmiths began printing their designs on paper. The earliest known print shows a ring's shoulder and bezel. It is signed and dated by Hans van Ghemert. Enamel workers gouged troughs in metal and filled them with colored glass. Printmakers gouged the same troughs in copper and filled them with ink. Pressed on paper, the ink printed as bold black lace and flowers. In 1619, Jean Toutin printed a pendant shaped like a beetle. Another of his prints shows a goldsmith at a furnace. By the 1630s, goldsmiths had gone back to engraving.",
+    "hashtags": [
+      "#blackwork",
+      "#goldsmith",
+      "#ornamentprint",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.metmuseum.org/essays/blackwork-a-new-technique-in-the-field-of-ornament-prints-ca-15851635",
+    "https://www.vam.ac.uk/blog/engraved-ornament-project/blackwork-prints-part-1-part-1-early-blackwork-prints-development-n-1",
+    "https://publicdomainreview.org/collection/blackwork",
+    "https://digitalcollections.nypl.org/collections/blackwork-ornament-designs-for-gold-and-silversmiths"
+  ],
+  "images": [
+    {
+      "src": "1250-paper-jewels-printed-in-thick-black-ink-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Creator:Hans de Bull",
+      "page": "https://commons.wikimedia.org/wiki/File:Blackwork_Print_with_Five_Ornament_Motifs,_a_Pair_of_Butterflies_and_a_Grotesque_MET_DP837333.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1250-paper-jewels-printed-in-thick-black-ink-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Creator:Etienne Carteron",
+      "page": "https://commons.wikimedia.org/wiki/File:Blackwork_Print_with_a_Bezel_Supporting_Grotesques_Above_Three_Smaller_Bezels,_from_a_Series_of_Blackwork_Prints_for_Goldsmiths'_Work_MET_DP837323.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1250-paper-jewels-printed-in-thick-black-ink-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "missing name",
+      "page": "https://commons.wikimedia.org/wiki/File:Blackwork_Print_with_Eight_Motifs_MET_DP827197.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1250-paper-jewels-printed-in-thick-black-ink-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Claes Jansz. Visscher",
+      "page": "https://commons.wikimedia.org/wiki/File:Blackwork_Print_with_Nine_Motifs_MET_DP827195.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1250-paper-jewels-printed-in-thick-black-ink-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Creator:Etienne Carteron",
+      "page": "https://commons.wikimedia.org/wiki/File:Blackwork_Print_with_Birds_and_Grotesques_Atop_a_Horizontal_Panel,_from_a_Series_of_Blackwork_Prints_for_Goldsmiths'_Work_MET_DP837327.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1250-paper-jewels-printed-in-thick-black-ink-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "missing name",
+      "page": "https://commons.wikimedia.org/wiki/File:Oval_Blackwork_Print_with_Birds,_Insects_and_Fruits_MET_DP827196.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1250-paper-jewels-printed-in-thick-black-ink-6.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Creator:Esaias von Hulsen",
+      "page": "https://commons.wikimedia.org/wiki/File:Ornament_Print_with_Schweifwerk_and_Two_(Allegorical?)_Figures_MET_DP823428.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

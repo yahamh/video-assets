@@ -1,0 +1,222 @@
+{
+  "id": "1246-this-silver-soup-tureen-has-a-crab",
+  "number": 1246,
+  "title": "This silver soup tureen has a crab",
+  "style": "jewelbox",
+  "topic": "silver soup tureen meissonnier duke of kingston pot a oille rococo goldsmith shells shellfish cast from real examples cleveland museum of art j p morgan 1909 1977 sale christie's london december 2026",
+  "music": "music-1246.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "This silver soup tureen has a crab.",
+    "gold": [
+      "soup",
+      "tureen"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This silver soup tureen has a crab.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In the 1730s, an English duke ordered two silver tureens.",
+      "say": "In the seventeen thirties, an English duke ordered two silver tureens.",
+      "scene": {
+        "kind": "real",
+        "src": "1246-this-silver-soup-tureen-has-a-crab-0.jpg",
+        "fit": "card",
+        "label": "A Meissonnier terrine design",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Goldsmith Meissonnier designed them as swirling shells.",
+      "say": "Goldsmith Meh son yay designed them as swirling shells.",
+      "scene": {
+        "kind": "real",
+        "src": "1246-this-silver-soup-tureen-has-a-crab-1.jpg",
+        "fit": "card",
+        "label": "Meissonnier, an engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Each lid is crowded with shellfish and vegetables.",
+      "scene": {
+        "kind": "real",
+        "src": "1246-this-silver-soup-tureen-has-a-crab-2.jpg",
+        "fit": "card",
+        "label": "A Meissonnier tureen, Cleveland",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Cleveland says the animals were cast from real examples.",
+      "scene": {
+        "kind": "real",
+        "src": "1246-this-silver-soup-tureen-has-a-crab-3.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.0,
+          "k": 3.0
+        },
+        "label": "The lid, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Each tureen weighs about 44 pounds.",
+      "say": "Each tureen weighs about forty four pounds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Financier John Pierpont Morgan bought the pair in 1909.",
+      "say": "Financier John Pierpont Morgan bought the pair in nineteen oh nine.",
+      "scene": {
+        "kind": "real",
+        "src": "1246-this-silver-soup-tureen-has-a-crab-4.jpg",
+        "fit": "card",
+        "label": "A Meissonnier clock design",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A 1977 sale split the pair apart.",
+      "say": "A nineteen seventy seven sale split the pair apart.",
+      "scene": {
+        "kind": "real",
+        "src": "1246-this-silver-soup-tureen-has-a-crab-5.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.133,
+          "k": 2.2
+        },
+        "label": "The terrine design, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One went to the Cleveland Museum of Art.",
+      "scene": {
+        "kind": "real",
+        "src": "1246-this-silver-soup-tureen-has-a-crab-6.jpg",
+        "fit": "card",
+        "label": "The tureen at Cleveland",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In December 2026, the other sold at Christie's in London.",
+      "say": "In December twenty twenty six, the other sold at Christie's in London.",
+      "scene": {
+        "kind": "real",
+        "src": "1246-this-silver-soup-tureen-has-a-crab-7.jpg",
+        "fit": "card",
+        "label": "A Meissonnier mirror design",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This silver soup tureen has a crab. In the 1730s, an English duke ordered two silver tureens. Goldsmith Meissonnier designed them as swirling shells. Each lid is crowded with shellfish and vegetables. Cleveland says the animals were cast from real examples. Each tureen weighs about 44 pounds. Financier John Pierpont Morgan bought the pair in 1909. A 1977 sale split the pair apart. One went to the Cleveland Museum of Art. In December 2026, the other sold at Christie's in London.",
+    "hashtags": [
+      "#silver",
+      "#rococo",
+      "#goldsmith",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://clevelandart.org/art/1977.182",
+    "https://www.cooperhewitt.org/2016/01/31/having-your-vegetables-and-eating-them-too/",
+    "https://www.theartnewspaper.com/2026/12/02/souper-result-meissonnier-silver-tureen-sells-for-record-%c2%a3121m",
+    "https://www.clevelandart.org/exhibitions/juste-aurele-meissonnier-rococo-goldsmith-focus-0"
+  ],
+  "images": [
+    {
+      "src": "1246-this-silver-soup-tureen-has-a-crab-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Juste-Aurèle Meissonnier",
+      "page": "https://commons.wikimedia.org/wiki/File:Juste-Aurèle_Meissonnier_-_Terrine,_pl._57_in_Oeuvre_de_Juste-Aurele_Meissonnier_-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1246-this-silver-soup-tureen-has-a-crab-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Nicolas-Dauphin de Beauvais / After Juste-Aurèle Meissonnier",
+      "page": "https://commons.wikimedia.org/wiki/File:Juste_Aurelle_Meissonnier_(in_L'Oeuvre_de_Juste_Aurelle_Meissonnier,_uitgegeven_door_Gabriel_Huquier,_Parijs,_Juste_Aurèle_Meissonnier,_1735-1750)_(cropped).png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1246-this-silver-soup-tureen-has-a-crab-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Juste-Aurèle Meissonnier",
+      "page": "https://commons.wikimedia.org/wiki/File:Clevelandart_1977.182.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1246-this-silver-soup-tureen-has-a-crab-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Juste-Aurèle Meissonnier",
+      "page": "https://commons.wikimedia.org/wiki/File:Clevelandart_1977.182.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1246-this-silver-soup-tureen-has-a-crab-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Juste-Aurèle Meissonnier / Gabriel Huquier",
+      "page": "https://commons.wikimedia.org/wiki/File:Projet_d'une_grande_Pendule,_from_'Oeuvre_de_Juste_Aurele_Meissonnier'_MET_DP830902.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1246-this-silver-soup-tureen-has-a-crab-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Juste-Aurèle Meissonnier",
+      "page": "https://commons.wikimedia.org/wiki/File:Juste-Aurèle_Meissonnier_-_Terrine,_pl._57_in_Oeuvre_de_Juste-Aurele_Meissonnier_-_Google_Art_Project.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1246-this-silver-soup-tureen-has-a-crab-6.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Juste-Aurèle Meissonnier",
+      "page": "https://commons.wikimedia.org/wiki/File:Clevelandart_1977.182.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1246-this-silver-soup-tureen-has-a-crab-7.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rijksmuseum",
+      "page": "https://commons.wikimedia.org/wiki/File:Ontwerp_voor_een_kapspiegel_Miroir_de_toilette_(titel_op_object)_Oeuvre_de_Juste_Aurele_Meissonnier_(serietitel),_RP-P-1998-309.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

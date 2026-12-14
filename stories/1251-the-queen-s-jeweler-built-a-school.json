@@ -1,0 +1,214 @@
+{
+  "id": "1251-the-queen-s-jeweler-built-a-school",
+  "number": 1251,
+  "title": "The queen's jeweler built a school",
+  "style": "gouache",
+  "topic": "george heriot edinburgh goldsmith born 1563 queen anne of denmark 1597 king james jeweler 1601 london jingling geordie walter scott fortunes of nigel heriot's school 1659 heriot watt university",
+  "music": "music-1251.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "aquamarine",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "The queen's jeweler built a school.",
+    "gold": [
+      "queen's",
+      "jeweler",
+      "built",
+      "a",
+      "school."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The queen's jeweler built a school.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "George Heriot was an Edinburgh goldsmith, born in 1563.",
+      "say": "George Heriot was an Edinburgh goldsmith, born in fifteen sixty three.",
+      "scene": {
+        "kind": "real",
+        "src": "1251-the-queen-s-jeweler-built-a-school-0.jpg",
+        "fit": "card",
+        "label": "George Heriot, a portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "By 1597, he was goldsmith to Queen Anne of Denmark.",
+      "say": "By fifteen ninety seven, he was goldsmith to Queen Anne of Denmark.",
+      "scene": {
+        "kind": "real",
+        "src": "1251-the-queen-s-jeweler-built-a-school-1.jpg",
+        "fit": "card",
+        "label": "Queen Anne of Denmark, by van Somer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1601, King James made him his jeweler too.",
+      "say": "In sixteen oh one, King James made him his jeweler too.",
+      "scene": {
+        "kind": "real",
+        "src": "1251-the-queen-s-jeweler-built-a-school-2.jpg",
+        "fit": "card",
+        "label": "Queen Anne, a copy after van Somer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "When James took England's throne, Heriot followed the court to London.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "Jewelry, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The court nicknamed him Jingling Geordie.",
+      "scene": {
+        "kind": "real",
+        "src": "1251-the-queen-s-jeweler-built-a-school-3.jpg",
+        "fit": "card",
+        "label": "An effigy of Heriot, a print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Sir Walter Scott later wrote him into a novel.",
+      "scene": {
+        "kind": "real",
+        "src": "1251-the-queen-s-jeweler-built-a-school-4.jpg",
+        "fit": "card",
+        "label": "The Fortunes of Nigel, 1822",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His fortune paid for a school for Edinburgh boys.",
+      "scene": {
+        "kind": "real",
+        "src": "1251-the-queen-s-jeweler-built-a-school-5.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.408,
+          "y": 0.042,
+          "k": 2.2
+        },
+        "label": "Heriot, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "George Heriot's School opened in 1659 with thirty boys.",
+      "say": "George Heriot's School opened in sixteen fifty nine with thirty boys.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Heriot Watt University still carries his name.",
+      "scene": {
+        "kind": "real",
+        "src": "1251-the-queen-s-jeweler-built-a-school-6.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.1,
+          "k": 2.0
+        },
+        "label": "The print, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The queen's jeweler built a school. George Heriot was an Edinburgh goldsmith, born in 1563. By 1597, he was goldsmith to Queen Anne of Denmark. In 1601, King James made him his jeweler too. When James took England's throne, Heriot followed the court to London. The court nicknamed him Jingling Geordie. Sir Walter Scott later wrote him into a novel. His fortune paid for a school for Edinburgh boys. George Heriot's School opened in 1659 with thirty boys. Heriot Watt University still carries his name.",
+    "hashtags": [
+      "#georgeheriot",
+      "#goldsmith",
+      "#edinburgh",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://nrscotland.gov.uk/research/learning/hall-of-fame/hall-of-fame-a-z/heriot-george",
+    "https://www.undiscoveredscotland.co.uk/usbiography/h/georgeheriot.html",
+    "https://www.livebreathescotland.com/biographies/george-heriot/"
+  ],
+  "images": [
+    {
+      "src": "1251-the-queen-s-jeweler-built-a-school-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Scougal (1645–1730)",
+      "page": "https://commons.wikimedia.org/wiki/File:George_Heriot_(1563-1624).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1251-the-queen-s-jeweler-built-a-school-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Paul van Somer I",
+      "page": "https://commons.wikimedia.org/wiki/File:Anne_of_Denmark_by_Paul_Van_Somer_cropped.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1251-the-queen-s-jeweler-built-a-school-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "After Paul van Somer I",
+      "page": "https://commons.wikimedia.org/wiki/File:Anne_of_Denmark_by_Paul_Van_Somer.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1251-the-queen-s-jeweler-built-a-school-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Print made by: John Goldicutt After: Inigo Jones Printed by: Charles Joseph Hullmandel",
+      "page": "https://commons.wikimedia.org/wiki/File:Effigy_of_George_Heriot_(BM_1875,0710.5920).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1251-the-queen-s-jeweler-built-a-school-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Scott/Constable",
+      "page": "https://commons.wikimedia.org/wiki/File:Nigel_1822.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1251-the-queen-s-jeweler-built-a-school-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Scougal (1645–1730)",
+      "page": "https://commons.wikimedia.org/wiki/File:George_Heriot_(1563-1624).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1251-the-queen-s-jeweler-built-a-school-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Print made by: John Goldicutt After: Inigo Jones Printed by: Charles Joseph Hullmandel",
+      "page": "https://commons.wikimedia.org/wiki/File:Effigy_of_George_Heriot_(BM_1875,0710.5920).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

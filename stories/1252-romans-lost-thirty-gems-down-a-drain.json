@@ -1,0 +1,207 @@
+{
+  "id": "1252-romans-lost-thirty-gems-down-a-drain",
+  "number": 1252,
+  "title": "Romans lost thirty gems down a drain",
+  "style": "jewelbox",
+  "topic": "carlisle roman bathhouse drain more than thirty intaglios amethyst carnelian jasper gods mars venus rings heat steam hairpins glass beads hadrian's wall excavation 2023",
+  "music": "music-1252.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "citrine",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Romans lost thirty gems down a drain.",
+    "gold": [
+      "gems",
+      "down",
+      "a",
+      "drain."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Romans lost thirty gems down a drain.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In Carlisle, England, diggers cleared a Roman bathhouse drain.",
+      "scene": {
+        "kind": "real",
+        "src": "1252-romans-lost-thirty-gems-down-a-drain-0.jpg",
+        "fit": "card",
+        "label": "Hadrian's Wall, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They found more than thirty tiny carved gems.",
+      "scene": {
+        "kind": "real",
+        "src": "1252-romans-lost-thirty-gems-down-a-drain-1.jpg",
+        "fit": "card",
+        "label": "A Roman ring with an intaglio, the Met",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The stones include amethyst and carnelian.",
+      "scene": {
+        "kind": "real",
+        "src": "1252-romans-lost-thirty-gems-down-a-drain-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4,
+          "k": 2.0
+        },
+        "label": "The intaglio, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Each intaglio shows a god, such as Mars or Venus.",
+      "say": "Each in tal yo shows a god, such as Mars or Venus.",
+      "scene": {
+        "kind": "real",
+        "src": "1252-romans-lost-thirty-gems-down-a-drain-3.jpg",
+        "fit": "card",
+        "label": "A Roman intaglio ring, a stand-in",
+        "credit": "Photo: TimeTravelRome, CC BY 2.0"
+      }
+    },
+    {
+      "text": "They were set in rings that Romans wore.",
+      "scene": {
+        "kind": "real",
+        "src": "1252-romans-lost-thirty-gems-down-a-drain-4.jpg",
+        "fit": "card",
+        "label": "A Roman ring, a stand-in",
+        "credit": "Photo: TimeTravelRome, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Bath heat and steam likely loosened the settings.",
+      "scene": {
+        "kind": "real",
+        "src": "1252-romans-lost-thirty-gems-down-a-drain-5.jpg",
+        "fit": "card",
+        "label": "Roman baths in Bath, a stand-in",
+        "credit": "Photo: Diliff, CC BY 2.5"
+      }
+    },
+    {
+      "text": "Gems fell out, or whole rings slipped off wet fingers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Hairpins and glass beads washed into the same drain.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The bathhouse is about 1,800 years old, near Hadrian's Wall.",
+      "say": "The bathhouse is about eighteen hundred years old, near Hadrian's Wall.",
+      "scene": {
+        "kind": "real",
+        "src": "1252-romans-lost-thirty-gems-down-a-drain-6.jpg",
+        "fit": "card",
+        "label": "Hadrian's Wall, Northumberland",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Romans lost thirty gems down a drain. In Carlisle, England, diggers cleared a Roman bathhouse drain. They found more than thirty tiny carved gems. The stones include amethyst and carnelian. Each intaglio shows a god, such as Mars or Venus. They were set in rings that Romans wore. Bath heat and steam likely loosened the settings. Gems fell out, or whole rings slipped off wet fingers. Hairpins and glass beads washed into the same drain. The bathhouse is about 1,800 years old, near Hadrian's Wall. Photo: TimeTravelRome, CC BY 2.0. Photo: Diliff, CC BY 2.5.",
+    "hashtags": [
+      "#roman",
+      "#intaglio",
+      "#archaeology",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.smithsonianmag.com/smart-news/lost-gems-over-2000-years-old-found-in-roman-baths-180981566/",
+    "https://news.artnet.com/art-world/carlisle-roman-bathhouse-gems-intaglios-2249378"
+  ],
+  "images": [
+    {
+      "src": "1252-romans-lost-thirty-gems-down-a-drain-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Steven Fruitsmaak",
+      "page": "https://commons.wikimedia.org/wiki/File:Hadrian's_Wall_west_of_Housesteads_3.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1252-romans-lost-thirty-gems-down-a-drain-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Ring_with_intaglio_of_a_bird_MET_SF19922638.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1252-romans-lost-thirty-gems-down-a-drain-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Ring_with_intaglio_of_a_bird_MET_SF199226310.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1252-romans-lost-thirty-gems-down-a-drain-3.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "TimeTravelRome",
+      "page": "https://commons.wikimedia.org/wiki/File:Roman_ring_with_intaglio_representing_Julius_Caesar.jpg",
+      "credit": "Photo: TimeTravelRome, CC BY 2.0"
+    },
+    {
+      "src": "1252-romans-lost-thirty-gems-down-a-drain-4.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "TimeTravelRome",
+      "page": "https://commons.wikimedia.org/wiki/File:Roman_ring_with_intaglio_representing_Julius_Caesar_-_51353579604.jpg",
+      "credit": "Photo: TimeTravelRome, CC BY 2.0"
+    },
+    {
+      "src": "1252-romans-lost-thirty-gems-down-a-drain-5.jpg",
+      "license": "CC BY 2.5",
+      "cls": "by",
+      "artist": "Diliff",
+      "page": "https://commons.wikimedia.org/wiki/File:Roman_Baths_in_Bath_Spa,_England_-_July_2006.jpg",
+      "credit": "Photo: Diliff, CC BY 2.5"
+    },
+    {
+      "src": "1252-romans-lost-thirty-gems-down-a-drain-6.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Mertbiol",
+      "page": "https://commons.wikimedia.org/wiki/File:Hadrian's_Wall_east_of_Walltown_Quarry,_Northumberland_02.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
