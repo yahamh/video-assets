@@ -1,0 +1,230 @@
+{
+  "id": "1245-copley-painted-a-silversmith-in-a-turban",
+  "number": 1245,
+  "title": "Copley painted a silversmith in a turban",
+  "style": "gouache",
+  "topic": "john singleton copley portrait nathaniel hurd silversmith engraver boston turban banyan heraldry book teapot coat of arms harvard bookplate 1765 cleveland",
+  "music": "music-1245.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "morganite",
+    "cut": "pear",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "Copley painted a silversmith in a turban.",
+    "gold": [
+      "silversmith",
+      "turban."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Copley painted a silversmith in a turban.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Around 1765, John Singleton Copley painted Boston silversmith Nathaniel Hurd.",
+      "say": "Around seventeen sixty five, John Singleton Copley painted Boston silversmith Nathaniel Hurd.",
+      "scene": {
+        "kind": "real",
+        "src": "1245-copley-painted-a-silversmith-in-a-turban-0.jpg",
+        "fit": "card",
+        "label": "Copley's portrait of Hurd",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Hurd wears an open collar and a turban, not a powdered wig.",
+      "scene": {
+        "kind": "real",
+        "src": "1245-copley-painted-a-silversmith-in-a-turban-1.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.0,
+          "k": 2.2
+        },
+        "label": "His turban, painted",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Cleveland says the warm look suggests the two were friends.",
+      "scene": {
+        "kind": "real",
+        "src": "1245-copley-painted-a-silversmith-in-a-turban-2.jpg",
+        "fit": "card",
+        "label": "The portrait, framed",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Hurd made silver and engraved it too.",
+      "scene": {
+        "kind": "real",
+        "src": "1245-copley-painted-a-silversmith-in-a-turban-3.jpg",
+        "fit": "card",
+        "label": "A Hurd teapot, about 1757",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1765, he engraved a Harvard College bookplate.",
+      "say": "In seventeen sixty five, he engraved a Harvard College bookplate.",
+      "scene": {
+        "kind": "real",
+        "src": "1245-copley-painted-a-silversmith-in-a-turban-4.jpg",
+        "fit": "card",
+        "label": "Hurd's Harvard bookplate",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A book of heraldry lies at his elbow in the portrait.",
+      "scene": {
+        "kind": "real",
+        "src": "1245-copley-painted-a-silversmith-in-a-turban-5.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.175,
+          "y": 1.0,
+          "k": 2.6
+        },
+        "label": "The book at his elbow",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Cleveland keeps a Hurd teapot engraved with a family's coat of arms.",
+      "scene": {
+        "kind": "real",
+        "src": "1245-copley-painted-a-silversmith-in-a-turban-6.jpg",
+        "fit": "card",
+        "label": "A Hurd teapot, Cleveland",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Those arms were probably copied from that very book.",
+      "scene": {
+        "kind": "real",
+        "src": "1245-copley-painted-a-silversmith-in-a-turban-7.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.455,
+          "y": 0.575,
+          "k": 3.0
+        },
+        "label": "The engraved arms",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was Copley's first portrait of an artisan, before Paul Revere.",
+      "scene": {
+        "kind": "real",
+        "src": "1245-copley-painted-a-silversmith-in-a-turban-8.jpg",
+        "fit": "card",
+        "label": "Hurd, in a lithograph",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Copley painted a silversmith in a turban. Around 1765, John Singleton Copley painted Boston silversmith Nathaniel Hurd. Hurd wears an open collar and a turban, not a powdered wig. Cleveland says the warm look suggests the two were friends. Hurd made silver and engraved it too. In 1765, he engraved a Harvard College bookplate. A book of heraldry lies at his elbow in the portrait. Cleveland keeps a Hurd teapot engraved with a family's coat of arms. Those arms were probably copied from that very book. It was Copley's first portrait of an artisan, before Paul Revere.",
+    "hashtags": [
+      "#copley",
+      "#silversmith",
+      "#portrait",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.clevelandart.org/art/1915.534",
+    "https://legacy.sites.fas.harvard.edu/~hsb41/Tea_Museum/titlepages/012.html",
+    "https://www.nga.gov/artists/39835-nathaniel-hurd",
+    "https://www.clevelandart.org/art/1940.228"
+  ],
+  "images": [
+    {
+      "src": "1245-copley-painted-a-silversmith-in-a-turban-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Singleton Copley",
+      "page": "https://commons.wikimedia.org/wiki/File:John_Singleton_Copley_-_Nathaniel_Hurd_-_1915.534_-_Cleveland_Museum_of_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1245-copley-painted-a-silversmith-in-a-turban-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Singleton Copley",
+      "page": "https://commons.wikimedia.org/wiki/File:John_Singleton_Copley_-_Nathaniel_Hurd_-_1915.534_-_Cleveland_Museum_of_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1245-copley-painted-a-silversmith-in-a-turban-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Singleton Copley",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Nathaniel_Hurd,_by_John_Singleton_Copley.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1245-copley-painted-a-silversmith-in-a-turban-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Teapot,_about_1755-1760,_Nathaniel_Hurd,_Boston,_silver_-_Cleveland_Museum_of_Art_-_DSC08907.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1245-copley-painted-a-silversmith-in-a-turban-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Nathaniel Hurd",
+      "page": "https://commons.wikimedia.org/wiki/File:Nathaniel_Hurd_(American,_1730-1778)_-_Bookplate,_Seal_of_Harvard_College_-_1925.128_-_Cleveland_Museum_of_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1245-copley-painted-a-silversmith-in-a-turban-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Singleton Copley",
+      "page": "https://commons.wikimedia.org/wiki/File:John_Singleton_Copley_-_Nathaniel_Hurd_-_1915.534_-_Cleveland_Museum_of_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1245-copley-painted-a-silversmith-in-a-turban-6.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Nathaniel Hurd",
+      "page": "https://commons.wikimedia.org/wiki/File:Clevelandart_1940.228.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1245-copley-painted-a-silversmith-in-a-turban-7.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Nathaniel Hurd",
+      "page": "https://commons.wikimedia.org/wiki/File:Clevelandart_1940.228.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1245-copley-painted-a-silversmith-in-a-turban-8.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Pendleton Lithography Company after John Singleton Copley",
+      "page": "https://commons.wikimedia.org/wiki/File:Nathaniel_Hurd_by_the_Pendleton_Lithography_Company_after_John_Singleton_Copley,_1832,_lithograph_on_paper,_from_the_National_Portrait_Gallery_-_NPG-S-NPG_78_57.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
