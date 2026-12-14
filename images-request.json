@@ -1,143 +1,96 @@
 {
  "queries": [
   {
-   "key": "r106-heriot",
+   "key": "r106-blackwork",
    "commons": [
-    "George Heriot goldsmith",
-    "George Heriot's School Edinburgh",
-    "Heriot's Hospital Edinburgh engraving",
-    "Anne of Denmark Paul van Somer portrait",
-    "Heriot-Watt University",
-    "Fortunes of Nigel Walter Scott"
-   ],
-   "max": 16
-  },
-  {
-   "key": "r106-prayer",
-   "commons": [
-    "Walters W444 miniature manuscript pendant",
-    "Miniature Manuscript Used as a Pendant",
-    "Renaissance book pendant gold enamel",
-    "girdle book pendant",
-    "Renaissance gold enamel pendant Walters"
+    "blackwork ornament print",
+    "Jean Toutin goldsmith print",
+    "champleve enamel",
+    "Hans van Ghemert ring print",
+    "ornament print goldsmith design 1600"
    ],
    "met": [
-    "book pendant",
-    "Renaissance enamel pendant",
-    "enameled gold pendant"
-   ],
-   "files": [
-    "File:Giulio Romano - Miniature Manuscript Used as a Pendant - Walters W444 - Closed.jpg"
+    "blackwork",
+    "Designs for goldsmith's ornaments",
+    "Blackwork print",
+    "goldsmith ornament print"
    ],
    "max": 16
   },
   {
-   "key": "r106-tureen",
+   "key": "r106-carlisle",
    "commons": [
-    "Juste-Aurele Meissonnier",
-    "Meissonnier design tureen engraving",
-    "J. P. Morgan portrait Steichen",
-    "silver tureen Rococo Paris 1730s",
-    "Clevelandart 1977.182",
-    "Clevelandart 2000.76",
-    "Huquier Meissonnier etching"
+    "Carlisle Roman bathhouse",
+    "Hadrian's Wall",
+    "Roman intaglio ring",
+    "Roman baths",
+    "Roman intaglio carnelian"
    ],
    "met": [
-    "Meissonnier tureen",
-    "Design for a Surtout and a Tureen",
-    "rococo silver tureen"
-   ],
-   "files": [
-    "File:Clevelandart 1977.182.jpg",
-    "File:Clevelandart 2000.76.jpg"
+    "Roman intaglio carnelian",
+    "Roman intaglio ring",
+    "Roman gem intaglio"
    ],
    "max": 16
   },
   {
-   "key": "r106-mackay",
+   "key": "r106-lindau",
    "commons": [
-    "Anna Case soprano",
-    "MacKay emerald",
-    "Edison tone test",
-    "Clarence Mackay",
-    "Cartier emerald necklace",
-    "Edison Diamond Disc phonograph"
-   ],
-   "files": [
-    "File:Edison Recording Studio New York 1916.jpg",
-    "File:EdisonRecordSleeveLivingArtist.jpg"
-   ],
-   "max": 16
-  },
-  {
-   "key": "r106-hiddensee",
-   "commons": [
-    "Hiddenseer Goldschmuck",
-    "Hiddensee gold hoard",
-    "Jelling stone Harald Bluetooth",
-    "Harald Bluetooth king",
-    "Hiddensee island Baltic beach",
-    "Haithabu Viking gold"
+    "Lindau Gospels",
+    "Lindau Gospels cover",
+    "treasure binding medieval book cover jeweled",
+    "Gospels of Judith of Flanders",
+    "Berthold Sacramentary"
    ],
    "met": [
-    "Ottonian brooch",
-    "Viking round box brooch",
-    "Scandinavian gold bracteate"
-   ],
-   "files": [
-    "File:Hiddenseer Goldschmuck 002.jpg",
-    "File:Jelling stone.jpg",
-    "File:Runenstein Blauzahn 2.jpg"
-   ],
-   "max": 16
-  },
-  {
-   "key": "r106-swan",
-   "commons": [
-    "Dunstable Swan Jewel",
-    "Bohun swan badge",
-    "Wilton Diptych white hart badge",
-    "medieval livery badge"
-   ],
-   "files": [
-    "File:British Museum -Dunstable Swan Jewel -side cropped close.jpg",
-    "File:Britishmuseumdunstableswanjewelfront.jpg",
-    "File:British Museum - Room 40 The Dunstable Swan Jewel (20223876379).jpg"
-   ],
-   "max": 12
-  },
-  {
-   "key": "r106-dennison",
-   "commons": [
-    "Dennison Manufacturing Company",
-    "Aaron Lufkin Dennison",
-    "19th century jewelry box leather",
-    "shipping tag paper",
-    "Brunswick Maine"
-   ],
-   "files": [
-    "File:Dennison, Aaron Lufkin, Portrait.jpg"
-   ],
-   "max": 12
-  },
-  {
-   "key": "r106-moser",
-   "commons": [
-    "Koloman Moser",
-    "Koloman Moser brooch",
-    "Wiener Werkstatte brooch",
-    "Austria 1908 stamp Koloman Moser",
-    "Vienna Secession building"
-   ],
-   "met": [
-    "Wiener Werkstatte brooch"
-   ],
-   "files": [
-    "File:Koloman Moser.jpg",
-    "File:Koloman Moser 003.jpg",
-    "File:Koloman Moser 006.jpg"
+    "book cover jeweled",
+    "Gospel book cover"
    ],
    "max": 14
+  },
+  {
+   "key": "r106-maquech",
+   "commons": [
+    "Maquech beetle brooch",
+    "Zopherus chilensis",
+    "Zopheridae jewelry",
+    "beetle jewelry live",
+    "Yucatan Merida market"
+   ],
+   "files": [
+    "File:El makech.jpg",
+    "File:Maquech.jpg",
+    "File:Zopheridae jewelry sjh.jpg",
+    "File:Zopherus chilensis sjh.jpg"
+   ],
+   "max": 14
+  },
+  {
+   "key": "r106-spoon",
+   "commons": [
+    "Salem souvenir spoon Daniel Low",
+    "Daniel Low catalog 1894",
+    "souvenir spoon 19th century",
+    "Salem Massachusetts Custom House",
+    "Durgin silver spoon"
+   ],
+   "met": [
+    "souvenir spoon"
+   ],
+   "max": 12
+  },
+  {
+   "key": "r106-hogarth",
+   "commons": [
+    "William Hogarth self portrait",
+    "Hogarth trade card 1720 Ellis Gamble",
+    "Ellis Gamble goldsmith Cranbourn Alley",
+    "Hogarth Rake's Progress"
+   ],
+   "files": [
+    "File:Hogarth's Trade-card 1720.png"
+   ],
+   "max": 12
   }
  ]
 }
