@@ -1,0 +1,204 @@
+{
+  "id": "1292-a-thermos-hides-a-silver-mirror",
+  "number": 1292,
+  "title": "A thermos hides a silver mirror",
+  "style": "deco",
+  "topic": "thermos vacuum flask james dewar 1892 royal institution liquefied gases silver coating radiation never patented reinhold burger glassblower 1904 name registered",
+  "music": "music-1292.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "citrine",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A thermos hides a silver mirror.",
+    "gold": [
+      "hides",
+      "silver",
+      "mirror."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A thermos hides a silver mirror.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Scottish chemist James Dewar invented the vacuum flask in 1892.",
+      "say": "Scottish chemist James Dewar invented the vacuum flask in eighteen ninety two.",
+      "scene": {
+        "kind": "real",
+        "src": "1292-a-thermos-hides-a-silver-mirror-0.jpg",
+        "fit": "card",
+        "label": "A vacuum flask diagram",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He built it to hold liquefied gases at very low temperatures.",
+      "scene": {
+        "kind": "real",
+        "src": "1292-a-thermos-hides-a-silver-mirror-1.jpg",
+        "fit": "card",
+        "label": "An old vacuum flask card",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Two glass walls enclose a space with all the air removed.",
+      "scene": {
+        "kind": "real",
+        "src": "1292-a-thermos-hides-a-silver-mirror-2.jpg",
+        "fit": "card",
+        "label": "A flask patent drawing, 1907",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Heat can still cross a vacuum as radiation.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "So the glass is coated with silver, like a mirror.",
+      "scene": {
+        "kind": "real",
+        "src": "1292-a-thermos-hides-a-silver-mirror-3.jpg",
+        "fit": "card",
+        "label": "A silver hand mirror",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Dewar never patented his flask.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "German glassblower Reinhold Burger turned it into a product.",
+      "say": "German glassblower Rine-hold Boor-ger turned it into a product.",
+      "scene": {
+        "kind": "real",
+        "src": "1292-a-thermos-hides-a-silver-mirror-4.jpg",
+        "fit": "card",
+        "label": "Reinhold Burger",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1904, he registered the name Thermos.",
+      "say": "In nineteen oh four, he registered the name Thermos.",
+      "scene": {
+        "kind": "real",
+        "src": "1292-a-thermos-hides-a-silver-mirror-5.jpg",
+        "fit": "card",
+        "label": "A Thermos ad, 1909",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That silver mirror keeps your coffee hot on a long drive.",
+      "scene": {
+        "kind": "real",
+        "src": "1292-a-thermos-hides-a-silver-mirror-6.jpg",
+        "fit": "card",
+        "label": "A 1937 chrome Thermos flask",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A thermos hides a silver mirror. Scottish chemist James Dewar invented the vacuum flask in 1892. He built it to hold liquefied gases at very low temperatures. Two glass walls enclose a space with all the air removed. Heat can still cross a vacuum as radiation. So the glass is coated with silver, like a mirror. Dewar never patented his flask. German glassblower Reinhold Burger turned it into a product. In 1904, he registered the name Thermos. That silver mirror keeps your coffee hot on a long drive.",
+    "hashtags": [
+      "#thermos",
+      "#silver",
+      "#invention",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.rigb.org/node/3131",
+    "https://hackaday.com/2021/10/21/the-incredible-tech-of-the-vacuum-seal-flask",
+    "https://www.dpma.de/docs/postergalerieneu/13_thermosflasche_web.pdf",
+    "https://en.wikipedia.org/wiki/Vacuum_flask"
+  ],
+  "images": [
+    {
+      "src": "1292-a-thermos-hides-a-silver-mirror-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Pearson Scott Foresman",
+      "page": "https://commons.wikimedia.org/wiki/File:Thermos_(PSF).png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1292-a-thermos-hides-a-silver-mirror-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Vacuum_flask_wills_card.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1292-a-thermos-hides-a-silver-mirror-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "B. Burger 1907",
+      "page": "https://commons.wikimedia.org/wiki/File:Vacuum_flask_diagram.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1292-a-thermos-hides-a-silver-mirror-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Creator:Eda Lord Dixon",
+      "page": "https://commons.wikimedia.org/wiki/File:Hand_mirror_MET_DP331119.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1292-a-thermos-hides-a-silver-mirror-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Reinhold_Burger.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1292-a-thermos-hides-a-silver-mirror-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Thermos_the_Bottle,_ad_from_Rod_and_Gun_in_Canada,_1909.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1292-a-thermos-hides-a-silver-mirror-6.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Daderot",
+      "page": "https://commons.wikimedia.org/wiki/File:Thermos_flask,_Model_3750,_designed_by_Raymond_Loewy,_American_Thermos_Bottle_Corporation,_1937,_chrome-plated_brass,_aluminum,_bakelite_-_Museum_für_Angewandte_Kunst_Köln_-_Cologne,_Germany_-_DSC09512.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

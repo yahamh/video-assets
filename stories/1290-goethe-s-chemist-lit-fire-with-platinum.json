@@ -1,0 +1,188 @@
+{
+  "id": "1290-goethe-s-chemist-lit-fire-with-platinum",
+  "number": 1290,
+  "title": "Goethe's chemist lit fire with platinum",
+  "style": "gouache",
+  "topic": "johann wolfgang dobereiner platinum sponge hydrogen lighter lamp 1823 jena goethe friend zinc acid bell jar thousands sold 1820s science museum",
+  "music": "music-1290.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Goethe's chemist lit fire with platinum.",
+    "gold": [
+      "chemist",
+      "lit",
+      "platinum."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Goethe's chemist lit fire with platinum.",
+      "say": "Gur-tuh's chemist lit fire with platinum.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Johann Döbereiner taught chemistry at the University of Jena.",
+      "say": "Yoh-hahn Duh-ber-eye-ner taught chemistry at the University of Yay-nah.",
+      "scene": {
+        "kind": "real",
+        "src": "1290-goethe-s-chemist-lit-fire-with-platinum-0.jpg",
+        "fit": "card",
+        "label": "A memorial plaque in Jena",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Goethe was his friend and backed his laboratory.",
+      "say": "Gur-tuh was his friend and backed his laboratory.",
+      "scene": {
+        "kind": "real",
+        "src": "1290-goethe-s-chemist-lit-fire-with-platinum-1.jpg",
+        "fit": "card",
+        "label": "A Goethe letter to him, 1821",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In July 1823, he found that platinum can ignite hydrogen.",
+      "say": "In July eighteen twenty three, he found that platinum can ignite hydrogen.",
+      "scene": {
+        "kind": "real",
+        "src": "1290-goethe-s-chemist-lit-fire-with-platinum-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.683,
+          "k": 2.2
+        },
+        "label": "The plaque says 1823, here",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "No match and no flint, just platinum starting the flame.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A gem, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "His lamp dripped acid onto zinc to make hydrogen gas.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A jewel, a stand-in"
+      }
+    },
+    {
+      "text": "The gas hit a platinum sponge that glowed and lit it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Lighters like this were made by the thousands in the 1820s.",
+      "say": "Lighters like this were made by the thousands in the eighteen twenties.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The device is still called Döbereiner's lamp.",
+      "say": "The device is still called Duh-ber-eye-ner's lamp.",
+      "scene": {
+        "kind": "real",
+        "src": "1290-goethe-s-chemist-lit-fire-with-platinum-3.jpg",
+        "fit": "card",
+        "label": "Another Goethe letter, 1821",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A little platinum sponge was the whole spark.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "A jewel, a stand-in"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Goethe's chemist lit fire with platinum. Johann Döbereiner taught chemistry at the University of Jena. Goethe was his friend and backed his laboratory. In July 1823, he found that platinum can ignite hydrogen. No match and no flint, just platinum starting the flame. His lamp dripped acid onto zinc to make hydrogen gas. The gas hit a platinum sponge that glowed and lit it. Lighters like this were made by the thousands in the 1820s. The device is still called Döbereiner's lamp. A little platinum sponge was the whole spark.",
+    "hashtags": [
+      "#goethe",
+      "#platinum",
+      "#chemistry",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.goethe.uni-jena.de/en/583/goethe-and-chemistry-at-the-university-of-jena",
+    "https://www.deutsche-biographie.de/118526189.html",
+    "https://collection.sciencemuseumgroup.org.uk/objects/co8076929/german-dobereiners-lamp-1823-1889",
+    "https://technology.matthey.com/article/43/3/122-128"
+  ],
+  "images": [
+    {
+      "src": "1290-goethe-s-chemist-lit-fire-with-platinum-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Saalebaer",
+      "page": "https://commons.wikimedia.org/wiki/File:GdCh-Gedenktafel_für_Doebereiner_in_Jena.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1290-goethe-s-chemist-lit-fire-with-platinum-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Johann Wolfgang von Goethe",
+      "page": "https://commons.wikimedia.org/wiki/File:Goethe_Brief_an_Döbereiner_1821-04-18_S02.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1290-goethe-s-chemist-lit-fire-with-platinum-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Saalebaer",
+      "page": "https://commons.wikimedia.org/wiki/File:GdCh-Gedenktafel_für_Doebereiner_in_Jena.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1290-goethe-s-chemist-lit-fire-with-platinum-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Johann Wolfgang von Goethe",
+      "page": "https://commons.wikimedia.org/wiki/File:Goethe_Brief_an_Döbereiner_1821-04-18_S01.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
