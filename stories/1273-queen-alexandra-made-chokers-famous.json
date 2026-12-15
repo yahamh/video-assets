@@ -1,0 +1,199 @@
+{
+  "id": "1273-queen-alexandra-made-chokers-famous",
+  "number": 1273,
+  "title": "Queen Alexandra made chokers famous",
+  "style": "jewelbox",
+  "topic": "queen alexandra choker dog collar pearls edward vii collier de chien royal collection fashion 1901",
+  "music": "music-1273.wav",
+  "piece": {
+    "piece": "strand",
+    "tone": "white",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Queen Alexandra made chokers famous.",
+    "gold": [
+      "Alexandra",
+      "chokers",
+      "famous."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Queen Alexandra made chokers famous.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Alexandra was the wife of King Edward VII.",
+      "say": "Alexandra was the wife of King Edward the Seventh.",
+      "scene": {
+        "kind": "real",
+        "src": "1273-queen-alexandra-made-chokers-famous-0.jpg",
+        "fit": "card",
+        "label": "Edward VII and Alexandra",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She wore pearls in many close strands, high around her neck.",
+      "scene": {
+        "kind": "real",
+        "src": "1273-queen-alexandra-made-chokers-famous-1.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 1.0,
+          "y": 0.05,
+          "k": 3.0
+        },
+        "label": "Her pearl strands, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Women across Britain copied what she wore.",
+      "scene": {
+        "kind": "real",
+        "src": "1273-queen-alexandra-made-chokers-famous-2.jpg",
+        "fit": "card",
+        "label": "Alexandra and her daughter",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Choker necklaces became a fashion because of her.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "A gem, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The Royal Collection says she set the fashion for high collars.",
+      "scene": {
+        "kind": "real",
+        "src": "1273-queen-alexandra-made-chokers-famous-3.jpg",
+        "fit": "card",
+        "label": "A Downey card, Queen Alexandra",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Jewelers called the style a dog collar.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "Jewelry, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The French said collier de chien, which means the same.",
+      "say": "The French said kol-yay duh shee-an, which means the same.",
+      "scene": {
+        "kind": "real",
+        "src": "1273-queen-alexandra-made-chokers-famous-4.jpg",
+        "fit": "card",
+        "label": "Queen Alexandra in 1902",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So one queen's neckline became a fashion for everyone.",
+      "scene": {
+        "kind": "real",
+        "src": "1273-queen-alexandra-made-chokers-famous-5.jpg",
+        "fit": "card",
+        "label": "The 1902 coronation, by Abbey",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That is how a royal habit became a jewelry style.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Queen Alexandra made chokers famous. Alexandra was the wife of King Edward VII. She wore pearls in many close strands, high around her neck. Women across Britain copied what she wore. Choker necklaces became a fashion because of her. The Royal Collection says she set the fashion for high collars. Jewelers called the style a dog collar. The French said collier de chien, which means the same. So one queen's neckline became a fashion for everyone. That is how a royal habit became a jewelry style.",
+    "hashtags": [
+      "#queenalexandra",
+      "#choker",
+      "#pearls",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.rct.uk/collection/stories/queen-alexandra",
+    "https://nationaljeweler.com/articles/fashion/antique-estate-jewelry/4080-the-history-behind-the-choker",
+    "https://www.gazette-drouot.com/en/article/the-choker-3A-an-attribute-of-feminine-power/22015"
+  ],
+  "images": [
+    {
+      "src": "1273-queen-alexandra-made-chokers-famous-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Luke Fildes",
+      "page": "https://commons.wikimedia.org/wiki/File:Edward_VII_and_Alexandra_coronation_portraits.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1273-queen-alexandra-made-chokers-famous-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Luke Fildes",
+      "page": "https://commons.wikimedia.org/wiki/File:Edward_VII_and_Alexandra_coronation_portraits.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1273-queen-alexandra-made-chokers-famous-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Alexandra_of_UK_with_daughter_Victoria.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1273-queen-alexandra-made-chokers-famous-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "W. & D. Downey",
+      "page": "https://commons.wikimedia.org/wiki/File:Alexandra_of_Denmark_in_coronation_robes.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1273-queen-alexandra-made-chokers-famous-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Alice Hughes",
+      "page": "https://commons.wikimedia.org/wiki/File:Alexandra_of_Denmark_(1902).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1273-queen-alexandra-made-chokers-famous-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Edwin Austin Abbey",
+      "page": "https://commons.wikimedia.org/wiki/File:Royal_Coronation_9-Aug-1902_by_Edwin_Austin_Abbey.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
