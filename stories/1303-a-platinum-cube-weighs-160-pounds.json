@@ -1,0 +1,185 @@
+{
+  "id": "1303-a-platinum-cube-weighs-160-pounds",
+  "number": 1303,
+  "title": "A platinum cube weighs 160 pounds",
+  "style": "jewelbox",
+  "topic": "platinum cube 160 pounds density 21.45 fifteen centimeters 72 kilos usgs 2026 175 tonnes a year platinum 3300 tonnes gold nineteen times cube two meters five meters heavy jewelry",
+  "music": "music-1303.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A platinum cube weighs 160 pounds.",
+    "gold": [
+      "platinum",
+      "cube",
+      "160",
+      "pounds."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A platinum cube weighs 160 pounds.",
+      "say": "A platinum cube weighs one hundred sixty pounds.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Platinum is one of the densest metals on Earth.",
+      "scene": {
+        "kind": "real",
+        "src": "1303-a-platinum-cube-weighs-160-pounds-0.jpg",
+        "fit": "card",
+        "label": "Platinum metal, in vials",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "A cube just 15 centimeters wide weighs about 72 kilos.",
+      "say": "A cube just fifteen centimeters wide weighs about seventy two kilos.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "That is about 160 pounds, the weight of a person.",
+      "say": "That is about one hundred sixty pounds, the weight of a person.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Miners dig about 175 tonnes of platinum a year.",
+      "say": "Miners dig about one hundred seventy five tonnes of platinum a year.",
+      "scene": {
+        "kind": "real",
+        "src": "1303-a-platinum-cube-weighs-160-pounds-1.jpg",
+        "fit": "card",
+        "label": "Platinum ore, Merensky Reef",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They dig about 3,300 tonnes of gold.",
+      "say": "They dig about thirty three hundred tonnes of gold.",
+      "scene": {
+        "kind": "real",
+        "src": "1303-a-platinum-cube-weighs-160-pounds-2.jpg",
+        "fit": "card",
+        "label": "The Holtermann gold nugget, 1870s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That is about nineteen times more gold than platinum.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "A year of platinum would make a cube two meters wide.",
+      "scene": {
+        "kind": "real",
+        "src": "1303-a-platinum-cube-weighs-160-pounds-3.jpg",
+        "fit": "card",
+        "label": "South Africa's Bushveld, from space",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A year of gold makes a cube over five meters wide.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Platinum jewelry feels heavy because the metal is so dense.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "A gem, a stand-in",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A platinum cube weighs 160 pounds. Platinum is one of the densest metals on Earth. A cube just 15 centimeters wide weighs about 72 kilos. That is about 160 pounds, the weight of a person. Miners dig about 175 tonnes of platinum a year. They dig about 3,300 tonnes of gold. That is about nineteen times more gold than platinum. A year of platinum would make a cube two meters wide. A year of gold makes a cube over five meters wide. Platinum jewelry feels heavy because the metal is so dense. Photo: James St. John, CC BY 2.0.",
+    "hashtags": [
+      "#platinum",
+      "#gold",
+      "#metals",
+      "#jewelrystory",
+      "#science"
+    ]
+  },
+  "sources": [
+    "https://platinuminvestment.com/files/facts/559410/WPIC_Platinum_Facts_1_Page_2025.pdf",
+    "https://en.wikipedia.org/wiki/Platinum",
+    "https://en.wikipedia.org/wiki/Gold",
+    "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf",
+    "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gold.pdf"
+  ],
+  "images": [
+    {
+      "src": "1303-a-platinum-cube-weighs-160-pounds-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Platinum_(Element_-_78)_1.jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "1303-a-platinum-cube-weighs-160-pounds-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Smithsonian Institution",
+      "page": "https://commons.wikimedia.org/wiki/File:Gabbro_with_Platinum_Ore_from_Merensky_Reef_in_South_Africa_-_Smithsonian_Rock_Sample_NMNH-113196.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1303-a-platinum-cube-weighs-160-pounds-2.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "State Library of New South Wales v/o:Bernard Otto Holtermann with a gold-quartz specimen discovered in 1872, composite p",
+      "page": "https://commons.wikimedia.org/wiki/File:B.O._Holtermann_with_the_Holtermann_Nugget,_North_Sydney,_1874-1876_-_American_&_Australasian_Photographic_Company_(8575721367)-Colorized.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1303-a-platinum-cube-weighs-160-pounds-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+      "page": "https://commons.wikimedia.org/wiki/File:Bushveld_Igneous_Complex,_South_Africa_(ASTER).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
