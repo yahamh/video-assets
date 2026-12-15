@@ -1,0 +1,195 @@
+{
+  "id": "1276-cartier-once-floated-diamonds-in-mid-air",
+  "number": 1276,
+  "title": "Cartier once floated diamonds in mid-air",
+  "style": "jewelbox",
+  "topic": "cartier hologram 1972 fifth avenue window hand of light diamond ring bracelet mcdonnell douglas schinella smithsonian national museum of american history first commercial hologram dennis gabor nobel 1971 laser",
+  "music": "music-1276.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Cartier once floated diamonds in mid-air.",
+    "gold": [
+      "Cartier",
+      "floated",
+      "mid-air."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Cartier once floated diamonds in mid-air.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A hand made of light hung in Cartier's Fifth Avenue window.",
+      "scene": {
+        "kind": "real",
+        "src": "1276-cartier-once-floated-diamonds-in-mid-air-0.jpg",
+        "fit": "card",
+        "label": "Cartier's Fifth Avenue building",
+        "credit": "Photo: Kidfly182, CC BY 4.0"
+      }
+    },
+    {
+      "text": "It wore a diamond ring and held a diamond bracelet.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A 1973 press report said gems hung over the sidewalk.",
+      "say": "A nineteen seventy three press report said gems hung over the sidewalk.",
+      "scene": {
+        "kind": "real",
+        "src": "1276-cartier-once-floated-diamonds-in-mid-air-1.jpg",
+        "fit": "card",
+        "label": "Fifth Avenue, in the 1970s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was a hologram, a picture recorded with laser light.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Dennis Gabor won a physics Nobel for holography in 1971.",
+      "say": "Dennis Gabor won a physics Nobel for holography in nineteen seventy one.",
+      "scene": {
+        "kind": "real",
+        "src": "1276-cartier-once-floated-diamonds-in-mid-air-2.jpg",
+        "fit": "card",
+        "label": "Dennis Gabor, in 1971",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "McDonnell Douglas, the jet maker, made it in 1972.",
+      "say": "McDonnell Douglas, the jet maker, made it in nineteen seventy two.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "A jewel, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "A Smithsonian curator believes it was the first used in business.",
+      "scene": {
+        "kind": "real",
+        "src": "1276-cartier-once-floated-diamonds-in-mid-air-3.jpg",
+        "fit": "card",
+        "label": "Taxis on Fifth Avenue, 1970s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A science journal credits it as the first to promote luxury goods.",
+      "scene": {
+        "kind": "real",
+        "src": "1276-cartier-once-floated-diamonds-in-mid-air-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.647,
+          "k": 2.2
+        },
+        "label": "The Cartier name, closer",
+        "credit": "Photo: Kidfly182, CC BY 4.0"
+      }
+    },
+    {
+      "text": "Today the hologram belongs to the Smithsonian's American history museum.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Cartier once floated diamonds in mid-air. A hand made of light hung in Cartier's Fifth Avenue window. It wore a diamond ring and held a diamond bracelet. A 1973 press report said gems hung over the sidewalk. It was a hologram, a picture recorded with laser light. Dennis Gabor won a physics Nobel for holography in 1971. McDonnell Douglas, the jet maker, made it in 1972. A Smithsonian curator believes it was the first used in business. A science journal credits it as the first to promote luxury goods. Today the hologram belongs to the Smithsonian's American history museum. Photo: Kidfly182, CC BY 4.0.",
+    "hashtags": [
+      "#cartier",
+      "#hologram",
+      "#laser",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://americanhistory.si.edu/collections/object/nmah_1297331",
+    "https://www.mdpi.com/2304-6732/8/6/219",
+    "https://www.nobelprize.org/prizes/physics/1971/gabor/facts/",
+    "https://record.umich.edu/articles/it-happened-at-michigan-the-first-practical-holograms"
+  ],
+  "images": [
+    {
+      "src": "1276-cartier-once-floated-diamonds-in-mid-air-0.jpg",
+      "license": "CC BY 4.0",
+      "cls": "by",
+      "artist": "Kidfly182",
+      "page": "https://commons.wikimedia.org/wiki/File:Cartier_Building_December_2024.jpg",
+      "credit": "Photo: Kidfly182, CC BY 4.0"
+    },
+    {
+      "src": "1276-cartier-once-floated-diamonds-in-mid-air-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Dan McCoy",
+      "page": "https://commons.wikimedia.org/wiki/File:TAXI_TIES_UP_TWO_LANES_AT_CORNER_OF_48TH_STREET_AND_FIFTH_AVENUE_-_NARA_-_554314.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1276-cartier-once-floated-diamonds-in-mid-air-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Associated Press",
+      "page": "https://commons.wikimedia.org/wiki/File:Dennis_Gabor_1971.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1276-cartier-once-floated-diamonds-in-mid-air-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Dan McCoy",
+      "page": "https://commons.wikimedia.org/wiki/File:HIGH_CONCENTRATION_OF_TAXIS_ON_FIFTH_AVENUE_NEAR_48TH_STREET_-_NARA_-_554316.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1276-cartier-once-floated-diamonds-in-mid-air-4.jpg",
+      "license": "CC BY 4.0",
+      "cls": "by",
+      "artist": "Kidfly182",
+      "page": "https://commons.wikimedia.org/wiki/File:Cartier_Building_December_2024_002.jpg",
+      "credit": "Photo: Kidfly182, CC BY 4.0"
+    }
+  ]
+}

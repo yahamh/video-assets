@@ -1,0 +1,196 @@
+{
+  "id": "1279-germany-s-gold-city-began-in-an-orphanage",
+  "number": 1279,
+  "title": "Germany's Gold City began in an orphanage",
+  "style": "jewelbox",
+  "topic": "pforzheim goldstadt gold city 1767 margrave karl friedrich of baden privilege frenchman autran watch ornament workshop orphanage watchmaking jewelry trade arts and crafts school 1877 half the city jewelry 1900",
+  "music": "music-1279.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "emerald",
+    "cut": "emerald",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Germany's Gold City began in an orphanage.",
+    "gold": [
+      "Gold",
+      "City",
+      "orphanage."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Germany's Gold City began in an orphanage.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Pforzheim, Germany, is nicknamed the Gold City.",
+      "say": "Fortzhime, Germany, is nicknamed the Gold City.",
+      "scene": {
+        "kind": "real",
+        "src": "1279-germany-s-gold-city-began-in-an-orphanage-0.jpg",
+        "fit": "card",
+        "label": "The marketplace, Pforzheim",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1767, Margrave Karl Friedrich of Baden granted a privilege.",
+      "say": "In seventeen sixty seven, Margrave Karl Freedrick of Baden granted a privilege.",
+      "scene": {
+        "kind": "real",
+        "src": "1279-germany-s-gold-city-began-in-an-orphanage-1.jpg",
+        "fit": "card",
+        "label": "Margrave Karl Friedrich, 1803",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It let a Frenchman open a watch and ornament workshop.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "Jewelry, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The workshop sat inside the city's orphanage.",
+      "scene": {
+        "kind": "real",
+        "src": "1279-germany-s-gold-city-began-in-an-orphanage-2.jpg",
+        "fit": "card",
+        "label": "Pforzheim in 1643, by Merian",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Watchmaking faded later, but the jewelry trade took hold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "A gem, a stand-in"
+      }
+    },
+    {
+      "text": "In 1877, the city opened an arts and crafts school.",
+      "say": "In eighteen seventy seven, the city opened an arts and crafts school.",
+      "scene": {
+        "kind": "real",
+        "src": "1279-germany-s-gold-city-began-in-an-orphanage-3.jpg",
+        "fit": "card",
+        "label": "Pforzheim, an old engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Around 1900, about half the city worked in jewelry.",
+      "say": "Around nineteen hundred, about half the city worked in jewelry.",
+      "scene": {
+        "kind": "real",
+        "src": "1279-germany-s-gold-city-began-in-an-orphanage-4.jpg",
+        "fit": "card",
+        "label": "An old map of Pforzheim",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That meant tens of thousands of workers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A jewel, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Today the town is still called Goldstadt, the Gold City.",
+      "say": "Today the town is still called Gold-shtat, the Gold City.",
+      "scene": {
+        "kind": "real",
+        "src": "1279-germany-s-gold-city-began-in-an-orphanage-5.jpg",
+        "fit": "card",
+        "label": "Another old Pforzheim map",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Germany's Gold City began in an orphanage. Pforzheim, Germany, is nicknamed the Gold City. In 1767, Margrave Karl Friedrich of Baden granted a privilege. It let a Frenchman open a watch and ornament workshop. The workshop sat inside the city's orphanage. Watchmaking faded later, but the jewelry trade took hold. In 1877, the city opened an arts and crafts school. Around 1900, about half the city worked in jewelry. That meant tens of thousands of workers. Today the town is still called Goldstadt, the Gold City.",
+    "hashtags": [
+      "#pforzheim",
+      "#goldcity",
+      "#germany",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://skyjems.ca/pages/encyclopedia-pforzheim",
+    "https://www.heidelberg24.de/region/baden-wuerttemberg-ort-goldstadt-pforzheim-taschenuhr-schmuckwelt-industriehaus-hansahaus-93807379.html",
+    "https://en.wikipedia.org/wiki/Pforzheim"
+  ],
+  "images": [
+    {
+      "src": "1279-germany-s-gold-city-began-in-an-orphanage-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Marktplatz_Pforzheim_19Jh.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1279-germany-s-gold-city-began-in-an-orphanage-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Johann Ludwig Kisling (1746–1815)",
+      "page": "https://commons.wikimedia.org/wiki/File:Karl_Friedrich_von_Baden_by_Johann_Ludwig_Kisling_(1803).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1279-germany-s-gold-city-began-in-an-orphanage-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Matthaeus Merian",
+      "page": "https://commons.wikimedia.org/wiki/File:Pforzheim-1643-Merian.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1279-germany-s-gold-city-began-in-an-orphanage-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Martin Zeiller",
+      "page": "https://commons.wikimedia.org/wiki/File:De_Merian_Sueviae_197.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1279-germany-s-gold-city-began-in-an-orphanage-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Reichsamt fur Landesaufnahme",
+      "page": "https://commons.wikimedia.org/wiki/File:(Composite_of)_Sheet_589._Pforzheim._Karte_des_Deutschen_Reiches._(IA_dr_composite-of-sheet-589-pforzheim-karte-des-deutschen-reiches-5820589c).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1279-germany-s-gold-city-began-in-an-orphanage-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Reichsamt fur Landesaufnahme",
+      "page": "https://commons.wikimedia.org/wiki/File:Sheet_589._Pforzheim._Karte_des_Deutschen_Reiches._(IA_dr_sheet-589-pforzheim-karte-des-deutschen-reiches-5820589).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

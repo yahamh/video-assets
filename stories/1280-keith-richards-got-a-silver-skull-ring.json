@@ -1,0 +1,188 @@
+{
+  "id": "1280-keith-richards-got-a-silver-skull-ring",
+  "number": 1280,
+  "title": "Keith Richards got a silver skull ring",
+  "style": "deco",
+  "topic": "keith richards silver skull ring 1978 birthday party new york london jewelers david courts bill hackett sterling silver no copies decades 2009 copies same skull model hallmark",
+  "music": "music-1280.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Keith Richards got a silver skull ring.",
+    "gold": [
+      "Keith",
+      "skull",
+      "ring."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Keith Richards got a silver skull ring.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Keith Richards has worn one skull ring since 1978.",
+      "say": "Keith Richards has worn one skull ring since nineteen seventy eight.",
+      "scene": {
+        "kind": "real",
+        "src": "1280-keith-richards-got-a-silver-skull-ring-0.jpg",
+        "fit": "card",
+        "label": "Keith Richards, in 1974",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was a birthday present, given at his party in New York.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "London jewelers David Courts and Bill Hackett made it.",
+      "scene": {
+        "kind": "real",
+        "src": "1280-keith-richards-got-a-silver-skull-ring-1.jpg",
+        "fit": "card",
+        "label": "Keith Richards, in 2012",
+        "credit": "Photo: SolarScott, CC BY 2.0"
+      }
+    },
+    {
+      "text": "They sculpted it using a skull as their model.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "A jewel, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It is a large, heavy ring of sterling silver.",
+      "scene": {
+        "kind": "real",
+        "src": "1280-keith-richards-got-a-silver-skull-ring-2.jpg",
+        "fit": "card",
+        "label": "Keith Richards, in 2018",
+        "credit": "Photo: Raph_PH, CC BY 2.0"
+      }
+    },
+    {
+      "text": "For decades, the jewelers refused to make copies.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "A gem, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "In 2009, they released copies cast from the same skull.",
+      "say": "In two thousand nine, they released copies cast from the same skull.",
+      "scene": {
+        "kind": "real",
+        "src": "1280-keith-richards-got-a-silver-skull-ring-3.jpg",
+        "fit": "card",
+        "label": "A 1965 Rolling Stones ad",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Each copy is solid silver, stamped with the makers' hallmark.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A birthday gift, still on his finger decades later.",
+      "scene": {
+        "kind": "real",
+        "src": "1280-keith-richards-got-a-silver-skull-ring-4.jpg",
+        "fit": "card",
+        "label": "Keith Richards, in 2016",
+        "credit": "Photo: Raph_PH, CC BY 2.0"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Keith Richards got a silver skull ring. Keith Richards has worn one skull ring since 1978. It was a birthday present, given at his party in New York. London jewelers David Courts and Bill Hackett made it. They sculpted it using a skull as their model. It is a large, heavy ring of sterling silver. For decades, the jewelers refused to make copies. In 2009, they released copies cast from the same skull. Each copy is solid silver, stamped with the makers' hallmark. A birthday gift, still on his finger decades later. Photo: SolarScott, CC BY 2.0. Photo: Raph_PH, CC BY 2.0.",
+    "hashtags": [
+      "#keithrichards",
+      "#rollingstones",
+      "#skullring",
+      "#jewelrystory",
+      "#music"
+    ]
+  },
+  "sources": [
+    "https://www.mentalfloss.com/article/568061/keith-richards-famous-skull-ring",
+    "https://www.mrporter.com/en-fi/journal/fashion/jewellery-on-men-musicians-celebrity-style-24553844",
+    "https://www.newser.com/story/84394/get-your-own-keith-richards-skull-ring.html",
+    "https://courtsandhackett.blogspot.com/2009/06/deaths-head-ring.html"
+  ],
+  "images": [
+    {
+      "src": "1280-keith-richards-got-a-silver-skull-ring-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Keith_richards_en_1974.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1280-keith-richards-got-a-silver-skull-ring-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "SolarScott",
+      "page": "https://commons.wikimedia.org/wiki/File:Keith_Richards_2012-12-13.jpg",
+      "credit": "Photo: SolarScott, CC BY 2.0"
+    },
+    {
+      "src": "1280-keith-richards-got-a-silver-skull-ring-2.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Raph_PH",
+      "page": "https://commons.wikimedia.org/wiki/File:Keith_Richards_2018.jpg",
+      "credit": "Photo: Raph_PH, CC BY 2.0"
+    },
+    {
+      "src": "1280-keith-richards-got-a-silver-skull-ring-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "London Records.",
+      "page": "https://commons.wikimedia.org/wiki/File:Stones_ad_1965.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1280-keith-richards-got-a-silver-skull-ring-4.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Raph_PH",
+      "page": "https://commons.wikimedia.org/wiki/File:Keith_Richards_Desert_Trip_2016-51.jpg",
+      "credit": "Photo: Raph_PH, CC BY 2.0"
+    }
+  ]
+}
