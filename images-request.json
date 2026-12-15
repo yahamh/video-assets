@@ -1,124 +1,78 @@
 {
  "queries": [
   {
-   "key": "r171-morphy",
+   "key": "r172-bunny",
    "commons": [
-    "Paul Morphy",
-    "Paul Morphy chess portrait",
-    "Paul Morphy daguerreotype",
-    "Paul Morphy 1859",
-    "Morphy chess champion New Orleans",
-    "antique chess set silver",
-    "Staunton chess pieces gold silver",
-    "chess set pearl board"
+    "Bad Bunny",
+    "Bad Bunny concert",
+    "Bad Bunny performing",
+    "San Juan Puerto Rico Old San Juan",
+    "Puerto Rico flag",
+    "baguette cut diamonds",
+    "tsavorite garnet",
+    "citrine cabochon"
    ],
-   "met": [
-    "chess set",
-    "chessmen silver",
-    "chess board mother-of-pearl"
+   "files": [
+    "File:Bad Bunny Performs.jpg",
+    "File:Bad Bunny concierto Ecuador.jpg",
+    "File:Bad Bunny concierto Ecuador 2.jpg",
+    "File:Pink sapphire ring.jpg",
+    "File:Citrine cabochon gemstone.JPG",
+    "File:Grossular garnet (Mexico).jpg",
+    "File:Gemstone cuts.jpg"
    ],
-   "max": 18
+   "max": 20
   },
   {
-   "key": "r171-swarovski",
-   "commons": [
-    "Daniel Swarovski",
-    "Swarovski Wattens factory",
-    "Porro prism binoculars",
-    "vintage binoculars 1930s",
-    "Absam Tyrol",
-    "hawk in flight",
-    "amateur astronomer telescope night sky",
-    "Milky Way over mountains Tyrol"
+   "key": "r172-chess",
+   "met": [
+    "chess set",
+    "chessmen",
+    "chess board",
+    "chess piece"
    ],
+   "max": 12
+  },
+  {
+   "key": "r172-qin",
+   "commons": [
+    "Guqin Metropolitan Museum",
+    "qin Prince Lu 1634"
+   ],
+   "met": [
+    "guqin",
+    "qin zither"
+   ],
+   "max": 12
+  },
+  {
+   "key": "r172-glasses",
    "met": [
     "opera glasses",
     "binocular",
-    "opera glass"
+    "telescope",
+    "spyglass"
    ],
-   "max": 18
+   "max": 12
   },
   {
-   "key": "r171-winston",
-   "commons": [
-    "Harry Winston",
-    "Harry Winston jewelry store",
-    "holly wreath snow door",
-    "holly wreath frost",
-    "Christmas wreath front door snow",
-    "diamond cluster ring",
-    "pear marquise diamond cluster",
-    "Scarsdale New York house"
-   ],
+   "key": "r172-cases",
    "met": [
-    "diamond cluster ring",
-    "cluster ring diamond"
-   ],
-   "max": 18
-  },
-  {
-   "key": "r171-minaud",
-   "commons": [
-    "minaudi\u00e8re",
-    "Van Cleef & Arpels Place Vend\u00f4me",
-    "Florence Gould",
-    "Lucky Strike cigarette tin",
-    "Art Deco cigarette case",
-    "Art Deco evening bag jeweled",
-    "lipstick vintage compact",
-    "1930s evening bag"
-   ],
-   "met": [
-    "minaudi\u00e8re",
     "cigarette case",
+    "vanity case",
     "evening bag",
-    "vanity case"
+    "compact powder"
    ],
-   "max": 18
+   "max": 14
   },
   {
-   "key": "r171-nicks",
-   "commons": [
-    "Stevie Nicks",
-    "Stevie Nicks Fleetwood Mac",
-    "Stevie Nicks 1977",
-    "crescent moon necklace gold",
-    "Haim sisters",
-    "Taylor Swift Stevie Nicks",
-    "gold crescent moon pendant",
-    "Rhiannon Fleetwood Mac"
-   ],
-   "max": 18
-  },
-  {
-   "key": "r171-keith",
-   "commons": [
-    "Keith Richards",
-    "Keith Richards Rolling Stones",
-    "Keith Richards ring",
-    "skull ring silver",
-    "Rolling Stones 1978",
-    "Keith Richards guitar 1970s",
-    "silver skull ring"
-   ],
-   "max": 18
-  },
-  {
-   "key": "r171-hologram",
-   "commons": [
-    "hologram",
-    "Emmett Leith hologram",
-    "Dennis Gabor",
-    "laser hologram plate",
-    "holography laser beam diagram",
-    "Cartier Fifth Avenue",
-    "Cartier Fifth Avenue 1970s",
-    "Fifth Avenue New York 1972"
-   ],
+   "key": "r172-moon",
    "met": [
-    "opera glass"
+    "crescent pendant",
+    "moon pendant",
+    "crescent necklace"
    ],
-   "max": 18
+   "max": 12
   }
  ]
 }
