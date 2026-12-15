@@ -4356,7 +4356,12 @@
     "platforms": [
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "partial",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/Dg5GSOzthc-/",
+      "tiktok": "failed: TikTok was still processing this post 48 hours after upload, so we stopped waiting. Check your TikTok profile before retrying: it may still appear there."
+    }
   },
   "1184-rembrandt-s-aristotle-wears-a-gold-chain": {
     "at": "2026-12-13T15:00:00Z",
@@ -5465,7 +5470,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1491526489842391",
+      "instagram": "https://www.instagram.com/reel/Dg9-1G8gOo6/"
+    }
   },
   "1259-jewelers-use-the-mule-team-s-cargo": {
     "at": "2026-12-15T12:30:00Z",
@@ -5473,7 +5483,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1490137445905722",
+      "instagram": "https://www.instagram.com/reel/Dg-CPCzSvJ2/"
+    }
   },
   "126-this-garnet-is-named-after-a-park": {
     "at": "2026-11-15T11:30:00Z",
@@ -5496,7 +5511,12 @@
     "platforms": [
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/Dg-FyX2NZe5/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7719515511767190790"
+    }
   },
   "1261-the-rose-queen-s-crown-has-600-pearls": {
     "at": "2026-12-15T13:30:00Z",
@@ -5504,7 +5524,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1480969163673171",
+      "instagram": "https://www.instagram.com/reel/Dg-JB_pB_tF/"
+    }
   },
   "1262-a-roman-necklace-is-in-four-museums": {
     "at": "2026-12-15T14:00:00Z",
@@ -5513,7 +5538,13 @@
       "facebook",
       "instagram",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=2425596611529250",
+      "instagram": "https://www.instagram.com/reel/Dg-M0NhBnFa/",
+      "youtube": "https://www.youtube.com/watch?v=F9etHOJ-Pyk"
+    }
   },
   "1263-a-monk-wrote-the-goldsmith-s-handbook": {
     "at": "2026-12-15T14:30:00Z",
@@ -5521,7 +5552,12 @@
     "platforms": [
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/Dg-P5jtseMN/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7719538278453726472"
+    }
   },
   "1264-mistletoe-was-cut-with-a-golden-sickle": {
     "at": "2026-12-15T15:00:00Z",
@@ -5529,7 +5565,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=939772655890449",
+      "instagram": "https://www.instagram.com/reel/Dg-UBVHsNDR/"
+    }
   },
   "1265-galileo-weighed-jewels-in-water": {
     "at": "2026-12-15T15:30:00Z",
@@ -5537,7 +5578,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1850647722814995",
+      "instagram": "https://www.instagram.com/reel/Dg-WyMMvXlX/"
+    }
   },
   "1266-a-finnish-art-teacher-designed-faberge-eggs": {
     "at": "2026-12-15T16:00:00Z",
@@ -5546,14 +5592,24 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=4613640658895290",
+      "instagram": "https://www.instagram.com/reel/Dg-aYHchr6O/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7719561916112227602"
+    }
   },
   "1267-a-pot-of-gold-hid-at-karnak": {
     "at": "2026-12-15T16:30:00Z",
     "zernio_id": "6b20c4aa7fc5d89b9a8ab283",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/Dg-dokQu1h6/"
+    }
   },
   "1268-a-breathing-cave-named-for-sparkle": {
     "at": "2026-12-15T17:00:00Z",
@@ -5561,7 +5617,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1711396003835973",
+      "instagram": "https://www.instagram.com/reel/Dg-hOAJg12q/"
+    }
   },
   "1269-her-museum-opened-with-diamond-antennae": {
     "at": "2026-12-15T17:30:00Z",
@@ -5719,6 +5780,55 @@
       "instagram"
     ]
   },
+  "1284-ludwig-gave-ringo-a-gold-drum": {
+    "at": "2026-12-16T01:00:00Z",
+    "zernio_id": "6b21789236577c028bf8c674",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "1285-rappers-grills-came-from-a-flea-market": {
+    "at": "2026-12-16T01:30:00Z",
+    "zernio_id": "6b21789836577c028bf8c6a0",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "1286-watches-began-running-on-rubies-in-1704": {
+    "at": "2026-12-16T02:00:00Z",
+    "zernio_id": "6b21789e7eb42de8677abc7b",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "1287-madonna-s-rubber-bracelets-began-on-grace-jones": {
+    "at": "2026-12-16T02:30:00Z",
+    "zernio_id": "6b2178a436577c028bf8c6ef",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "1288-hawaii-s-state-gem-is-a-living-animal": {
+    "at": "2026-12-16T03:00:00Z",
+    "zernio_id": "6b2178aba2f3febe63a51d1b",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok",
+      "youtube"
+    ]
+  },
+  "1289-canada-s-national-honor-is-a-snowflake": {
+    "at": "2026-12-16T03:30:00Z",
+    "zernio_id": "6b2178bd7e1bb13d1042df07",
+    "platforms": [
+      "instagram"
+    ]
+  },
   "129-sunlight-can-fade-this-pink-gem": {
     "at": "2026-11-15T16:30:00Z",
     "zernio_id": "6af4f23cf8ceb346bc22a313",
@@ -5733,6 +5843,30 @@
       "instagram": "https://www.instagram.com/reel/DfxN2m-AmQW/",
       "tiktok": "https://www.tiktok.com/@hey.gema/video/7708436839782305045"
     }
+  },
+  "1290-goethe-s-chemist-lit-fire-with-platinum": {
+    "at": "2026-12-16T08:00:00Z",
+    "zernio_id": "6b2178c3799995d091f987c1",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "1291-chicago-built-a-skyscraper-for-jewelers": {
+    "at": "2026-12-16T08:30:00Z",
+    "zernio_id": "6b2178ca799995d091f987da",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "1292-a-thermos-hides-a-silver-mirror": {
+    "at": "2026-12-16T09:00:00Z",
+    "zernio_id": "6b2178d100790491eca01940",
+    "platforms": [
+      "instagram"
+    ]
   },
   "130-this-tiara-was-an-18th-birthday-gift": {
     "at": "2026-11-15T18:00:00Z",
@@ -18307,7 +18441,11 @@
     "zernio_id": "6b187ec56ef79b36c8633d9c",
     "platforms": [
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "youtube": "https://www.youtube.com/watch?v=CCD0WygEGso"
+    }
   },
   "lesson-054-heart-cut": {
     "at": "2026-12-16T16:00:00Z",
