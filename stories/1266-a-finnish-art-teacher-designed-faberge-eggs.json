@@ -1,0 +1,213 @@
+{
+  "id": "1266-a-finnish-art-teacher-designed-faberge-eggs",
+  "number": 1266,
+  "title": "A Finnish art teacher designed Faberge eggs",
+  "style": "gouache",
+  "topic": "alma pihl faberge winter egg 1913 mosaic egg 1914 emanuel nobel ice crystal brooches albert holmstrom petit point platinum mesh kymi mill school",
+  "music": "music-1266.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "aquamarine",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A Finnish art teacher designed Faberge eggs.",
+    "gold": [
+      "Finnish",
+      "Faberge",
+      "eggs."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A Finnish art teacher designed Faberge eggs.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Emanuel Nobel once ordered forty small jewels from Faberge.",
+      "scene": {
+        "kind": "real",
+        "src": "1266-a-finnish-art-teacher-designed-faberge-eggs-0.jpg",
+        "fit": "card",
+        "label": "Emanuel Nobel, by Serov",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Alma Pihl sketched ice crystals, said to come from window frost.",
+      "scene": {
+        "kind": "real",
+        "src": "1266-a-finnish-art-teacher-designed-faberge-eggs-1.jpg",
+        "fit": "card",
+        "label": "Frost on a window, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Born in 1888, she was from a Finnish goldsmith family.",
+      "say": "Born in eighteen eighty eight, she was from a Finnish goldsmith family.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "A gem, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Her uncle Albert Holmstrom was Faberge's chief jeweler.",
+      "scene": {
+        "kind": "real",
+        "src": "1266-a-finnish-art-teacher-designed-faberge-eggs-2.jpg",
+        "fit": "card",
+        "label": "A Faberge egg, Gatchina, 1901",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Her frost designs led to the Winter Egg of 1913.",
+      "say": "Her frost designs led to the Winter Egg of nineteen thirteen.",
+      "scene": {
+        "kind": "real",
+        "src": "1266-a-finnish-art-teacher-designed-faberge-eggs-3.jpg",
+        "fit": "card",
+        "label": "Frost flowers, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1914 she drew the Mosaic Egg, gems set like needlepoint.",
+      "say": "In nineteen fourteen she drew the Mosaic Egg, gems set like needlepoint.",
+      "scene": {
+        "kind": "real",
+        "src": "1266-a-finnish-art-teacher-designed-faberge-eggs-4.jpg",
+        "fit": "card",
+        "label": "Another Faberge egg, Gatchina",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Tiny stones sit in a platinum mesh, like stitches on canvas.",
+      "scene": {
+        "kind": "real",
+        "src": "1266-a-finnish-art-teacher-designed-faberge-eggs-5.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.388,
+          "k": 1.8
+        },
+        "label": "The egg's surprise, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "After 1917, she taught drawing at a Finnish mill school.",
+      "say": "After nineteen seventeen, she taught drawing at a Finnish mill school.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "She rarely spoke of Faberge, so her work was nearly forgotten.",
+      "scene": {
+        "kind": "real",
+        "src": "1266-a-finnish-art-teacher-designed-faberge-eggs-6.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.14,
+          "k": 2.0
+        },
+        "label": "The egg's garlands, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A Finnish art teacher designed Faberge eggs. Emanuel Nobel once ordered forty small jewels from Faberge. Alma Pihl sketched ice crystals, said to come from window frost. Born in 1888, she was from a Finnish goldsmith family. Her uncle Albert Holmstrom was Faberge's chief jeweler. Her frost designs led to the Winter Egg of 1913. In 1914 she drew the Mosaic Egg, gems set like needlepoint. Tiny stones sit in a platinum mesh, like stitches on canvas. After 1917, she taught drawing at a Finnish mill school. She rarely spoke of Faberge, so her work was nearly forgotten.",
+    "hashtags": [
+      "#faberge",
+      "#almapihl",
+      "#wintegg",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://vam.ac.uk/articles/fabergés-rare-gem-alma-pihl",
+    "https://yle.fi/a/3-10746715",
+    "https://rct.uk/collection/9022",
+    "https://4cs.gia.edu/?p=5472"
+  ],
+  "images": [
+    {
+      "src": "1266-a-finnish-art-teacher-designed-faberge-eggs-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Valentin Serov",
+      "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Nobel_by_Valentin_Alexandrovich_Serov.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1266-a-finnish-art-teacher-designed-faberge-eggs-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Chloe Ridgway picturetakermemorymaker",
+      "page": "https://commons.wikimedia.org/wiki/File:Ice_crystals_on_a_windowpane_(Unsplash).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1266-a-finnish-art-teacher-designed-faberge-eggs-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "museado",
+      "page": "https://commons.wikimedia.org/wiki/File:Gatchina_Palace_Fabergé_Egg,_1901,_detail_of_the_shell.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1266-a-finnish-art-teacher-designed-faberge-eggs-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Lordnikon",
+      "page": "https://commons.wikimedia.org/wiki/File:Eisblumen_an_glasscheibe.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1266-a-finnish-art-teacher-designed-faberge-eggs-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "museado",
+      "page": "https://commons.wikimedia.org/wiki/File:Gatchina_Palace_Fabergé_Egg,_1901,_surprise,_side_wiew.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1266-a-finnish-art-teacher-designed-faberge-eggs-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "museado",
+      "page": "https://commons.wikimedia.org/wiki/File:Gatchina_Palace_Fabergé_Egg,_1901,_surprise,_front_view.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1266-a-finnish-art-teacher-designed-faberge-eggs-6.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "museado",
+      "page": "https://commons.wikimedia.org/wiki/File:Gatchina_Palace_Fabergé_Egg,_1901,_detail_of_the_shell.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

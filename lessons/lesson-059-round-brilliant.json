@@ -1,0 +1,168 @@
+{
+  "id": "lesson-059-round-brilliant",
+  "series": "lesson",
+  "number": 59,
+  "title": "What a round brilliant cut is",
+  "topic": "round brilliant cut 57 or 58 facets culet optional 33 crown facets including table 24 pavilion facets table largest facet brightness fire scintillation marcel tolkowsky 1919 diamond design belgian old european old mine precursor most popular shape estimated three quarters of diamonds sold gia",
+  "music": "music-lesson-059.wav",
+  "hook": {
+    "text": "A round brilliant has 58 facets.",
+    "gold": [
+      "round",
+      "58"
+    ]
+  },
+  "end": {
+    "line": "Renders made with",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A round brilliant has 58 facets.",
+      "say": "A round brilliant has fifty eight facets.",
+      "scene": {
+        "kind": "photo",
+        "src": "bridal-render.webp",
+        "label": "A round brilliant, here in a render",
+        "focus": {
+          "x": 0.53,
+          "y": 0.28,
+          "k": 1.6
+        }
+      }
+    },
+    {
+      "text": "Skip the tiny culet at the bottom, and it's 57.",
+      "say": "Skip the tiny culet at the bottom, and it's fifty seven.",
+      "scene": {
+        "kind": "title",
+        "text": "57 or 58",
+        "sub": "With or without a culet"
+      }
+    },
+    {
+      "text": "The crown, the top half, has 33 facets, counting the table.",
+      "say": "The crown, the top half, has thirty three facets, counting the table.",
+      "scene": {
+        "kind": "photo",
+        "src": "bridal-render.webp",
+        "label": "The crown, here on a round diamond",
+        "focus": {
+          "x": 0.53,
+          "y": 0.25,
+          "k": 2.4
+        }
+      }
+    },
+    {
+      "text": "The pavilion, the bottom half, has 24, plus the culet.",
+      "say": "The pavilion, the bottom half, has twenty four, plus the culet.",
+      "scene": {
+        "kind": "title",
+        "text": "24 + culet",
+        "sub": "The pavilion, the bottom half"
+      }
+    },
+    {
+      "text": "The table is the flat top facet, usually the largest.",
+      "scene": {
+        "kind": "photo",
+        "src": "ring-1d-render.webp",
+        "label": "Round diamonds, here pavé in a render",
+        "focus": {
+          "x": 0.5,
+          "y": 0.2,
+          "k": 1.9
+        }
+      }
+    },
+    {
+      "text": "Together they gather light and send back brightness and fire.",
+      "scene": {
+        "kind": "title",
+        "text": "Brightness and fire",
+        "sub": "What the facets create"
+      }
+    },
+    {
+      "text": "In 1919, a Belgian named Marcel Tolkowsky published Diamond Design.",
+      "say": "In nineteen nineteen, a Belgian named Marcel Tolkowsky published Diamond Design.",
+      "scene": {
+        "kind": "title",
+        "text": "1919",
+        "sub": "Tolkowsky's Diamond Design"
+      }
+    },
+    {
+      "text": "His proportions shaped the modern round brilliant.",
+      "scene": {
+        "kind": "photo",
+        "src": "bridal-render.webp",
+        "label": "A modern round brilliant, here a render",
+        "focus": {
+          "x": 0.5,
+          "y": 0.26,
+          "k": 2.0
+        }
+      }
+    },
+    {
+      "text": "It grew out of older cuts, like the old European.",
+      "scene": {
+        "kind": "title",
+        "text": "Older cuts",
+        "sub": "The old mine, the old European"
+      }
+    },
+    {
+      "text": "An estimated three in four diamonds sold are round.",
+      "scene": {
+        "kind": "title",
+        "text": "About 3 in 4",
+        "sub": "Diamonds sold are round"
+      }
+    },
+    {
+      "text": "So a round brilliant arranges 58 facets to make light sparkle.",
+      "say": "So a round brilliant arranges fifty eight facets to make light sparkle.",
+      "scene": {
+        "kind": "photo",
+        "src": "ring-1d-render.webp",
+        "label": "Round diamonds, here pavé",
+        "focus": {
+          "x": 0.5,
+          "y": 0.2,
+          "k": 2.4
+        }
+      }
+    },
+    {
+      "text": "A render shows round diamonds sparkling before anything is set.",
+      "scene": {
+        "kind": "compare",
+        "before": "ring-1d-input.webp",
+        "after": "ring-1d-render.webp",
+        "beforeLabel": "3D file",
+        "afterLabel": "Render"
+      }
+    }
+  ],
+  "post": {
+    "youtube_title": "Jewelry render basics: what a round brilliant is",
+    "caption": "A round brilliant has 58 facets, or 57 when the culet is left out. The crown has 33 facets, counting the table, and the pavilion has 24 plus the culet. Marcel Tolkowsky published Diamond Design in 1919, and the modern round brilliant grew from older cuts like the old European. An estimated three in four diamonds sold are round. The renders in this video were made with HeyGema.",
+    "hashtags": [
+      "#roundbrilliant",
+      "#diamondcut",
+      "#diamonds",
+      "#jewelrymaking",
+      "#jewelryrendering"
+    ]
+  },
+  "sources": [
+    "https://www.gia.edu/articles/diamond-cut-anatomy-round-brilliant",
+    "https://thediamondcollective.world/in/engagement-rings-in/round-brilliant-cut-diamond/",
+    "https://www.gia.edu/gia-news-research-geoliterary-society-overlin",
+    "https://4cs.gia.edu/?p=843",
+    "https://4cs.gia.edu/?p=8685"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": "1271-hogarth-drew-a-jeweler-s-ad",
+  "number": 1271,
+  "title": "Hogarth drew a jeweler's ad",
+  "style": "deco",
+  "topic": "william hogarth ellis gamble goldsmith shop card golden angel trade card apprentice engraver silver plate 1720 advertising rings jewels london",
+  "music": "music-1271.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "peridot",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "Hogarth drew a jeweler's ad.",
+    "gold": [
+      "Hogarth",
+      "jeweler's",
+      "ad."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Hogarth drew a jeweler's ad.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Shops once advertised with engraved cards, like business cards today.",
+      "scene": {
+        "kind": "real",
+        "src": "1271-hogarth-drew-a-jeweler-s-ad-0.jpg",
+        "fit": "card",
+        "label": "Mrs. Holt's shop card, Hogarth",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "This one was for a London goldsmith named Ellis Gamble.",
+      "scene": {
+        "kind": "real",
+        "src": "1271-hogarth-drew-a-jeweler-s-ad-1.jpg",
+        "fit": "card",
+        "label": "Ellis Gamble's shop card, BM",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Gamble worked at the sign of the Golden Angel.",
+      "scene": {
+        "kind": "real",
+        "src": "1271-hogarth-drew-a-jeweler-s-ad-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.133,
+          "k": 2.2
+        },
+        "label": "The Golden Angel, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The card says he buys and sells silver plate and jewelry.",
+      "scene": {
+        "kind": "real",
+        "src": "1271-hogarth-drew-a-jeweler-s-ad-3.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.955,
+          "k": 2.6
+        },
+        "label": "The card's text, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Museums credit the card's design to young William Hogarth.",
+      "scene": {
+        "kind": "real",
+        "src": "1271-hogarth-drew-a-jeweler-s-ad-4.jpg",
+        "fit": "card",
+        "label": "Gamble's card, another print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Hogarth was Gamble's apprentice, learning to engrave silver, as a teenager.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "rose",
+        "label": "Jewelry, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Around 1720, he set up as an engraver himself.",
+      "say": "Around seventeen twenty, he set up as an engraver himself.",
+      "scene": {
+        "kind": "real",
+        "src": "1271-hogarth-drew-a-jeweler-s-ad-5.jpg",
+        "fit": "card",
+        "label": "Hogarth's shop card, a copy",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His own advertising card from that time survives.",
+      "scene": {
+        "kind": "real",
+        "src": "1271-hogarth-drew-a-jeweler-s-ad-6.jpg",
+        "fit": "card",
+        "label": "Hogarth's card, British Museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Britain's famous printmaker began his career in a goldsmith's shop.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "A gem, a stand-in"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Hogarth drew a jeweler's ad. Shops once advertised with engraved cards, like business cards today. This one was for a London goldsmith named Ellis Gamble. Gamble worked at the sign of the Golden Angel. The card says he buys and sells silver plate and jewelry. Museums credit the card's design to young William Hogarth. Hogarth was Gamble's apprentice, learning to engrave silver, as a teenager. Around 1720, he set up as an engraver himself. His own advertising card from that time survives. Britain's famous printmaker began his career in a goldsmith's shop.",
+    "hashtags": [
+      "#hogarth",
+      "#tradecard",
+      "#goldsmith",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.britishmuseum.org/collection/term/BIOG163066",
+    "https://gallerycollections.courtauld.ac.uk/object-g-1990-wl-8682",
+    "https://www.rct.uk/collection/themes/exhibitions/the-first-georgians/the-queens-gallery-buckingham-palace/william-hogarth-and-graphic-art"
+  ],
+  "images": [
+    {
+      "src": "1271-hogarth-drew-a-jeweler-s-ad-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "William Hogarth",
+      "page": "https://commons.wikimedia.org/wiki/File:Shop_Card_for_Mrs._Holt's_Italian_Warehouse_MET_DP824929.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1271-hogarth-drew-a-jeweler-s-ad-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "The British Museum",
+      "page": "https://commons.wikimedia.org/wiki/File:Ellis_Gamble's_Shop_Card_(BM_Heal,67.154).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1271-hogarth-drew-a-jeweler-s-ad-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "The British Museum",
+      "page": "https://commons.wikimedia.org/wiki/File:Ellis_Gamble's_Shop_Card_(BM_Heal,67.154).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1271-hogarth-drew-a-jeweler-s-ad-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "The British Museum",
+      "page": "https://commons.wikimedia.org/wiki/File:Ellis_Gamble's_Shop_Card_(BM_Cc,2.227).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1271-hogarth-drew-a-jeweler-s-ad-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "The British Museum",
+      "page": "https://commons.wikimedia.org/wiki/File:Print,_trade-card_(BM_Banks,67.66).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1271-hogarth-drew-a-jeweler-s-ad-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Samuel Ireland / William Hogarth",
+      "page": "https://commons.wikimedia.org/wiki/File:Hogarth's_Shop_Card_MET_DP824526.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1271-hogarth-drew-a-jeweler-s-ad-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "The British Museum",
+      "page": "https://commons.wikimedia.org/wiki/File:Hogarth's_shop_card_(BM_1850,0525.7).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

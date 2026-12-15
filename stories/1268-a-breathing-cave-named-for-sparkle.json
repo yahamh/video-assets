@@ -1,0 +1,214 @@
+{
+  "id": "1268-a-breathing-cave-named-for-sparkle",
+  "number": 1268,
+  "title": "A breathing cave named for sparkle",
+  "style": "deco",
+  "topic": "jewel cave south dakota michaud brothers 1900 calcite spar crystals sparkled like jewels theodore roosevelt national monument 1908 first cave barometric wind herb conn 220 miles mapped",
+  "music": "music-1268.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "tanzanite",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A breathing cave named for sparkle.",
+    "gold": [
+      "breathing",
+      "cave",
+      "sparkle."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A breathing cave named for sparkle.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1900, two brothers found a small hole in South Dakota.",
+      "say": "In nineteen hundred, two brothers found a small hole in South Dakota.",
+      "scene": {
+        "kind": "real",
+        "src": "1268-a-breathing-cave-named-for-sparkle-0.jpg",
+        "fit": "card",
+        "label": "Jewel Cave, South Dakota, a map",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Cold air was rushing out of it.",
+      "scene": {
+        "kind": "real",
+        "src": "1268-a-breathing-cave-named-for-sparkle-1.jpg",
+        "fit": "card",
+        "label": "A dark mineral inside the cave",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They widened it with hand tools and dynamite.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "A jewel, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Inside, calcite crystals sparkled like jewels in the lantern light.",
+      "scene": {
+        "kind": "real",
+        "src": "1268-a-breathing-cave-named-for-sparkle-2.jpg",
+        "fit": "card",
+        "label": "The jewels of Jewel Cave, NPS",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That sparkle gave Jewel Cave its name.",
+      "scene": {
+        "kind": "real",
+        "src": "1268-a-breathing-cave-named-for-sparkle-3.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.6,
+          "k": 2.0
+        },
+        "label": "Nailhead spar, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1908, Theodore Roosevelt made it a national monument.",
+      "say": "In nineteen oh eight, Theodore Roosevelt made it a national monument.",
+      "scene": {
+        "kind": "real",
+        "src": "1268-a-breathing-cave-named-for-sparkle-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.592,
+          "y": 0.353,
+          "k": 2.2
+        },
+        "label": "The monument boundary",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was the first cave ever given that title.",
+      "scene": {
+        "kind": "real",
+        "src": "1268-a-breathing-cave-named-for-sparkle-5.jpg",
+        "fit": "card",
+        "label": "More cave crystals, NPS",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its wind rises and falls with the weather outside.",
+      "scene": {
+        "kind": "real",
+        "src": "1268-a-breathing-cave-named-for-sparkle-6.jpg",
+        "fit": "card",
+        "label": "Dogtooth spar, calcite crystals",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "More than 200 miles are mapped, and most remains unexplored.",
+      "say": "More than two hundred miles are mapped, and most remains unexplored.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "A gem, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "A breathing cave named for sparkle. In 1900, two brothers found a small hole in South Dakota. Cold air was rushing out of it. They widened it with hand tools and dynamite. Inside, calcite crystals sparkled like jewels in the lantern light. That sparkle gave Jewel Cave its name. In 1908, Theodore Roosevelt made it a national monument. It was the first cave ever given that title. Its wind rises and falls with the weather outside. More than 200 miles are mapped, and most remains unexplored.",
+    "hashtags": [
+      "#jewelcave",
+      "#southdakota",
+      "#calcite",
+      "#jewelrystory",
+      "#nature"
+    ]
+  },
+  "sources": [
+    "https://www.nps.gov/jeca/learn/historyculture/discovery-early-history.htm",
+    "https://sdpb.org/rural-life-and-history/2022-02-07/exploring-the-history-of-jewel-cave",
+    "https://www.nps.gov/jeca/learn/nature/caveexploration.htm",
+    "https://www.nationalparkstraveler.org/node/25159"
+  ],
+  "images": [
+    {
+      "src": "1268-a-breathing-cave-named-for-sparkle-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "U.S. National Park Service, restoration/cleanup by National Park Maps ( https://npmaps.com )",
+      "page": "https://commons.wikimedia.org/wiki/File:NPS_jewel-cave-map.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1268-a-breathing-cave-named-for-sparkle-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NPS Photo",
+      "page": "https://commons.wikimedia.org/wiki/File:The_black_mineral_seen_here_is_Manganese._It_is_very_common_in_Jewel_Cave._Cave_explorers_and_anyone_who_participates_in_Jewel's_(ec3962ce-d427-e356-22e3-4e110bfd8eb6).JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1268-a-breathing-cave-named-for-sparkle-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NPS Photo",
+      "page": "https://commons.wikimedia.org/wiki/File:The_\"jewels\"_of_Jewel_Cave._Nailhead_Spar_covers_most_of_the_surfaces_in_the_cave._It_is_what_gave_the_cave_its_name._(ec5e60a1-cfb0-76d6-3ad7-3db12388b312).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1268-a-breathing-cave-named-for-sparkle-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NPS Photo",
+      "page": "https://commons.wikimedia.org/wiki/File:The_\"jewels\"_of_Jewel_Cave._Nailhead_Spar_covers_most_of_the_surfaces_in_the_cave._It_is_what_gave_the_cave_its_name._(ec5e60a1-cfb0-76d6-3ad7-3db12388b312).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1268-a-breathing-cave-named-for-sparkle-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "U.S. National Park Service, restoration/cleanup by National Park Maps ( https://npmaps.com )",
+      "page": "https://commons.wikimedia.org/wiki/File:NPS_jewel-cave-map.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1268-a-breathing-cave-named-for-sparkle-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NPS Photo",
+      "page": "https://commons.wikimedia.org/wiki/File:These_formations_are_extremely_delicate_and_often_appear_shriveled_or_deflated._(ec078986-bcb7-b4ab-2690-563dffb80134).JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1268-a-breathing-cave-named-for-sparkle-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Spar_(calcite_crystals).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

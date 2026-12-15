@@ -1,0 +1,195 @@
+{
+  "id": "1267-a-pot-of-gold-hid-at-karnak",
+  "number": 1267,
+  "title": "A pot of gold hid at Karnak",
+  "style": "jewelbox",
+  "topic": "karnak temple pot of gold jewelry 26th dynasty broken pottery vessel rings wedjat amulets statuette amun mut khonsu thebes egyptian french mission 2025",
+  "music": "music-1267.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "ruby",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A pot of gold hid at Karnak.",
+    "gold": [
+      "pot",
+      "gold",
+      "Karnak."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A pot of gold hid at Karnak.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "At Karnak temple in Egypt, diggers found a broken clay pot.",
+      "scene": {
+        "kind": "real",
+        "src": "1267-a-pot-of-gold-hid-at-karnak-0.jpg",
+        "fit": "card",
+        "label": "Karnak Temple, Luxor, Egypt",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Inside lay gold jewelry about 2,600 years old.",
+      "say": "Inside lay gold jewelry about twenty six hundred years old.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Jewelry, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "There were gold rings and small eye shaped amulets.",
+      "scene": {
+        "kind": "real",
+        "src": "1267-a-pot-of-gold-hid-at-karnak-1.jpg",
+        "fit": "card",
+        "label": "A great gate at Karnak",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A tiny gold statue showed the divine family of Thebes.",
+      "scene": {
+        "kind": "real",
+        "src": "1267-a-pot-of-gold-hid-at-karnak-2.jpg",
+        "fit": "card",
+        "label": "Another gold Amun, the Met",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It sat in a temple area linked with the living.",
+      "scene": {
+        "kind": "real",
+        "src": "1267-a-pot-of-gold-hid-at-karnak-3.jpg",
+        "fit": "card",
+        "label": "Statues in a Karnak court",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Nobody knows why it was left there.",
+      "scene": {
+        "kind": "real",
+        "src": "1267-a-pot-of-gold-hid-at-karnak-4.jpg",
+        "fit": "card",
+        "label": "A Karnak obelisk",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Experts floated a gift to the temple, or safekeeping.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "An Egyptian and French team announced the find in 2025.",
+      "say": "An Egyptian and French team announced the find in twenty twenty five.",
+      "scene": {
+        "kind": "real",
+        "src": "1267-a-pot-of-gold-hid-at-karnak-5.jpg",
+        "fit": "card",
+        "label": "A model of the Karnak complex",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A pot of gold, with no note attached.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A pot of gold hid at Karnak. At Karnak temple in Egypt, diggers found a broken clay pot. Inside lay gold jewelry about 2,600 years old. There were gold rings and small eye shaped amulets. A tiny gold statue showed the divine family of Thebes. It sat in a temple area linked with the living. Nobody knows why it was left there. Experts floated a gift to the temple, or safekeeping. An Egyptian and French team announced the find in 2025. A pot of gold, with no note attached.",
+    "hashtags": [
+      "#karnak",
+      "#egypt",
+      "#goldjewelry",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.smithsonianmag.com/smart-news/see-the-stunning-golden-jewelry-amulets-and-small-statues-unearthed-at-an-ancient-egyptian-temple-180986186/",
+    "https://archaeology.org/news/2025/03/03/gold-jewelry-found-at-karnak-temple/",
+    "https://www.livescience.com/archaeology/ancient-egyptians/2-600-year-old-jewelry-stash-from-ancient-egypt-includes-gold-statuette-depicting-family-of-gods"
+  ],
+  "images": [
+    {
+      "src": "1267-a-pot-of-gold-hid-at-karnak-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "ولاء",
+      "page": "https://commons.wikimedia.org/wiki/File:Karnak_Temple_Complex,_Egypt73.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1267-a-pot-of-gold-hid-at-karnak-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "ولاء",
+      "page": "https://commons.wikimedia.org/wiki/File:Karnak_Temple_Complex,_Egypt18.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1267-a-pot-of-gold-hid-at-karnak-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Statuette_of_Amun_MET_DT553.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1267-a-pot-of-gold-hid-at-karnak-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "ولاء",
+      "page": "https://commons.wikimedia.org/wiki/File:Karnak_Temple_Complex,_Egypt70.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1267-a-pot-of-gold-hid-at-karnak-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "ولاء",
+      "page": "https://commons.wikimedia.org/wiki/File:Karnak_Temple_Complex,_Egypt45.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1267-a-pot-of-gold-hid-at-karnak-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "ولاء",
+      "page": "https://commons.wikimedia.org/wiki/File:Karnak_Temple_Complex,_Egypt01.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

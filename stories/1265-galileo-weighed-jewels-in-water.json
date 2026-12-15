@@ -1,0 +1,210 @@
+{
+  "id": "1265-galileo-weighed-jewels-in-water",
+  "number": 1265,
+  "title": "Galileo weighed jewels in water",
+  "style": "deco",
+  "topic": "galileo la bilancetta 1586 hydrostatic balance weighs metals in air and water archimedes crown hiero vitruvius goldsmiths jewelers table of precious stones antonio favaro specific gravity gemologists",
+  "music": "music-1265.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Galileo weighed jewels in water.",
+    "gold": [
+      "Galileo",
+      "jewels",
+      "water."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Galileo weighed jewels in water.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A king ordered a gold crown, then doubted the goldsmith.",
+      "scene": {
+        "kind": "real",
+        "src": "1265-galileo-weighed-jewels-in-water-0.jpg",
+        "fit": "card",
+        "label": "Archimedes in his bath, a print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He asked Archimedes to find out whether it was pure.",
+      "scene": {
+        "kind": "real",
+        "src": "1265-galileo-weighed-jewels-in-water-1.jpg",
+        "fit": "card",
+        "label": "Archimedes, painted by Fetti",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Roman writer Vitruvius told the bath story, which may be legend.",
+      "scene": {
+        "kind": "real",
+        "src": "1265-galileo-weighed-jewels-in-water-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 1.0,
+          "y": 1.0,
+          "k": 2.6
+        },
+        "label": "The crown, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1586, young Galileo wrote about a small balance.",
+      "say": "In fifteen eighty six, young Galileo wrote about a small balance.",
+      "scene": {
+        "kind": "real",
+        "src": "1265-galileo-weighed-jewels-in-water-3.jpg",
+        "fit": "card",
+        "label": "Galileo, by Sustermans",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It weighs a metal in air, then again in water.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Jewelers likely did this already, so goldsmiths were his readers.",
+      "scene": {
+        "kind": "real",
+        "src": "1265-galileo-weighed-jewels-in-water-4.jpg",
+        "fit": "card",
+        "label": "Galileo, engraved by Villamena",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His notes include a table of precious stones weighed in water.",
+      "scene": {
+        "kind": "real",
+        "src": "1265-galileo-weighed-jewels-in-water-5.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.317,
+          "y": 1.0,
+          "k": 2.2
+        },
+        "label": "Papers and a globe, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Scholar Antonio Favaro found those tables among his unpublished papers.",
+      "scene": {
+        "kind": "real",
+        "src": "1265-galileo-weighed-jewels-in-water-6.jpg",
+        "fit": "card",
+        "label": "Galileo, an old engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Gemologists still weigh gems in air, then in water.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Jewelry, a stand-in"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Galileo weighed jewels in water. A king ordered a gold crown, then doubted the goldsmith. He asked Archimedes to find out whether it was pure. Roman writer Vitruvius told the bath story, which may be legend. In 1586, young Galileo wrote about a small balance. It weighs a metal in air, then again in water. Jewelers likely did this already, so goldsmiths were his readers. His notes include a table of precious stones weighed in water. Scholar Antonio Favaro found those tables among his unpublished papers. Gemologists still weigh gems in air, then in water.",
+    "hashtags": [
+      "#galileo",
+      "#gemology",
+      "#archimedes",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://galileo.rice.edu/sci/instruments/balance.html",
+    "https://hpsc.indiana.edu/documents/faculty-articles/meli/dbmPaper_TheRole.pdf",
+    "https://gem-a.com/wp-content/uploads/2023/11/JoG-34-1-LR.pdf",
+    "https://gem-a.com/gem-hub/specific-gravity-gemstones-gemmology/"
+  ],
+  "images": [
+    {
+      "src": "1265-galileo-weighed-jewels-in-water-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Archimede_bain.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1265-galileo-weighed-jewels-in-water-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Domenico Fetti",
+      "page": "https://commons.wikimedia.org/wiki/File:Domenico-Fetti_Archimedes_1620.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1265-galileo-weighed-jewels-in-water-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Archimede_bain.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1265-galileo-weighed-jewels-in-water-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Justus Sustermans",
+      "page": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1265-galileo-weighed-jewels-in-water-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Francesco Villamena / Galileo Galilei",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Galileo_Galilei_MET_DP854186.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1265-galileo-weighed-jewels-in-water-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Domenico Fetti",
+      "page": "https://commons.wikimedia.org/wiki/File:Domenico-Fetti_Archimedes_1620.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1265-galileo-weighed-jewels-in-water-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Galilei, Galileo (1564-1642) (depicted)",
+      "page": "https://commons.wikimedia.org/wiki/File:Galileo_Galilei,_PA01023.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

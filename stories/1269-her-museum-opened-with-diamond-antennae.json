@@ -1,0 +1,205 @@
+{
+  "id": "1269-her-museum-opened-with-diamond-antennae",
+  "number": 1269,
+  "title": "Her museum opened with diamond antennae",
+  "style": "gouache",
+  "topic": "isabella stewart gardner museum opening january 1 1903 diamonds on springs antennae black gown boston symphony music room champagne doughnuts legend sargent 1888 portrait pearls waist no photographs",
+  "music": "music-1269.wav",
+  "piece": {
+    "piece": "strand",
+    "tone": "white",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Her museum opened with diamond antennae.",
+    "gold": [
+      "diamond",
+      "antennae."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Her museum opened with diamond antennae.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Isabella Stewart Gardner opened her new palace on New Year's night.",
+      "scene": {
+        "kind": "real",
+        "src": "1269-her-museum-opened-with-diamond-antennae-0.jpg",
+        "fit": "card",
+        "label": "Fenway Court, her new palace",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was January 1, 1903, at nine in the evening.",
+      "say": "It was January first, nineteen oh three, at nine in the evening.",
+      "scene": {
+        "kind": "real",
+        "src": "1269-her-museum-opened-with-diamond-antennae-1.jpg",
+        "fit": "card",
+        "label": "Fenway Court's courtyard",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She greeted her friends in a black gown.",
+      "scene": {
+        "kind": "real",
+        "src": "1269-her-museum-opened-with-diamond-antennae-2.jpg",
+        "fit": "card",
+        "label": "Gardner in Venice, by Zorn",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Reportedly, two large diamonds rose from her head on springs.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "A jewel, a stand-in",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "They bobbed like antennae whenever she moved.",
+      "scene": {
+        "kind": "real",
+        "src": "1269-her-museum-opened-with-diamond-antennae-3.jpg",
+        "fit": "card",
+        "label": "Gardner, painted by Sargent, 1888",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Boston Symphony players gave a concert in the Music Room that night.",
+      "scene": {
+        "kind": "real",
+        "src": "1269-her-museum-opened-with-diamond-antennae-4.jpg",
+        "fit": "card",
+        "label": "The Raphael Room, Fenway Court",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Legend says champagne and doughnuts followed in the courtyard.",
+      "scene": {
+        "kind": "real",
+        "src": "1269-her-museum-opened-with-diamond-antennae-5.jpg",
+        "fit": "card",
+        "label": "The courtyard, Fenway Court",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In Sargent's 1888 portrait, her pearls wrap around her waist.",
+      "say": "In Sargent's eighteen eighty eight portrait, her pearls wrap around her waist.",
+      "scene": {
+        "kind": "real",
+        "src": "1269-her-museum-opened-with-diamond-antennae-6.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.435,
+          "k": 2.6
+        },
+        "label": "Pearls at her waist, 1888",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "No photographs of that evening survive.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "A gem, a stand-in",
+        "stones": 9
+      }
+    }
+  ],
+  "post": {
+    "caption": "Her museum opened with diamond antennae. Isabella Stewart Gardner opened her new palace on New Year's night. It was January 1, 1903, at nine in the evening. She greeted her friends in a black gown. Reportedly, two large diamonds rose from her head on springs. They bobbed like antennae whenever she moved. Boston Symphony players gave a concert in the Music Room that night. Legend says champagne and doughnuts followed in the courtyard. In Sargent's 1888 portrait, her pearls wrap around her waist. No photographs of that evening survive.",
+    "hashtags": [
+      "#isabellastewartgardner",
+      "#sargent",
+      "#pearls",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.gardnermuseum.org/node/35741",
+    "https://newenglandhistoricalsociety.com/isabella-stewart-gardner-holds-champagne-donuts-party/",
+    "https://www.ebsco.com/research-starters/history/isabella-stewart-gardner",
+    "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/gardner-isabella-stewart-1840-1924"
+  ],
+  "images": [
+    {
+      "src": "1269-her-museum-opened-with-diamond-antennae-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Marr, Thomas E., -1910",
+      "page": "https://commons.wikimedia.org/wiki/File:Boston._Fenway_Court._Exterior_from_the_south_-_DPLA_-_de84f149954dd128ec3d9f320522598c.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1269-her-museum-opened-with-diamond-antennae-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Marr, Thomas E., -1910",
+      "page": "https://commons.wikimedia.org/wiki/File:Boston._Fenway_Court._Court_looking_toward_the_south_-_DPLA_-_f19b5b359de3cb56f320bba9ee7bf75a.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1269-her-museum-opened-with-diamond-antennae-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anders Zorn",
+      "page": "https://commons.wikimedia.org/wiki/File:Anders_Zorn_-_Isabella_Stewart_Gardner_in_Venice_-_P17e10_-_Isabella_Stewart_Gardner_Museum.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1269-her-museum-opened-with-diamond-antennae-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Singer Sargent",
+      "page": "https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_-_Isabella_Stewart_Gardner,_1888_(cropped).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1269-her-museum-opened-with-diamond-antennae-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Marr, Thomas E., -1910",
+      "page": "https://commons.wikimedia.org/wiki/File:Boston._Fenway_Court._Raphael_room._West_side_-_DPLA_-_196567c7017620de7a3af74ffca68d08.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1269-her-museum-opened-with-diamond-antennae-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Marr, Thomas E., -1910",
+      "page": "https://commons.wikimedia.org/wiki/File:Boston._Fenway_Court._Court._South_east_corner_-_DPLA_-_15e724d5d472c3602e51b10a403ad877.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1269-her-museum-opened-with-diamond-antennae-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "John Singer Sargent",
+      "page": "https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_-_Isabella_Stewart_Gardner,_1888.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
