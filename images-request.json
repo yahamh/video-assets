@@ -1,44 +1,207 @@
 {
  "queries": [
   {
-   "key": "r173-chess",
+   "key": "r174-ringo",
    "commons": [
-    "Lewis chessmen British Museum",
-    "chess piece ivory medieval",
-    "chessmen silver gilt",
-    "Walters Art Museum chess",
-    "Staunton chessmen 1849",
-    "antique chess set ivory",
-    "chess pieces king queen close up",
-    "Charlemagne chessmen"
+    "Ringo Starr drumming",
+    "Ringo Starr 1964",
+    "The Beatles Washington Coliseum 1964",
+    "Beatles Ed Sullivan Show 1964",
+    "Ludwig snare drum gold",
+    "Ludwig drums Chicago",
+    "Beatles 1964 Library of Congress",
+    "drummer snare drum close up"
+   ],
+   "files": [
+    "File:Ringo Starr drumming.jpg",
+    "File:Ringo Starr Drum Kit.jpg"
    ],
    "max": 20
   },
   {
-   "key": "r173-binoc",
+   "key": "r174-grills",
    "commons": [
-    "opera glasses antique",
-    "antique brass telescope",
-    "pair of binoculars 1930s",
-    "Porro prism binoculars photo",
-    "Tyrol Alps village",
-    "hawk goshawk",
-    "Wattens Tyrol",
-    "amateur astronomer telescope"
+    "grillz gold teeth",
+    "gold grill teeth",
+    "Grills (jewellery)",
+    "flea market stall New York",
+    "Queens flea market",
+    "dental mold teeth",
+    "Flavor Flav",
+    "gold teeth hip hop"
+   ],
+   "files": [
+    "File:Top and bottom custom grillz 14k gold.png",
+    "File:Grillz2.jpg",
+    "File:Gfgrill.jpg"
    ],
    "max": 20
   },
   {
-   "key": "r173-moon",
+   "key": "r174-maripol",
    "commons": [
-    "gold crescent pendant",
-    "crescent moon necklace",
-    "moon pendant jewelry",
-    "Haim band",
-    "Haim sisters concert",
-    "crescent moon gold chain"
+    "Grace Jones",
+    "Madonna 1985",
+    "Madonna Virgin Tour 1985",
+    "rubber bracelets",
+    "jelly bracelets",
+    "Madonna Like a Virgin",
+    "1980s New York fashion",
+    "Marc Jacobs"
    ],
-   "max": 18
+   "files": [
+    "File:Madonna - Tampa Bay Times (1985).jpg",
+    "File:MadonnaVirginTour.jpg",
+    "File:1980s Madonna style.jpg"
+   ],
+   "max": 20
+  },
+  {
+   "key": "r174-coral",
+   "commons": [
+    "black coral Antipathes",
+    "black coral jewelry",
+    "Hawaii black coral",
+    "Maui Lahaina harbor",
+    "deep sea coral submersible",
+    "Hawaiian Islands map",
+    "Maui Divers jewelry",
+    "Molokai Channel"
+   ],
+   "files": [
+    "File:Black Coral (Antipathes sp.) (6132712705).jpg",
+    "File:Black coral with snake star.jpg",
+    "File:Leiopathes glaberrima black coral.jpg",
+    "File:Lisianski coral lrg.jpg"
+   ],
+   "max": 20
+  },
+  {
+   "key": "r174-canada",
+   "commons": [
+    "Order of Canada insignia",
+    "Order of Canada",
+    "Wilson Bentley snowflake",
+    "snow crystal photomicrograph",
+    "Ukichiro Nakaya snow crystal",
+    "Rideau Hall Ottawa",
+    "Royal Canadian Air Force 1960s",
+    "Canadian maple leaf red"
+   ],
+   "files": [
+    "File:SnowflakesWilsonBentley.jpg",
+    "File:Bentley Snowflake1.jpg",
+    "File:Wilson A. Bentley snowflake, 1890.jpg",
+    "File:Bentley Snowflake 869.jpg",
+    "File:Snowflake - By Wilson Bentley ca. 1905 - MoPA.jpg",
+    "File:-Snow Crystal- MET DP351896.jpg",
+    "File:-Snow Crystal- MET DP351882.jpg"
+   ],
+   "max": 20
+  },
+  {
+   "key": "r174-goethe",
+   "commons": [
+    "D\u00f6bereiner lamp",
+    "Johann Wolfgang D\u00f6bereiner",
+    "D\u00f6bereiner Feuerzeug",
+    "Goethe portrait Stieler 1828",
+    "University of Jena 1800s",
+    "platinum sponge",
+    "platinum metal sample",
+    "hydrogen lighter 1820s"
+   ],
+   "files": [
+    "File:Portr\u00e4t Johann Wolfgang D\u00f6bereiner.jpg",
+    "File:Johann Wolfgang D\u00f6bereiner.jpg",
+    "File:Johann Dobereiner German chemist.jpg",
+    "File:D\u00f6bereiner fire gadget.png",
+    "File:D\u00f6bereiner Feuerzeug G. Piegler ca. 1830.jpg"
+   ],
+   "max": 20
+  },
+  {
+   "key": "r174-watch",
+   "commons": [
+    "Daniel Delander watch",
+    "pair-case watch",
+    "antique pocket watch 1700s",
+    "Isaac Newton Kneller portrait 1689",
+    "jewel bearing watch movement",
+    "watch movement balance cock engraved",
+    "Soho London 1700s",
+    "verge watch movement ruby"
+   ],
+   "met": [
+    "Delander watch",
+    "pair-case watch"
+   ],
+   "files": [
+    "File:Portrait of Sir Isaac Newton, 1689.jpg"
+   ],
+   "max": 20
+  },
+  {
+   "key": "r174-chicago",
+   "commons": [
+    "Jewelers Building Chicago",
+    "35 East Wacker",
+    "Elgin National Watch Company Father Time",
+    "Father Time clock Chicago",
+    "Chicago River 1920s",
+    "Wacker Drive Chicago 1930",
+    "Elgin watch advertisement",
+    "Elgin National Watch Company"
+   ],
+   "files": [
+    "File:Elgin National Watch Company Father Time.png",
+    "File:35 East Wacker Drive Jewelers Building Chicago 2017-12247.jpg",
+    "File:Jewelers' Building (35 East Wacker) From Michigan Avenue, Chicago, Illinois (9181691514).jpg",
+    "File:35 East Wacker- Jeweler's Building.jpg",
+    "File:Jewelers Building lower level floor plan.png",
+    "File:Jewelers Building tower floor plan.png"
+   ],
+   "max": 20
+  },
+  {
+   "key": "r174-thermos",
+   "commons": [
+    "vacuum flask diagram",
+    "Dewar flask",
+    "James Dewar",
+    "Thermos vacuum flask",
+    "Reinhold Burger",
+    "silvered glass mirror",
+    "Royal Institution laboratory 1890s",
+    "thermos bottle antique"
+   ],
+   "files": [
+    "File:Vacuum flask diagram.png",
+    "File:Vacuum Dewar Flask.svg",
+    "File:Dewar Flask.PNG",
+    "File:Dewargef\u00e4\u00df Deutsches Museum.jpg"
+   ],
+   "max": 20
+  },
+  {
+   "key": "r174-lincoln",
+   "commons": [
+    "1976 Lincoln Continental Mark IV Cartier",
+    "Lincoln Continental Mark IV",
+    "Lincoln Mark IV 1976",
+    "Cartier Fifth Avenue mansion",
+    "Cartier Building New York",
+    "Lincoln Continental Mark III",
+    "car dashboard clock",
+    "opera window car"
+   ],
+   "files": [
+    "File:1976 Lincoln Continental Mark IV Cartier Edition (5409765175).jpg",
+    "File:76 Lincoln Continental Mark IV & 99 Lincoln Town Car Cartier Edition (9681427833).jpg",
+    "File:Lincoln Continental Mark IV.JPG",
+    "File:1972 Lincoln Mark IV.jpg"
+   ],
+   "max": 20
   }
  ]
 }
