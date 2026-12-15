@@ -1,78 +1,44 @@
 {
  "queries": [
   {
-   "key": "r172-bunny",
+   "key": "r173-chess",
    "commons": [
-    "Bad Bunny",
-    "Bad Bunny concert",
-    "Bad Bunny performing",
-    "San Juan Puerto Rico Old San Juan",
-    "Puerto Rico flag",
-    "baguette cut diamonds",
-    "tsavorite garnet",
-    "citrine cabochon"
-   ],
-   "files": [
-    "File:Bad Bunny Performs.jpg",
-    "File:Bad Bunny concierto Ecuador.jpg",
-    "File:Bad Bunny concierto Ecuador 2.jpg",
-    "File:Pink sapphire ring.jpg",
-    "File:Citrine cabochon gemstone.JPG",
-    "File:Grossular garnet (Mexico).jpg",
-    "File:Gemstone cuts.jpg"
+    "Lewis chessmen British Museum",
+    "chess piece ivory medieval",
+    "chessmen silver gilt",
+    "Walters Art Museum chess",
+    "Staunton chessmen 1849",
+    "antique chess set ivory",
+    "chess pieces king queen close up",
+    "Charlemagne chessmen"
    ],
    "max": 20
   },
   {
-   "key": "r172-chess",
-   "met": [
-    "chess set",
-    "chessmen",
-    "chess board",
-    "chess piece"
-   ],
-   "max": 12
-  },
-  {
-   "key": "r172-qin",
+   "key": "r173-binoc",
    "commons": [
-    "Guqin Metropolitan Museum",
-    "qin Prince Lu 1634"
+    "opera glasses antique",
+    "antique brass telescope",
+    "pair of binoculars 1930s",
+    "Porro prism binoculars photo",
+    "Tyrol Alps village",
+    "hawk goshawk",
+    "Wattens Tyrol",
+    "amateur astronomer telescope"
    ],
-   "met": [
-    "guqin",
-    "qin zither"
-   ],
-   "max": 12
+   "max": 20
   },
   {
-   "key": "r172-glasses",
-   "met": [
-    "opera glasses",
-    "binocular",
-    "telescope",
-    "spyglass"
+   "key": "r173-moon",
+   "commons": [
+    "gold crescent pendant",
+    "crescent moon necklace",
+    "moon pendant jewelry",
+    "Haim band",
+    "Haim sisters concert",
+    "crescent moon gold chain"
    ],
-   "max": 12
-  },
-  {
-   "key": "r172-cases",
-   "met": [
-    "cigarette case",
-    "vanity case",
-    "evening bag",
-    "compact powder"
-   ],
-   "max": 14
-  },
-  {
-   "key": "r172-moon",
-   "met": [
-    "crescent pendant",
-    "moon pendant",
-    "crescent necklace"
-   ],
-   "max": 12
+   "max": 18
   }
  ]
 }
