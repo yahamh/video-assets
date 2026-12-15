@@ -1,0 +1,186 @@
+{
+  "id": "1294-take-home-fifteen-pounds-of-rock",
+  "number": 1294,
+  "title": "Take home fifteen pounds of rock",
+  "style": "jewelbox",
+  "topic": "rockhound state park deming new mexico 1966 first park allow rock collecting fifteen pounds per visit little florida mountains geodes quartz crystals jasper agate thundereggs no collecting to sell",
+  "music": "music-1294.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "amethyst",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Take home fifteen pounds of rock.",
+    "gold": [
+      "fifteen",
+      "pounds",
+      "rock."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Take home fifteen pounds of rock.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Most parks say take nothing. This one lets you keep rocks.",
+      "scene": {
+        "kind": "real",
+        "src": "1294-take-home-fifteen-pounds-of-rock-0.jpg",
+        "fit": "card",
+        "label": "The park's entrance sign",
+        "credit": "Photo: John Fowler, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Rockhound State Park opened in 1966, near Deming, New Mexico.",
+      "say": "Rockhound State Park opened in nineteen sixty six, near Deming, New Mexico.",
+      "scene": {
+        "kind": "real",
+        "src": "1294-take-home-fifteen-pounds-of-rock-1.jpg",
+        "fit": "card",
+        "label": "Rockhound State Park, a panorama",
+        "credit": "Photo: John Fowler, CC BY 2.0"
+      }
+    },
+    {
+      "text": "It says it was the first American park to allow rock collecting.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Each visitor may take up to fifteen pounds per visit.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "A gem, a stand-in"
+      }
+    },
+    {
+      "text": "That is about the weight of a bowling ball.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The park covers about 1,100 acres in the Little Florida Mountains.",
+      "say": "The park covers about eleven hundred acres in the Little Florida Mountains.",
+      "scene": {
+        "kind": "real",
+        "src": "1294-take-home-fifteen-pounds-of-rock-2.jpg",
+        "fit": "card",
+        "label": "The park, from Spring Canyon",
+        "credit": "Photo: John Fowler, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Visitors hunt for geodes and quartz crystals in the rocky hills.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "A thunderegg is a round rock with agate or crystals inside.",
+      "scene": {
+        "kind": "real",
+        "src": "1294-take-home-fifteen-pounds-of-rock-3.jpg",
+        "fit": "card",
+        "label": "A cut thunderegg, from Oregon",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Only small hand tools are allowed, and nothing may be sold.",
+      "scene": {
+        "kind": "real",
+        "src": "1294-take-home-fifteen-pounds-of-rock-4.jpg",
+        "fit": "card",
+        "label": "Spring Canyon, in the park",
+        "credit": "Photo: John Fowler, CC BY 2.0"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Take home fifteen pounds of rock. Most parks say take nothing. This one lets you keep rocks. Rockhound State Park opened in 1966, near Deming, New Mexico. It says it was the first American park to allow rock collecting. Each visitor may take up to fifteen pounds per visit. That is about the weight of a bowling ball. The park covers about 1,100 acres in the Little Florida Mountains. Visitors hunt for geodes and quartz crystals in the rocky hills. A thunderegg is a round rock with agate or crystals inside. Only small hand tools are allowed, and nothing may be sold. Photo: John Fowler, CC BY 2.0. Photo: James St. John, CC BY 2.0.",
+    "hashtags": [
+      "#rockhounding",
+      "#newmexico",
+      "#geodes",
+      "#jewelrystory",
+      "#nature"
+    ]
+  },
+  "sources": [
+    "https://geoinfo.nmt.edu/publications/periodicals/nmg/22/n3/nmg_v22_n3_p66.pdf",
+    "https://www.recreation.gov/camping/poi/16782",
+    "https://www.internationalparks.org/united-states/Rockhound",
+    "https://www.rvtravel.com/mexico-state-park-breaks-rules-1282/"
+  ],
+  "images": [
+    {
+      "src": "1294-take-home-fifteen-pounds-of-rock-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "John Fowler",
+      "page": "https://commons.wikimedia.org/wiki/File:Rockhound_(5551681456).jpg",
+      "credit": "Photo: John Fowler, CC BY 2.0"
+    },
+    {
+      "src": "1294-take-home-fifteen-pounds-of-rock-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "John Fowler",
+      "page": "https://commons.wikimedia.org/wiki/File:Rockhound_State_Park_panorama.jpg",
+      "credit": "Photo: John Fowler, CC BY 2.0"
+    },
+    {
+      "src": "1294-take-home-fifteen-pounds-of-rock-2.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "John Fowler",
+      "page": "https://commons.wikimedia.org/wiki/File:Rockhound_SP_from_Spring_Canyon_(5557037632).jpg",
+      "credit": "Photo: John Fowler, CC BY 2.0"
+    },
+    {
+      "src": "1294-take-home-fifteen-pounds-of-rock-3.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Thunder_Egg_Agate_(Priday_Blue_Bed,_John_Day_Formation,_Miocene;_near_Madras,_Oregon,_USA)_6.jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "1294-take-home-fifteen-pounds-of-rock-4.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "John Fowler",
+      "page": "https://commons.wikimedia.org/wiki/File:Spring_Canyon_Scenery_(5595023779).jpg",
+      "credit": "Photo: John Fowler, CC BY 2.0"
+    }
+  ]
+}

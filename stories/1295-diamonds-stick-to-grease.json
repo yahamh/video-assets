@@ -1,0 +1,201 @@
+{
+  "id": "1295-diamonds-stick-to-grease",
+  "number": 1295,
+  "title": "Diamonds stick to grease",
+  "style": "deco",
+  "topic": "grease table diamonds stick to grease hydrophobic kimberley late 1890s de beers fred kirsten accident george labram stepped table patent recovery small diamonds",
+  "music": "music-1295.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Diamonds stick to grease.",
+    "gold": [
+      "stick",
+      "grease."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Diamonds stick to grease.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Diamonds repel water, so they cling to grease.",
+      "scene": {
+        "kind": "real",
+        "src": "1295-diamonds-stick-to-grease-0.jpg",
+        "fit": "card",
+        "label": "Uncut diamonds from five mines",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Kimberley's miners put this to work in the late 1890s.",
+      "say": "Kimberley's miners put this to work in the late eighteen nineties.",
+      "scene": {
+        "kind": "real",
+        "src": "1295-diamonds-stick-to-grease-1.jpg",
+        "fit": "card",
+        "label": "Kimberley's mine and town",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A De Beers operator, Fred Kirsten, noticed it by accident.",
+      "scene": {
+        "kind": "real",
+        "src": "1295-diamonds-stick-to-grease-2.jpg",
+        "fit": "card",
+        "label": "A De Beers washing plant, 1900",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Engineer George Labram then built a table around the trick.",
+      "scene": {
+        "kind": "real",
+        "src": "1295-diamonds-stick-to-grease-3.jpg",
+        "fit": "card",
+        "label": "De Beers machinery, Kimberley",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Crushed rock and water ran down greased steps.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The rock washed away, and the diamonds stayed stuck.",
+      "scene": {
+        "kind": "real",
+        "src": "1295-diamonds-stick-to-grease-4.jpg",
+        "fit": "card",
+        "label": "Washing gear, Bultfontein mine, 1888",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "De Beers held the patent on the greased table.",
+      "scene": {
+        "kind": "real",
+        "src": "1295-diamonds-stick-to-grease-5.jpg",
+        "fit": "card",
+        "label": "Kimberley's mine, drawn in 1885",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Today a moving belt coated with grease does the same job.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Water washes the rock down, and the diamonds ride up.",
+      "scene": {
+        "kind": "real",
+        "src": "1295-diamonds-stick-to-grease-6.jpg",
+        "fit": "card",
+        "label": "Washing diamond clay",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Diamonds stick to grease. Diamonds repel water, so they cling to grease. Kimberley's miners put this to work in the late 1890s. A De Beers operator, Fred Kirsten, noticed it by accident. Engineer George Labram then built a table around the trick. Crushed rock and water ran down greased steps. The rock washed away, and the diamonds stayed stuck. De Beers held the patent on the greased table. Today a moving belt coated with grease does the same job. Water washes the rock down, and the diamonds ride up.",
+    "hashtags": [
+      "#diamonds",
+      "#kimberley",
+      "#debeers",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.saimm.co.za/Journal/v070n09p317.pdf",
+    "https://www.kimberley.org.za/today-in-kimberleys-history-09-february/",
+    "https://dsae.co.za/entry/grease-table/e02787",
+    "https://www.theheritageportal.co.za/node/3107"
+  ],
+  "images": [
+    {
+      "src": "1295-diamonds-stick-to-grease-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Frank and Frances Carpenter Collection",
+      "page": "https://commons.wikimedia.org/wiki/File:Uncut_diamonds_gathered_by_five_different_mines_in_two_days,_Kimberley,_South_Africa_LCCN92510043.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1295-diamonds-stick-to-grease-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Robert Harris",
+      "page": "https://commons.wikimedia.org/wiki/File:INGRAM1891_pg068_Kimberley_Mine_and_Town.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1295-diamonds-stick-to-grease-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Washing_plant_of_De_Beers_Consolidated_Mines,_Kimberley_1900.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1295-diamonds-stick-to-grease-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Rijksmuseum",
+      "page": "https://commons.wikimedia.org/wiki/File:Industriële_machine_van_De_Beers_bij_een_diamantmijn_te_Kimberley,_RP-F-F01156-BG.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1295-diamonds-stick-to-grease-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Robert Harris, active 1881-1888",
+      "page": "https://commons.wikimedia.org/wiki/File:Miners_and_washing_gear,_Bultfontein_diamond_mine,_Kimberley,_South_Africa_1888.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1295-diamonds-stick-to-grease-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:IY188_pg157_KIMBERLEY_DIAMOND_MINE,_GRIQUALAND_WEST,_SOUTH_AFRICA,_1885.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1295-diamonds-stick-to-grease-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Washing_diamond_clay.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

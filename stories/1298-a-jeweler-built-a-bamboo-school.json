@@ -1,0 +1,168 @@
+{
+  "id": "1298-a-jeweler-built-a-bamboo-school",
+  "number": 1298,
+  "title": "A jeweler built a bamboo school",
+  "style": "deco",
+  "topic": "john hardy jewelry bali canadian art graduate silver cynthia department stores bamboo workshop green school opened 2008 heart of school sixty meters sold company founded school",
+  "music": "music-1298.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A jeweler built a bamboo school.",
+    "gold": [
+      "jeweler",
+      "bamboo",
+      "school."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A jeweler built a bamboo school.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "John Hardy was a Canadian art graduate who moved to Bali.",
+      "scene": {
+        "kind": "real",
+        "src": "1298-a-jeweler-built-a-bamboo-school-0.jpg",
+        "fit": "card",
+        "label": "Rice terraces near Ubud, Bali",
+        "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0"
+      }
+    },
+    {
+      "text": "He arrived in the mid 1970s and began making silver jewelry.",
+      "say": "He arrived in the mid nineteen seventies and began making silver jewelry.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "With his wife Cynthia, he built a famous jewelry brand.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Top American department stores sold his Balinese-made silver.",
+      "say": "Top American department stores sold his Bah-lee-neez made silver.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "A jewel, a stand-in"
+      }
+    },
+    {
+      "text": "His workshop was built from bamboo and mud brick.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Then a film about climate change made him want to act.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "A gem, a stand-in"
+      }
+    },
+    {
+      "text": "The couple sold the company and started a school.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Green School opened in 2008, built mostly of bamboo.",
+      "say": "Green School opened in two thousand eight, built mostly of bamboo.",
+      "scene": {
+        "kind": "real",
+        "src": "1298-a-jeweler-built-a-bamboo-school-1.jpg",
+        "fit": "card",
+        "label": "The Ayung River, near Ubud",
+        "credit": "Photo: Fabio Achilli, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Its spiral Heart of School is about sixty meters long.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "A gem, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "A jeweler built a bamboo school. John Hardy was a Canadian art graduate who moved to Bali. He arrived in the mid 1970s and began making silver jewelry. With his wife Cynthia, he built a famous jewelry brand. Top American department stores sold his Balinese-made silver. His workshop was built from bamboo and mud brick. Then a film about climate change made him want to act. The couple sold the company and started a school. Green School opened in 2008, built mostly of bamboo. Its spiral Heart of School is about sixty meters long. Photo: Vyacheslav Argenberg, CC BY 4.0. Photo: Fabio Achilli, CC BY 2.0.",
+    "hashtags": [
+      "#johnhardy",
+      "#bali",
+      "#greenschool",
+      "#jewelrystory",
+      "#design"
+    ]
+  },
+  "sources": [
+    "https://time.com/archive/6675643/john-hardy-bali-guy",
+    "https://dumbofeather.com/conversations/john-hardy-founded-the-green-school",
+    "https://techcrunch.com/?p=185482",
+    "https://domusweb.it/en/architecture/2010/12/12/the-green-school.amp.html",
+    "https://www.ted.com/talks/john_hardy_my_green_school_dream"
+  ],
+  "images": [
+    {
+      "src": "1298-a-jeweler-built-a-bamboo-school-0.jpg",
+      "license": "CC BY 4.0",
+      "cls": "by",
+      "artist": "Vyacheslav Argenberg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rice_terraces,_Ubud,_Bali.jpg",
+      "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0"
+    },
+    {
+      "src": "1298-a-jeweler-built-a-bamboo-school-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Fabio Achilli",
+      "page": "https://commons.wikimedia.org/wiki/File:Rafting,_Ayung_Valley_River,_Ubud_(15194218561).jpg",
+      "credit": "Photo: Fabio Achilli, CC BY 2.0"
+    }
+  ]
+}

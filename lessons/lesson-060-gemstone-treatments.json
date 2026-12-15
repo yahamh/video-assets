@@ -1,0 +1,101 @@
+{
+  "id": "lesson-060-gemstone-treatments",
+  "series": "lesson",
+  "number": 60,
+  "title": "What gemstone treatments are",
+  "topic": "gemstone treatments heat treatment ruby sapphire heated above 1000 celsius rutile silk dissolves dotted silk no evidence of heat emerald oiled cedar oil fracture filling ultrasonic ftc jewelry guides 23.24 disclosure gia gem-a cibjo",
+  "music": "music-lesson-060.wav",
+  "hook": {
+    "text": "Most rubies and sapphires are heated.",
+    "gold": ["rubies", "heated"]
+  },
+  "end": { "line": "Renders made with", "handle": "HeyGema" },
+  "lines": [
+    {
+      "text": "Most rubies and sapphires are heated.",
+      "scene": {
+        "kind": "photo",
+        "src": "cad-render.webp",
+        "label": "A sapphire solitaire, here in a render",
+        "focus": { "x": 0.52, "y": 0.1, "k": 2.0 }
+      }
+    },
+    {
+      "text": "Furnaces often run above a thousand degrees Celsius.",
+      "scene": { "kind": "title", "text": "1,000°C+", "sub": "Furnace heat, often" }
+    },
+    {
+      "text": "Heat can dissolve rutile needles called silk, and improve color.",
+      "say": "Heat can dissolve roo-teel needles called silk, and improve color.",
+      "scene": {
+        "kind": "photo",
+        "src": "signet-render.webp",
+        "label": "Sapphires, here in a render",
+        "focus": { "x": 0.5, "y": 0.3, "k": 1.8 }
+      }
+    },
+    {
+      "text": "Leftover needles show as lines of tiny dots, a clue labs read.",
+      "scene": { "kind": "title", "text": "Silk, then dots", "sub": "Needles after heating" }
+    },
+    {
+      "text": "A report saying no evidence of heat means the lab found none.",
+      "scene": { "kind": "title", "text": "No evidence of heat", "sub": "What a lab found" }
+    },
+    {
+      "text": "Most emeralds are oiled to make their cracks less visible.",
+      "scene": { "kind": "title", "text": "Oiled emeralds", "sub": "Most are" }
+    },
+    {
+      "text": "Cedar oil is a classic because it bends light much like emerald.",
+      "scene": { "kind": "title", "text": "Cedar oil", "sub": "A classic filler" }
+    },
+    {
+      "text": "Hot dishwater and ultrasonic cleaners can damage oiled emeralds.",
+      "scene": { "kind": "title", "text": "Care", "sub": "Avoid heat and ultrasonic cleaners" }
+    },
+    {
+      "text": "The FTC lists three triggers for telling the buyer about a treatment.",
+      "say": "The F T C lists three triggers for telling the buyer about a treatment.",
+      "scene": {
+        "kind": "steps",
+        "label": "The FTC's three triggers",
+        "items": ["Not permanent", "Special care", "Big effect on value"],
+        "active": 0
+      }
+    },
+    {
+      "text": "So heating is accepted, as long as the buyer is told.",
+      "scene": {
+        "kind": "photo",
+        "src": "pendant-pear-render.webp",
+        "label": "A pear sapphire, here in a render",
+        "focus": { "x": 0.47, "y": 0.6, "k": 1.8 }
+      }
+    },
+    {
+      "text": "A render shows the stone's color before anything is set.",
+      "scene": {
+        "kind": "compare",
+        "before": "pendant-pear-input.webp",
+        "after": "pendant-pear-render.webp",
+        "beforeLabel": "3D file",
+        "afterLabel": "Render"
+      }
+    }
+  ],
+  "post": {
+    "youtube_title": "Jewelry render basics: heated rubies and oiled emeralds",
+    "caption": "Most rubies and sapphires are heated, often in furnaces above a thousand degrees Celsius. Heat can dissolve the tiny rutile needles called silk and improve the color, and what is left shows as lines of tiny dots that labs read. Most emeralds are oiled to make their cracks less visible, and the FTC's Jewelry Guides give three triggers for telling the buyer about a treatment: it is not permanent, it needs special care, or it greatly affects value. The renders in this video were made with HeyGema.",
+    "hashtags": ["#gemstones", "#rubies", "#sapphires", "#emeralds", "#jewelrymaking", "#jewelryrendering"]
+  },
+  "sources": [
+    "https://www.gia.edu/gem-treatment",
+    "https://www.gia.edu/ruby/buyers-guide",
+    "https://gem-a.com/gem-hub/common-corundum-treatments/",
+    "https://www.jckonline.com/magazine-article/traditionally-heat-treated-sapphires/",
+    "https://www.gia.edu/doc/summer-1999-identification-various-emerald-filling-substances.pdf",
+    "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23",
+    "https://CIBJO.ORG/wp-content/uploads/2023/08/CIBJO-Special-Report-2023-Coloured-Stone-Commission.pdf"
+  ]
+}

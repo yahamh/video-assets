@@ -1,0 +1,204 @@
+{
+  "id": "1297-only-kids-may-dig-this-garnet",
+  "number": 1297,
+  "title": "Only kids may dig this garnet",
+  "style": "jewelbox",
+  "topic": "garnet ledge wrangell alaska only children may dig adults need a child stikine river boat ninety million years abrasives 1912 company run by women 1962 reserved local children sell garnets cruise dock",
+  "music": "music-1297.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "ruby",
+    "cut": "cushion",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "Only kids may dig this garnet.",
+    "gold": [
+      "kids",
+      "dig",
+      "garnet."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Only kids may dig this garnet.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Only children may dig this garnet ledge in Alaska.",
+      "scene": {
+        "kind": "real",
+        "src": "1297-only-kids-may-dig-this-garnet-0.jpg",
+        "fit": "card",
+        "label": "A garnet in schist, Garnet Ledge",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Adults can go only if they bring a Wrangell child.",
+      "say": "Adults can go only if they bring a Rang-ul child.",
+      "scene": {
+        "kind": "real",
+        "src": "1297-only-kids-may-dig-this-garnet-1.jpg",
+        "fit": "card",
+        "label": "Wrangell's main street today",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The ledge sits across the water and needs a boat.",
+      "scene": {
+        "kind": "real",
+        "src": "1297-only-kids-may-dig-this-garnet-2.jpg",
+        "fit": "card",
+        "label": "Wrangell's harbor, an old photo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its dark red garnets formed about ninety million years ago.",
+      "scene": {
+        "kind": "real",
+        "src": "1297-only-kids-may-dig-this-garnet-3.jpg",
+        "fit": "card",
+        "label": "A garnet from the ledge",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Gold seekers probably knew of them by 1862.",
+      "say": "Gold seekers probably knew of them by eighteen sixty two.",
+      "scene": {
+        "kind": "real",
+        "src": "1297-only-kids-may-dig-this-garnet-4.jpg",
+        "fit": "card",
+        "label": "Wrangell around 1899",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 1912, a company run by women filed for patents.",
+      "say": "In nineteen twelve, a company run by women filed for patents.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The garnets went into abrasives, because cracks ruin them as gems.",
+      "scene": {
+        "kind": "real",
+        "src": "1297-only-kids-may-dig-this-garnet-5.jpg",
+        "fit": "card",
+        "label": "Garnet in schist, up close",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Since 1962, the ledge has been reserved for local children.",
+      "say": "Since nineteen sixty two, the ledge has been reserved for local children.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A gem, a stand-in"
+      }
+    },
+    {
+      "text": "Today those kids sell the garnets to cruise visitors at the dock.",
+      "scene": {
+        "kind": "real",
+        "src": "1297-only-kids-may-dig-this-garnet-6.jpg",
+        "fit": "card",
+        "label": "Wrangell and its harbor, old photo",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Only kids may dig this garnet. Only children may dig this garnet ledge in Alaska. Adults can go only if they bring a Wrangell child. The ledge sits across the water and needs a boat. Its dark red garnets formed about ninety million years ago. Gold seekers probably knew of them by 1862. In 1912, a company run by women filed for patents. The garnets went into abrasives, because cracks ruin them as gems. Since 1962, the ledge has been reserved for local children. Today those kids sell the garnets to cruise visitors at the dock. Photo: James St. John, CC BY 2.0.",
+    "hashtags": [
+      "#alaska",
+      "#garnet",
+      "#wrangell",
+      "#jewelrystory",
+      "#nature"
+    ]
+  },
+  "sources": [
+    "https://www.alaska.org/detail/garnet-ledge",
+    "https://www.travelwrangell.com/garnet-ledge",
+    "https://pubs.usgs.gov/bul/0963c/report.pdf",
+    "https://wrangellsentinel.com/story/2016/06/09/news/former-museum-curator-putting-out-garnet-ledge-history/4115.html",
+    "https://www.wrangellsentinel.com/story/2025/05/14/news/church-turns-over-ownership-of-garnet-ledge-to-wrangell-tribe/14547.html"
+  ],
+  "images": [
+    {
+      "src": "1297-only-kids-may-dig-this-garnet-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Garnet_schist_(Late_Cretaceous,_89-90_Ma;_Garnet_Ledge,_about_12_km_north_of_Wrangell,_southeastern_Alaska,_USA)_10_(49072454968).jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "1297-only-kids-may-dig-this-garnet-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "James Crippen",
+      "page": "https://commons.wikimedia.org/wiki/File:Wrangell_downtown.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1297-only-kids-may-dig-this-garnet-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author or not provided",
+      "page": "https://commons.wikimedia.org/wiki/File:Wrangell,_Alaska._View_of_Wrangell_and_Harbor_-_NARA_-_298730.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1297-only-kids-may-dig-this-garnet-3.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Almandine_garnet_(Late_Cretaceous;_Garnet_Ledge,_Alaska,_USA)_(31914805843).jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "1297-only-kids-may-dig-this-garnet-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Arthur Clarence Pillsbury",
+      "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Wrangell,_Alaska,_ca._1899_-_DPLA_-_3094c9b9ef125bfe408e02c48a3e04ee.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1297-only-kids-may-dig-this-garnet-5.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Garnet_schist_(Late_Cretaceous,_89-90_Ma;_Garnet_Ledge,_about_12_km_north_of_Wrangell,_southeastern_Alaska,_USA)_4_(49073194342).jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "1297-only-kids-may-dig-this-garnet-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author or not provided",
+      "page": "https://commons.wikimedia.org/wiki/File:Wrangell_Narrows,_Alaska._View_of_Wrangell_and_Harbor_-_NARA_-_298729.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": "1301-her-hair-comb-was-a-meter-wide",
+  "number": 1301,
+  "title": "Her hair comb was a meter wide",
+  "style": "deco",
+  "topic": "peineton giant hair comb buenos aires 1830s peinetones tortoiseshell manuel mateo masculino cesar hipolito bacle 1834 cartoons extravagancias wall comb poking face theater",
+  "music": "music-1301.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "morganite",
+    "cut": "pear",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "Her hair comb was a meter wide.",
+    "gold": [
+      "hair",
+      "comb",
+      "meter",
+      "wide."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Her hair comb was a meter wide.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In the 1830s, fashionable women in Buenos Aires wore giant combs.",
+      "say": "In the eighteen thirties, fashionable women in Buenos Aires wore giant combs.",
+      "scene": {
+        "kind": "real",
+        "src": "1301-her-hair-comb-was-a-meter-wide-0.jpg",
+        "fit": "card",
+        "label": "Buenos Aires, in an old painting",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They were called peinetones, giant cousins of Spain's peineta.",
+      "say": "They were called pay-nay-toh-nays, giant cousins of Spain's pay-nay-tah.",
+      "scene": {
+        "kind": "real",
+        "src": "1301-her-hair-comb-was-a-meter-wide-1.jpg",
+        "fit": "card",
+        "label": "A tortoiseshell peinetón",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Makers carved them from tortoiseshell, with pierced openwork patterns.",
+      "scene": {
+        "kind": "real",
+        "src": "1301-her-hair-comb-was-a-meter-wide-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.1,
+          "k": 2.0
+        },
+        "label": "The carved openwork, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A Spanish comb maker, Manuel Mateo Masculino, helped spread the craze.",
+      "say": "A Spanish comb maker, Manuel Mateo Mas-koo-lee-no, helped spread the craze.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "Jewelry, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "In 1834, artist Bacle printed cartoons about the combs.",
+      "say": "In eighteen thirty four, artist Bah-clay printed cartoons about the combs.",
+      "scene": {
+        "kind": "real",
+        "src": "1301-her-hair-comb-was-a-meter-wide-3.jpg",
+        "fit": "card",
+        "label": "The artist Bacle",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "One shows a man knocking down a wall to free a woman.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Another shows a comb poking passersby in the face.",
+      "scene": {
+        "kind": "real",
+        "src": "1301-her-hair-comb-was-a-meter-wide-4.jpg",
+        "fit": "card",
+        "label": "Bacle's Peinetones en la calle, 1834",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A third shows theatergoers whose view the combs blocked.",
+      "scene": {
+        "kind": "real",
+        "src": "1301-her-hair-comb-was-a-meter-wide-5.jpg",
+        "fit": "card",
+        "label": "Bacle's Peinetones en el teatro, 1834",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "By the late 1830s, the giant comb had faded.",
+      "say": "By the late eighteen thirties, the giant comb had faded.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "A jewel, a stand-in"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Her hair comb was a meter wide. In the 1830s, fashionable women in Buenos Aires wore giant combs. They were called peinetones, giant cousins of Spain's peineta. Makers carved them from tortoiseshell, with pierced openwork patterns. A Spanish comb maker, Manuel Mateo Masculino, helped spread the craze. In 1834, artist Bacle printed cartoons about the combs. One shows a man knocking down a wall to free a woman. Another shows a comb poking passersby in the face. A third shows theatergoers whose view the combs blocked. By the late 1830s, the giant comb had faded.",
+    "hashtags": [
+      "#buenosaires",
+      "#haircomb",
+      "#fashionhistory",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://cabildo.montevideo.gub.uy/sites/cabildo.montevideo.gub.uy/files/articulos/descargas/peinetones_abanicos_sombreros_y_guantes.docx_.pdf",
+    "https://en.wikipedia.org/wiki/Peinet%C3%B3n",
+    "https://www.thehistoryblog.com/?p=30640",
+    "https://wellcomecollection.org/works/ap549trw",
+    "https://wellcomecollection.org/works/u7x6dbwt"
+  ],
+  "images": [
+    {
+      "src": "1301-her-hair-comb-was-a-meter-wide-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Richard Adams",
+      "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Buenos_Aires_-_Richard_Adams.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1301-her-hair-comb-was-a-meter-wide-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Peinetón_de_carey_-_Anónimo.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1301-her-hair-comb-was-a-meter-wide-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Peinetón_de_carey_-_Anónimo.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1301-her-hair-comb-was-a-meter-wide-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:César_Hipólito_Bacle.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1301-her-hair-comb-was-a-meter-wide-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "César Hipólito Bacle",
+      "page": "https://commons.wikimedia.org/wiki/File:Peinetones_en_la_calle.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1301-her-hair-comb-was-a-meter-wide-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "César Hipólito Bacle",
+      "page": "https://commons.wikimedia.org/wiki/File:Peinetones_en_el_teatro.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

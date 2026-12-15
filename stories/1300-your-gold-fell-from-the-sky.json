@@ -1,0 +1,178 @@
+{
+  "id": "1300-your-gold-fell-from-the-sky",
+  "number": 1300,
+  "title": "Your gold fell from the sky",
+  "style": "jewelbox",
+  "topic": "gold from asteroids earth core iron sank university of bristol 2011 willbold elliott greenland rocks tungsten late meteorite bombardment may have arrived on asteroids",
+  "music": "music-1300.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "topaz",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Your gold fell from the sky.",
+    "gold": [
+      "gold",
+      "fell",
+      "sky."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Your gold fell from the sky.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Gold should have sunk into Earth's core.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "Jewelry, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "When Earth formed, molten iron sank to the center.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Iron-loving metals like gold went down with it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A gem, a stand-in",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Yet gold still sits in rock where we can dig it.",
+      "scene": {
+        "kind": "real",
+        "src": "1300-your-gold-fell-from-the-sky-0.jpg",
+        "fit": "card",
+        "label": "A gold nugget, in an old drawing",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In 2011, University of Bristol scientists tested very old rocks.",
+      "say": "In twenty eleven, University of Bristol scientists tested very old rocks.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "They came from Greenland and are nearly four billion years old.",
+      "scene": {
+        "kind": "real",
+        "src": "1300-your-gold-fell-from-the-sky-1.jpg",
+        "fit": "card",
+        "label": "Greenland, on an old map",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Their tungsten differs from younger rocks, as if asteroids added more later.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "So the gold we dig may have arrived on asteroids.",
+      "scene": {
+        "kind": "real",
+        "src": "1300-your-gold-fell-from-the-sky-2.jpg",
+        "fit": "card",
+        "label": "Colliding asteroids, an artist's idea",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The gold in your ring may have fallen from the sky.",
+      "scene": {
+        "kind": "real",
+        "src": "1300-your-gold-fell-from-the-sky-3.jpg",
+        "fit": "card",
+        "label": "NASA's DART probe and an asteroid",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Your gold fell from the sky. Gold should have sunk into Earth's core. When Earth formed, molten iron sank to the center. Iron-loving metals like gold went down with it. Yet gold still sits in rock where we can dig it. In 2011, University of Bristol scientists tested very old rocks. They came from Greenland and are nearly four billion years old. Their tungsten differs from younger rocks, as if asteroids added more later. So the gold we dig may have arrived on asteroids. The gold in your ring may have fallen from the sky.",
+    "hashtags": [
+      "#gold",
+      "#asteroids",
+      "#geology",
+      "#jewelrystory",
+      "#science"
+    ]
+  },
+  "sources": [
+    "https://www.bristol.ac.uk/news/2011/7885.html",
+    "https://www.nationalgeographic.com/science/article/110907-gold-metals-earth-meteors-oldest-rocks-nature-science"
+  ],
+  "images": [
+    {
+      "src": "1300-your-gold-fell-from-the-sky-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Samuel Sidney",
+      "page": "https://commons.wikimedia.org/wiki/File:A_nugget_of_gold.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1300-your-gold-fell-from-the-sky-1.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:The_American_Museum_journal_(c1900-(1918))_(17974342200).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1300-your-gold-fell-from-the-sky-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA/JPL-Caltech",
+      "page": "https://commons.wikimedia.org/wiki/File:Planetesimal_Collison_Around_Star_HD_166191_(Illustration).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1300-your-gold-fell-from-the-sky-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "NASA/Johns Hopkins APL",
+      "page": "https://commons.wikimedia.org/wiki/File:DART_poster_vertical.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
