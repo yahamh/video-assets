@@ -1,48 +1,210 @@
 {
  "queries": [
   {
-   "key": "r168-constantine",
+   "key": "r169-galileo",
    "commons": [
-    "Roman gold necklace coin pendant",
-    "Constantine I gold medallion",
-    "Roman openwork gold jewelry",
-    "Roman gold jewellery late antique",
-    "late Roman gold pendant",
-    "Constantine the Great statue Capitoline",
-    "Sirmium"
+    "Galileo Galilei portrait",
+    "Archimedes bath Eureka engraving",
+    "Archimedes crown Hiero goldsmith",
+    "hydrostatic balance",
+    "Galileo Galilei engraving",
+    "Archimedes painting",
+    "balance scale goldsmith illustration"
    ],
    "met": [
-    "Roman gold necklace",
-    "gold medallion Roman",
-    "Constantine"
+    "gold wreath",
+    "Archimedes",
+    "balance scale"
+   ],
+   "files": [
+    "File:Justus Sustermans - Portrait of Galileo Galilei, 1636.jpg",
+    "File:Domenico-Fetti Archimedes 1620.jpg",
+    "File:Archimede bain.jpg",
+    "File:Archimedes bath.jpg"
    ],
    "max": 18
   },
   {
-   "key": "r168-theophilus",
+   "key": "r169-jewelcave",
    "commons": [
-    "Theophilus Presbyter",
-    "Roger of Helmarshausen",
-    "Helmarshausen portable altar Paderborn",
-    "medieval goldsmith at work miniature",
-    "goldsmith workshop medieval illumination",
-    "Saint Eligius goldsmith",
-    "medieval goldsmith tools"
+    "Jewel Cave National Monument",
+    "Jewel Cave calcite crystals",
+    "Jewel Cave spar crystals",
+    "Theodore Roosevelt portrait 1904",
+    "Jewel Cave South Dakota",
+    "Black Hills South Dakota landscape",
+    "calcite nailhead spar crystals cave",
+    "hydromagnesite Jewel Cave"
+   ],
+   "files": [
+    "File:NPS jewel-cave-map.jpg",
+    "File:Jewel Cave 1.jpg"
+   ],
+   "max": 18
+  },
+  {
+   "key": "r169-icecore",
+   "commons": [
+    "Roman denarius silver coin",
+    "Roman silver denarius Augustus",
+    "ice core segment",
+    "National Ice Core Laboratory",
+    "Greenland ice core",
+    "Roman lead ingot",
+    "Rio Tinto mines Spain",
+    "Roman silver mine"
+   ],
+   "met": [
+    "Roman silver denarius",
+    "denarius Augustus"
+   ],
+   "files": [
+    "File:Roman - Coin with Denarius with Roma - Walters 59763.jpg",
+    "File:An ice core segment.jpg",
+    "File:Roman lead ingot (FindID 792503).jpg",
+    "File:Roman Coin, Silver Denarius (FindID 804163).jpg"
+   ],
+   "max": 18
+  },
+  {
+   "key": "r169-karnak",
+   "commons": [
+    "Karnak temple 19th century photograph",
+    "Karnak temple complex",
+    "Karnak Temple Egypt",
+    "Karnak Amun statuette",
+    "Walters gold pendant Mut",
+    "Late Period gold amulet",
+    "wedjat eye amulet gold"
+   ],
+   "met": [
+    "wedjat eye amulet",
+    "gold wedjat amulet",
+    "gold amulet Late Period",
+    "Karnak",
+    "Amun statuette gold",
+    "gold pendant Mut"
+   ],
+   "files": [
+    "File:Statuette of Amun MET DT553.jpg"
+   ],
+   "max": 18
+  },
+  {
+   "key": "r169-pihl",
+   "commons": [
+    "Alma Pihl",
+    "Mosaic Faberge egg",
+    "Winter Egg Faberge",
+    "Faberge Nobel Ice egg",
+    "Faberge egg Royal Collection Mosaic",
+    "ice crystals window frost",
+    "Eisblumen",
+    "Emanuel Nobel",
+    "Kuusankoski"
+   ],
+   "files": [
+    "File:Faberge-Winter-Ei (cropped).jpg",
+    "File:Nobel Ice (Faberge egg).jpg",
+    "File:Emanuel Nobel.jpg"
+   ],
+   "max": 18
+  },
+  {
+   "key": "r169-belitung",
+   "commons": [
+    "Belitung shipwreck",
+    "Belitung shipwreck gold cup",
+    "Tang dynasty gold cup",
+    "Tang shipwreck Changsha bowls",
+    "Belitung wreck ArtScience Museum",
+    "Tang dynasty Yangzhou",
+    "Tang dynasty Central Asian musicians"
+   ],
+   "met": [
+    "Tang gold stem cup",
+    "Tang dynasty gold cup",
+    "Tang dynasty dancer"
+   ],
+   "files": [
+    "File:Octagonal footed gold cup from the Belitung shipwreck, ArtScience Museum, Singapore - 20110618-01.jpg",
+    "File:Chinese gold bowl 830s IMG 9322.jpg"
+   ],
+   "max": 18
+  },
+  {
+   "key": "r169-alexandra",
+   "commons": [
+    "Queen Alexandra of Denmark 1902",
+    "Alexandra pearl choker",
+    "Queen Alexandra 1908",
+    "Alexandra Princess of Wales pearl choker",
+    "Edwardian pearl choker dog collar",
+    "Alexandra of Denmark Bassano portrait",
+    "Edwardian dog collar necklace"
+   ],
+   "met": [
+    "pearl choker",
+    "multi-strand pearl necklace",
+    "dog collar necklace"
+   ],
+   "files": [
+    "File:Queen Alexandra in 1902.jpg",
+    "File:Queen Alexandra 1908 (cropped).jpg"
    ],
    "max": 16
   },
   {
-   "key": "r168-mistletoe",
+   "key": "r169-wollaston",
    "commons": [
-    "Druids mistletoe painting",
-    "mistletoe Christmas kiss",
-    "mistletoe Viscum album berries",
-    "druid sickle engraving",
-    "Panoramix",
-    "Druid cutting mistletoe engraving 19th century",
-    "kissing under the mistletoe illustration"
+    "William Hyde Wollaston",
+    "Wollaston portrait",
+    "platinum crucible",
+    "platinum ingot",
+    "platinum wire",
+    "native platinum nugget",
+    "Smithson Tennant"
    ],
-   "max": 16
+   "met": [
+    "platinum"
+   ],
+   "files": [
+    "File:Wollaston William Hyde Jackson color.jpg",
+    "File:William Hyde Wollaston.jpg"
+   ],
+   "max": 14
+  },
+  {
+   "key": "r169-trundholm",
+   "commons": [
+    "Trundholm sun chariot",
+    "Solvognen",
+    "Trundholm Sun Chariot back",
+    "Nordic Bronze Age sun disc",
+    "National Museum of Denmark sun chariot"
+   ],
+   "files": [
+    "File:Solvognen-00100.jpg",
+    "File:Solvogn bagside.jpg",
+    "File:Trundholm Sun Chariot.jpg"
+   ],
+   "max": 12
+  },
+  {
+   "key": "r169-hogarth",
+   "commons": [
+    "Hogarth trade card Ellis Gamble",
+    "Hogarth shop card",
+    "William Hogarth engraving",
+    "Hogarth Trade-card 1720",
+    "goldsmith trade card 18th century",
+    "Ellis Gamble",
+    "Golden Angel Cranbourn Alley"
+   ],
+   "files": [
+    "File:Hogarth's Trade-card 1720.png"
+   ],
+   "max": 14
   }
  ]
 }
