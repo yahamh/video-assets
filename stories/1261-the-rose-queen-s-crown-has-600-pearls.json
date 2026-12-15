@@ -1,0 +1,212 @@
+{
+  "id": "1261-the-rose-queen-s-crown-has-600-pearls",
+  "number": 1261,
+  "title": "The Rose Queen's crown has 600 pearls",
+  "style": "jewelbox",
+  "topic": "rose queen crown tournament of roses pasadena rose parade mikimoto akoya pearls south sea pearls diamonds gold princesses tiaras new year",
+  "music": "music-1261.wav",
+  "piece": {
+    "piece": "strand",
+    "tone": "white",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "The Rose Queen's crown has 600 pearls.",
+    "gold": [
+      "Rose",
+      "Queen's",
+      "600",
+      "pearls."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The Rose Queen's crown has 600 pearls.",
+      "say": "The Rose Queen's crown has six hundred pearls.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Every New Year's morning, Pasadena, California, crowns a Rose Queen.",
+      "scene": {
+        "kind": "real",
+        "src": "1261-the-rose-queen-s-crown-has-600-pearls-0.jpg",
+        "fit": "card",
+        "label": "An early Pasadena parade float",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "She rides the Rose Parade wearing a crown made by Mikimoto.",
+      "scene": {
+        "kind": "real",
+        "src": "1261-the-rose-queen-s-crown-has-600-pearls-1.jpg",
+        "fit": "card",
+        "label": "A Rose Queen and princesses",
+        "credit": "Photo: Prayitno from Los Angeles, USA, CC BY 2.0"
+      }
+    },
+    {
+      "text": "Mikimoto has made it since 2005.",
+      "say": "Mikimoto has made it since two thousand five.",
+      "scene": {
+        "kind": "real",
+        "src": "1261-the-rose-queen-s-crown-has-600-pearls-2.jpg",
+        "fit": "card",
+        "label": "A Mikimoto advertisement, 1954",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It carries about 600 small Japanese akoya pearls.",
+      "say": "It carries about six hundred small Japanese akoya pearls.",
+      "scene": {
+        "kind": "real",
+        "src": "1261-the-rose-queen-s-crown-has-600-pearls-3.jpg",
+        "fit": "card",
+        "label": "Akoya pearls, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Ten larger South Sea pearls join the akoyas.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "stones": 9
+      }
+    },
+    {
+      "text": "So do about six carats of diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "All of it is set in gold.",
+      "scene": {
+        "kind": "real",
+        "src": "1261-the-rose-queen-s-crown-has-600-pearls-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.133,
+          "y": 0.5,
+          "k": 2.2
+        },
+        "label": "The pearls, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Her six princesses wear Mikimoto pearl tiaras too.",
+      "scene": {
+        "kind": "real",
+        "src": "1261-the-rose-queen-s-crown-has-600-pearls-5.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.586,
+          "y": 0.123,
+          "k": 2.4
+        },
+        "label": "The tiaras, closer",
+        "credit": "Photo: Prayitno from Los Angeles, USA, CC BY 2.0"
+      }
+    },
+    {
+      "text": "A parade float of flowers rides under a crown of pearls.",
+      "scene": {
+        "kind": "real",
+        "src": "1261-the-rose-queen-s-crown-has-600-pearls-6.jpg",
+        "fit": "card",
+        "label": "A flower-covered car, 1903",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The Rose Queen's crown has 600 pearls. Every New Year's morning, Pasadena, California, crowns a Rose Queen. She rides the Rose Parade wearing a crown made by Mikimoto. Mikimoto has made it since 2005. It carries about 600 small Japanese akoya pearls. Ten larger South Sea pearls join the akoyas. So do about six carats of diamonds. All of it is set in gold. Her six princesses wear Mikimoto pearl tiaras too. A parade float of flowers rides under a crown of pearls. Photo: Prayitno from Los Angeles, USA, CC BY 2.0.",
+    "hashtags": [
+      "#rosequeen",
+      "#roseparade",
+      "#pearls",
+      "#jewelrystory",
+      "#crown"
+    ]
+  },
+  "sources": [
+    "https://pasadenanow.com/main/?p=570166",
+    "https://jckonline.com/?p=36891",
+    "https://www.pasadenanow.com/main/?p=534644"
+  ],
+  "images": [
+    {
+      "src": "1261-the-rose-queen-s-crown-has-600-pearls-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Horse-drawn_float_covered_with_pampas_grass_in_the_Pasadena_Tournament_of_Roses_parade,_ca.1903_(CHS-1453).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1261-the-rose-queen-s-crown-has-600-pearls-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Prayitno from Los Angeles, USA",
+      "page": "https://commons.wikimedia.org/wiki/File:99th_Rose_Queen_-_VICTORIA_CASTELLANOS_(31723847060).jpg",
+      "credit": "Photo: Prayitno from Los Angeles, USA, CC BY 2.0"
+    },
+    {
+      "src": "1261-the-rose-queen-s-crown-has-600-pearls-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "伊藤憲治",
+      "page": "https://commons.wikimedia.org/wiki/File:Mikimoto_Pearl_Store_advertisement,_1954.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1261-the-rose-queen-s-crown-has-600-pearls-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Effisk at English Wikipedia",
+      "page": "https://commons.wikimedia.org/wiki/File:Strand-of-akoya-pearls.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1261-the-rose-queen-s-crown-has-600-pearls-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Effisk at English Wikipedia",
+      "page": "https://commons.wikimedia.org/wiki/File:Strand-of-akoya-pearls.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1261-the-rose-queen-s-crown-has-600-pearls-5.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Prayitno from Los Angeles, USA",
+      "page": "https://commons.wikimedia.org/wiki/File:99th_Rose_Queen_-_VICTORIA_CASTELLANOS_(31723847060).jpg",
+      "credit": "Photo: Prayitno from Los Angeles, USA, CC BY 2.0"
+    },
+    {
+      "src": "1261-the-rose-queen-s-crown-has-600-pearls-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Group_of_men_seated_in_a_decorated_automobile_for_the_Pasadena_Tournament_of_Roses_parade,_ca.1903_(CHS-1780).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "id": "1263-a-monk-wrote-the-goldsmith-s-handbook",
+  "number": 1263,
+  "title": "A monk wrote the goldsmith's handbook",
+  "style": "gouache",
+  "topic": "theophilus presbyter on divers arts de diversis artibus medieval craft manual painting glass metalwork goldsmith roger of helmarshausen benedictine early twelfth century",
+  "music": "music-1263.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "morganite",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "A monk wrote the goldsmith's handbook.",
+    "gold": [
+      "monk",
+      "goldsmith's",
+      "handbook."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A monk wrote the goldsmith's handbook.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "About nine centuries ago, a monk wrote a craft manual.",
+      "scene": {
+        "kind": "real",
+        "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-0.jpg",
+        "fit": "card",
+        "label": "On Divers Arts, a 1847 edition",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "We know him only as Theophilus, probably a pen name.",
+      "scene": {
+        "kind": "real",
+        "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-1.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.071,
+          "y": 0.0,
+          "k": 2.4
+        },
+        "label": "Theophilus the monk, in Latin",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His book is called On Divers Arts.",
+      "scene": {
+        "kind": "real",
+        "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.929,
+          "y": 0.0,
+          "k": 2.4
+        },
+        "label": "The English title, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It covers painting first, then glass, then metalwork.",
+      "scene": {
+        "kind": "real",
+        "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-3.jpg",
+        "fit": "card",
+        "label": "A goldsmith's shop, 1449",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The goldsmith section is one of its longest parts.",
+      "scene": {
+        "kind": "real",
+        "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-4.jpg",
+        "fit": "card",
+        "label": "The shop's shelf, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Some scholars think the author was a metalworker named Roger.",
+      "scene": {
+        "kind": "real",
+        "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-5.jpg",
+        "fit": "card",
+        "label": "A portable altar, attributed to Roger",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Roger was a Benedictine monk in Germany.",
+      "scene": {
+        "kind": "real",
+        "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-6.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5,
+          "k": 2.0
+        },
+        "label": "The gilded sides, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That link is probable, but nobody can prove it.",
+      "scene": {
+        "kind": "real",
+        "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-7.jpg",
+        "fit": "card",
+        "label": "The same altar, another view",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A working goldsmith's handbook from the early 1100s still survives.",
+      "say": "A working goldsmith's handbook from the early eleven hundreds still survives.",
+      "scene": {
+        "kind": "real",
+        "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-8.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.843,
+          "k": 2.4
+        },
+        "label": "The goldsmith's scale, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A monk wrote the goldsmith's handbook. About nine centuries ago, a monk wrote a craft manual. We know him only as Theophilus, probably a pen name. His book is called On Divers Arts. It covers painting first, then glass, then metalwork. The goldsmith section is one of its longest parts. Some scholars think the author was a metalworker named Roger. Roger was a Benedictine monk in Germany. That link is probable, but nobody can prove it. A working goldsmith's handbook from the early 1100s still survives.",
+    "hashtags": [
+      "#theophilus",
+      "#goldsmith",
+      "#medieval",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://sourcebooks.web.fordham.edu/halsall/source/theophilus.asp",
+    "https://historyofinformation.com/detail.php?entryid=1760",
+    "https://en.wikipedia.org/wiki/Theophilus_Presbyter"
+  ],
+  "images": [
+    {
+      "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Theophilus, Presbyter, active 12th century.",
+      "page": "https://commons.wikimedia.org/wiki/File:Incipit_liber_primus_Theophili_monachi,_de_diversis_artibus_The_beginning_of_the_first_book_of_Theophilus_the_monk,_upon_various_arts._LCCN2006681053.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Theophilus, Presbyter, active 12th century.",
+      "page": "https://commons.wikimedia.org/wiki/File:Incipit_liber_primus_Theophili_monachi,_de_diversis_artibus_The_beginning_of_the_first_book_of_Theophilus_the_monk,_upon_various_arts._LCCN2006681053.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Theophilus, Presbyter, active 12th century.",
+      "page": "https://commons.wikimedia.org/wiki/File:Incipit_liber_primus_Theophili_monachi,_de_diversis_artibus_The_beginning_of_the_first_book_of_Theophilus_the_monk,_upon_various_arts._LCCN2006681053.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Petrus Christus",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Goldsmith_in_his_Shop_MET_DT711.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Petrus Christus",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Goldsmith_in_his_Shop_MET_DT7265.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Roger of Helmarshausen",
+      "page": "https://commons.wikimedia.org/wiki/File:Tragaltar_aus_dem_Benediktinerkloster_Abdinghof-DSC2400.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Roger of Helmarshausen",
+      "page": "https://commons.wikimedia.org/wiki/File:Tragaltar_aus_dem_Benediktinerkloster_Abdinghof-DSC2400.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-7.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Roger of Helmarshausen",
+      "page": "https://commons.wikimedia.org/wiki/File:Tragaltar_aus_dem_Benediktinerkloster_Abdinghof-DSC2401.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1263-a-monk-wrote-the-goldsmith-s-handbook-8.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Petrus Christus",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Goldsmith_in_his_Shop_MET_DT711.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

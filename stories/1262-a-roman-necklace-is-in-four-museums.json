@@ -1,0 +1,197 @@
+{
+  "id": "1262-a-roman-necklace-is-in-four-museums",
+  "number": 1262,
+  "title": "A Roman necklace is in four museums",
+  "style": "deco",
+  "topic": "constantine gold coin necklace roman opus interrasile openwork sirmium sons consuls pendant set four surviving cleveland museum of art 1994.98 british museum dumbarton oaks louvre early fourth century",
+  "music": "music-1262.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "citrine",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A Roman necklace is in four museums.",
+    "gold": [
+      "Roman",
+      "necklace",
+      "four",
+      "museums."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A Roman necklace is in four museums.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A Roman goldsmith framed a gold coin of Constantine.",
+      "scene": {
+        "kind": "real",
+        "src": "1262-a-roman-necklace-is-in-four-museums-0.jpg",
+        "fit": "card",
+        "label": "Roman coin necklace, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The coin was struck at Sirmium, in today's Serbia.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A gem, a stand-in"
+      }
+    },
+    {
+      "text": "Its back shows his two sons in consul's robes.",
+      "scene": {
+        "kind": "real",
+        "src": "1262-a-roman-necklace-is-in-four-museums-1.jpg",
+        "fit": "card",
+        "label": "An imperial medallion, Walters",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Around it, the goldsmith pierced hundreds of tiny holes.",
+      "scene": {
+        "kind": "real",
+        "src": "1262-a-roman-necklace-is-in-four-museums-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.256,
+          "y": 0.013,
+          "k": 2.6
+        },
+        "label": "The goldwork, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That lacework has a Latin name, opus interrasile.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "Jewelry, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Four known pendants from the same set survive today.",
+      "scene": {
+        "kind": "real",
+        "src": "1262-a-roman-necklace-is-in-four-museums-3.jpg",
+        "fit": "card",
+        "label": "A Roman coin necklace, Walters",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Two are in Europe and two are in America.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "A jewel, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "They were made in the early fourth century.",
+      "scene": {
+        "kind": "real",
+        "src": "1262-a-roman-necklace-is-in-four-museums-4.jpg",
+        "fit": "card",
+        "label": "Late Roman gold, Altes Museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Such a pendant was probably worn by a high court official.",
+      "scene": {
+        "kind": "real",
+        "src": "1262-a-roman-necklace-is-in-four-museums-5.jpg",
+        "fit": "card",
+        "label": "A Roman gold pendant, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A Roman necklace is in four museums. A Roman goldsmith framed a gold coin of Constantine. The coin was struck at Sirmium, in today's Serbia. Its back shows his two sons in consul's robes. Around it, the goldsmith pierced hundreds of tiny holes. That lacework has a Latin name, opus interrasile. Four known pendants from the same set survive today. Two are in Europe and two are in America. They were made in the early fourth century. Such a pendant was probably worn by a high court official.",
+    "hashtags": [
+      "#romanjewelry",
+      "#constantine",
+      "#goldsmith",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://clevelandart.org/art/1994.98",
+    "https://www.britishmuseum.org/collection/object/H_1984-0501-1",
+    "https://museum.doaks.org/OBJ27049.htm",
+    "https://chre.ashmus.ox.ac.uk/object/1545"
+  ],
+  "images": [
+    {
+      "src": "1262-a-roman-necklace-is-in-four-museums-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Gold_necklace_with_coin_pendants_MET_DP107043.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1262-a-roman-necklace-is-in-four-museums-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Byzantine Empire ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Byzantine_-_Belt_Section_with_Medallions_of_Constantius_II_and_Faustina_-_Walters_57527_-_Side_A_HD.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1262-a-roman-necklace-is-in-four-museums-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Byzantine Empire ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Byzantine_-_Belt_Section_with_Medallions_of_Constantius_II_and_Faustina_-_Walters_57527_-_Side_A_HD.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1262-a-roman-necklace-is-in-four-museums-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Category:Roman Empire ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Roman_-_Necklace_with_Pendant_Coins_-_Walters_571600.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1262-a-roman-necklace-is-in-four-museums-4.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Gary Todd from Xinzheng, China",
+      "page": "https://commons.wikimedia.org/wiki/File:Late_Antique_Gold_Jewelry_from_Asyut_(Egypt)_and_Tartus_(Syria),_3rd-6th_Century_AD_(28442435560).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1262-a-roman-necklace-is-in-four-museums-5.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Gary Todd from Xinzheng, China",
+      "page": "https://commons.wikimedia.org/wiki/File:Late_Antique_Gold_Jewelry_from_Asyut_(Egypt)_and_Tartus_(Syria),_3rd-6th_Century_AD_(28108946054).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

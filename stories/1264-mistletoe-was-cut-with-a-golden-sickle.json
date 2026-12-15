@@ -1,0 +1,217 @@
+{
+  "id": "1264-mistletoe-was-cut-with-a-golden-sickle",
+  "number": 1264,
+  "title": "Mistletoe was cut with a golden sickle",
+  "style": "jewelbox",
+  "topic": "mistletoe golden sickle pliny the elder natural history druids gaul white robe oak ritual painters",
+  "music": "music-1264.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "peridot",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Mistletoe was cut with a golden sickle.",
+    "gold": [
+      "Mistletoe",
+      "golden",
+      "sickle."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Mistletoe was cut with a golden sickle.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "So wrote Pliny the Elder, a Roman author of the first century.",
+      "scene": {
+        "kind": "real",
+        "src": "1264-mistletoe-was-cut-with-a-golden-sickle-0.jpg",
+        "fit": "card",
+        "label": "Druids and mistletoe, Motte, 1900",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He described the Druids, priests of ancient Gaul.",
+      "scene": {
+        "kind": "real",
+        "src": "1264-mistletoe-was-cut-with-a-golden-sickle-1.jpg",
+        "fit": "card",
+        "label": "Druids cutting mistletoe, Ibbetson",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They gathered mistletoe with solemn rites, he says.",
+      "scene": {
+        "kind": "real",
+        "src": "1264-mistletoe-was-cut-with-a-golden-sickle-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.157,
+          "y": 0.0,
+          "k": 2.4
+        },
+        "label": "The rite, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A priest in a white robe did the cutting.",
+      "scene": {
+        "kind": "real",
+        "src": "1264-mistletoe-was-cut-with-a-golden-sickle-3.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.4,
+          "y": 0.1,
+          "k": 2.0
+        },
+        "label": "The robed priests, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His tool, Pliny says, was a golden sickle.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "In 1900, a French painter showed the scene.",
+      "say": "In nineteen hundred, a French painter showed the scene.",
+      "scene": {
+        "kind": "real",
+        "src": "1264-mistletoe-was-cut-with-a-golden-sickle-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.133,
+          "y": 1.0,
+          "k": 2.2
+        },
+        "label": "The scene, Motte, 1900",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "That is one Roman's report, so we tell it as his story.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "A gem, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "In his tale, a plant was harvested with gold.",
+      "scene": {
+        "kind": "real",
+        "src": "1264-mistletoe-was-cut-with-a-golden-sickle-5.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.592,
+          "y": 0.0,
+          "k": 2.2
+        },
+        "label": "The platform, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Today, mistletoe hangs in many homes at Christmas.",
+      "scene": {
+        "kind": "real",
+        "src": "1264-mistletoe-was-cut-with-a-golden-sickle-6.jpg",
+        "fit": "card",
+        "label": "A mistletoe kiss, a 1794 print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Mistletoe was cut with a golden sickle. So wrote Pliny the Elder, a Roman author of the first century. He described the Druids, priests of ancient Gaul. They gathered mistletoe with solemn rites, he says. A priest in a white robe did the cutting. His tool, Pliny says, was a golden sickle. In 1900, a French painter showed the scene. That is one Roman's report, so we tell it as his story. In his tale, a plant was harvested with gold. Today, mistletoe hangs in many homes at Christmas.",
+    "hashtags": [
+      "#mistletoe",
+      "#druids",
+      "#pliny",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://peterburk.github.io/pliny/ChaptersHtml/16.html",
+    "https://www.livescience.com/who-were-the-druids"
+  ],
+  "images": [
+    {
+      "src": "1264-mistletoe-was-cut-with-a-golden-sickle-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Henri-Paul Motte (1846-1922)",
+      "page": "https://commons.wikimedia.org/wiki/File:Motte_Druide_coupant_le_gui_au_6e_jour_de_la_lune.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1264-mistletoe-was-cut-with-a-golden-sickle-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Julius Caesar Ibbetson",
+      "page": "https://commons.wikimedia.org/wiki/File:Julius_Caesar_Ibbetson_-_Cutting_Mistletoe_from_it_by_the_Druids_-_B2001.2.947_-_Yale_Center_for_British_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1264-mistletoe-was-cut-with-a-golden-sickle-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Henri-Paul Motte (1846-1922)",
+      "page": "https://commons.wikimedia.org/wiki/File:Motte_Druide_coupant_le_gui_au_6e_jour_de_la_lune.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1264-mistletoe-was-cut-with-a-golden-sickle-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Julius Caesar Ibbetson",
+      "page": "https://commons.wikimedia.org/wiki/File:Julius_Caesar_Ibbetson_-_Cutting_Mistletoe_from_it_by_the_Druids_-_B2001.2.947_-_Yale_Center_for_British_Art.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1264-mistletoe-was-cut-with-a-golden-sickle-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Henri-Paul Motte (1846-1922)",
+      "page": "https://commons.wikimedia.org/wiki/File:Motte_Druide_coupant_le_gui_au_6e_jour_de_la_lune.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1264-mistletoe-was-cut-with-a-golden-sickle-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Henri-Paul Motte (1846-1922)",
+      "page": "https://commons.wikimedia.org/wiki/File:Motte_Druide_coupant_le_gui_au_6e_jour_de_la_lune.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1264-mistletoe-was-cut-with-a-golden-sickle-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "The British Museum",
+      "page": "https://commons.wikimedia.org/wiki/File:Christmas_gambols,_or_a_kiss_under_the_mistletoe_(BM_1866,1114.632).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": "1259-jewelers-use-the-mule-team-s-cargo",
+  "number": 1259,
+  "title": "Jewelers use the mule team's cargo",
+  "style": "deco",
+  "topic": "borax twenty mule team death valley eighteen mules two horses mojave railroad ten days flux soldering goldsmith ninth century arabia jewelers bench",
+  "music": "music-1259.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Jewelers use the mule team's cargo.",
+    "gold": [
+      "mule",
+      "cargo."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Jewelers use the mule team's cargo.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The famous 20 Mule Team hauled borax from Death Valley.",
+      "say": "The famous Twenty Mule Team hauled borax from Death Valley.",
+      "scene": {
+        "kind": "real",
+        "src": "1259-jewelers-use-the-mule-team-s-cargo-0.jpg",
+        "fit": "card",
+        "label": "A 20 mule team, Death Valley",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Each team was really 18 mules and two horses.",
+      "say": "Each team was really eighteen mules and two horses.",
+      "scene": {
+        "kind": "real",
+        "src": "1259-jewelers-use-the-mule-team-s-cargo-1.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.4,
+          "y": 0.22,
+          "k": 2.0
+        },
+        "label": "The team, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They hauled it 165 miles to the railroad.",
+      "say": "They hauled it one hundred sixty five miles to the railroad.",
+      "scene": {
+        "kind": "real",
+        "src": "1259-jewelers-use-the-mule-team-s-cargo-2.jpg",
+        "fit": "card",
+        "label": "A borax wagon, a HAER drawing",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The trip took ten days across rough desert.",
+      "scene": {
+        "kind": "real",
+        "src": "1259-jewelers-use-the-mule-team-s-cargo-3.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.0,
+          "y": 0.224,
+          "k": 2.6
+        },
+        "label": "The wagons, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Borax is a flux, which helps hot metal flow.",
+      "scene": {
+        "kind": "real",
+        "src": "1259-jewelers-use-the-mule-team-s-cargo-4.jpg",
+        "fit": "card",
+        "label": "Borax, a mineral",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Goldsmiths have used it for more than a thousand years.",
+      "scene": {
+        "kind": "real",
+        "src": "1259-jewelers-use-the-mule-team-s-cargo-5.jpg",
+        "fit": "card",
+        "label": "A goldsmith's shop, Diderot",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "By the ninth century, Arabia soldered gold with borax.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Jewelers still use it to solder metal today.",
+      "scene": {
+        "kind": "real",
+        "src": "1259-jewelers-use-the-mule-team-s-cargo-6.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.0,
+          "k": 2.6
+        },
+        "label": "The workshop, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So the desert's famous cargo ends up on the jeweler's bench.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "Jewelry, a stand-in",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Jewelers use the mule team's cargo. The famous 20 Mule Team hauled borax from Death Valley. Each team was really 18 mules and two horses. They hauled it 165 miles to the railroad. The trip took ten days across rough desert. Borax is a flux, which helps hot metal flow. Goldsmiths have used it for more than a thousand years. By the ninth century, Arabia soldered gold with borax. Jewelers still use it to solder metal today. So the desert's famous cargo ends up on the jeweler's bench.",
+    "hashtags": [
+      "#borax",
+      "#deathvalley",
+      "#goldsmith",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://home.nps.gov/deva/learn/historyculture/twenty-mule-teams.htm",
+    "https://www.legendsofamerica.com/ca-20muleteams/",
+    "https://www.mcgill.ca/oss/node/1825",
+    "https://cameo.mfa.org/wiki/Borax",
+    "https://www.gemsociety.org/article/flux"
+  ],
+  "images": [
+    {
+      "src": "1259-jewelers-use-the-mule-team-s-cargo-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:20_Mule_Team_in_Death_Valley.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1259-jewelers-use-the-mule-team-s-cargo-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:20_Mule_Team_in_Death_Valley.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1259-jewelers-use-the-mule-team-s-cargo-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Historic American Engineering Record",
+      "page": "https://commons.wikimedia.org/wiki/File:Twenty_Mule_Team_Borax_Wagons,_Death_Valley_Junction,_Inyo_County,_CA_HAER_CAL,14-DVNM,4-_(sheet_7_of_8).png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1259-jewelers-use-the-mule-team-s-cargo-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:20_Mule_Team_in_Death_Valley.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1259-jewelers-use-the-mule-team-s-cargo-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Alcinoe",
+      "page": "https://commons.wikimedia.org/wiki/File:Borax_HMNH1.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1259-jewelers-use-the-mule-team-s-cargo-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Diderot and D’Alembert",
+      "page": "https://commons.wikimedia.org/wiki/File:Orfèvre_20.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1259-jewelers-use-the-mule-team-s-cargo-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Diderot and D’Alembert",
+      "page": "https://commons.wikimedia.org/wiki/File:Orfèvre_20.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

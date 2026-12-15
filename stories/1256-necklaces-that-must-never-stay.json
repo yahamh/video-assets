@@ -1,0 +1,214 @@
+{
+  "id": "1256-necklaces-that-must-never-stay",
+  "number": 1256,
+  "title": "Necklaces that must never stay",
+  "style": "deco",
+  "topic": "kula ring trobriand islands papua new guinea red shell necklaces soulava clockwise white shell armbands mwali counterclockwise gift exchange canoes cone shell malinowski 1922 argonauts of the western pacific",
+  "music": "music-1256.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "pink",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Necklaces that must never stay.",
+    "gold": [
+      "Necklaces",
+      "never",
+      "stay."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Necklaces that must never stay.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In Papua New Guinea, islanders pass shell jewelry around a giant ring.",
+      "scene": {
+        "kind": "real",
+        "src": "1256-necklaces-that-must-never-stay-0.jpg",
+        "fit": "card",
+        "label": "White shell armbands, 1922",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Red shell necklaces travel clockwise, from island to island.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "White shell armbands travel the other way, counterclockwise.",
+      "scene": {
+        "kind": "real",
+        "src": "1256-necklaces-that-must-never-stay-1.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.06,
+          "y": 0.86,
+          "k": 2.0
+        },
+        "label": "A white shell armband, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A gift of one kind is answered with the other.",
+      "scene": {
+        "kind": "real",
+        "src": "1256-necklaces-that-must-never-stay-2.jpg",
+        "fit": "card",
+        "label": "A Trobriand exchange, 1922",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Fleets of decorated canoes carry them across open water.",
+      "scene": {
+        "kind": "real",
+        "src": "1256-necklaces-that-must-never-stay-3.jpg",
+        "fit": "card",
+        "label": "A Trobriand canoe, 1922",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The farther a piece travels, the more precious it becomes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "Armbands are cut from giant cone shells and ground by hand.",
+      "scene": {
+        "kind": "real",
+        "src": "1256-necklaces-that-must-never-stay-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.867,
+          "y": 0.0,
+          "k": 2.2
+        },
+        "label": "Armbands, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Bronislaw Malinowski made the kula famous in his 1922 book.",
+      "say": "Bronislaw Malinowski made the kula famous in his nineteen twenty two book.",
+      "scene": {
+        "kind": "real",
+        "src": "1256-necklaces-that-must-never-stay-5.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5,
+          "k": 1.5
+        },
+        "label": "Malinowski, 1918",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In the kula, jewelry is meant to keep moving.",
+      "scene": {
+        "kind": "real",
+        "src": "1256-necklaces-that-must-never-stay-6.jpg",
+        "fit": "card",
+        "label": "A loaded canoe, 1922",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Necklaces that must never stay. In Papua New Guinea, islanders pass shell jewelry around a giant ring. Red shell necklaces travel clockwise, from island to island. White shell armbands travel the other way, counterclockwise. A gift of one kind is answered with the other. Fleets of decorated canoes carry them across open water. The farther a piece travels, the more precious it becomes. Armbands are cut from giant cone shells and ground by hand. Bronislaw Malinowski made the kula famous in his 1922 book. In the kula, jewelry is meant to keep moving.",
+    "hashtags": [
+      "#kula",
+      "#shelljewelry",
+      "#papuanewguinea",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.bowers.org/collections-blog/gifts-that-keep-giving-the-kula-trade-ring",
+    "https://ebsco.com/research-starters/social-sciences-and-humanities/kula-ring",
+    "https://www.horniman.ac.uk/object/2.2.57/13",
+    "https://www.gutenberg.org/cache/epub/55822/pg55822-images.html"
+  ],
+  "images": [
+    {
+      "src": "1256-necklaces-that-must-never-stay-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bronislaw Malinowski, Preface by Sir James G. Frazer",
+      "page": "https://commons.wikimedia.org/wiki/File:Plate_XVI_-_Argonauts_of_the_western_Pacific_1922_(page_133_crop).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1256-necklaces-that-must-never-stay-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bronisław Malinowski (1884-1942)",
+      "page": "https://commons.wikimedia.org/wiki/File:Malinowski_mwali_plate_xvi.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1256-necklaces-that-must-never-stay-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bronislaw Malinowski, Preface by Sir James G. Frazer",
+      "page": "https://commons.wikimedia.org/wiki/File:Plate_XXXVI_-_Argonauts_of_the_western_Pacific_1922_(page_240_crop).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1256-necklaces-that-must-never-stay-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bronislaw Malinowski, Preface by Sir James G. Frazer",
+      "page": "https://commons.wikimedia.org/wiki/File:Plate_XLI_-_Argonauts_of_the_western_Pacific_1922_(page_297_crop).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1256-necklaces-that-must-never-stay-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bronislaw Malinowski, Preface by Sir James G. Frazer",
+      "page": "https://commons.wikimedia.org/wiki/File:Plate_XVI_-_Argonauts_of_the_western_Pacific_1922_(page_133_crop).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1256-necklaces-that-must-never-stay-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Uncredited, likely Billy Hancock, a pearl trader resident of the Trobriand Islands, who died before 1929 [1] .",
+      "page": "https://commons.wikimedia.org/wiki/File:Wmalinowski_trobriand_isles_1918.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1256-necklaces-that-must-never-stay-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Bronislaw Malinowski, Preface by Sir James G. Frazer",
+      "page": "https://commons.wikimedia.org/wiki/File:Plate_XLVII_-_Argonauts_of_the_western_Pacific_1922_(page_368_crop).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

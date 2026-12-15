@@ -1,0 +1,210 @@
+{
+  "id": "1258-they-wore-alexander-the-great-for-luck",
+  "number": 1258,
+  "title": "They wore Alexander the Great for luck",
+  "style": "jewelbox",
+  "topic": "alexander the great portrait coins worn as charms john chrysostom fourth century bronze medallions walters art museum roman gold medallion olympias aboukir hoard protective amulet",
+  "music": "music-1258.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "amethyst",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "They wore Alexander the Great for luck.",
+    "gold": [
+      "Alexander",
+      "luck."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "They wore Alexander the Great for luck.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Seven centuries after his time, people still wore his face.",
+      "scene": {
+        "kind": "real",
+        "src": "1258-they-wore-alexander-the-great-for-luck-0.jpg",
+        "fit": "card",
+        "label": "A Roman bust of Alexander, Walters",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In the fourth century, a preacher named John Chrysostom complained.",
+      "scene": {
+        "kind": "real",
+        "src": "1258-they-wore-alexander-the-great-for-luck-1.jpg",
+        "fit": "card",
+        "label": "Alexander, a glass cameo, the Met",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "He scolded people who tied Alexander's bronze coins around their heads.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "Jewelry, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Scholars say his portrait worked as a protective charm.",
+      "scene": {
+        "kind": "real",
+        "src": "1258-they-wore-alexander-the-great-for-luck-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.0,
+          "k": 2.2
+        },
+        "label": "His face, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Roman goldsmiths also made his portrait in gold.",
+      "scene": {
+        "kind": "real",
+        "src": "1258-they-wore-alexander-the-great-for-luck-3.jpg",
+        "fit": "card",
+        "label": "A Roman gold medallion, Walters",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A gold medallion at the Walters shows him with a shield.",
+      "scene": {
+        "kind": "real",
+        "src": "1258-they-wore-alexander-the-great-for-luck-4.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.317,
+          "y": 0.83,
+          "k": 2.2
+        },
+        "label": "The shield, closer",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A matching medallion shows his mother, Olympias.",
+      "scene": {
+        "kind": "real",
+        "src": "1258-they-wore-alexander-the-great-for-luck-5.jpg",
+        "fit": "card",
+        "label": "Olympias, his mother, Walters",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Both turned up together in Egypt, at a place called Aboukir.",
+      "scene": {
+        "kind": "real",
+        "src": "1258-they-wore-alexander-the-great-for-luck-6.jpg",
+        "fit": "card",
+        "label": "The back of the Olympias medallion",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "So his face was worn as a charm and as a jewel.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "They wore Alexander the Great for luck. Seven centuries after his time, people still wore his face. In the fourth century, a preacher named John Chrysostom complained. He scolded people who tied Alexander's bronze coins around their heads. Scholars say his portrait worked as a protective charm. Roman goldsmiths also made his portrait in gold. A gold medallion at the Walters shows him with a shield. A matching medallion shows his mother, Olympias. Both turned up together in Egypt, at a place called Aboukir. So his face was worn as a charm and as a jewel.",
+    "hashtags": [
+      "#alexanderthegreat",
+      "#romanjewelry",
+      "#medallion",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://jaarboekvoormuntenpenningkunde.nl/jaarboek/2018/2018c.pdf",
+    "https://www.ancientsynagoguecoins.com/coins-as-apotropaic-devices/",
+    "https://art.thewalters.org/object/59.1/",
+    "https://art.thewalters.org/object/57.526/"
+  ],
+  "images": [
+    {
+      "src": "1258-they-wore-alexander-the-great-for-luck-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Category:Roman Empire ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Roman_-_Bust_of_Alexander_the_Great_-_Walters_23121.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1258-they-wore-alexander-the-great-for-luck-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Glass_cameo_with_portrait_head_of_Alexander_the_Great_MET_DP143781.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1258-they-wore-alexander-the-great-for-luck-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Category:Roman Empire ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Roman_-_Bust_of_Alexander_the_Great_-_Walters_23121.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1258-they-wore-alexander-the-great-for-luck-3.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Category:Roman Empire ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Roman_-_Medallion_with_Alexander_the_Great_-_Walters_591_-_Obverse.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1258-they-wore-alexander-the-great-for-luck-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Category:Roman Empire ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Roman_-_Medallion_with_Alexander_the_Great_-_Walters_591_-_Obverse.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1258-they-wore-alexander-the-great-for-luck-5.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Category:Roman Empire ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Roman_-_Medallion_with_Olympias_-_Walters_592_-_Obverse.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1258-they-wore-alexander-the-great-for-luck-6.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Anonymous ( Category:Roman Empire ) Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Roman_-_Medallion_with_Olympias_-_Walters_592_-_Reverse.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
