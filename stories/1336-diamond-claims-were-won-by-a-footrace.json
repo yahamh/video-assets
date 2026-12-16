@@ -1,0 +1,158 @@
+{
+  "id": "1336-diamond-claims-were-won-by-a-footrace",
+  "number": 1336,
+  "title": "Diamond claims were won by a footrace",
+  "style": "jewelbox",
+  "topic": "grasfontein lichtenburg 1927 diamond rush footrace syndicates hired professional runners athletes first rush early start claims voided second rush 4 march about 25000 long-distance champion",
+  "music": "music-1336.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Diamond claims were won by a footrace.",
+    "gold": [
+      "a",
+      "footrace."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Diamond claims were won by a footrace.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1927, South Africa saw a giant diamond rush.",
+      "say": "In nineteen twenty seven, South Africa saw a giant diamond rush.",
+      "scene": {
+        "kind": "real",
+        "src": "1336-diamond-claims-were-won-by-a-footrace-0.jpg",
+        "fit": "card",
+        "label": "Diamond diggers, in an old print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It happened on a farm called Grahs-fon-tane.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Big diamond syndicates hired professional runners to stake claims.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Many of those runners were trained athletes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "A jewel, a stand-in"
+      }
+    },
+    {
+      "text": "At the first rush, the crowd broke the line early.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Officials voided those claims, and a second rush was set.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "On 4 March, about 25,000 people lined up.",
+      "say": "On March fourth, about twenty five thousand people lined up.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "A jewel, a stand-in"
+      }
+    },
+    {
+      "text": "Papers called it the biggest diamond rush ever known.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "In 1927, a diamond claim could be won on foot.",
+      "say": "In nineteen twenty seven, a diamond claim could be won on foot.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "A gem, a stand-in"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Diamond claims were won by a footrace. In 1927, South Africa saw a giant diamond rush. It happened on a farm called Grahs-fon-tane. Big diamond syndicates hired professional runners to stake claims. Many of those runners were trained athletes. At the first rush, the crowd broke the line early. Officials voided those claims, and a second rush was set. On 4 March, about 25,000 people lined up. Papers called it the biggest diamond rush ever known. In 1927, a diamond claim could be won on foot.",
+    "hashtags": [
+      "#diamonds",
+      "#history",
+      "#1927",
+      "#jewelrystory",
+      "#footrace"
+    ]
+  },
+  "sources": [
+    "https://time.com/archive/6656146/foreign-news-whooping-diamonds/",
+    "https://dynamic-rsnz.natlib.govt.nz/newspapers/SUNAK19270324.2.4",
+    "https://dynamic-rsnz.natlib.govt.nz/newspapers/SUNAK19270813.2.4",
+    "https://dynamic-rsnz.natlib.govt.nz/newspapers/GRA19270228.2.40",
+    "https://dynamic-rsnz.natlib.govt.nz/newspapers/WAG19270307.2.29"
+  ],
+  "images": [
+    {
+      "src": "1336-diamond-claims-were-won-by-a-footrace-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Diamond_Fields_at_the_Cape._Washing_for_Diamonds.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

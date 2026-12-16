@@ -1,0 +1,180 @@
+{
+  "id": "1334-a-yellow-pencil-took-a-diamond-s-name",
+  "number": 1334,
+  "title": "A yellow pencil took a diamond's name",
+  "style": "deco",
+  "topic": "koh-i-noor hardtmuth pencil 1889 paris world's fair luxury pencil named for the koh-i-noor diamond fourteen coats yellow lacquer gold paint end seventeen grades rivals copied yellow",
+  "music": "music-1334.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "topaz",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A yellow pencil took a diamond's name.",
+    "gold": [
+      "diamond's",
+      "name."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A yellow pencil took a diamond's name.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Hardtmuth, an Austro-Hungarian firm, made a luxury pencil.",
+      "scene": {
+        "kind": "real",
+        "src": "1334-a-yellow-pencil-took-a-diamond-s-name-0.jpg",
+        "fit": "card",
+        "label": "A Koh-I-Noor Hardtmuth box",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It was shown at the 1889 World's Fair in Paris.",
+      "say": "It was shown at the eighteen eighty nine World's Fair in Paris.",
+      "scene": {
+        "kind": "real",
+        "src": "1334-a-yellow-pencil-took-a-diamond-s-name-1.jpg",
+        "fit": "card",
+        "label": "The 1889 Paris fair, in a print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The firm named it Koh-I-Noor, after a famous diamond.",
+      "say": "The firm named it Koh-ee-noor, after a famous diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "That diamond is now part of the British Crown Jewels.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "A jewel, a stand-in"
+      }
+    },
+    {
+      "text": "The pencil got fourteen coats of rich yellow lacquer.",
+      "scene": {
+        "kind": "real",
+        "src": "1334-a-yellow-pencil-took-a-diamond-s-name-2.jpg",
+        "fit": "card",
+        "label": "A yellow pencil",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its end had a shiny gold finish.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It came in seventeen grades, from soft to hard.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "Rival makers soon copied the yellow barrel, and the look spread.",
+      "scene": {
+        "kind": "real",
+        "src": "1334-a-yellow-pencil-took-a-diamond-s-name-3.jpg",
+        "fit": "card",
+        "label": "Pencils on yellow",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Many pencils on your desk still wear that yellow.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A yellow pencil took a diamond's name. Hardtmuth, an Austro-Hungarian firm, made a luxury pencil. It was shown at the 1889 World's Fair in Paris. The firm named it Koh-I-Noor, after a famous diamond. That diamond is now part of the British Crown Jewels. The pencil got fourteen coats of rich yellow lacquer. Its end had a shiny gold finish. It came in seventeen grades, from soft to hard. Rival makers soon copied the yellow barrel, and the look spread. Many pencils on your desk still wear that yellow.",
+    "hashtags": [
+      "#pencil",
+      "#yellowpencil",
+      "#history",
+      "#jewelrystory",
+      "#diamond"
+    ]
+  },
+  "sources": [
+    "https://www.mentalfloss.com/history/why-pencils-are-yellow",
+    "https://www.cwpencils.com/blog-archive/the-geography-of-pencil-history-czech-republic",
+    "https://en.wikipedia.org/wiki/Koh-i-Noor_Hardtmuth",
+    "https://blog.pencils.com/?p=58043",
+    "https://historyfacts.com/?p=8767",
+    "https://bleistift.blog/2014/10/look-whos-125"
+  ],
+  "images": [
+    {
+      "src": "1334-a-yellow-pencil-took-a-diamond-s-name-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Erwin Lindemann",
+      "page": "https://commons.wikimedia.org/wiki/File:Hardtmuth_Mephisto.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1334-a-yellow-pencil-took-a-diamond-s-name-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "GTC",
+      "page": "https://commons.wikimedia.org/wiki/File:L'Exposition_universelle_de_Paris,_1889.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1334-a-yellow-pencil-took-a-diamond-s-name-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "999real",
+      "page": "https://commons.wikimedia.org/wiki/File:Yellow_Faber_Castell_2B_pencil_side_no_logo.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1334-a-yellow-pencil-took-a-diamond-s-name-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Joanna Kosinska joannakosinska",
+      "page": "https://commons.wikimedia.org/wiki/File:Minimal_pencils_on_yellow_(Unsplash).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

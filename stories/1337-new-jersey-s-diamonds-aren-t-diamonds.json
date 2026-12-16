@@ -1,0 +1,166 @@
+{
+  "id": "1337-new-jersey-s-diamonds-aren-t-diamonds",
+  "number": 1337,
+  "title": "New Jersey's diamonds aren't diamonds",
+  "style": "deco",
+  "topic": "cape may diamonds new jersey clear quartz pebbles sunset beach cape may point hardness seven delaware river ice age gravel tumbled three weeks cutter facets rings pendants",
+  "music": "music-1337.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "citrine",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "New Jersey's diamonds aren't diamonds.",
+    "gold": [
+      "aren't",
+      "diamonds."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "New Jersey's diamonds aren't diamonds.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Cape May, New Jersey, is famous for its beach diamonds.",
+      "scene": {
+        "kind": "real",
+        "src": "1337-new-jersey-s-diamonds-aren-t-diamonds-0.jpg",
+        "fit": "card",
+        "label": "Sunset Beach, Cape May Point",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "They are really clear quartz pebbles.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Quartz scores seven on the hardness scale, while diamond scores ten.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Sunset Beach and Higbee Beach are the best places to look.",
+      "scene": {
+        "kind": "real",
+        "src": "1337-new-jersey-s-diamonds-aren-t-diamonds-1.jpg",
+        "fit": "card",
+        "label": "Cape May Lighthouse from the beach",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A popular story says they washed down the Delaware River.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Geologists suggest they came from ice age gravel instead.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Shops tumble the best pebbles for about three weeks.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Some go to a cutter, who adds facets.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Then they are mounted in rings and pendants.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "round"
+      }
+    }
+  ],
+  "post": {
+    "caption": "New Jersey's diamonds aren't diamonds. Cape May, New Jersey, is famous for its beach diamonds. They are really clear quartz pebbles. Quartz scores seven on the hardness scale, while diamond scores ten. Sunset Beach and Higbee Beach are the best places to look. A popular story says they washed down the Delaware River. Geologists suggest they came from ice age gravel instead. Shops tumble the best pebbles for about three weeks. Some go to a cutter, who adds facets. Then they are mounted in rings and pendants.",
+    "hashtags": [
+      "#capemay",
+      "#newjersey",
+      "#quartz",
+      "#jewelrystory",
+      "#beach"
+    ]
+  },
+  "sources": [
+    "https://njmonthly.com/articles/jersey-shore/cape-mays-sparkling-stones/",
+    "https://www.inquirer.com/philly/living/20120807_Jewelry_manager_turns_stones_into_diamonds_at_Sunset_Beach.html",
+    "https://www.nj.gov/dep/njgs/enviroed/newsletter/v2n2.pdf",
+    "https://www.cbsnews.com/philadelphia/news/cape-may-diamonds-the-story-behind-the-shiny-stones"
+  ],
+  "images": [
+    {
+      "src": "1337-new-jersey-s-diamonds-aren-t-diamonds-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Smallbones",
+      "page": "https://commons.wikimedia.org/wiki/File:Cape_May_Sunset_Beach_from_Delaware_Bay.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1337-new-jersey-s-diamonds-aren-t-diamonds-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "DimiTalen",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_Cape_May_Lighthouse_from_the_beach,_near_Cape_May_Point,_2007.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

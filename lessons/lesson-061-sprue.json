@@ -1,0 +1,160 @@
+{
+  "id": "lesson-061-sprue",
+  "series": "lesson",
+  "number": 61,
+  "title": "What a sprue is",
+  "topic": "sprue lost wax casting wax tree sprue stem flask investment plaster burnout channel molten metal centrifugal vacuum thickest part cut off filed polished stub reused scrap 3d printed wax resin pattern",
+  "music": "music-lesson-061.wav",
+  "hook": {
+    "text": "Every cast ring grows a stem.",
+    "gold": [
+      "cast",
+      "stem."
+    ]
+  },
+  "end": {
+    "line": "Renders made with",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Every cast ring grows a stem.",
+      "scene": {
+        "kind": "compare",
+        "before": "signet-cad.webp",
+        "after": "signet-render.webp",
+        "beforeLabel": "3D file",
+        "afterLabel": "Render"
+      }
+    },
+    {
+      "text": "Jewelers call that stem a sprue.",
+      "scene": {
+        "kind": "title",
+        "text": "Sprue",
+        "sub": "The stem on a cast ring"
+      }
+    },
+    {
+      "text": "A short wax stem, the sprue, holds the ring on a tree.",
+      "scene": {
+        "kind": "title",
+        "text": "On a tree",
+        "sub": "A wax sprue holds each ring"
+      }
+    },
+    {
+      "text": "Several wax models on one central rod are called a tree.",
+      "scene": {
+        "kind": "title",
+        "text": "The wax tree",
+        "sub": "Many rings on one rod"
+      }
+    },
+    {
+      "text": "Plaster-like investment is poured around the tree in a metal flask.",
+      "scene": {
+        "kind": "title",
+        "text": "The flask",
+        "sub": "Investment fills the flask"
+      }
+    },
+    {
+      "text": "After the wax burns out, the sprue is the metal's channel.",
+      "scene": {
+        "kind": "photo",
+        "src": "ring-1d-render.webp",
+        "label": "A ring that starts as wax, here a render",
+        "focus": {
+          "x": 0.5,
+          "y": 0.3,
+          "k": 1.5
+        }
+      }
+    },
+    {
+      "text": "A spinning machine or a vacuum drives the metal into the mold.",
+      "scene": {
+        "kind": "title",
+        "text": "Spin or vacuum",
+        "sub": "Two ways to push the metal in"
+      }
+    },
+    {
+      "text": "Jewelers put the sprue on the thickest part of the piece.",
+      "scene": {
+        "kind": "photo",
+        "src": "signet-render.webp",
+        "label": "A thick band, here in a render",
+        "focus": {
+          "x": 0.35,
+          "y": 0.4,
+          "k": 1.7
+        }
+      }
+    },
+    {
+      "text": "The ring is cut off, and the stub is filed and polished.",
+      "scene": {
+        "kind": "photo",
+        "src": "eternity-render.webp",
+        "label": "A finished band, here in a render",
+        "focus": {
+          "x": 0.55,
+          "y": 0.4,
+          "k": 1.6
+        }
+      }
+    },
+    {
+      "text": "The metal left in the sprues is cut off and reused.",
+      "scene": {
+        "kind": "title",
+        "text": "Reused",
+        "sub": "Sprue metal is remelted"
+      }
+    },
+    {
+      "text": "So a cast ring grows a sprue, then loses it.",
+      "scene": {
+        "kind": "photo",
+        "src": "bridal-render.webp",
+        "label": "A finished ring, here in a render",
+        "focus": {
+          "x": 0.5,
+          "y": 0.35,
+          "k": 1.4
+        }
+      }
+    },
+    {
+      "text": "A render shows the finished ring, sprue gone, before it is cast.",
+      "scene": {
+        "kind": "compare",
+        "before": "ring-1d-input.webp",
+        "after": "ring-1d-render.webp",
+        "beforeLabel": "3D file",
+        "afterLabel": "Render"
+      }
+    }
+  ],
+  "post": {
+    "youtube_title": "Jewelry render basics: what a sprue is",
+    "caption": "A cast ring grows a stem called a sprue. A short wax sprue holds each wax ring on a tree, and investment is poured around the tree in a flask. After the wax burns out, the sprue is the channel the metal runs through. Jewelers put it on the thickest part of the piece, cut the ring off, and file and polish the stub away. The renders in this video were made with HeyGema.",
+    "hashtags": [
+      "#sprue",
+      "#lostwaxcasting",
+      "#jewelrymaking",
+      "#jewelrycasting",
+      "#jewelryrendering"
+    ]
+  },
+  "sources": [
+    "https://www.ganoksin.com/article/sprue-system-design/",
+    "https://pepetools.com/blogs/news/casting-manual",
+    "https://en.wikipedia.org/wiki/Lost-wax_casting",
+    "https://www.gemsociety.org/article/lost-wax-casting/",
+    "https://stuller.com/benchjeweler/resources/bencharticles/view/helpful-hints-on-investment-casting",
+    "https://formlabs.com/global/blog/lost-wax-casting/"
+  ]
+}
