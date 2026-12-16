@@ -11,6 +11,7 @@ a run, the posts due next went in. Zernio holds the post and publishes it at tha
 schedule.json "fill_gaps": true books a new story at the first free time ahead (not only after the last booked one),
 "platform_times": {platform: ["HH:MM"]} leaves a story off the platforms that don't take a post at that time,
 and "caps": {platform: n} keeps each platform at n posts from this repo in any 24 hours (the stories give way).
+A video's own .json may carry "platforms": [...] (an uploads/ video that goes to some platforms of its series only).
 Videos listed in schedule.json "now" post the moment they're made instead (one already booked for later comes off
 Zernio and posts right away).
 A remade story that is booked but not posted yet comes off Zernio and is booked again at the same time
@@ -563,6 +564,8 @@ def main():
     for s in stories:
         sid, series = s["id"], series_of(s["id"])
         times, platforms = plan(sched, series)
+        if s.get("platforms"):  # a video made elsewhere can name its own platforms in its .json (16 Dec 2026)
+            platforms = s["platforms"]
         accounts = {p: a for p, a in every.items() if p in platforms}
         if not accounts:
             print(f"::warning::{sid}: none of {', '.join(platforms)} is connected in Zernio; not booked")
