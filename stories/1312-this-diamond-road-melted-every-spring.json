@@ -1,0 +1,159 @@
+{
+  "id": "1312-this-diamond-road-melted-every-spring",
+  "number": 1312,
+  "title": "This diamond road melted every spring",
+  "style": "jewelbox",
+  "topic": "tibbitt to contwoyto winter road ice road canada diamond mines northwest territories frozen lakes eighty five percent lake ice snow cleared loaded trucks twenty five kilometres an hour diesel eight to ten weeks lupin gold mine 1982",
+  "music": "music-1312.wav",
+  "piece": {
+    "piece": "rough",
+    "stone": "diamond"
+  },
+  "hook": {
+    "text": "This diamond road melted every spring.",
+    "gold": [
+      "road",
+      "melted"
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This diamond road melted every spring.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Canada's northern diamond mines sit far past the last highway.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "So each winter, crews built a road across frozen lakes.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "About 85 percent of it ran over lake ice.",
+      "say": "About eighty five percent of it ran over lake ice.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Crews ploughed the snow off the lake ice to keep it strong.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Building took weeks of round-the-clock work before the first truck rolled.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Loaded trucks crawled north at 25 kilometres an hour, no faster.",
+      "say": "Loaded trucks crawled north at twenty five kilometres an hour, no faster.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Diesel was the biggest load, part of a year of supplies.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "stones": 9
+      }
+    },
+    {
+      "text": "The road stayed open only eight to ten weeks.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "It first served a gold mine. Then spring melted it all away.",
+      "scene": {
+        "kind": "real",
+        "src": "1312-this-diamond-road-melted-every-spring-0.jpg",
+        "fit": "card",
+        "label": "The Lupin gold mine site, Nunavut",
+        "credit": "Photo: Mike Beauregard, CC BY 2.0"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This diamond road melted every spring. Canada's northern diamond mines sit far past the last highway. So each winter, crews built a road across frozen lakes. About 85 percent of it ran over lake ice. Crews ploughed the snow off the lake ice to keep it strong. Building took weeks of round-the-clock work before the first truck rolled. Loaded trucks crawled north at 25 kilometres an hour, no faster. Diesel was the biggest load, part of a year of supplies. The road stayed open only eight to ten weeks. It first served a gold mine. Then spring melted it all away. Photo: Mike Beauregard, CC BY 2.0.",
+    "hashtags": [
+      "#canada",
+      "#diamonds",
+      "#iceroad",
+      "#jewelrystory",
+      "#arctic"
+    ]
+  },
+  "sources": [
+    "https://jvtcwinterroad.ca",
+    "https://www.rcinet.ca/eye-on-the-arctic/canadas-ice-road-to-diamonds/",
+    "https://science.nasa.gov/earth/earth-observatory/ice-truckin-85545/",
+    "https://rapaport.com/news/canadas-ice-road-opens-for-milestone-year/"
+  ],
+  "images": [
+    {
+      "src": "1312-this-diamond-road-melted-every-spring-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Mike Beauregard",
+      "page": "https://commons.wikimedia.org/wiki/File:Lupin_minesite_on_the_shores_of_Contwoyto_Lake.jpg",
+      "credit": "Photo: Mike Beauregard, CC BY 2.0"
+    }
+  ]
+}

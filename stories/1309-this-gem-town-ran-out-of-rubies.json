@@ -1,0 +1,174 @@
+{
+  "id": "1309-this-gem-town-ran-out-of-rubies",
+  "number": 1309,
+  "title": "This gem town ran out of rubies",
+  "style": "jewelbox",
+  "topic": "chanthaburi thailand gem town rubies late twentieth century weekend gem market si chan road mozambique madagascar tweezers loupes dealers weekdays quiet",
+  "music": "music-1309.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "ruby",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "This gem town ran out of rubies.",
+    "gold": [
+      "ran",
+      "out",
+      "rubies."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "This gem town ran out of rubies.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Chanthaburi, in Thailand, was once a leading source of rubies.",
+      "say": "Chan-ta-boo-ree, in Thailand, was once a leading source of rubies.",
+      "scene": {
+        "kind": "real",
+        "src": "1309-this-gem-town-ran-out-of-rubies-0.jpg",
+        "fit": "card",
+        "label": "Chanthaburi's riverside",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its own rubies were mostly gone by the late twentieth century.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The town did not fade away. It became a marketplace.",
+      "scene": {
+        "kind": "real",
+        "src": "1309-this-gem-town-ran-out-of-rubies-1.jpg",
+        "fit": "card",
+        "label": "Chanthaburi's cathedral",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "On weekends, dealers set up tables along Si Chan Road.",
+      "say": "On weekends, dealers set up tables along See Chan Road.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Rubies now arrive from Mozambique and Madagascar.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Buyers come from around the world.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Dealers sort tiny stones with tweezers.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "A gem, a stand-in"
+      }
+    },
+    {
+      "text": "Stones lie spread on pads, and buyers bargain in low voices.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "On weekdays, the same street is just quiet gem shops.",
+      "scene": {
+        "kind": "real",
+        "src": "1309-this-gem-town-ran-out-of-rubies-2.jpg",
+        "fit": "card",
+        "label": "A Siamese waterway, 1904 book",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "This gem town ran out of rubies. Chanthaburi, in Thailand, was once a leading source of rubies. Its own rubies were mostly gone by the late twentieth century. The town did not fade away. It became a marketplace. On weekends, dealers set up tables along Si Chan Road. Rubies now arrive from Mozambique and Madagascar. Buyers come from around the world. Dealers sort tiny stones with tweezers. Stones lie spread on pads, and buyers bargain in low voices. On weekdays, the same street is just quiet gem shops.",
+    "hashtags": [
+      "#thailand",
+      "#rubies",
+      "#gemmarket",
+      "#jewelrystory",
+      "#travel"
+    ]
+  },
+  "sources": [
+    "https://www.gia.edu/articles/chanthaburi-sapphire-mines-markets-field-gemology",
+    "https://www.scmp.com/magazines/post-magazine/article/1569045/tricks-and-stones",
+    "https://www.thaiholidayguide.com/attraction/gems-market/",
+    "https://www.lonelyplanet.com/points-of-interest/gem-market/1243393"
+  ],
+  "images": [
+    {
+      "src": "1309-this-gem-town-ran-out-of-rubies-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Travelpleb",
+      "page": "https://commons.wikimedia.org/wiki/File:Chanthaburi_Riverside.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1309-this-gem-town-ran-out-of-rubies-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Travelpleb",
+      "page": "https://commons.wikimedia.org/wiki/File:Chanthaburi_Cathedral.JPG",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1309-this-gem-town-ran-out-of-rubies-2.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "Internet Archive Book Images",
+      "page": "https://commons.wikimedia.org/wiki/File:The_kingdom_of_Siam.._(1904)_(14780749721).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

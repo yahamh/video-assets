@@ -1,0 +1,173 @@
+{
+  "id": "1311-figaro-s-author-made-a-ring-watch",
+  "number": 1311,
+  "title": "Figaro's author made a ring watch",
+  "style": "gouache",
+  "topic": "beaumarchais ring watch madame de pompadour louis xv repeating watch escapement watchmaker's son harp barber of seville marriage of figaro woeiriot 1561 design ring watch met museum",
+  "music": "music-1311.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "morganite",
+    "cut": "oval",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "Figaro's author made a ring watch.",
+    "gold": [
+      "ring",
+      "watch."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Figaro's author made a ring watch.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Pierre Beaumarchais was a watchmaker's son.",
+      "scene": {
+        "kind": "real",
+        "src": "1311-figaro-s-author-made-a-ring-watch-0.jpg",
+        "fit": "card",
+        "label": "Beaumarchais, painted by Nattier",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "At twenty-one, he invented a flatter, smaller watch escapement.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "For Madame de Pompadour, he made a watch that fit a ring.",
+      "say": "For Madame de Pom-puh-door, he made a watch that fit a ring.",
+      "scene": {
+        "kind": "real",
+        "src": "1311-figaro-s-author-made-a-ring-watch-1.jpg",
+        "fit": "card",
+        "label": "Madame de Pompadour, by Boucher",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "King Louis XV liked it and ordered a watch too.",
+      "say": "King Louis the Fifteenth liked it and ordered a watch too.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A gem, a stand-in"
+      }
+    },
+    {
+      "text": "He also taught the king's daughters to play the harp.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Later he wrote The Barber of Seville and The Marriage of Figaro.",
+      "scene": {
+        "kind": "real",
+        "src": "1311-figaro-s-author-made-a-ring-watch-2.jpg",
+        "fit": "card",
+        "label": "Beaumarchais, an old engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A goldsmith drew a ring watch as early as 1561.",
+      "say": "A goldsmith drew a ring watch as early as fifteen sixty one.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The Met in New York keeps that old design today.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "A gem, a stand-in"
+      }
+    },
+    {
+      "text": "Real ring watches survive from the 1600s.",
+      "say": "Real ring watches survive from the sixteen hundreds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Figaro's author made a ring watch. Pierre Beaumarchais was a watchmaker's son. At twenty-one, he invented a flatter, smaller watch escapement. For Madame de Pompadour, he made a watch that fit a ring. King Louis XV liked it and ordered a watch too. He also taught the king's daughters to play the harp. Later he wrote The Barber of Seville and The Marriage of Figaro. A goldsmith drew a ring watch as early as 1561. The Met in New York keeps that old design today. Real ring watches survive from the 1600s.",
+    "hashtags": [
+      "#watches",
+      "#ringwatch",
+      "#figaro",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.metmuseum.org/art/collection/search/388342",
+    "https://timeandtidewatches.com/ring-watches-in-depth/",
+    "https://antiquejewellers.com/blogs/ring-styles/ring-watches",
+    "https://ebsco.com/research-starters/history/pierre-augustin-caron-de-beaumarchais"
+  ],
+  "images": [
+    {
+      "src": "1311-figaro-s-author-made-a-ring-watch-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "JackyM59",
+      "page": "https://commons.wikimedia.org/wiki/File:Pierre-Augustin_Caron_de_Beaumarchais_par_Jean-Marc_Nattier.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1311-figaro-s-author-made-a-ring-watch-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "François Boucher",
+      "page": "https://commons.wikimedia.org/wiki/File:Boucher_Marquise_de_Pompadour_1756.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1311-figaro-s-author-made-a-ring-watch-2.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Augustin de Saint-Aubin / After Charles-Nicolas Cochin",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_P._A._Caron_de_Beaumarchais_MET_DP828938.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
