@@ -1,0 +1,171 @@
+{
+  "id": "1328-a-dane-rebuilt-the-stanley-cup",
+  "number": 1328,
+  "title": "A Dane rebuilt the Stanley Cup",
+  "style": "deco",
+  "topic": "stanley cup 1892 silver bowl dominion hockey challenge cup 1948 carl petersen danish silversmith montreal georg jensen birks names stamped hammers letter punches louise st jacques ilanders",
+  "music": "music-1328.wav",
+  "piece": {
+    "piece": "earrings",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A Dane rebuilt the Stanley Cup.",
+    "gold": [
+      "rebuilt",
+      "the",
+      "Stanley",
+      "Cup."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A Dane rebuilt the Stanley Cup.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1892, a silver bowl was bought for Lord Stanley.",
+      "say": "In eighteen ninety two, a silver bowl was bought for Lord Stanley.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It was first called the Dominion Hockey Challenge Cup.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "A gem, a stand-in"
+      }
+    },
+    {
+      "text": "By 1948, the Cup had grown into a tall stovepipe.",
+      "say": "By nineteen forty eight, the Cup had grown into a tall stovepipe.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Around then, Carl Petersen, a Danish silversmith in Montreal, redesigned it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "As a teenager in Copenhagen, he trained under Georg Jensen.",
+      "scene": {
+        "kind": "real",
+        "src": "1328-a-dane-rebuilt-the-stanley-cup-0.jpg",
+        "fit": "card",
+        "label": "Georg Jensen jewelry, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In Montreal, he first worked as a goldsmith at Birks.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Winners' names are stamped in with hammers and letter punches.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Today, Louise St. Jacques, a Montreal silversmith, stamps the names.",
+      "scene": {
+        "kind": "real",
+        "src": "1328-a-dane-rebuilt-the-stanley-cup-1.jpg",
+        "fit": "card",
+        "label": "Georg Jensen silver, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Most mistakes stay, so the New York Islanders became the ILANDERS.",
+      "say": "Most mistakes stay, so the New York Islanders became the Ilanders.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A Dane rebuilt the Stanley Cup. In 1892, a silver bowl was bought for Lord Stanley. It was first called the Dominion Hockey Challenge Cup. By 1948, the Cup had grown into a tall stovepipe. Around then, Carl Petersen, a Danish silversmith in Montreal, redesigned it. As a teenager in Copenhagen, he trained under Georg Jensen. In Montreal, he first worked as a goldsmith at Birks. Winners' names are stamped in with hammers and letter punches. Today, Louise St. Jacques, a Montreal silversmith, stamps the names. Most mistakes stay, so the New York Islanders became the ILANDERS.",
+    "hashtags": [
+      "#stanleycup",
+      "#hockey",
+      "#montreal",
+      "#jewelrystory",
+      "#silver"
+    ]
+  },
+  "sources": [
+    "https://www.nhl.com/news/how-stanley-cup-came-to-be-287700534",
+    "https://hhof.com/thecollection/stanleycup_factsfirstsfauxpaus.html",
+    "https://canada-central.iihf.com/en/events/2018/wm/news/2607/stanley-cup-danish-connection",
+    "https://www.jensensilver.com/carl-poul-petersen-canadian-silversmith/",
+    "https://mentalfloss.com/article/51140/22-things-you-might-not-know-about-stanley-cup",
+    "https://thehockeywriters.com/little-known-facts-about-the-stanley-cup/"
+  ],
+  "images": [
+    {
+      "src": "1328-a-dane-rebuilt-the-stanley-cup-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Kristian Kongstad (1867-1929)",
+      "page": "https://commons.wikimedia.org/wiki/File:Kjøbenhavn_-_Georg_Jensen_Sølvsmykke.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1328-a-dane-rebuilt-the-stanley-cup-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Thad Zajdowicz from Altadena, California, USA",
+      "page": "https://commons.wikimedia.org/wiki/File:Georg_Jensen_Melon_Tureen.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

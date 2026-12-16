@@ -1,0 +1,167 @@
+{
+  "id": "1324-the-america-s-cup-isn-t-a-cup",
+  "number": 1324,
+  "title": "The America's Cup isn't a cup",
+  "style": "jewelbox",
+  "topic": "americas cup ewer bottomless silver garrard crown jewellers 1848 royal yacht squadron 1851 schooner america isle of wight hundred guinea cup melting souvenirs new york yacht club 1857 auld mug sailing trophy",
+  "music": "music-1324.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "The America's Cup isn't a cup.",
+    "gold": [
+      "isn't",
+      "a",
+      "cup."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The America's Cup isn't a cup.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It began as a bottomless silver ewer, a kind of pitcher.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Garrard, the Crown Jewellers in London, made it in 1848.",
+      "say": "Garrard, the Crown Jewellers in London, made it in eighteen forty eight.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "A gem, a stand-in"
+      }
+    },
+    {
+      "text": "The Royal Yacht Squadron offered it as a prize.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "In 1851, the schooner America won it off England.",
+      "say": "In eighteen fifty one, the schooner America won it off England.",
+      "scene": {
+        "kind": "real",
+        "src": "1324-the-america-s-cup-isn-t-a-cup-0.jpg",
+        "fit": "card",
+        "label": "The America, painted in 1851",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The winners mistakenly called it the Hundred Guinea Cup.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "They first thought about melting it down for medals.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Instead, a New York club received it in 1857.",
+      "say": "Instead, a New York club received it in eighteen fifty seven.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Sailors still call it the Auld Mug.",
+      "scene": {
+        "kind": "real",
+        "src": "1324-the-america-s-cup-isn-t-a-cup-1.jpg",
+        "fit": "card",
+        "label": "The schooner America, in a print",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Teams still race for that old silver ewer today.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The America's Cup isn't a cup. It began as a bottomless silver ewer, a kind of pitcher. Garrard, the Crown Jewellers in London, made it in 1848. The Royal Yacht Squadron offered it as a prize. In 1851, the schooner America won it off England. The winners mistakenly called it the Hundred Guinea Cup. They first thought about melting it down for medals. Instead, a New York club received it in 1857. Sailors still call it the Auld Mug. Teams still race for that old silver ewer today.",
+    "hashtags": [
+      "#americascup",
+      "#sailing",
+      "#silver",
+      "#jewelrystory",
+      "#trophy"
+    ]
+  },
+  "sources": [
+    "https://www.americascup.com/news/4222_THE-AMERICAS-CUP-AT-175-A-FINE-LEGACY-AND-A-BRIGHT-FUTURE",
+    "https://www.sfomuseum.org/exhibitions/americas-cup-sailing-international-sports-greatest-trophy-1851-1937/gallery",
+    "https://www.royalgazette.com/?p=100997",
+    "https://issuu.com/silver_art_initiative_forthetable/docs/america_s_cup-6"
+  ],
+  "images": [
+    {
+      "src": "1324-the-america-s-cup-isn-t-a-cup-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Fitz Henry Lane",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Yacht_America_Winning_the_International_Race,_by_Fitz_Henry_Lane,_1851,_oil_on_canvas_-_Peabody_Essex_Museum_-_DSC07257.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1324-the-america-s-cup-isn-t-a-cup-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Oswald W. Brierly, published by Ackermann & Co.",
+      "page": "https://commons.wikimedia.org/wiki/File:The_America_Schooner_Yacht_-_New_York_Yacht_Club.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

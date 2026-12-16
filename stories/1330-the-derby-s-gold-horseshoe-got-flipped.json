@@ -1,0 +1,169 @@
+{
+  "id": "1330-the-derby-s-gold-horseshoe-got-flipped",
+  "number": 1330,
+  "title": "The Derby's gold horseshoe got flipped",
+  "style": "jewelbox",
+  "topic": "kentucky derby gold trophy 1924 matt winn lemon and sons louisville george graff 22 inches solid 14-karat gold dies molds horseshoe turned up luck 2024 rubies emeralds churchill downs rhode island silversmiths",
+  "music": "music-1330.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "peridot",
+    "cut": "cushion",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "The Derby's gold horseshoe got flipped.",
+    "gold": [
+      "gold",
+      "horseshoe",
+      "got",
+      "flipped."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "The Derby's gold horseshoe got flipped.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The Kentucky Derby's gold trophy dates from 1924.",
+      "say": "The Kentucky Derby's gold trophy dates from nineteen twenty four.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "Before that, winners got no regular trophy.",
+      "scene": {
+        "kind": "real",
+        "src": "1330-the-derby-s-gold-horseshoe-got-flipped-0.jpg",
+        "fit": "card",
+        "label": "A racing trophy, around 1905",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Track boss Matt Winn ordered one standard design.",
+      "scene": {
+        "kind": "real",
+        "src": "1330-the-derby-s-gold-horseshoe-got-flipped-1.jpg",
+        "fit": "card",
+        "label": "A race at Churchill Downs",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Louisville jewelers Lemon and Sons worked with artist George Graff.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It stands 22 inches tall and is mostly 14-karat gold.",
+      "say": "It stands twenty two inches tall and is mostly fourteen karat gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "rose",
+        "label": "A jewel, a stand-in"
+      }
+    },
+    {
+      "text": "The same 1924 dies and molds are still used today.",
+      "say": "The same nineteen twenty four dies and molds are still used today.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A horseshoe pointing down means luck runs out, so they flipped it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Churchill Downs says the 2024 trophy added rubies and emeralds.",
+      "say": "Churchill Downs says the twenty twenty four trophy added rubies and emeralds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Silversmiths in Rhode Island spent over half a year on it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "The Derby's gold horseshoe got flipped. The Kentucky Derby's gold trophy dates from 1924. Before that, winners got no regular trophy. Track boss Matt Winn ordered one standard design. Louisville jewelers Lemon and Sons worked with artist George Graff. It stands 22 inches tall and is mostly 14-karat gold. The same 1924 dies and molds are still used today. A horseshoe pointing down means luck runs out, so they flipped it. Churchill Downs says the 2024 trophy added rubies and emeralds. Silversmiths in Rhode Island spent over half a year on it.",
+    "hashtags": [
+      "#kentuckyderby",
+      "#horseracing",
+      "#gold",
+      "#jewelrystory",
+      "#trophy"
+    ]
+  },
+  "sources": [
+    "https://www.derbymuseum.org/hoofnotes/the-gold-cup",
+    "https://churchilldownsincorporated.com/?p=3237",
+    "https://www.nbcsports.com/horse-racing/news/2024-kentucky-derby-trophy-height-jewels-derby-150",
+    "https://www.thoroughbreddailynews.com/2024-kentucky-derby-trophy-unveiled/"
+  ],
+  "images": [
+    {
+      "src": "1330-the-derby-s-gold-horseshoe-got-flipped-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Brooklyn Daily Times",
+      "page": "https://commons.wikimedia.org/wiki/File:Pharsalia_Plate_horse_racing_trophy_photographed_circa_1905.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1330-the-derby-s-gold-horseshoe-got-flipped-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Poctob",
+      "page": "https://commons.wikimedia.org/wiki/File:Churchill_Downs_Race.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
