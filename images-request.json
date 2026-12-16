@@ -1,61 +1,26 @@
 {
  "queries": [
   {
-   "key": "r180-jug",
+   "key": "r181-jug",
    "commons": [
-    "Tom Morris golfer",
-    "Young Tom Morris",
-    "Old Course St Andrews",
-    "Prestwick golf 1870",
-    "Open Championship golf trophy",
-    "golf 19th century painting",
-    "Royal and Ancient clubhouse"
-   ],
-   "met": [
-    "claret jug",
-    "jug silver"
+    "Claret Jug",
+    "The Open Championship golf",
+    "Old Tom Morris",
+    "Tom Morris St Andrews",
+    "golf trophy silver jug",
+    "Open Championship champion golfer",
+    "Prestwick Golf Club"
    ],
    "files": [
-    "File:Young Tom Morris.jpg",
-    "File:Old Tom Morris 1905.png",
-    "File:Tom Morris Jr..jpg"
+    "File:The Claret Jug.jpg",
+    "File:Claret Jug.jpg",
+    "File:Open Championship Claret Jug.jpg",
+    "File:Old Tom Morris.jpg",
+    "File:Tom Morris Jr.jpg",
+    "File:Young Tom Morris 1868.jpg",
+    "File:Open Championship Trophy.jpg"
    ],
-   "max": 25
-  },
-  {
-   "key": "r180-derby",
-   "commons": [
-    "Kentucky Derby",
-    "Churchill Downs",
-    "horseshoe",
-    "Louisville Kentucky 1920s",
-    "horse racing trophy",
-    "gold trophy cup",
-    "Kentucky Derby 1920s"
-   ],
-   "files": [
-    "File:Kentucky Derby Trophy.jpg"
-   ],
-   "max": 25
-  },
-  {
-   "key": "r180-monopoly",
-   "commons": [
-    "Monopoly game board",
-    "Monopoly pieces",
-    "flat iron",
-    "cuff links",
-    "collar stud",
-    "Chicago 1920s street",
-    "laundry 1920s",
-    "thimble"
-   ],
-   "met": [
-    "cuff links",
-    "thimble",
-    "flat iron"
-   ],
-   "max": 25
+   "max": 30
   }
  ]
 }
