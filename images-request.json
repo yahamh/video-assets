@@ -1,199 +1,78 @@
 {
  "queries": [
   {
-   "key": "r177-fletch",
-   "commons": [
-    "copper wire wrapped pendant",
-    "wire wrapped jewelry",
-    "jeweler hammer anvil",
-    "metalsmith torch jewelry",
-    "Zulu beadwork",
-    "Zulu beads South Africa",
-    "Durban",
-    "jewelry workshop bench"
-   ],
-   "met": [
-    "Zulu beadwork",
-    "Zulu necklace"
+   "key": "r178-lola",
+   "files": [
+    "File:Lola Montez in Sydney.png",
+    "File:Lola Montez, profile with black veil.jpg",
+    "File:Lola Montez by George Dury, circa 1848.jpg",
+    "File:Lola Montez.jpg",
+    "File:Forest Creek Mt Alexander 1852.jpg",
+    "File:S. T. Gill - Canvas Town (1852).jpg",
+    "File:S.T. Gill Country NW of tableland.jpg",
+    "File:Jules Laure - Portrait of Lola Montez, 1845.jpg"
    ],
    "max": 20
   },
   {
-   "key": "r177-watson",
-   "commons": [
-    "Lalique butterfly brooch",
-    "Art Nouveau butterfly jewelry",
-    "Rubellite tourmaline",
-    "tourmaline crystal",
-    "butterfly wing",
-    "Wellington New Zealand",
-    "silver brooch Art Nouveau",
-    "Lalique jewelry"
+   "key": "r178-stajnia",
+   "files": [
+    "File:Stajnia Cave awl.jpg",
+    "File:Mammoth ivory hg.jpg",
+    "File:Woolly mammoth tusk, World Museum Liverpool.JPG",
+    "File:Smithsonian woolly mammoth.jpg",
+    "File:Woolly mammoth with downward spiralling tusk.jpg",
+    "File:Mammoth carved on ivory.png",
+    "File:Cross sections of African elephant and woolly mammoth tusks.png"
    ],
-   "met": [
-    "Lalique",
-    "Butterfly brooch"
+   "max": 20
+  },
+  {
+   "key": "r178-emmy",
+   "files": [
+    "File:Orthikon television camera, 1957 (29408138332).jpg",
+    "File:Image orthicon (superorthicon) scheme.png",
+    "File:EMI CPS Emitron Camera Head, 1950 (7649950230).jpg"
+   ],
+   "max": 20
+  },
+  {
+   "key": "r178-sword",
+   "files": [
+    "File:Coco Chanel, ca 1920.jpg",
+    "File:Coco Chanel.jpg",
+    "File:Gabrielle \u00ab Coco \u00bb Chanel.jpg"
+   ],
+   "max": 20
+  },
+  {
+   "key": "r178-fletch",
+   "commons": [
+    "jeweller soldering torch",
+    "silversmith hammering",
+    "goldsmith workshop",
+    "hand hammered silver",
+    "copper wire spool",
+    "New Orleans French Quarter",
+    "Durban South Africa beach",
+    "jewelry making tools"
+   ],
+   "max": 20
+  },
+  {
+   "key": "r178-hugo",
+   "commons": [
+    "Parade ballet Picasso curtain",
+    "Parade Satie Cocteau",
+    "Parade 1917 Ballets Russes",
+    "Picasso ceramic",
+    "gold medal obverse",
+    "Hugo Nadar portrait"
    ],
    "files": [
-    "File:Gulbenkian-Dragonfly woman.jpg",
-    "File:Rubellite tourmaline (Madagascar) 6.jpg",
-    "File:Schorl tourmaline 1 (31997092221).jpg"
-   ],
-   "max": 20
-  },
-  {
-   "key": "r177-sword",
-   "commons": [
-    "Jean Cocteau",
-    "Cocteau 1923",
-    "Coco Chanel",
-    "Coco Chanel 1920",
-    "Palais Royal garden",
-    "Academie francaise sword",
-    "emerald gemstone cut",
-    "Orpheus lyre"
-   ],
-   "met": [
-    "Orpheus",
-    "Emerald ring"
-   ],
-   "files": [
-    "File:Cocteau 1923.jpg",
-    "File:Jean Cocteau b Meurisse 1923.jpg",
-    "File:Coco Chanel, ca 1920.jpg"
-   ],
-   "max": 20
-  },
-  {
-   "key": "r177-zelda",
-   "commons": [
-    "ruby crystal",
-    "corundum",
-    "ruby cut gemstone",
-    "red gemstone faceted",
-    "green gemstone faceted",
-    "blue gemstone faceted",
-    "gold nugget",
-    "silver nugget"
-   ],
-   "files": [
-    "File:Corundum-215474.jpg",
-    "File:Corundum (Pennsylvania, USA) 3.jpg",
-    "File:Sapphire (corundum) (26663158752).jpg"
-   ],
-   "max": 20
-  },
-  {
-   "key": "r177-ball",
-   "commons": [
-    "Times Square New Year's Eve ball",
-    "Times Square ball",
-    "Waterford Crystal",
-    "cut crystal glass",
-    "Times Square at night",
-    "rhinestones",
-    "crystal triangle",
-    "Waterford Ireland"
-   ],
-   "met": [
-    "Rhinestone button",
-    "Rhinestone necklace",
-    "Covered Sweetmeat Jar Waterford"
-   ],
-   "files": [
-    "File:2000 times square ball at waterford.JPG",
-    "File:Times Square New Year's Eve Ball 2009.jpg",
-    "File:One Times Square New Year's Ball.jpg",
-    "File:Times Square ball.jpg",
-    "File:New Year Ball Drop Event for 2012 at Times Square.jpg"
-   ],
-   "max": 20
-  },
-  {
-   "key": "r177-magpie",
-   "commons": [
-    "Eurasian magpie",
-    "Pica pica",
-    "magpie bird",
-    "magpie in the grass",
-    "silver ring",
-    "aluminium foil",
-    "metal screws",
-    "University of Exeter campus"
-   ],
-   "met": [
-    "Magpie",
-    "The Raven, the Common Crow and the Magpie"
-   ],
-   "files": [
-    "File:Illustration from Birds of America (1827) by John James Audubon, digitally enhanced by rawpixel-com 18.jpg"
-   ],
-   "max": 20
-  },
-  {
-   "key": "r177-stajnia",
-   "commons": [
-    "Stajnia Cave",
-    "woolly mammoth",
-    "mammoth tusk ivory",
-    "Paleolithic pendant",
-    "Upper Paleolithic ivory",
-    "ivory pendant prehistoric",
-    "cave Poland Krakow Czestochowa Upland",
-    "radiocarbon dating"
-   ],
-   "files": [
-    "File:A 41,500 year-old decorated ivory pendant from Stajnia Cave (Poland) 1.png"
-   ],
-   "max": 20
-  },
-  {
-   "key": "r177-lola",
-   "commons": [
-    "Lola Montez",
-    "Lola Montez portrait",
-    "S. T. Gill digger",
-    "Ballarat goldfields 1850s",
-    "Victorian goldfields",
-    "gold rush Australia",
-    "goldfields brooch",
-    "pickaxe and shovel"
-   ],
-   "met": [
-    "Lola Montez"
-   ],
-   "max": 20
-  },
-  {
-   "key": "r177-hugo",
-   "commons": [
-    "Victor Hugo Nadar",
-    "Victor Hugo 1873",
-    "Pablo Picasso 1904",
-    "Picasso 1912",
-    "Parade ballet 1917 costumes",
-    "Erik Satie Parade",
-    "gold medallion",
-    "antique dental instruments"
-   ],
-   "files": [
-    "File:Hugo, Victor (1802-1885) - par Felix Nadar (1820-1910).jpg",
-    "File:Victor Hugo in 1873.jpg",
-    "File:Pablo Picasso, 1904, Paris, photograph by Ricard Canals i Llamb\u00ed.jpg"
-   ],
-   "max": 20
-  },
-  {
-   "key": "r177-emmy",
-   "commons": [
-    "Emmy Award statuette",
-    "Emmy statue",
-    "image orthicon tube",
-    "television camera 1948",
-    "Hollywood Athletic Club",
-    "gold plated statue",
-    "vintage television camera",
-    "Emmy Award trophy"
+    "File:Costumes du ballet Parade (Les Ballets russes, Op\u00e9ra) (4555465155).jpg",
+    "File:Erik Satie Parade.jpg",
+    "File:Hugo, Victor (1802-1885) - par Felix Nadar (1820-1910).jpg"
    ],
    "max": 20
   }
