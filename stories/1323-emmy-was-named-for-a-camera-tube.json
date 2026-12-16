@@ -1,0 +1,165 @@
+{
+  "id": "1323-emmy-was-named-for-a-camera-tube",
+  "number": 1323,
+  "title": "Emmy was named for a camera tube",
+  "style": "gouache",
+  "topic": "emmy statuette named camera tube immy image orthicon louis mcmanus 1948 wife posed winged woman forty-seven designs rejected atom art science r s owens chicago gold finish five and a half hours white gloves television academy",
+  "music": "music-1323.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "peridot",
+    "cut": "round",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Emmy was named for a camera tube.",
+    "gold": [
+      "camera",
+      "tube."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Emmy was named for a camera tube.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Television engineer Louis McManus designed the statuette in 1948.",
+      "say": "Television engineer Louis McManus designed the statuette in nineteen forty eight.",
+      "scene": {
+        "kind": "real",
+        "src": "1323-emmy-was-named-for-a-camera-tube-0.jpg",
+        "fit": "card",
+        "label": "An early studio TV camera, 1950",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "His wife posed as the model for the winged woman.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "The Academy rejected forty-seven other designs.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Her wings stand for art, and her atom for science.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "rose",
+        "label": "A jewel, a stand-in"
+      }
+    },
+    {
+      "text": "Early television cameras used an image orthicon tube, nicknamed the Immy.",
+      "scene": {
+        "kind": "real",
+        "src": "1323-emmy-was-named-for-a-camera-tube-1.jpg",
+        "fit": "card",
+        "label": "An Orthikon TV camera, 1957",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The name changed to Emmy to suit the woman.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A Chicago company, R.S. Owens, still makes them.",
+      "say": "A Chicago company, R S Owens, still makes them.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Each statuette is finished in gold.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Each statuette takes about five and a half hours to make.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Emmy was named for a camera tube. Television engineer Louis McManus designed the statuette in 1948. His wife posed as the model for the winged woman. The Academy rejected forty-seven other designs. Her wings stand for art, and her atom for science. Early television cameras used an image orthicon tube, nicknamed the Immy. The name changed to Emmy to suit the woman. A Chicago company, R.S. Owens, still makes them. Each statuette is finished in gold. Each statuette takes about five and a half hours to make.",
+    "hashtags": [
+      "#emmys",
+      "#television",
+      "#gold",
+      "#jewelrystory",
+      "#awards"
+    ]
+  },
+  "sources": [
+    "https://www.televisionacademy.com/academy/about/statuette",
+    "https://www.thewrap.com/emmy-awards-name-meaning-history-statuette/",
+    "https://cbsnews.com/news/the-emmy-statuette",
+    "https://www.arkansasonline.com/news/2016/sep/18/history-tidbits-about-award-20160918/"
+  ],
+  "images": [
+    {
+      "src": "1323-emmy-was-named-for-a-camera-tube-0.jpg",
+      "license": "No restrictions",
+      "cls": "pd",
+      "artist": "National Media Museum from UK",
+      "page": "https://commons.wikimedia.org/wiki/File:EMI_CPS_Emitron_Camera_Head,_1950_(7649950230).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1323-emmy-was-named-for-a-camera-tube-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Archives of the Finnish Broadcasting Company Yle",
+      "page": "https://commons.wikimedia.org/wiki/File:Orthikon_television_camera,_1957_(29408138332).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
