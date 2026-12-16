@@ -1,0 +1,156 @@
+{
+  "id": "1320-a-mammoth-ivory-pendant-covered-in-dots",
+  "number": 1320,
+  "title": "A mammoth-ivory pendant covered in dots",
+  "style": "gouache",
+  "topic": "stajnia cave poland mammoth ivory pendant 41500 years dots punctures two drilled holes four and a half centimeters oldest dotted ornament eurasia moon cycles hunts radiocarbon 2010 talamo",
+  "music": "music-1320.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "citrine",
+    "cut": "pear",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A mammoth-ivory pendant covered in dots.",
+    "gold": [
+      "dots."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A mammoth-ivory pendant covered in dots.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "It is about 41,500 years old.",
+      "say": "It is about forty one thousand five hundred years old.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Archaeologists found it in 2010, in Stajnia Cave in southern Poland.",
+      "say": "Archaeologists found it in twenty ten, in Sty-nya Cave in southern Poland.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Carved from mammoth ivory, it was found in two pieces.",
+      "scene": {
+        "kind": "real",
+        "src": "1320-a-mammoth-ivory-pendant-covered-in-dots-0.jpg",
+        "fit": "card",
+        "label": "Mammoth tusks, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The longest piece measures about four and a half centimeters.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "It has two drilled holes, so it was likely worn.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "At least fifty tiny dots curve across its surface.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "It was found among animal bones and stone tools.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Researchers call it Eurasia's oldest dotted ornament.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "The dots might count moon cycles or hunts. Nobody knows.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "cushion"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A mammoth-ivory pendant covered in dots. It is about 41,500 years old. Archaeologists found it in 2010, in Stajnia Cave in southern Poland. Carved from mammoth ivory, it was found in two pieces. The longest piece measures about four and a half centimeters. It has two drilled holes, so it was likely worn. At least fifty tiny dots curve across its surface. It was found among animal bones and stone tools. Researchers call it Eurasia's oldest dotted ornament. The dots might count moon cycles or hunts. Nobody knows.",
+    "hashtags": [
+      "#archaeology",
+      "#icage",
+      "#ivory",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8626500/",
+    "https://www.eurekalert.org/news-releases/935853",
+    "https://www.livescience.com/oldest-modern-human-decorated-jewelry-eurasia",
+    "https://link.springer.com/article/10.1038/s41598-021-01221-6"
+  ],
+  "images": [
+    {
+      "src": "1320-a-mammoth-ivory-pendant-covered-in-dots-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Henryk Ferdynand Hoyer (died 1947)",
+      "page": "https://commons.wikimedia.org/wiki/File:Woolly_mammoth_with_downward_spiralling_tusk.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

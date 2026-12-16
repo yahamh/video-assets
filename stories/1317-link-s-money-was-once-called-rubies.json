@@ -1,0 +1,164 @@
+{
+  "id": "1317-link-s-money-was-once-called-rubies",
+  "number": 1317,
+  "title": "Link's money was once called rubies",
+  "style": "gouache",
+  "topic": "zelda link rupees rubies first game manual shigeru miyamoto named money cute sound ruby gems green silver gold moblin secret to everybody 1986 nintendo",
+  "music": "music-1317.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "ruby",
+    "cut": "cushion",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Link's money was once called rubies.",
+    "gold": [
+      "rubies."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Link's money was once called rubies.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In Zelda, Link collects gems called rupees.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The 1987 English manual called them rubies.",
+      "say": "The nineteen eighty seven English manual called them rubies.",
+      "scene": {
+        "kind": "real",
+        "src": "1317-link-s-money-was-once-called-rubies-0.jpg",
+        "fit": "card",
+        "label": "Lab-made rubies, a stand-in",
+        "credit": "Photo: W.carter, CC BY 4.0"
+      }
+    },
+    {
+      "text": "Shigeru Miyamoto, the game's creator, named the money himself.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "He called the name cute, and the money more like ruby gems.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Green rupees are usually worth least, and gold or silver most.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Later games kept the gem shape in every color.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Hidden Moblins hand them over, saying it's a secret to everybody.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "The first game came out in Japan in 1986.",
+      "say": "The first game came out in Japan in nineteen eighty six.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "So a rupee is a gem named to sound like a ruby.",
+      "scene": {
+        "kind": "real",
+        "src": "1317-link-s-money-was-once-called-rubies-1.jpg",
+        "fit": "card",
+        "label": "Lab-made rubies, a stand-in",
+        "credit": "Photo: W.carter, CC BY 4.0"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Link's money was once called rubies. In Zelda, Link collects gems called rupees. The 1987 English manual called them rubies. Shigeru Miyamoto, the game's creator, named the money himself. He called the name cute, and the money more like ruby gems. Green rupees are usually worth least, and gold or silver most. Later games kept the gem shape in every color. Hidden Moblins hand them over, saying it's a secret to everybody. The first game came out in Japan in 1986. So a rupee is a gem named to sound like a ruby. Photo: W.carter, CC BY 4.0.",
+    "hashtags": [
+      "#zelda",
+      "#nintendo",
+      "#gaming",
+      "#jewelrystory",
+      "#rubies"
+    ]
+  },
+  "sources": [
+    "https://www.nintendo.com/en-gb/News/2016/November/Nintendo-Classic-Mini-NES-special-interview-Volume-4-The-Legend-of-Zelda-1160048.html",
+    "https://screenrant.com/legend-zelda-rupees-money-currency-real-world-india/",
+    "https://en.wikipedia.org/wiki/Rupee_(The_Legend_of_Zelda)"
+  ],
+  "images": [
+    {
+      "src": "1317-link-s-money-was-once-called-rubies-0.jpg",
+      "license": "CC BY 4.0",
+      "cls": "by",
+      "artist": "W.carter",
+      "page": "https://commons.wikimedia.org/wiki/File:Four_man-made_faceted_magenta_rubies_1.jpg",
+      "credit": "Photo: W.carter, CC BY 4.0"
+    },
+    {
+      "src": "1317-link-s-money-was-once-called-rubies-1.jpg",
+      "license": "CC BY 4.0",
+      "cls": "by",
+      "artist": "W.carter",
+      "page": "https://commons.wikimedia.org/wiki/File:Four_man-made_faceted_magenta_rubies_3.jpg",
+      "credit": "Photo: W.carter, CC BY 4.0"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": "1321-lola-montez-got-a-pickaxe-brooch",
+  "number": 1321,
+  "title": "Lola Montez got a pickaxe brooch",
+  "style": "jewelbox",
+  "topic": "lola montez australia goldfields 1855 1856 brooch friends in victoria eight centimeters miniature picks shovels cheese plates proof of their esteem auction california survives national museum of australia",
+  "music": "music-1321.wav",
+  "piece": {
+    "piece": "brooch",
+    "stone": "emerald",
+    "cut": "oval",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Lola Montez got a pickaxe brooch.",
+    "gold": [
+      "pickaxe",
+      "brooch."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Lola Montez got a pickaxe brooch.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "The dancer reached Australia in 1855, then toured the goldfields.",
+      "say": "The dancer reached Australia in eighteen fifty five, then toured the goldfields.",
+      "scene": {
+        "kind": "real",
+        "src": "1321-lola-montez-got-a-pickaxe-brooch-0.jpg",
+        "fit": "card",
+        "label": "Lola Montez, in an 1850s engraving",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "In December 1855, friends in Victoria gave her a brooch.",
+      "say": "In December eighteen fifty five, friends in Victoria gave her a brooch.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "It measured eight centimeters, among the largest goldfields brooches.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Tiny gold tools on hers included a pick and a windlass.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "An emu and a kangaroo hold up its shield.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "One writer likened a colonial brooch to a small cheese plate.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The engraving calls it a proof of their esteem.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "In 1856, she auctioned her goldfields jewels in California.",
+      "say": "In eighteen fifty six, she auctioned her goldfields jewels in California.",
+      "scene": {
+        "kind": "real",
+        "src": "1321-lola-montez-got-a-pickaxe-brooch-1.jpg",
+        "fit": "card",
+        "label": "Lola Montez, in a portrait",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Only one piece of her Australian gold jewelry is known to survive.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "Lola Montez got a pickaxe brooch. The dancer reached Australia in 1855, then toured the goldfields. In December 1855, friends in Victoria gave her a brooch. It measured eight centimeters, among the largest goldfields brooches. Tiny gold tools on hers included a pick and a windlass. An emu and a kangaroo hold up its shield. One writer likened a colonial brooch to a small cheese plate. The engraving calls it a proof of their esteem. In 1856, she auctioned her goldfields jewels in California. Only one piece of her Australian gold jewelry is known to survive.",
+    "hashtags": [
+      "#goldrush",
+      "#australia",
+      "#history",
+      "#jewelrystory",
+      "#brooch"
+    ]
+  },
+  "sources": [
+    "https://recollections.nma.gov.au/issues/volume_7_number_1/papers/subversive_jewellery",
+    "https://issuu.com/cashbrown/docs/19_c_bling_goldfields_jewellery",
+    "https://www2.sl.nsw.gov.au/archive/discover_collections/history_nation/gold/miners_life/montez/index.html",
+    "https://www.slv.vic.gov.au/mc22bbwt"
+  ],
+  "images": [
+    {
+      "src": "1321-lola-montez-got-a-pickaxe-brooch-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Walter G. Mason",
+      "page": "https://commons.wikimedia.org/wiki/File:Lola_Montez_in_Sydney.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1321-lola-montez-got-a-pickaxe-brooch-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Jules Laure",
+      "page": "https://commons.wikimedia.org/wiki/File:Jules_Laure_-_Portrait_of_Lola_Montez,_1845.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

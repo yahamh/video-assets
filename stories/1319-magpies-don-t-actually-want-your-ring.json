@@ -1,0 +1,165 @@
+{
+  "id": "1319-magpies-don-t-actually-want-your-ring",
+  "number": 1319,
+  "title": "Magpies don't actually want your ring",
+  "style": "deco",
+  "topic": "magpies shiny jewelry exeter 2014 toni shephard screws foil rings blue copies eight sites sixty-four tests touched twice silver ring dropped wary new objects animal cognition",
+  "music": "music-1319.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "sapphire",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Magpies don't actually want your ring.",
+    "gold": [
+      "your",
+      "ring."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Magpies don't actually want your ring.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Old stories say magpies love shiny jewelry.",
+      "scene": {
+        "kind": "real",
+        "src": "1319-magpies-don-t-actually-want-your-ring-0.jpg",
+        "fit": "card",
+        "label": "A Eurasian magpie",
+        "credit": "Photo: Alexis Lours, CC BY 4.0"
+      }
+    },
+    {
+      "text": "In 2014, scientists at Exeter put that to the test.",
+      "say": "In twenty fourteen, scientists at Exeter put that to the test.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "They set out shiny metal screws and little foil rings.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Dull blue copies of each sat beside the shiny ones.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Wild magpies at eight sites took part in field tests.",
+      "scene": {
+        "kind": "real",
+        "src": "1319-magpies-don-t-actually-want-your-ring-1.jpg",
+        "fit": "card",
+        "label": "Another Eurasian magpie",
+        "credit": "Photo: Alexis Lours, CC BY 4.0"
+      }
+    },
+    {
+      "text": "The birds touched a shiny object just twice.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Both times it was a silver ring, dropped at once.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The study found no unconditional attraction to shiny objects in magpies.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "So that old rumor about magpies may just be a story.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "Magpies don't actually want your ring. Old stories say magpies love shiny jewelry. In 2014, scientists at Exeter put that to the test. They set out shiny metal screws and little foil rings. Dull blue copies of each sat beside the shiny ones. Wild magpies at eight sites took part in field tests. The birds touched a shiny object just twice. Both times it was a silver ring, dropped at once. The study found no unconditional attraction to shiny objects in magpies. So that old rumor about magpies may just be a story. Photo: Alexis Lours, CC BY 4.0.",
+    "hashtags": [
+      "#magpie",
+      "#birds",
+      "#science",
+      "#jewelrystory",
+      "#nature"
+    ]
+  },
+  "sources": [
+    "https://news-archive.exeter.ac.uk/2014/august/title_406690_en.html",
+    "https://www.sciencenews.org/blog/wild-things/magpies-don%E2%80%99t-shiny-things",
+    "https://ore.exeter.ac.uk/repository/handle/10871/16723"
+  ],
+  "images": [
+    {
+      "src": "1319-magpies-don-t-actually-want-your-ring-0.jpg",
+      "license": "CC BY 4.0",
+      "cls": "by",
+      "artist": "Alexis Lours",
+      "page": "https://commons.wikimedia.org/wiki/File:Eurasian_magpie_2024_03_03_02.jpg",
+      "credit": "Photo: Alexis Lours, CC BY 4.0"
+    },
+    {
+      "src": "1319-magpies-don-t-actually-want-your-ring-1.jpg",
+      "license": "CC BY 4.0",
+      "cls": "by",
+      "artist": "Alexis Lours",
+      "page": "https://commons.wikimedia.org/wiki/File:Eurasian_magpie_(Pica_pica).jpg",
+      "credit": "Photo: Alexis Lours, CC BY 4.0"
+    }
+  ]
+}

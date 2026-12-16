@@ -1,0 +1,161 @@
+{
+  "id": "1314-wakanda-s-jewelry-maker-was-self-taught",
+  "number": 1314,
+  "title": "Wakanda's jewelry maker was self-taught",
+  "style": "gouache",
+  "topic": "black panther wakanda jewelry self-taught douriean fletcher zulu jewelry south africa wire-wrapping online tutorials metalsmithing new orleans roots 2016 ruth carter forged armor jewelry by hand marvel licensed collection hannah beachler face chain oscars walters",
+  "music": "music-1314.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "amethyst",
+    "cut": "oval",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "Wakanda's jewelry maker was self-taught.",
+    "gold": [
+      "self-taught."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Wakanda's jewelry maker was self-taught.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "A school semester in South Africa introduced her to Zulu jewelry.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "She taught herself wire-wrapping from online tutorials.",
+      "scene": {
+        "kind": "real",
+        "src": "1314-wakanda-s-jewelry-maker-was-self-taught-0.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.401,
+          "y": 0.5,
+          "k": 1.8
+        },
+        "label": "Wire-wrapped jewelry, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Then she took a metalsmithing course in New Orleans.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "A gem, a stand-in"
+      }
+    },
+    {
+      "text": "In 2016, she worked as an extra on the series Roots.",
+      "say": "In twenty sixteen, she worked as an extra on the series Roots.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Costume designer Ruth Carter noticed her work and asked for pieces.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "For Black Panther, she forged jewelry and armor by hand.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Marvel then licensed her own Black Panther jewelry collection.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "The film's production designer wore her face chain to the Oscars.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "A Baltimore museum later gave her jewelry its own exhibition.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Wakanda's jewelry maker was self-taught. A school semester in South Africa introduced her to Zulu jewelry. She taught herself wire-wrapping from online tutorials. Then she took a metalsmithing course in New Orleans. In 2016, she worked as an extra on the series Roots. Costume designer Ruth Carter noticed her work and asked for pieces. For Black Panther, she forged jewelry and armor by hand. Marvel then licensed her own Black Panther jewelry collection. The film's production designer wore her face chain to the Oscars. A Baltimore museum later gave her jewelry its own exhibition.",
+    "hashtags": [
+      "#blackpanther",
+      "#wakanda",
+      "#marvel",
+      "#jewelrystory",
+      "#movies"
+    ]
+  },
+  "sources": [
+    "https://thewalters.org/stories/afrofuture/",
+    "https://bmoreart.com/2019/06/douriean-fletcher-is-the-jewelry-artist-adorning-wakanda.html",
+    "https://www.jckonline.com/editorial-article/black-panther-jewelry-designer/",
+    "https://www.npr.org/2019/06/30/735821196/the-goal-is-to-feel-strong-says-black-panther-jewelry-designer"
+  ],
+  "images": [
+    {
+      "src": "1314-wakanda-s-jewelry-maker-was-self-taught-0.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Michael Kelly mikelly97321",
+      "page": "https://commons.wikimedia.org/wiki/File:Twisted_wire_jewelry_(Unsplash).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

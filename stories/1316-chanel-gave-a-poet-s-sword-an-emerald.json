@@ -1,0 +1,164 @@
+{
+  "id": "1316-chanel-gave-a-poet-s-sword-an-emerald",
+  "number": 1316,
+  "title": "Chanel gave a poet's sword an emerald",
+  "style": "deco",
+  "topic": "chanel poet sword emerald jean cocteau academie francaise 1955 ceremonial sword cartier orpheus lyre star signature rubies diamond ivory ball novel toledo blade cartier collection",
+  "music": "music-1316.wav",
+  "piece": {
+    "piece": "ring",
+    "stone": "emerald",
+    "cut": "emerald",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "Chanel gave a poet's sword an emerald.",
+    "gold": [
+      "emerald."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Chanel gave a poet's sword an emerald.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1955, Jean Cocteau joined the French Academy.",
+      "say": "In nineteen fifty five, Jean Cocteau joined the French Academy.",
+      "scene": {
+        "kind": "real",
+        "src": "1316-chanel-gave-a-poet-s-sword-an-emerald-0.jpg",
+        "fit": "card",
+        "label": "Jean Cocteau, 1923",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Academy members traditionally receive a ceremonial sword from friends.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "Cocteau drew the design himself, and Cartier made it.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The hilt shows Orpheus with his lyre.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Cartier says Chanel donated its emerald, nearly three carats.",
+      "scene": {
+        "kind": "real",
+        "src": "1316-chanel-gave-a-poet-s-sword-an-emerald-1.jpg",
+        "fit": "card",
+        "label": "A cut emerald, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "A star, his signature mark, glitters with rubies and a diamond.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A hand grips an ivory ball, recalling the snowball in his novel.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "Its blade is Toledo steel, a gift from friends in Spain.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "stones": 9
+      }
+    },
+    {
+      "text": "Today the sword belongs to the Cartier Collection.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Chanel gave a poet's sword an emerald. In 1955, Jean Cocteau joined the French Academy. Academy members traditionally receive a ceremonial sword from friends. Cocteau drew the design himself, and Cartier made it. The hilt shows Orpheus with his lyre. Cartier says Chanel donated its emerald, nearly three carats. A star, his signature mark, glitters with rubies and a diamond. A hand grips an ivory ball, recalling the snowball in his novel. Its blade is Toledo steel, a gift from friends in Spain. Today the sword belongs to the Cartier Collection.",
+    "hashtags": [
+      "#cocteau",
+      "#chanel",
+      "#cartier",
+      "#jewelrystory",
+      "#paris"
+    ]
+  },
+  "sources": [
+    "https://www.cartier.com/en-mt/maison/the-story/living-heritage/the-cartier-collection/precious-objects",
+    "https://galeriemagazine.com/cartier-celebrates-jean-cocteau-link/",
+    "https://hashtaglegend.com/post/behind-cartiers-rich-sword-making-heritage",
+    "https://espritjoaillerie.com/un-bijou-lepee-dacademicien/"
+  ],
+  "images": [
+    {
+      "src": "1316-chanel-gave-a-poet-s-sword-an-emerald-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Photographie de presse de l'agence Meurisse",
+      "page": "https://commons.wikimedia.org/wiki/File:Cocteau_1923.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1316-chanel-gave-a-poet-s-sword-an-emerald-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "Gaumania",
+      "page": "https://commons.wikimedia.org/wiki/File:Cut_Emerald.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
