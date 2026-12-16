@@ -1,0 +1,171 @@
+{
+  "id": "1343-famous-mesh-purses-came-from-jewelers",
+  "number": 1343,
+  "title": "Famous mesh purses came from jewelers",
+  "style": "deco",
+  "topic": "whiting and davis mesh purses metal mesh handbags jewelry and chain maker charles whiting nine cents an hour 1892 patented mesh machine 1912 sterling silver mesh museums leading maker",
+  "music": "music-1343.wav",
+  "piece": {
+    "piece": "necklace",
+    "stone": "tanzanite",
+    "cut": "oval",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Famous mesh purses came from jewelers.",
+    "gold": [
+      "from",
+      "jewelers."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Famous mesh purses came from jewelers.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Whiting and Davis began as a jewelry and chain maker.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A gold chain, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "Young Charles Whiting was hired there for nine cents an hour.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "He rose to become the firm's owner.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "rose",
+        "label": "A jewel, a stand-in"
+      }
+    },
+    {
+      "text": "In 1892, the firm began making mesh handbags.",
+      "say": "In eighteen ninety two, the firm began making mesh handbags.",
+      "scene": {
+        "kind": "real",
+        "src": "1343-famous-mesh-purses-came-from-jewelers-0.jpg",
+        "fit": "card",
+        "label": "A gold mesh evening bag",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "By 1912, it owned a patented machine for making mesh.",
+      "say": "By nineteen twelve, it owned a patented machine for making mesh.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Some of its bags were made of sterling silver mesh.",
+      "scene": {
+        "kind": "real",
+        "src": "1343-famous-mesh-purses-came-from-jewelers-1.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 0.5,
+          "y": 0.725,
+          "k": 1.8
+        },
+        "label": "Mesh, up close",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Museums call it a leading maker of mesh bags.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "yellow",
+        "label": "A gem, a stand-in"
+      }
+    },
+    {
+      "text": "Bags under its name are still sold today.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "So the shimmering mesh purse grew out of a jewelry firm.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    }
+  ],
+  "post": {
+    "caption": "Famous mesh purses came from jewelers. Whiting and Davis began as a jewelry and chain maker. Young Charles Whiting was hired there for nine cents an hour. He rose to become the firm's owner. In 1892, the firm began making mesh handbags. By 1912, it owned a patented machine for making mesh. Some of its bags were made of sterling silver mesh. Museums call it a leading maker of mesh bags. Bags under its name are still sold today. So the shimmering mesh purse grew out of a jewelry firm.",
+    "hashtags": [
+      "#meshbag",
+      "#whitinganddavis",
+      "#1920s",
+      "#jewelrystory",
+      "#silver"
+    ]
+  },
+  "sources": [
+    "https://www.themagazineantiques.com/article/article-objects-enmeshed-in-luxury/",
+    "https://newengland.com/?p=17323",
+    "https://925-1000.com/ax_whitingDavis.html",
+    "https://www.philamuseum.org/objects/91845",
+    "https://artsandculture.google.com/asset/purse-whiting-davis/0AHjY6mwrm4BaQ"
+  ],
+  "images": [
+    {
+      "src": "1343-famous-mesh-purses-came-from-jewelers-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "French (?) American (?)",
+      "page": "https://commons.wikimedia.org/wiki/File:French_-_Evening_Bag_-_Walters_572204_-_View_A.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1343-famous-mesh-purses-came-from-jewelers-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "French (?) American (?)",
+      "page": "https://commons.wikimedia.org/wiki/File:French_-_Evening_Bag_-_Walters_572204_-_View_A.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

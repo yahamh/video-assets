@@ -1,0 +1,193 @@
+{
+  "id": "1342-shoelaces-ruined-birmingham-s-buckle-makers",
+  "number": 1342,
+  "title": "Shoelaces ruined Birmingham's buckle makers",
+  "style": "jewelbox",
+  "topic": "shoe buckles birmingham pepys 1660 silver steel paste stones thousands of workers shoestrings fashion petition prince of wales 1791 twenty thousand cut steel jewelry",
+  "music": "music-1342.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "amethyst",
+    "cut": "cushion",
+    "metal": "rose"
+  },
+  "hook": {
+    "text": "Shoelaces ruined Birmingham's buckle makers.",
+    "gold": [
+      "ruined",
+      "buckle",
+      "makers."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Shoelaces ruined Birmingham's buckle makers.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1660, Samuel Pepys wrote that he began wearing shoe buckles.",
+      "say": "In sixteen sixty, Samuel Pepys wrote that he began wearing shoe buckles.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Buckles were silver or steel, and some held glittering paste stones.",
+      "scene": {
+        "kind": "real",
+        "src": "1342-shoelaces-ruined-birmingham-s-buckle-makers-0.jpg",
+        "fit": "card",
+        "label": "Steel shoe buckles, 1780s",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Thousands of Birmingham workers made them.",
+      "scene": {
+        "kind": "real",
+        "src": "1342-shoelaces-ruined-birmingham-s-buckle-makers-1.jpg",
+        "fit": "card",
+        "label": "The Soho Manufactory, Birmingham",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Then plain shoestrings suddenly became the fashion.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Orders dried up, and makers were left without work.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "In the early 1790s, makers petitioned the Prince of Wales.",
+      "say": "In the early seventeen nineties, makers petitioned the Prince of Wales.",
+      "scene": {
+        "kind": "real",
+        "src": "1342-shoelaces-ruined-birmingham-s-buckle-makers-2.jpg",
+        "fit": "card",
+        "label": "Matthew Boulton, a Birmingham maker",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Their petition said 20,000 people depended on buckles.",
+      "say": "Their petition said twenty thousand people depended on buckles.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "The prince ordered buckles worn at court, but fashion ignored him.",
+      "scene": {
+        "kind": "real",
+        "src": "1342-shoelaces-ruined-birmingham-s-buckle-makers-3.jpg",
+        "fit": "card",
+        "label": "A shoe buckle, Met Museum",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Many makers turned to cut steel jewelry instead.",
+      "scene": {
+        "kind": "real",
+        "src": "1342-shoelaces-ruined-birmingham-s-buckle-makers-4.jpg",
+        "fit": "card",
+        "label": "Cut-steel shoe buckles",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Shoelaces ruined Birmingham's buckle makers. In 1660, Samuel Pepys wrote that he began wearing shoe buckles. Buckles were silver or steel, and some held glittering paste stones. Thousands of Birmingham workers made them. Then plain shoestrings suddenly became the fashion. Orders dried up, and makers were left without work. In the early 1790s, makers petitioned the Prince of Wales. Their petition said 20,000 people depended on buckles. The prince ordered buckles worn at court, but fashion ignored him. Many makers turned to cut steel jewelry instead.",
+    "hashtags": [
+      "#birmingham",
+      "#buckles",
+      "#fashion",
+      "#jewelrystory",
+      "#history"
+    ]
+  },
+  "sources": [
+    "https://www.pepysdiary.com/diary/1660/01/22/",
+    "https://en.wikipedia.org/wiki/Shoe_buckle",
+    "https://www.metmuseum.org/art/collection/search/78924",
+    "https://www.british-history.ac.uk/node/16112",
+    "https://founders.archives.gov/documents/Madison/01-14-02-0231",
+    "https://ericaweiner.com/history-lessons/cut-steel",
+    "https://chestofbooks.com/reference/Dictionary-of-Dry-Goods/Buckle.html"
+  ],
+  "images": [
+    {
+      "src": "1342-shoelaces-ruined-birmingham-s-buckle-makers-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Man's_steel_shoe_buckles_1780s.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1342-shoelaces-ruined-birmingham-s-buckle-makers-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown",
+      "page": "https://commons.wikimedia.org/wiki/File:Soho_Manufactory,_Birmingham.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1342-shoelaces-ruined-birmingham-s-buckle-makers-2.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Carl Frederik von Breda",
+      "page": "https://commons.wikimedia.org/wiki/File:Matthew_Boulton_-_Carl_Frederik_von_Breda.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1342-shoelaces-ruined-birmingham-s-buckle-makers-3.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "The Metropolitan Museum of Art",
+      "page": "https://commons.wikimedia.org/wiki/File:Shoe_Buckle_MET_57683.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1342-shoelaces-ruined-birmingham-s-buckle-makers-4.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown artist Unknown artist",
+      "page": "https://commons.wikimedia.org/wiki/File:Pair_of_cut-steel_shoe_buckles_Buckle,_late_19th–early_20th_century_(CH_18633437).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
