@@ -6227,7 +6227,13 @@
       "facebook",
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=4707991399433596",
+      "instagram": "https://www.instagram.com/reel/DhBJcaShlrQ/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7719956143094713621"
+    }
   },
   "131-napoleons-sword-once-held-this-diamond": {
     "at": "2026-11-15T19:30:00Z",
@@ -6461,6 +6467,14 @@
     "at": "2026-12-17T09:00:00Z",
     "zernio_id": "6b22cd952190e4cd1e6a6e72",
     "platforms": [
+      "instagram"
+    ]
+  },
+  "1333-the-preakness-vase-began-in-kentucky": {
+    "at": "2026-12-17T09:30:00Z",
+    "zernio_id": "6b22d0346e9de95f1b9221b3",
+    "platforms": [
+      "facebook",
       "instagram"
     ]
   },
