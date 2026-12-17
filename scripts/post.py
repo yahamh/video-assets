@@ -28,6 +28,9 @@ for later while the limit lasts); a rate limit doesn't fail the run.
 schedule.json "drop" lists Zernio post ids booked by mistake (a video booked twice); they come off Zernio, and a post that
 posts.json holds is never dropped. A run in GitHub Actions first moves its checkout up to the tip of stories (a run that
 waited behind another one starts from an older commit and would book the same videos again).
+schedule.json "stop": ["story"] stops a series on purpose (ali, 17 Dec 2026: the voiced history stories): its posts that are
+booked but not yet posted come off Zernio and out of posts.json, and none of it is booked or tried again; posts already
+out stay, other series are untouched.
 Without ZERNIO_API_KEY, or with "paused": true in schedule.json, nothing is booked or checked.
 
   python3 scripts/post.py [--remade "001-cullinan ..."] [--dry-run]
@@ -458,6 +461,39 @@ def drop_booked_twice(z, sched, posts, dry_run):
                     print(f"::warning::couldn't take post {zid} off Zernio: {e}")
 
 
+def stop_series(z, sched, posts, now, dry_run):
+    """schedule.json "stop": ["story"]: a series that was stopped on purpose. Its posts that are booked but not yet
+    posted come off Zernio and out of posts.json (each in 404-safe fashion), and nothing of it is booked again. Posts
+    already out, or due within 10 minutes, are left as they are; other series are never touched."""
+    stopped = set(sched.get("stop") or [])
+    if not stopped:
+        return stopped
+    for sid in list(posts):
+        p = posts[sid]
+        if series_of(sid) not in stopped or p.get("status"):
+            continue
+        if parse(p["at"]) <= now + dt.timedelta(minutes=10):
+            continue
+        r = p.get("retry") or {}
+        ids = [p.get("zernio_id")] + ([r.get("zernio_id")] if r and r.get("status") not in DONE else [])
+        if dry_run:
+            print(f"Would take {sid} ({p['at']}) off Zernio: its series is stopped")
+            continue
+        ok = True
+        for zid in filter(None, ids):
+            try:
+                z.call("DELETE", f"/posts/{zid}")
+            except RuntimeError as e:
+                if " 404 " not in str(e):
+                    print(f"::warning::couldn't take {sid} off Zernio, so it stays booked for {p['at']}: {e}")
+                    ok = False
+        if ok:
+            print(f"Took {sid} ({p['at']}) off Zernio: its series is stopped")
+            del posts[sid]
+            save(posts)
+    return stopped
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--remade", default="")
@@ -489,6 +525,7 @@ def main():
     if bad or any(p.get("status") for p in posts.values()):
         save(posts)
     drop_booked_twice(z, sched, posts, args.dry_run)
+    stopped = stop_series(z, sched, posts, now, args.dry_run)
 
     # A remade video that hasn't gone out yet replaces the booked one, at the same time.
     keep_slot = {}
@@ -536,7 +573,7 @@ def main():
     stories = []
     for f in video_jsons():
         s = json.load(open(f))
-        if s["id"] in made and s["id"] not in posts:
+        if s["id"] in made and s["id"] not in posts and series_of(s["id"]) not in stopped:
             stories.append(s)
     stories.sort(key=lambda s: (series_of(s["id"]), s["number"]))
     if not stories:
@@ -728,7 +765,7 @@ def main():
             r = p.get("retry") or {}
             if r and (r.get("status") not in DONE or r.get("tries", 1) >= 3):
                 continue
-            if p.get("status") not in ("partial", "failed") or sid not in found:
+            if p.get("status") not in ("partial", "failed") or sid not in found or series_of(sid) in stopped:
                 continue
             at = parse(r.get("at") or p["at"])
             refused = {k: lifts(at, str(v)) for k, v in (p.get("out") or {}).items() if not str(v).startswith("http") and v != "published"}
