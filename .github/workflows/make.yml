@@ -111,6 +111,9 @@ jobs:
       - name: Reference voices
         if: steps.todo.outputs.stories != ''
         run: scripts/refs.sh
+      - name: Kokoro voices
+        if: steps.todo.outputs.stories != ''
+        run: scripts/kokoro_setup.sh ${{ steps.todo.outputs.stories }}
       - name: Voice, render and publish
         if: steps.todo.outputs.stories != ''
         env:

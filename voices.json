@@ -1,5 +1,5 @@
 {
-  "default": "nora",
+  "default": "george",
   "voices": {
     "nora": {
       "label": "Warm woman's voice (Chatterbox's own voice)",
@@ -22,6 +22,28 @@
       "label": "Lighter woman's voice (Chatterbox Turbo's own voice)",
       "engine": "turbo",
       "temperature": 0.8,
+      "tempo": 1.0
+    },
+    "george": {
+      "label": "Calm British man (Kokoro bm_george; ali picked it 17 Dec 2026)",
+      "engine": "kokoro",
+      "voice": "bm_george",
+      "speed": 0.95,
+      "tempo": 1.0
+    },
+    "heart": {
+      "label": "Steady woman's voice (Kokoro af_heart, the tutorials' voice)",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "speed": 0.95,
+      "tempo": 1.0
+    },
+    "calm": {
+      "label": "Calm woman's voice (Chatterbox's own voice, slower and flatter)",
+      "engine": "chatterbox",
+      "exaggeration": 0.3,
+      "cfg": 0.3,
+      "temperature": 0.7,
       "tempo": 1.0
     }
   }

@@ -223,6 +223,38 @@ class Reader:
         return wav.squeeze(0).numpy().astype(np.float32)
 
 
+class KokoroReader:
+    """A voice read by Kokoro (engine "kokoro" in voices.json: voice, speed). Kokoro needs numpy 2 and Chatterbox numpy 1,
+    so it runs in its own venv (scripts/kokoro_setup.sh makes it) and each take is one call of scripts/kokoro_say.py.
+    Same as Reader: read(text, seed) gives the take as a mono float32 wave at self.sr. Kokoro reads a text the same way
+    every time, so a retake (the seed's thousands) changes the speed a little instead."""
+
+    sr = 24000
+    RETAKE = (1.0, 1.04, 0.96, 1.07)  # share of the voice's speed on take 1, 2, 3, 4
+
+    def __init__(self, voice):
+        self.v = voice
+        self.py = os.environ.get("KOKORO_PYTHON", "/tmp/kokoro/bin/python")
+        self.model = os.environ.get("KOKORO_MODEL", "/tmp/kokoro-model")
+        if not Path(self.py).exists():
+            sys.exit(f"{self.py} is missing: run scripts/kokoro_setup.sh first")
+
+    def read(self, text, seed):
+        import tempfile
+
+        speed = self.v.get("speed", 1.0) * self.RETAKE[(int(seed) // 1000) % len(self.RETAKE)]
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "take.wav"
+            r = subprocess.run(
+                [self.py, str(ROOT / "scripts" / "kokoro_say.py"), self.model, self.v["voice"], f"{speed:.3f}", str(out)],
+                input=text.encode(), capture_output=True,
+            )
+            if r.returncode != 0:
+                sys.exit(f"Kokoro could not read the take: {r.stderr.decode()[-300:]}")
+            wav, sr = sf.read(out, dtype="float32")
+        return (wav.mean(axis=1) if wav.ndim > 1 else wav).astype(np.float32)
+
+
 class Ear:
     def __init__(self):
         from faster_whisper import WhisperModel
@@ -253,7 +285,7 @@ def main():
     out_dir = ROOT / "public" / "voice" / story["id"] / name
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    reader, ear = Reader(voice), Ear()
+    reader, ear = (KokoroReader(voice) if voice["engine"] == "kokoro" else Reader(voice)), Ear()
     lines = story["lines"]
     says = [l.get("say") or l["text"] for l in lines]
     takes = []
