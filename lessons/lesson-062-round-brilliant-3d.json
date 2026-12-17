@@ -142,7 +142,7 @@
       }
     },
     {
-      "text": "Together they gather light and send back brightness and fire.",
+      "text": "Together they gather light and send back fire.",
       "scene": {
         "kind": "clip",
         "src": "rb-light.mp4",
@@ -167,8 +167,8 @@
       }
     },
     {
-      "text": "In 1919, a Belgian named Marcel Tolkowsky published Diamond Design.",
-      "say": "In nineteen nineteen, a Belgian named Marcel Tolkowsky published Diamond Design.",
+      "text": "In 1919, Belgian Marcel Tolkowsky published Diamond Design.",
+      "say": "In nineteen nineteen, Belgian Marcel Tolkowsky published Diamond Design.",
       "scene": {
         "kind": "clip",
         "src": "rb-tolk-a.mp4",
@@ -261,7 +261,7 @@
       }
     },
     {
-      "text": "A render shows round diamonds sparkling before anything is set.",
+      "text": "A render shows round diamonds sparkling.",
       "scene": {
         "kind": "compare",
         "before": "ring-1d-input.webp",
