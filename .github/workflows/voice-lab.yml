@@ -1,0 +1,54 @@
+name: Voice lab
+
+# Picks a voice: reads the passage in voicetest/lab.json in several Chatterbox settings and Kokoro voices
+# (scripts/voice_lab.py, scripts/kokoro_lab.py) and puts the wavs and mp3s on the branch "voice-samples" under
+# samples/<run>/. It never touches the videos: it runs only when that one file changes on the "stories" branch, and the
+# Make workflow ignores it.
+on:
+  push:
+    branches: [stories]
+    paths: [voicetest/lab.json]
+
+permissions:
+  contents: write
+
+jobs:
+  lab:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: models-${{ hashFiles('requirements.txt') }}
+      - name: Kokoro voices
+        run: |
+          mkdir -p out
+          python -m venv /tmp/kokoro
+          /tmp/kokoro/bin/pip install -q kokoro-onnx==0.4.9 soundfile==0.14.0
+          mkdir -p /tmp/kokoro-model
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          curl -sSfL -o /tmp/kokoro-model/kokoro-v1.0.onnx "$base/kokoro-v1.0.onnx"
+          curl -sSfL -o /tmp/kokoro-model/voices-v1.0.bin "$base/voices-v1.0.bin"
+          /tmp/kokoro/bin/python scripts/kokoro_lab.py /tmp/kokoro-model voicetest/lab.json out
+      - name: Chatterbox voices
+        run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r requirements.txt
+          python scripts/voice_lab.py voicetest/lab.json out
+      - name: Publish on the voice-samples branch
+        run: |
+          git config user.name "voice-lab"
+          git config user.email "voice-lab@users.noreply.github.com"
+          mkdir -p /tmp/publish && cp -r out /tmp/publish/run
+          git fetch origin voice-samples 2>/dev/null && git checkout -q -B voice-samples FETCH_HEAD || git checkout -q --orphan voice-samples
+          git rm -rf --quiet . 2>/dev/null || true
+          mkdir -p "samples/$GITHUB_RUN_ID"
+          cp -r /tmp/publish/run/. "samples/$GITHUB_RUN_ID/"
+          git add samples
+          git commit -q -m "Voice lab, run $GITHUB_RUN_ID"
+          git push origin voice-samples
