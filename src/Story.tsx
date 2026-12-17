@@ -32,6 +32,7 @@ import { Cast } from "./scenes/Cast";
 import { Hook } from "./scenes/Hook";
 import { Photo } from "./scenes/Photo";
 import { Compare } from "./scenes/Compare";
+import { Clip } from "./scenes/Clip";
 import { Grid } from "./scenes/Grid";
 import { Steps } from "./scenes/Steps";
 import { Mix } from "./scenes/Mix";
@@ -64,6 +65,7 @@ export const SCENES: Record<string, React.FC<SceneProps>> = {
   hook: Hook,
   photo: Photo,
   compare: Compare,
+  clip: Clip,
   grid: Grid,
   steps: Steps,
   mix: Mix,

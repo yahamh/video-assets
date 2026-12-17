@@ -28,6 +28,7 @@ for later while the limit lasts); a rate limit doesn't fail the run.
 schedule.json "drop" lists Zernio post ids booked by mistake (a video booked twice); they come off Zernio, and a post that
 posts.json holds is never dropped. A run in GitHub Actions first moves its checkout up to the tip of stories (a run that
 waited behind another one starts from an older commit and would book the same videos again).
+schedule.json "hold": [ids] are made but never booked (a sample that waits for a yes); take the id out to book it.
 schedule.json "stop": ["story"] stops a series on purpose (ali, 17 Dec 2026: the voiced history stories): its posts that are
 booked but not yet posted come off Zernio and out of posts.json, and none of it is booked or tried again; posts already
 out stay, other series are untouched.
@@ -526,6 +527,7 @@ def main():
         save(posts)
     drop_booked_twice(z, sched, posts, args.dry_run)
     stopped = stop_series(z, sched, posts, now, args.dry_run)
+    held = set(sched.get("hold") or [])  # made but never booked: samples waiting for ali's yes
 
     # A remade video that hasn't gone out yet replaces the booked one, at the same time.
     keep_slot = {}
@@ -573,7 +575,7 @@ def main():
     stories = []
     for f in video_jsons():
         s = json.load(open(f))
-        if s["id"] in made and s["id"] not in posts and series_of(s["id"]) not in stopped:
+        if s["id"] in made and s["id"] not in posts and series_of(s["id"]) not in stopped and s["id"] not in held:
             stories.append(s)
     stories.sort(key=lambda s: (series_of(s["id"]), s["number"]))
     if not stories:

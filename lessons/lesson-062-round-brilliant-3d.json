@@ -1,0 +1,292 @@
+{
+  "id": "lesson-062-round-brilliant-3d",
+  "series": "lesson",
+  "number": 62,
+  "title": "What a round brilliant cut is, in 3D",
+  "topic": "round brilliant anatomy in 3d",
+  "music": "music-lesson-062.wav",
+  "hook": {
+    "text": "A round brilliant has 58 facets.",
+    "gold": [
+      "round",
+      "58"
+    ]
+  },
+  "end": {
+    "line": "Renders made with",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A round brilliant has 58 facets.",
+      "say": "A round brilliant has fifty eight facets.",
+      "scene": {
+        "kind": "clip",
+        "src": "rb-hero.mp4",
+        "seconds": 3.2
+      }
+    },
+    {
+      "text": "The crown, the top half, has 33 facets, counting the table.",
+      "say": "The crown, the top half, has thirty three facets, counting the table.",
+      "scene": {
+        "kind": "clip",
+        "src": "rb-crown.mp4",
+        "seconds": 4.2,
+        "chips": [
+          {
+            "at": 0.14,
+            "text": "Table 1",
+            "color": "#ffcc59"
+          },
+          {
+            "at": 0.34,
+            "text": "Star 8",
+            "color": "#26bfff"
+          },
+          {
+            "at": 0.56,
+            "text": "Bezel 8",
+            "color": "#ff731a"
+          },
+          {
+            "at": 0.78,
+            "text": "Upper girdle 16",
+            "color": "#ff408c"
+          }
+        ],
+        "counter": [
+          {
+            "at": 0.14,
+            "n": 1
+          },
+          {
+            "at": 0.34,
+            "n": 9
+          },
+          {
+            "at": 0.56,
+            "n": 17
+          },
+          {
+            "at": 0.78,
+            "n": 33
+          }
+        ]
+      }
+    },
+    {
+      "text": "The pavilion, the bottom half, has 24, plus the culet.",
+      "say": "The pavilion, the bottom half, has twenty four, plus the culet.",
+      "scene": {
+        "kind": "clip",
+        "src": "rb-pavilion.mp4",
+        "seconds": 4.2,
+        "chips": [
+          {
+            "at": 0.34,
+            "text": "Main 8",
+            "color": "#9e66ff"
+          },
+          {
+            "at": 0.54,
+            "text": "Lower girdle 16",
+            "color": "#1ae68c"
+          },
+          {
+            "at": 0.82,
+            "text": "Culet 1",
+            "color": "#ffeb40"
+          }
+        ],
+        "counter": [
+          {
+            "at": 0.34,
+            "n": 8
+          },
+          {
+            "at": 0.54,
+            "n": 24
+          },
+          {
+            "at": 0.82,
+            "n": 25
+          }
+        ]
+      }
+    },
+    {
+      "text": "Skip the tiny culet, and it's 57.",
+      "say": "Skip the tiny culet, and it's fifty seven.",
+      "scene": {
+        "kind": "clip",
+        "src": "rb-culet.mp4",
+        "seconds": 3.2,
+        "chips": [
+          {
+            "at": 0.55,
+            "text": "Culet",
+            "color": "#ffeb40"
+          }
+        ],
+        "counter": [
+          {
+            "at": 0.05,
+            "n": 58
+          },
+          {
+            "at": 0.66,
+            "n": 57
+          }
+        ]
+      }
+    },
+    {
+      "text": "Together they gather light and send back brightness and fire.",
+      "scene": {
+        "kind": "clip",
+        "src": "rb-light.mp4",
+        "seconds": 4.4,
+        "chips": [
+          {
+            "at": 0.18,
+            "text": "Light enters",
+            "color": "#ffffff"
+          },
+          {
+            "at": 0.42,
+            "text": "Reflects inside",
+            "color": "#ffb840"
+          },
+          {
+            "at": 0.66,
+            "text": "Leaves as fire",
+            "color": "#ff408c"
+          }
+        ]
+      }
+    },
+    {
+      "text": "In 1919, a Belgian named Marcel Tolkowsky published Diamond Design.",
+      "say": "In nineteen nineteen, a Belgian named Marcel Tolkowsky published Diamond Design.",
+      "scene": {
+        "kind": "clip",
+        "src": "rb-tolk-a.mp4",
+        "seconds": 3.8,
+        "chips": [
+          {
+            "at": 0.3,
+            "text": "Table width",
+            "color": "#ffb840"
+          },
+          {
+            "at": 0.75,
+            "text": "Crown angle",
+            "color": "#ffb840"
+          }
+        ]
+      }
+    },
+    {
+      "text": "His proportions shaped the modern round brilliant.",
+      "scene": {
+        "kind": "clip",
+        "src": "rb-tolk-b.mp4",
+        "seconds": 3.0,
+        "chips": [
+          {
+            "at": 0.3,
+            "text": "Pavilion angle",
+            "color": "#ffb840"
+          }
+        ]
+      }
+    },
+    {
+      "text": "It grew out of older cuts, like the old European.",
+      "scene": {
+        "kind": "clip",
+        "src": "rb-old.mp4",
+        "seconds": 3.6,
+        "chips": [
+          {
+            "at": 0.22,
+            "text": "Old European",
+            "color": "#ff731a",
+            "x": 0.27
+          },
+          {
+            "at": 0.5,
+            "text": "Modern brilliant",
+            "color": "#26bfff",
+            "x": 0.73
+          }
+        ]
+      }
+    },
+    {
+      "text": "An estimated three in four diamonds sold are round.",
+      "scene": {
+        "kind": "clip",
+        "src": "rb-row.mp4",
+        "seconds": 3.6,
+        "chips": [
+          {
+            "at": 0.3,
+            "text": "Estimate",
+            "color": "#ffb840"
+          }
+        ],
+        "counter": [
+          {
+            "at": 0.3,
+            "n": "3 in 4"
+          }
+        ]
+      }
+    },
+    {
+      "text": "So a round brilliant arranges 58 facets to make light sparkle.",
+      "say": "So a round brilliant arranges fifty eight facets to make light sparkle.",
+      "scene": {
+        "kind": "clip",
+        "src": "rb-recap.mp4",
+        "seconds": 4.3,
+        "counter": [
+          {
+            "at": 0.05,
+            "n": 58
+          }
+        ]
+      }
+    },
+    {
+      "text": "A render shows round diamonds sparkling before anything is set.",
+      "scene": {
+        "kind": "compare",
+        "before": "ring-1d-input.webp",
+        "after": "ring-1d-render.webp",
+        "beforeLabel": "3D file",
+        "afterLabel": "Render"
+      }
+    }
+  ],
+  "post": {
+    "youtube_title": "Jewelry render basics: what a round brilliant is",
+    "caption": "A round brilliant has 58 facets, or 57 when the culet is left out. The crown has 33 facets, counting the table, and the pavilion has 24 plus the culet. Marcel Tolkowsky published Diamond Design in 1919, and the modern round brilliant grew from older cuts like the old European. An estimated three in four diamonds sold are round. The renders in this video were made with HeyGema.",
+    "hashtags": [
+      "#roundbrilliant",
+      "#diamondcut",
+      "#diamonds",
+      "#jewelrymaking",
+      "#jewelryrendering"
+    ]
+  },
+  "sources": [
+    "https://www.gia.edu/articles/diamond-cut-anatomy-round-brilliant",
+    "https://thediamondcollective.world/in/engagement-rings-in/round-brilliant-cut-diamond/",
+    "https://www.gia.edu/gia-news-research-geoliterary-society-overlin",
+    "https://4cs.gia.edu/?p=843",
+    "https://4cs.gia.edu/?p=8685"
+  ]
+}

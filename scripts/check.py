@@ -14,7 +14,7 @@ SCENES = {p.stem.lower() for p in (ROOT / "src" / "scenes").glob("*.tsx")} - {"t
 READ_WPS, PAD_S, END_S = 3.4, 0.25, 2.0  # as in src/story.ts (voice A reads about 3.4 words a second)
 LENGTH = {"story": (30.0, 40.0), "lesson": (30.0, 45.0)}
 FOLDERS = {"story": "stories", "lesson": "lessons"}
-LESSON_FIRST = {"compare", "photo"}  # a lesson opens on a real render: the 3D file turning into it, or the render itself
+LESSON_FIRST = {"compare", "photo", "clip"}  # a lesson opens on a real render: the 3D file turning into it, or the render itself
 RENDERS = ROOT / "public" / "renders"
 IMG = ROOT / "public" / "img"
 # ali, 20 Nov 2026: "completely different pieces and changes every video, you can even include images from online of the
@@ -333,8 +333,14 @@ def check(path, seen):
         if kind not in SCENES:
             say(f"line {i}: unknown scene {kind!r} (have {', '.join(sorted(SCENES))})")
         scene = line.get("scene") or {}
+        if kind == "clip":  # a 3D clip made with Blender: public/clips/<src>, and how long that file runs
+            src = scene.get("src")
+            if not isinstance(src, str) or not (ROOT / "public" / "clips" / src).is_file():
+                say(f"line {i}: there's no public/clips/{src}")
+            if not isinstance(scene.get("seconds"), (int, float)) or not 1 <= scene["seconds"] <= 12:
+                say(f"line {i}: a clip needs `seconds`, how long its file runs (1 to 12)")
         for pic in [scene.get(k) for k in ("src", "before", "after")] + list(scene.get("srcs") or []):
-            if kind == "real":
+            if kind in ("real", "clip"):
                 break  # real pictures live in public/img and are checked by real_pictures()
             if isinstance(pic, str) and pic and not (RENDERS / pic).is_file():
                 say(f"line {i}: there's no public/renders/{pic}")
@@ -367,7 +373,7 @@ def check(path, seen):
     if series == "story" and first not in ("hook", "real"):
         say("the first scene should be kind 'hook' (the payoff, big and moving) or a 'real' picture of the subject")
     if series == "lesson" and first not in LESSON_FIRST:
-        say("a lesson's first scene should be compare (the 3D file turning into its render) or photo (a render)")
+        say("a lesson's first scene should be compare (the 3D file turning into its render), photo (a render) or clip (a 3D clip)")
     if series == "lesson":
         yt = str(s["post"].get("youtube_title", ""))
         if not 10 <= len(yt) <= 70 or "#" in yt:
