@@ -1,0 +1,46 @@
+{
+  "nora-now": {
+    "engine": "chatterbox",
+    "seed": 9,
+    "heard": 0.84,
+    "seconds": 8.2,
+    "words_per_s": 3.6,
+    "exaggeration": 0.62,
+    "cfg": 0.42,
+    "temperature": 0.8
+  },
+  "nora-calm": {
+    "engine": "chatterbox",
+    "seed": 7,
+    "heard": 0.84,
+    "seconds": 10.7,
+    "words_per_s": 2.8,
+    "exaggeration": 0.3,
+    "cfg": 0.3,
+    "temperature": 0.7
+  },
+  "heart": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 0.95,
+    "seconds": 11.1
+  },
+  "nicole": {
+    "engine": "kokoro",
+    "voice": "af_nicole",
+    "speed": 0.92,
+    "seconds": 17.9
+  },
+  "emma": {
+    "engine": "kokoro",
+    "voice": "bf_emma",
+    "speed": 0.92,
+    "seconds": 10.1
+  },
+  "george": {
+    "engine": "kokoro",
+    "voice": "bm_george",
+    "speed": 0.92,
+    "seconds": 11.8
+  }
+}
