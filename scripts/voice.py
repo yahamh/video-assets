@@ -223,66 +223,6 @@ class Reader:
         return wav.squeeze(0).numpy().astype(np.float32)
 
 
-class ElevenReader:
-    """A voice read by ElevenLabs instead of Chatterbox (engine "elevenlabs" in voices.json: voice_id, model,
-    stability, similarity_boost, style, speed, all optional but voice_id). Same as Reader: read(text, seed) gives the
-    take as a mono float32 wave at self.sr, and everything after it (whisper check, cutting into lines, tempo,
-    loudness) is unchanged. The key is the run's ELEVENLABS_API_KEY (a GitHub secret), never a file."""
-
-    sr = 44100
-    URL = "https://api.elevenlabs.io/v1/text-to-speech/{}?output_format=mp3_44100_128"
-
-    def __init__(self, voice):
-        self.v = voice
-        self.key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
-        if not self.key:
-            sys.exit("ELEVENLABS_API_KEY is not set: this voice needs the ElevenLabs key as a secret of the run")
-        if not voice.get("voice_id"):
-            sys.exit("this ElevenLabs voice in voices.json has no voice_id")
-
-    def body(self, text, seed):
-        v = self.v
-        settings = {k: v[k] for k in ("stability", "similarity_boost", "style", "speed", "use_speaker_boost") if k in v}
-        body = {"text": text, "model_id": v.get("model", "eleven_multilingual_v2"), "seed": int(seed) % 4294967295}
-        if settings:
-            body["voice_settings"] = settings
-        return body
-
-    def read(self, text, seed):
-        import time
-        import urllib.error
-        import urllib.request
-
-        req = urllib.request.Request(
-            self.URL.format(self.v["voice_id"]),
-            data=json.dumps(self.body(text, seed)).encode(),
-            headers={"xi-api-key": self.key, "Content-Type": "application/json", "Accept": "audio/mpeg"},
-        )
-        mp3 = None
-        for attempt in range(4):
-            try:
-                with urllib.request.urlopen(req, timeout=120) as r:
-                    mp3 = r.read()
-                break
-            except urllib.error.HTTPError as e:
-                why = e.read().decode("utf-8", "replace")[:300]
-                if e.code in (429, 500, 502, 503, 504) and attempt < 3:  # busy: wait and ask again
-                    time.sleep(5 * (attempt + 1))
-                    continue
-                sys.exit(f"ElevenLabs answered {e.code}: {why}")  # 401 key, 402 plan or credits, 422 the request
-            except (urllib.error.URLError, TimeoutError) as e:
-                if attempt == 3:
-                    sys.exit(f"ElevenLabs could not be reached: {e}")
-                time.sleep(5 * (attempt + 1))
-        r = subprocess.run(
-            ["ffmpeg", "-v", "error", "-i", "pipe:0", "-f", "f32le", "-ac", "1", "-ar", str(self.sr), "pipe:1"],
-            input=mp3, capture_output=True,
-        )
-        if r.returncode != 0 or not r.stdout:
-            sys.exit(f"ElevenLabs sent audio ffmpeg could not read: {r.stderr.decode()[:200]}")
-        return np.frombuffer(r.stdout, dtype="<f4").astype(np.float32)
-
-
 class Ear:
     def __init__(self):
         from faster_whisper import WhisperModel
@@ -313,7 +253,7 @@ def main():
     out_dir = ROOT / "public" / "voice" / story["id"] / name
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    reader, ear = (ElevenReader(voice) if voice["engine"] == "elevenlabs" else Reader(voice)), Ear()
+    reader, ear = Reader(voice), Ear()
     lines = story["lines"]
     says = [l.get("say") or l["text"] for l in lines]
     takes = []
