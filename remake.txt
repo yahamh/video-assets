@@ -1,7 +1,2 @@
 # 24 Nov 2026: run 139 failed in its Tools step (the Ubuntu mirror served ffmpeg's packages too slowly and the apt limits ended the last try, no video was made); this push queues the next run for stories 458 to 466.
 # 24 Nov 2026: run 141 failed in its Tools step again (the mirror was too slow for ffmpeg's packages); make.yml now installs ffmpeg without its recommended packages, and this push queues the next run for story 467 and lesson 038.
-# re-queued 24 Nov 22:40 after a 503 from GitHub at 'Stories without a video' (run 148)
-# 3 Dec 2026 16:50: run 206 failed in its Tools step (the Ubuntu mirror was too slow for ffmpeg's packages, three tries, no video was made); re-queued for stories 833 to 841.
-# 3 Dec 2026 17:35: run 207 failed in Tools too (archive.ubuntu.com did not answer to apt-get update); make.yml now tries archive.ubuntu.com, then Azure, then kernel.org, one per try; re-queued for stories 833 to 841.
-# 17 Dec 2026 13:20: ali picked the calm British man (Kokoro bm_george) for the lessons; lesson 062 is made again in that voice, text trimmed by 8 words to fit 40 s (still held, not booked)
-lesson-062-round-brilliant-3d
