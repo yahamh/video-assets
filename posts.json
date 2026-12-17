@@ -6446,7 +6446,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1689496362564507",
+      "instagram": "https://www.instagram.com/reel/DhB5Wbfvj_V/"
+    }
   },
   "1324-the-america-s-cup-isn-t-a-cup": {
     "at": "2026-12-17T01:00:00Z",
@@ -6454,7 +6459,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1910241596833163",
+      "instagram": "https://www.instagram.com/reel/DhB86W6MtR8/"
+    }
   },
   "1325-run-dmc-got-gold-sneaker-pendants": {
     "at": "2026-12-17T01:30:00Z",
@@ -6462,7 +6472,12 @@
     "platforms": [
       "instagram",
       "tiktok"
-    ]
+    ],
+    "status": "partial",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DhCAMk0zLeY/",
+      "tiktok": "failed: You have created too many posts in the last 24 hours via the API. Please try posting directly in the TikTok app or wait before posting again. Posting to this account resumes after 2026-12-17T01:32:27.437Z."
+    }
   },
   "1326-golf-s-trophy-wasn-t-ready-for-its-winner": {
     "at": "2026-12-17T02:00:00Z",
@@ -6470,7 +6485,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1391619046274020",
+      "instagram": "https://www.instagram.com/reel/DhCDvkHt1vq/"
+    }
   },
   "1327-macbeth-s-dagger-speech-won-a-gold-box": {
     "at": "2026-12-17T02:30:00Z",
@@ -6478,7 +6498,12 @@
     "platforms": [
       "facebook",
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=4767121846856431",
+      "instagram": "https://www.instagram.com/reel/DhCHETEwU3H/"
+    }
   },
   "1328-a-dane-rebuilt-the-stanley-cup": {
     "at": "2026-12-17T03:00:00Z",
@@ -6488,14 +6513,25 @@
       "instagram",
       "tiktok",
       "youtube"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "facebook": "https://www.facebook.com/watch/?v=1167844242325111",
+      "instagram": "https://www.instagram.com/reel/DhCKjPEhNMI/",
+      "tiktok": "https://www.tiktok.com/@hey.gema/video/7720102652721237254",
+      "youtube": "https://www.youtube.com/watch?v=SeU9z1SjNHI"
+    }
   },
   "1329-roc-a-fella-s-chain-needed-two-yeses": {
     "at": "2026-12-17T03:30:00Z",
     "zernio_id": "6b22cd84e70d47b4b552ab59",
     "platforms": [
       "instagram"
-    ]
+    ],
+    "status": "published",
+    "out": {
+      "instagram": "https://www.instagram.com/reel/DhCN7nhPRna/"
+    }
   },
   "133-the-best-diamond-color-grade-is-d": {
     "at": "2026-11-15T23:00:00Z",
@@ -6644,6 +6680,55 @@
       "tiktok"
     ]
   },
+  "1344-arkansas-dirt-held-a-perfect-diamond": {
+    "at": "2026-12-17T15:00:00Z",
+    "zernio_id": "6b237a543b95ed09e0d237c7",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "1345-jeweler-s-firm-ran-tv-s-first-legal-ad": {
+    "at": "2026-12-17T15:30:00Z",
+    "zernio_id": "6b237a583b95ed09e0d237d4",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "1346-olympic-medals-once-wore-a-jade-ring": {
+    "at": "2026-12-17T16:00:00Z",
+    "zernio_id": "6b237a5be851289deb89318c",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "1347-this-london-arcade-bans-whistling": {
+    "at": "2026-12-17T16:30:00Z",
+    "zernio_id": "6b237a5fe851289deb89319a",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  "1348-nudie-s-cars-were-full-of-silver-dollars": {
+    "at": "2026-12-17T17:00:00Z",
+    "zernio_id": "6b237a64e55a3ff4b012c4a5",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "1349-one-blast-spared-this-emerald": {
+    "at": "2026-12-17T17:30:00Z",
+    "zernio_id": "6b237a6bea579908ebec043b",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ]
+  },
   "135-most-rainbow-moonstone-is-a-different-mineral": {
     "at": "2026-11-16T02:00:00Z",
     "zernio_id": "6af53fdd2ab92d364ee9c740",
@@ -6658,6 +6743,31 @@
       "instagram": "https://www.instagram.com/reel/DfyPT_CE3yf/",
       "tiktok": "https://www.tiktok.com/@hey.gema/video/7708584143789116673"
     }
+  },
+  "1350-a-jeweler-hid-steel-inside-silver-thimbles": {
+    "at": "2026-12-17T18:00:00Z",
+    "zernio_id": "6b237a700e5e99eab397d022",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "youtube"
+    ]
+  },
+  "1351-a-wedding-dress-with-13-262-pearls": {
+    "at": "2026-12-17T18:30:00Z",
+    "zernio_id": "6b237a75e851289deb89320e",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  "1352-fake-diamond-material-reads-car-exhaust": {
+    "at": "2026-12-17T19:00:00Z",
+    "zernio_id": "6b237a79e55a3ff4b012c501",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ]
   },
   "136-the-first-laser-used-a-ruby-rod": {
     "at": "2026-11-16T11:30:00Z",
