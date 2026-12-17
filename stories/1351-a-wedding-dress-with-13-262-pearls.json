@@ -1,0 +1,166 @@
+{
+  "id": "1351-a-wedding-dress-with-13-262-pearls",
+  "number": 1351,
+  "title": "A wedding dress with 13,262 pearls",
+  "style": "jewelbox",
+  "topic": "yumi katsura wedding dress 13262 akoya pearls mikimoto guinness world record most pearls on a wedding dress february 2012 tokyo three months embroidery lace roses princess of mikimoto pearls",
+  "music": "music-1351.wav",
+  "piece": {
+    "piece": "strand",
+    "tone": "white",
+    "metal": "yellow"
+  },
+  "hook": {
+    "text": "A wedding dress with 13,262 pearls.",
+    "gold": [
+      "13,262",
+      "pearls."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A wedding dress with 13,262 pearls.",
+      "say": "A wedding dress with thirteen thousand two hundred sixty two pearls.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Designer Yumi Katsura made it with the jeweler Mikimoto.",
+      "scene": {
+        "kind": "real",
+        "src": "1351-a-wedding-dress-with-13-262-pearls-0.jpg",
+        "fit": "card",
+        "label": "A Mikimoto store in Tokyo, 1906",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Every pearl is a genuine Akoya cultured pearl.",
+      "say": "Every pearl is a genuine Ah-koh-yah cultured pearl.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "Each pearl was embroidered onto the dress.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "yellow",
+        "label": "A gem, a stand-in"
+      }
+    },
+    {
+      "text": "Guinness counts it as the most pearls on a wedding dress.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "It was shown to the public in Tokyo in February 2012.",
+      "say": "It was shown to the public in Tokyo in February twenty twelve.",
+      "scene": {
+        "kind": "real",
+        "src": "1351-a-wedding-dress-with-13-262-pearls-1.jpg",
+        "fit": "card",
+        "label": "Mikimoto's Ginza store, in Tokyo",
+        "credit": "Photo: Jean-Pierre Dalbéra from Paris, France, CC BY 2.0"
+      }
+    },
+    {
+      "text": "All the pearls came from Mikimoto.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "Embroidering every one of those pearls took three months.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The dress is made of lace patterned with roses.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "It is titled Princess of Mikimoto Pearls.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A wedding dress with 13,262 pearls. Designer Yumi Katsura made it with the jeweler Mikimoto. Every pearl is a genuine Akoya cultured pearl. Each pearl was embroidered onto the dress. Guinness counts it as the most pearls on a wedding dress. It was shown to the public in Tokyo in February 2012. All the pearls came from Mikimoto. Embroidering every one of those pearls took three months. The dress is made of lace patterned with roses. It is titled Princess of Mikimoto Pearls. Photo: Jean-Pierre Dalbéra from Paris, France, CC BY 2.0.",
+    "hashtags": [
+      "#pearls",
+      "#weddingdress",
+      "#mikimoto",
+      "#jewelrystory",
+      "#guinness"
+    ]
+  },
+  "sources": [
+    "https://www.guinnessworldrecords.com/world-records/most-pearls-on-a-wedding-dress",
+    "https://japantimes.co.jp/news/2012/07/21/business/pearl-inlaid-wedding-dress-showcased",
+    "https://new.yumikatsura.com/en/revolution",
+    "https://fashion-headline.com/article/13559",
+    "https://japantoday.com/category/features/lifestyle/renowned-bridal-designer-yumi-katsura%E2%80%99s-walk-down-the-aisle-to-international-success"
+  ],
+  "images": [
+    {
+      "src": "1351-a-wedding-dress-with-13-262-pearls-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Unknown author Unknown author",
+      "page": "https://commons.wikimedia.org/wiki/File:Mikimoto_Pearl_Store,_Ginza_4-chome,_Tokyo,_1906.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1351-a-wedding-dress-with-13-262-pearls-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Jean-Pierre Dalbéra from Paris, France",
+      "page": "https://commons.wikimedia.org/wiki/File:Le_magasin_Mikimoto_Ginza_2_(Tokyo,_Japon)_(28834570578).jpg",
+      "credit": "Photo: Jean-Pierre Dalbéra from Paris, France, CC BY 2.0"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "1344-arkansas-dirt-held-a-perfect-diamond",
+  "number": 1344,
+  "title": "Arkansas dirt held a perfect diamond",
+  "style": "gouache",
+  "topic": "crater of diamonds state park arkansas diamond found 1990 local woman white rough just over three carats lazare kaplan new york went to lazare kaplan 1997 1.09 carat round brilliant american gem society triple zero best grade visitor center display",
+  "music": "music-1344.wav",
+  "piece": {
+    "piece": "stone",
+    "stone": "diamond",
+    "cut": "round",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Arkansas dirt held a perfect diamond.",
+    "gold": [
+      "perfect",
+      "diamond."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Arkansas dirt held a perfect diamond.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1990, a local woman found it at Crater of Diamonds.",
+      "say": "In nineteen ninety, a local woman found it at Crater of Diamonds.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "topaz",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "The rough stone was white and just over three carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "In 1997, it went to Lazare Kaplan in New York.",
+      "say": "In nineteen ninety seven, it went to Lazare Kaplan in New York.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The finished round brilliant weighs 1.09 carats.",
+      "say": "The finished round brilliant weighs one point zero nine carats.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "The American Gem Society graded it triple zero.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "Triple zero is the best grade a diamond can earn.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Crater of Diamonds is a state park in Arkansas.",
+      "scene": {
+        "kind": "real",
+        "src": "1344-arkansas-dirt-held-a-perfect-diamond-0.jpg",
+        "fit": "card",
+        "label": "Crater of Diamonds State Park, in Arkansas",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "A farmer first found diamonds there in 1906.",
+      "say": "A farmer first found diamonds there in nineteen oh six.",
+      "scene": {
+        "kind": "real",
+        "src": "1344-arkansas-dirt-held-a-perfect-diamond-1.jpg",
+        "fit": "card",
+        "label": "The farmer who found the first diamonds there",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The park keeps it on display in its visitor center.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "emerald"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Arkansas dirt held a perfect diamond. In 1990, a local woman found it at Crater of Diamonds. The rough stone was white and just over three carats. In 1997, it went to Lazare Kaplan in New York. The finished round brilliant weighs 1.09 carats. The American Gem Society graded it triple zero. Triple zero is the best grade a diamond can earn. Crater of Diamonds is a state park in Arkansas. A farmer first found diamonds there in 1906. The park keeps it on display in its visitor center. Photo: James St. John, CC BY 2.0.",
+    "hashtags": [
+      "#diamond",
+      "#arkansas",
+      "#craterofdiamonds",
+      "#jewelrystory",
+      "#perfect"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Strawn-Wagner_Diamond",
+    "https://www.nationalgeographic.com/science/article/131028-crater-diamond-arkansas-park-geology",
+    "https://www.ed88radio.com/news-2/2022/7/6/history-of-famous-find-at-crater-of-diamonds-state-park-in-murfreesboro-ar",
+    "https://thediamondcollective.world/historic-diamonds/crater-of-diamonds-state-park/",
+    "https://en.israelidiamond.co.il/wikidiamond/famous-diamonds/strawn-wagner-diamond/",
+    "https://www.arkansasstateparks.com/crater-of-diamonds"
+  ],
+  "images": [
+    {
+      "src": "1344-arkansas-dirt-held-a-perfect-diamond-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamondiferous_lamproite_rocks_(Prairie_Creek_Lamproite,_Early_Cretaceous,_106_Ma;_Crater_of_Diamonds,_Pike_County,_Arkansas,_USA)_6.jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    },
+    {
+      "src": "1344-arkansas-dirt-held-a-perfect-diamond-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Arkansas. Bureau of mines, manufactures and agriculture. [from old catalog] Schneider, Philip F., 1870- [from old catalo",
+      "page": "https://commons.wikimedia.org/wiki/File:John_Wesley_Huddleston,_the_discoverer_of_the_Arkansas_Diamond_Fields_from_A_preliminary_report_on_the_Arkansas_diamond_field_(IA_preliminaryrepor00arka)_(page_5_crop).jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

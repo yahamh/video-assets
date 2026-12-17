@@ -1,0 +1,167 @@
+{
+  "id": "1349-one-blast-spared-this-emerald",
+  "number": 1349,
+  "title": "One blast spared this emerald",
+  "style": "deco",
+  "topic": "patricia emerald 632 carats 2.5 inches chivor mine colombia 1920 explosives last blast larger crystal shattered named for mine owner's daughter american museum of natural history",
+  "music": "music-1349.wav",
+  "piece": {
+    "piece": "rough",
+    "stone": "emerald"
+  },
+  "hook": {
+    "text": "One blast spared this emerald.",
+    "gold": [
+      "spared",
+      "this",
+      "emerald."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "One blast spared this emerald.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "This emerald crystal weighs 632 carats.",
+      "say": "This emerald crystal weighs six hundred thirty two carats.",
+      "scene": {
+        "kind": "real",
+        "src": "1349-one-blast-spared-this-emerald-0.jpg",
+        "fit": "card",
+        "label": "An emerald crystal, not the Patricia",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "It stands about 2.5 inches tall.",
+      "say": "It stands about two and a half inches tall.",
+      "scene": {
+        "kind": "piece",
+        "piece": "band",
+        "stone": "citrine",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in"
+      }
+    },
+    {
+      "text": "Around 1920, miners dug it from Colombia's Chivor mine.",
+      "say": "Around nineteen twenty, miners dug it from Colombia's Chee-vor mine.",
+      "scene": {
+        "kind": "real",
+        "src": "1349-one-blast-spared-this-emerald-1.jpg",
+        "fit": "card",
+        "label": "Emerald crystals on shale, not the Patricia",
+        "credit": "Photo: James St. John, CC BY 2.0"
+      }
+    },
+    {
+      "text": "It is the largest emerald recovered from Chivor.",
+      "say": "It is the largest emerald recovered from Chee-vor.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "pink",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "They broke the rock apart with explosives.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "aquamarine",
+        "metal": "rose",
+        "label": "A jewel, a stand-in"
+      }
+    },
+    {
+      "text": "A New York Times account says a last blast opened the hole.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "peridot",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "cushion"
+      }
+    },
+    {
+      "text": "The museum says a larger crystal blew apart, but this one survived.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "amethyst",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "It is thought to be named for a mine owner's daughter.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "emerald",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "emerald"
+      }
+    },
+    {
+      "text": "It now sits in New York's American Museum of Natural History.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "One blast spared this emerald. This emerald crystal weighs 632 carats. It stands about 2.5 inches tall. Around 1920, miners dug it from Colombia's Chivor mine. It is the largest emerald recovered from Chivor. They broke the rock apart with explosives. A New York Times account says a last blast opened the hole. The museum says a larger crystal blew apart, but this one survived. It is thought to be named for a mine owner's daughter. It now sits in New York's American Museum of Natural History. Photo: James St. John, CC BY 2.0.",
+    "hashtags": [
+      "#emerald",
+      "#colombia",
+      "#chivor",
+      "#jewelrystory",
+      "#amnh"
+    ]
+  },
+  "sources": [
+    "https://www.amnh.org/explore/news-blogs/patricia-emerald",
+    "https://galeriemagazine.com/extraordinary-emeralds-every-collector-should-know/",
+    "https://www.gemsociety.org/lesson/the-worlds-largest-emeralds",
+    "https://www.deccanherald.com/archives/messages-earths-molten-heart-2039141",
+    "https://earthwonders.com/specimens/1907"
+  ],
+  "images": [
+    {
+      "src": "1349-one-blast-spared-this-emerald-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Géry PARENT",
+      "page": "https://commons.wikimedia.org/wiki/File:Beryl,_calcite.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1349-one-blast-spared-this-emerald-1.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "James St. John",
+      "page": "https://commons.wikimedia.org/wiki/File:Emerald-calcite-pyrite_on_carbonaceous_shale_(Muzo_Hydrothermal_Emerald_Deposit;_Muzo_area,_Boyaca,_Colombia)_(32688929206).jpg",
+      "credit": "Photo: James St. John, CC BY 2.0"
+    }
+  ]
+}

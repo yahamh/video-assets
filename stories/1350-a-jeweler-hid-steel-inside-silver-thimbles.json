@@ -1,0 +1,169 @@
+{
+  "id": "1350-a-jeweler-hid-steel-inside-silver-thimbles",
+  "number": 1350,
+  "title": "A jeweler hid steel inside silver thimbles",
+  "style": "gouache",
+  "topic": "charles horner halifax dorcas thimble silver soft needle pierce steel core 1884 british patent 14 june us patent 404910 1889 hatpins enamel pendants dorcasine plastic after 1918 bankfield museum",
+  "music": "music-1350.wav",
+  "piece": {
+    "piece": "band",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "A jeweler hid steel inside silver thimbles.",
+    "gold": [
+      "hid",
+      "steel",
+      "inside",
+      "silver",
+      "thimbles."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "A jeweler hid steel inside silver thimbles.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "Charles Horner ran a silver jewelry business in Halifax, England.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "Silver is soft, and a needle could pierce a worn thimble.",
+      "scene": {
+        "kind": "real",
+        "src": "1350-a-jeweler-hid-steel-inside-silver-thimbles-0.jpg",
+        "fit": "card",
+        "label": "Old thimbles, found in England",
+        "credit": "Photo: Durham County Council, CC BY 2.0"
+      }
+    },
+    {
+      "text": "In 1884 he patented a thimble with steel inside.",
+      "say": "In eighteen eighty four he patented a thimble with steel inside.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "A steel cup sat between a silver shell and lining.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "He named it the Dorcas thimble.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "stones": 9
+      }
+    },
+    {
+      "text": "In 1889, the United States granted him a patent too.",
+      "say": "In eighteen eighty nine, the United States granted him a patent too.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "The firm he founded also made hatpins and enamel pendants.",
+      "scene": {
+        "kind": "real",
+        "src": "1350-a-jeweler-hid-steel-inside-silver-thimbles-1.jpg",
+        "fit": "card",
+        "label": "An Art Nouveau pendant, a stand-in",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "After 1918, the firm also made a plastic called Dorcasine.",
+      "say": "After nineteen eighteen, the firm also made a plastic called Dorcasine.",
+      "scene": {
+        "kind": "piece",
+        "piece": "bracelet",
+        "stone": "sapphire",
+        "metal": "rose",
+        "label": "A jewel, a stand-in"
+      }
+    },
+    {
+      "text": "It kept making Dorcas thimbles into the 1940s.",
+      "say": "It kept making Dorcas thimbles into the nineteen forties.",
+      "scene": {
+        "kind": "piece",
+        "piece": "necklace",
+        "stone": "ruby",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "pear"
+      }
+    }
+  ],
+  "post": {
+    "caption": "A jeweler hid steel inside silver thimbles. Charles Horner ran a silver jewelry business in Halifax, England. Silver is soft, and a needle could pierce a worn thimble. In 1884 he patented a thimble with steel inside. A steel cup sat between a silver shell and lining. He named it the Dorcas thimble. In 1889, the United States granted him a patent too. The firm he founded also made hatpins and enamel pendants. After 1918, the firm also made a plastic called Dorcasine. It kept making Dorcas thimbles into the 1940s. Photo: Durham County Council, CC BY 2.0.",
+    "hashtags": [
+      "#thimble",
+      "#silver",
+      "#halifax",
+      "#jewelrystory",
+      "#patent"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Charles_Horner_(jeweller)",
+    "https://bexfield.co.uk/article4.htm",
+    "https://patents.google.com/patent/US404910A/en",
+    "https://gracesguide.co.uk/Charles_Horner"
+  ],
+  "images": [
+    {
+      "src": "1350-a-jeweler-hid-steel-inside-silver-thimbles-0.jpg",
+      "license": "CC BY 2.0",
+      "cls": "by",
+      "artist": "Durham County Council",
+      "page": "https://commons.wikimedia.org/wiki/File:DUR-D55B32_(FindID_834416).jpg",
+      "credit": "Photo: Durham County Council, CC BY 2.0"
+    },
+    {
+      "src": "1350-a-jeweler-hid-steel-inside-silver-thimbles-1.jpg",
+      "license": "CC0",
+      "cls": "pd",
+      "artist": "René Lalique",
+      "page": "https://commons.wikimedia.org/wiki/File:Pendant_MET_DT6688.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}

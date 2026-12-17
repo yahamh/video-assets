@@ -1,0 +1,185 @@
+{
+  "id": "1345-jeweler-s-firm-ran-tv-s-first-legal-ad",
+  "number": 1345,
+  "title": "Jeweler's firm ran TV's first legal ad",
+  "style": "jewelbox",
+  "topic": "bulova first legal television commercial wnbt 1 july 1941 dodgers phillies ebbets field joseph bulova jewelry shop maiden lane 1875 america runs on bulova time 4000 television sets 1926 radio time announcement",
+  "music": "music-1345.wav",
+  "piece": {
+    "piece": "bracelet",
+    "stone": "sapphire",
+    "metal": "platinum"
+  },
+  "hook": {
+    "text": "Jeweler's firm ran TV's first legal ad.",
+    "gold": [
+      "first",
+      "legal",
+      "ad."
+    ]
+  },
+  "end": {
+    "line": "A new jewelry story every day",
+    "handle": "HeyGema"
+  },
+  "lines": [
+    {
+      "text": "Jeweler's firm ran TV's first legal ad.",
+      "scene": {
+        "kind": "hook"
+      }
+    },
+    {
+      "text": "In 1875, Joseph Bulova opened a jewelry shop.",
+      "say": "In eighteen seventy five, Joseph Bulova opened a jewelry shop.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "morganite",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "pear"
+      }
+    },
+    {
+      "text": "An early Bulova shop stood on Maiden Lane, New York's jewelry district.",
+      "scene": {
+        "kind": "piece",
+        "piece": "stone",
+        "stone": "tanzanite",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "cut": "oval"
+      }
+    },
+    {
+      "text": "In 1941, WNBT aired the first legal TV ad.",
+      "say": "In nineteen forty one, W-N-B-T aired the first legal TV ad.",
+      "scene": {
+        "kind": "piece",
+        "piece": "brooch",
+        "stone": "ruby",
+        "metal": "rose",
+        "label": "A jewel, a stand-in",
+        "cut": "round",
+        "petals": 8
+      }
+    },
+    {
+      "text": "Earlier in 1941, the FCC approved paid TV commercials.",
+      "say": "Earlier in nineteen forty one, the F-C-C approved paid TV commercials.",
+      "scene": {
+        "kind": "piece",
+        "piece": "earrings",
+        "stone": "diamond",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "round"
+      }
+    },
+    {
+      "text": "It ran July 1, on a Dodgers and Phillies broadcast.",
+      "say": "It ran July first, on a Dodgers and Phillies broadcast.",
+      "scene": {
+        "kind": "real",
+        "src": "1345-jeweler-s-firm-ran-tv-s-first-legal-ad-0.jpg",
+        "fit": "card",
+        "label": "Ebbets Field, in an old postcard",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "The screen showed a Bulova timepiece over a map of America.",
+      "scene": {
+        "kind": "real",
+        "src": "1345-jeweler-s-firm-ran-tv-s-first-legal-ad-1.jpg",
+        "fit": "card",
+        "label": "A later Bulova, the Accutron",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "Its tagline was, America runs on Bulova time.",
+      "scene": {
+        "kind": "real",
+        "src": "1345-jeweler-s-firm-ran-tv-s-first-legal-ad-2.jpg",
+        "fit": "card",
+        "focus": {
+          "x": 1.0,
+          "y": 0.388,
+          "k": 1.8
+        },
+        "label": "A Bulova sign at Ebbets Field, 1950",
+        "credit": "Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "text": "About 4,000 televisions existed in New York then.",
+      "say": "About four thousand televisions existed in New York then.",
+      "scene": {
+        "kind": "piece",
+        "piece": "eternity",
+        "stone": "emerald",
+        "metal": "yellow",
+        "label": "A gem, a stand-in",
+        "stones": 9
+      }
+    },
+    {
+      "text": "A 1926 Bulova radio ad had already announced the time.",
+      "say": "A nineteen twenty six Bulova radio ad had already announced the time.",
+      "scene": {
+        "kind": "piece",
+        "piece": "ring",
+        "stone": "sapphire",
+        "metal": "platinum",
+        "label": "Jewelry, a stand-in",
+        "cut": "oval"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Jeweler's firm ran TV's first legal ad. In 1875, Joseph Bulova opened a jewelry shop. An early Bulova shop stood on Maiden Lane, New York's jewelry district. In 1941, WNBT aired the first legal TV ad. Earlier in 1941, the FCC approved paid TV commercials. It ran July 1, on a Dodgers and Phillies broadcast. The screen showed a Bulova timepiece over a map of America. Its tagline was, America runs on Bulova time. About 4,000 televisions existed in New York then. A 1926 Bulova radio ad had already announced the time.",
+    "hashtags": [
+      "#bulova",
+      "#television",
+      "#watches",
+      "#jewelrystory",
+      "#1941"
+    ]
+  },
+  "sources": [
+    "https://www.bulova.com/us/en/about-us",
+    "https://en.wikipedia.org/wiki/Bulova",
+    "https://www.televisionacademy.com/features/news/online-originals/july-1-1941-day-commercial-television-was-born",
+    "https://consumerist.com/2013/08/09/first-ever-tv-commercial-was-10-seconds-long-for-bulova-watches/",
+    "https://fortune.com/2016/07/01/bulova-tv-commercial/",
+    "https://www.encyclopedia.com/books/politics-and-business-magazines/bulova-corporation-0"
+  ],
+  "images": [
+    {
+      "src": "1345-jeweler-s-firm-ran-tv-s-first-legal-ad-0.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Boston Public Library",
+      "page": "https://commons.wikimedia.org/wiki/File:Ebbets_Field,_Brooklyn._NY.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1345-jeweler-s-firm-ran-tv-s-first-legal-ad-1.jpg",
+      "license": "Public domain",
+      "cls": "pd",
+      "artist": "Tmtriumph",
+      "page": "https://commons.wikimedia.org/wiki/File:Accutron.jpg",
+      "credit": "Public domain, via Wikimedia Commons"
+    },
+    {
+      "src": "1345-jeweler-s-firm-ran-tv-s-first-legal-ad-2.jpg",
+      "license": "Public Domain",
+      "cls": "pd",
+      "artist": "Producer: March of Time",
+      "page": "https://commons.wikimedia.org/wiki/File:Ebbets_Field_Interior_1950.png",
+      "credit": "Public domain, via Wikimedia Commons"
+    }
+  ]
+}
