@@ -8,15 +8,16 @@
   "music": "music-lesson-063.wav",
   "lines": [
     {
-      "text": "Put a diamond on a newspaper, and the words disappear.",
+      "text": "Put a diamond on a newspaper, and the words go dark.",
       "key": [
         "diamond",
-        "disappear"
+        "dark"
       ],
       "scene": {
         "kind": "clip",
         "src": "np-a.mp4",
-        "seconds": 4.0
+        "seconds": 4.0,
+        "skip": 0.5
       }
     },
     {
@@ -42,51 +43,128 @@
         "seconds": 2.4,
         "overlay": {
           "q": true,
-          "qAt": 0.55
+          "qAt": 0.55,
+          "qX": 0.5,
+          "qY": 0.375,
+          "qSize": 280,
+          "labels": [
+            {
+              "text": "GLASS",
+              "x": 0.73,
+              "y": 0.25,
+              "at": 0.12,
+              "kf": [
+                [
+                  0,
+                  0.5,
+                  0.2458
+                ],
+                [
+                  0.25,
+                  0.5667,
+                  0.2615
+                ],
+                [
+                  0.5,
+                  0.6602,
+                  0.2797
+                ],
+                [
+                  0.75,
+                  0.7167,
+                  0.287
+                ],
+                [
+                  1,
+                  0.7343,
+                  0.2885
+                ]
+              ],
+              "pointer": 30
+            },
+            {
+              "text": "DIAMOND",
+              "x": 0.2,
+              "y": 0.29,
+              "at": 0.8,
+              "kf": [
+                [
+                  0.75,
+                  0.2028,
+                  0.2911
+                ],
+                [
+                  1,
+                  0.2639,
+                  0.2964
+                ]
+              ],
+              "pointer": 30
+            }
+          ]
         }
       }
     },
     {
-      "text": "Light rises through the flat bottom, and meets a slanted facet.",
+      "text": "Light rises from the paper and hits a slanted facet.",
       "key": [
-        "flat bottom"
+        "slanted"
       ],
       "scene": {
         "kind": "rays",
-        "mode": "enter"
+        "mode": "enter",
+        "drift": [
+          1.0,
+          1.03
+        ]
       }
     },
     {
-      "text": "In a diamond, light that hits past 24.4 degrees can't leave.",
-      "say": "In a diamond, light that hits past twenty four point four degrees can't leave.",
+      "text": "Diamond bends light hard, so its limit is only 24.4 degrees.",
+      "say": "Diamond bends light hard, so its limit is only twenty four point four degrees.",
       "key": [
         "24.4"
       ],
       "scene": {
         "kind": "rays",
-        "mode": "diamond"
+        "mode": "diamond",
+        "drift": [
+          1.03,
+          1.06
+        ]
       }
     },
     {
-      "text": "So it bounces across, and goes right back down.",
+      "text": "This light hits at about 41. Past the limit, it bounces back down.",
+      "say": "This light hits at about forty one. Past the limit, it bounces back down.",
       "key": [
-        "back down"
+        "41",
+        "bounces"
       ],
       "scene": {
         "kind": "rays",
-        "mode": "bounce"
+        "mode": "bounce",
+        "drift": [
+          1.06,
+          1.09
+        ]
       }
     },
     {
-      "text": "In glass, the limit is 42 degrees. The light walks out.",
-      "say": "In glass, the limit is forty two degrees. The light walks out.",
+      "text": "Ordinary glass has a limit of 42. The light walks out.",
+      "say": "Ordinary glass has a limit of forty two. The light walks out.",
       "key": [
-        "42"
+        "42",
+        "out"
       ],
       "scene": {
         "kind": "rays",
         "mode": "glass",
-        "limitDigits": 0
+        "limitDigits": 0,
+        "drift": [
+          1.09,
+          1.12
+        ]
       }
     },
     {
@@ -114,32 +192,93 @@
           "labels": [
             {
               "text": "DIAMOND",
-              "x": 0.27,
-              "y": 0.42,
-              "at": 0.12
+              "x": 0.2648,
+              "y": 0.326,
+              "at": 0.06,
+              "kf": [
+                [
+                  0,
+                  0.2648,
+                  0.326
+                ],
+                [
+                  0.25,
+                  0.2593,
+                  0.3245
+                ],
+                [
+                  0.5,
+                  0.2454,
+                  0.3203
+                ],
+                [
+                  0.75,
+                  0.2315,
+                  0.3161
+                ],
+                [
+                  1,
+                  0.2241,
+                  0.3141
+                ]
+              ],
+              "pointer": 30
             },
             {
               "text": "GLASS",
-              "x": 0.73,
-              "y": 0.42,
-              "at": 0.45
+              "x": 0.7352,
+              "y": 0.3255,
+              "at": 0.4,
+              "kf": [
+                [
+                  0,
+                  0.7352,
+                  0.3255
+                ],
+                [
+                  0.25,
+                  0.7407,
+                  0.324
+                ],
+                [
+                  0.5,
+                  0.7546,
+                  0.3203
+                ],
+                [
+                  0.75,
+                  0.7685,
+                  0.3161
+                ],
+                [
+                  1,
+                  0.7759,
+                  0.3141
+                ]
+              ],
+              "pointer": 30
             }
           ]
         }
       }
     },
     {
-      "text": "It's a quick check, not proof.",
+      "text": "It's a quick check, not proof. A shallow cut can leak light.",
       "key": [
-        "not proof"
+        "proof",
+        "leak"
       ],
       "scene": {
         "kind": "rays",
-        "mode": "shallow"
+        "mode": "shallow",
+        "drift": [
+          1.0,
+          1.08
+        ]
       }
     },
     {
-      "text": "A diamond never lets go of light easily. It sends it back to you as sparkle.",
+      "text": "A well cut diamond keeps the light, then returns it as sparkle.",
       "key": [
         "sparkle"
       ],
@@ -152,7 +291,7 @@
   ],
   "post": {
     "youtube_title": "Why a diamond hides the newspaper under it",
-    "caption": "Put a real diamond table-down on a newspaper and the print under it is hard to read. Put a piece of glass cut the same way there and the headline shows through. Light that rises through the table meets the slanted facets past the critical angle, 24.4 degrees for diamond and about 42 degrees for glass. In a diamond that light is reflected back down. In glass it leaves through the facet and carries the letters up to your eye. It is a quick check, not proof: a very shallow or few-faceted cut can fool it.",
+    "caption": "Put a real diamond table-down on a newspaper and the print under it turns dark and hard to read. Put an ordinary piece of glass cut the same way there and the headline shows through. Light that rises from the paper meets the slanted facets, and the limit for leaving is 24.4 degrees for diamond (n 2.417) and about 42 degrees for ordinary glass (n about 1.5). In a diamond that light is reflected back down. In glass it walks out through the facet and carries the letters up to your eye. It is a quick check, not proof: a very shallow or few-faceted cut can fool it.",
     "hashtags": [
       "#diamond",
       "#newspapertest",

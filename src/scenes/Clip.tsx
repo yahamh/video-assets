@@ -1,7 +1,7 @@
-import React, { useEffect, useState } from "react";
-import { AbsoluteFill, OffthreadVideo, continueRender, delayRender, staticFile } from "remotion";
-import { BG, DISPLAY, GOLD, GOLD_LIGHT, IVORY, SANS, popped } from "../look";
-import { EDU_NAVY, EduLabel, EduQuestion } from "../Edu";
+import React from "react";
+import { AbsoluteFill, OffthreadVideo, staticFile } from "remotion";
+import { BG, DISPLAY, FPS, GOLD, GOLD_LIGHT, IVORY, SANS, popped } from "../look";
+import { EDU_NAVY, EduLabel, EduQuestion, EduScrim, useAssetThere } from "../Edu";
 import { SceneProps, num, str } from "./types";
 
 type Chip = { at: number; text: string; color?: string; x?: number };
@@ -16,48 +16,48 @@ type Count = { at: number; n: number | string };
 // on that side) it stays; up to 6),
 // counter ([{at, n}]: the big number at the top, changing at each `at`).
 // In the education format (edu): while the file is missing the scene shows a dark background instead of failing, and
-// overlay ({q: true, qAt, labels: [{text, x, y, at}]}) draws a big "?" that pops in at `qAt` (0 to 1 across the line) and small
-// boxed labels (x and y 0 to 1 across the frame, at 0 to 1 across the line, color optional) over the picture.
-// Education format only: is the clip file there? Asked once per file (a missing clip makes the video component wait for ever, so
-// the scene must not mount it); until the answer comes, and when the file is missing, the scene shows its dark background.
-const known = new Map<string, boolean>();
-const useClipThere = (url: string, ask: boolean): boolean => {
-  const [there, setThere] = useState<boolean | null>(ask ? (known.get(url) ?? null) : true);
-  useEffect(() => {
-    if (!ask || there !== null) return;
-    const handle = delayRender(`Is ${url} there`);
-    let live = true;
-    fetch(url, { method: "HEAD" })
-      .then((r) => r.ok)
-      .catch(() => true) // an answer we can't read: let the video component try, as everywhere else
-      .then((ok) => {
-        known.set(url, ok);
-        if (live) setThere(ok);
-        continueRender(handle);
-      });
-    return () => {
-      live = false;
-    };
-  }, [url, ask, there]);
-  return there === true;
-};
-
+// overlay ({q: true, qAt, qX, qY, qSize, labels: [{text, x, y, at, kf, pointer}]}) draws a "?" that pops in at `qAt` (0 to 1 across the
+// line; qX and qY 0 to 1 across the frame, qSize its height in px, 640 by default) and small boxed labels (x and y 0 to 1 across the
+// frame, at 0 to 1 across the line, color optional) over the picture. A label that sits over a moving stone takes `kf`, its place
+// at moments of the line ([[u, x, y], ...], u 0 to 1, in between it moves in a straight line), and `pointer` (px), a short line
+// down from the label to the stone it names: the label stays above the stone, never on it. skip: seconds of the file left out at
+// its start (a clip that opens on an empty picture; the rest is played across the line).
 export const Clip: React.FC<SceneProps> = ({ t, dur, p, hook, edu }) => {
   const src = str(p.src, "");
-  const there = useClipThere(staticFile(`clips/${src}`), !!edu);
+  // education format: a clip file that is missing (or not asked about yet) shows the dark background instead of failing
+  const asked = useAssetThere(staticFile(`clips/${src}`), !!edu);
+  const there = edu ? asked === true : true;
   const secs = num(p.seconds, dur);
-  const rate = Math.min(2, Math.max(0.5, secs / dur));
+  // skip: seconds of the file left out at its start (a clip that opens on an empty picture), the rest played across the line
+  const skip = edu ? Math.min(Math.max(0, num(p.skip, 0)), Math.max(0, secs - 0.5)) : 0;
+  const rate = Math.min(2, Math.max(0.5, (secs - skip) / dur));
   const label = hook ? "" : str(p.label, "");
   const chips = (Array.isArray(p.chips) ? (p.chips as Chip[]) : []).slice(0, 6);
   const counter = Array.isArray(p.counter) ? (p.counter as Count[]) : [];
   const u = dur > 0 ? t / dur : 0;
   const now = counter.filter((c) => u >= c.at).slice(-1)[0];
   const since = now ? (u - now.at) * dur : 0;
-  const ov = edu ? ({ ...p, ...(p.overlay && typeof p.overlay === "object" ? (p.overlay as Record<string, unknown>) : {}) } as { q?: unknown; qAt?: unknown; labels?: unknown }) : {};
-  const labels = (Array.isArray(ov.labels) ? (ov.labels as { text: string; x: number; y: number; at: number; color?: string }[]) : []).slice(0, 6);
+  const ov = edu ? ({ ...p, ...(p.overlay && typeof p.overlay === "object" ? (p.overlay as Record<string, unknown>) : {}) } as { q?: unknown; qAt?: unknown; qX?: unknown; qY?: unknown; qSize?: unknown; labels?: unknown }) : {};
+  type Label = { text: string; x: number; y: number; at: number; color?: string; kf?: number[][]; pointer?: number };
+  const labels = (Array.isArray(ov.labels) ? (ov.labels as Label[]) : []).slice(0, 6);
+  // where a label is at this moment: its own place, or along its key frames
+  const place = (l: Label): [number, number] => {
+    const kf = Array.isArray(l.kf) ? l.kf.filter((k) => Array.isArray(k) && k.length === 3) : [];
+    if (!kf.length) return [num(l.x, 0.5), num(l.y, 0.5)];
+    if (u <= kf[0][0]) return [kf[0][1], kf[0][2]];
+    for (let i = 1; i < kf.length; i++) {
+      if (u <= kf[i][0]) {
+        const k = (u - kf[i - 1][0]) / Math.max(1e-6, kf[i][0] - kf[i - 1][0]);
+        return [kf[i - 1][1] + (kf[i][1] - kf[i - 1][1]) * k, kf[i - 1][2] + (kf[i][2] - kf[i - 1][2]) * k];
+      }
+    }
+    const e = kf[kf.length - 1];
+    return [e[1], e[2]];
+  };
   return (
     <AbsoluteFill style={{ background: edu ? EDU_NAVY : BG }}>
-      {there && <OffthreadVideo src={staticFile(`clips/${src}`)} playbackRate={rate} muted style={{ width: 1080, height: 1920 }} />}
+      {there && <OffthreadVideo src={staticFile(`clips/${src}`)} playbackRate={rate} {...(skip > 0 ? { startFrom: Math.round(skip * FPS) } : {})} muted style={{ width: 1080, height: 1920 }} />}
+      {edu && <EduScrim />}
       <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute" }}>
         {label && (
           <text x={540} y={250} textAnchor="middle" fontFamily={DISPLAY} fontStyle="italic" fontSize={58} fill={IVORY} opacity={popped(t, 0.15, 0.6)}>
@@ -100,10 +100,11 @@ export const Clip: React.FC<SceneProps> = ({ t, dur, p, hook, edu }) => {
             </g>
           );
         })}
-        {edu && ov.q === true && <EduQuestion t={t} at={num(ov.qAt, 0.35) * dur} />}
-        {labels.map((l, i) => (
-          <EduLabel key={i} t={t} at={num(l.at, 0.2) * dur} text={String(l.text)} x={num(l.x, 0.5)} y={num(l.y, 0.5)} color={l.color} />
-        ))}
+        {edu && ov.q === true && <EduQuestion t={t} at={num(ov.qAt, 0.35) * dur} x={num(ov.qX, 0.5) * 1080} y={num(ov.qY, 640 / 1920) * 1920} size={num(ov.qSize, 640)} />}
+        {labels.map((l, i) => {
+          const [x, y] = place(l);
+          return <EduLabel key={i} t={t} at={num(l.at, 0.2) * dur} text={String(l.text)} x={x} y={y} color={l.color} pointer={l.pointer} />;
+        })}
       </svg>
     </AbsoluteFill>
   );

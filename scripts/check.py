@@ -272,9 +272,16 @@ def edu_line(say, i, line, text):
     if sc.get("kind") == "rays":
         if sc.get("mode", "enter") not in RAYS_MODES:
             say(f"line {i}: rays mode {sc.get('mode')!r} isn't one of {', '.join(sorted(RAYS_MODES))}")
-        for k in ("pavilion", "crown", "n", "table", "x", "limitDigits"):
+        for k in ("pavilion", "crown", "n", "table", "x", "tilt", "limitDigits", "zoom", "labelX", "labelY"):
             if k in sc and (not isinstance(sc[k], (int, float)) or isinstance(sc[k], bool)):
                 say(f"line {i}: rays {k} should be a number")
+        if "cont" in sc and not isinstance(sc["cont"], bool):
+            say(f"line {i}: rays cont should be true or false")
+        for k, size in (("drift", 2), ("zoomAt", 4)):
+            if k in sc and not (isinstance(sc[k], list) and len(sc[k]) == size and all(isinstance(v, (int, float)) and not isinstance(v, bool) for v in sc[k])):
+                say(f"line {i}: rays {k} should be a list of {size} numbers")
+    if sc.get("kind") == "clip" and "skip" in sc and (not isinstance(sc["skip"], (int, float)) or isinstance(sc["skip"], bool) or sc["skip"] < 0):
+        say(f"line {i}: clip skip should be a number of seconds, 0 or more")
     ov = sc.get("overlay")
     if ov is not None:
         if sc.get("kind") != "clip" or not isinstance(ov, dict):
@@ -284,6 +291,9 @@ def edu_line(say, i, line, text):
                 ok = isinstance(lab, dict) and isinstance(lab.get("text"), str) and all(isinstance(lab.get(k), (int, float)) and 0 <= lab[k] <= 1 for k in ("x", "y", "at"))
                 if not ok:
                     say(f"line {i}: each overlay label needs text, x, y and at (0 to 1)")
+                kf = lab.get("kf") if isinstance(lab, dict) else None
+                if kf is not None and not (isinstance(kf, list) and kf and all(isinstance(k, list) and len(k) == 3 and all(isinstance(v, (int, float)) and 0 <= v <= 1 for v in k) for k in kf)):
+                    say(f"line {i}: a label's kf is a list of [u, x, y] (each 0 to 1)")
 
 
 def check(path, seen):

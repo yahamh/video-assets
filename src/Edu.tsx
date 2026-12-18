@@ -1,5 +1,5 @@
-import React from "react";
-import { spring } from "remotion";
+import React, { useEffect, useState } from "react";
+import { continueRender, delayRender, spring } from "remotion";
 import { FPS, SANS } from "./look";
 import { Timed } from "./Frame";
 
@@ -78,16 +78,18 @@ export const phrases = (words: Timed[], group: number[], maxChars = 30): number[
 const FONT = 76;
 
 // One word: it holds its place before it is said (so the phrase never reflows), then pops up with a small overshoot.
+// A word comes up in about 3 frames: it fades in as it rises a little (never a half-size, half-faded word sitting beside full ones).
+// Inside a yellow box the words only fade in (the box does the popping), so a box never shows its words at different heights.
+const POP = { damping: 16, stiffness: 520, mass: 0.4 };
 const Word: React.FC<{ text: string; at: number; t: number; ink?: boolean }> = ({ text, at, t, ink }) => {
-  // inside a yellow box the words only fade in (the box does the popping), so a box never shows its words at different heights
   const dt = t - at;
-  const k = dt < 0 ? 0 : spring({ frame: dt * FPS, fps: FPS, config: { damping: 11, stiffness: 260, mass: 0.55 } });
+  const k = dt < 0 ? 0 : spring({ frame: dt * FPS, fps: FPS, config: POP });
   return (
     <span
       style={{
         display: "inline-block",
-        opacity: dt < 0 ? 0 : Math.min(1, dt / 0.05),
-        transform: ink ? undefined : `translateY(${(1 - k) * 20}px) scale(${0.7 + 0.3 * k})`,
+        opacity: dt < 0 ? 0 : Math.min(1, dt / 0.04),
+        transform: ink ? undefined : `translateY(${(1 - k) * 12}px) scale(${0.88 + 0.12 * k})`,
         color: ink ? EDU_INK : "#ffffff",
         textShadow: ink ? "none" : OUTLINE,
       }}
@@ -99,18 +101,22 @@ const Word: React.FC<{ text: string; at: number; t: number; ink?: boolean }> = (
 
 // A dark edge round white letters so they read on bright 3D footage, and a soft shadow under it.
 const OUTLINE = [
-  ...[0, 45, 90, 135, 180, 225, 270, 315].map((a) => `${(Math.cos((a * Math.PI) / 180) * 4).toFixed(1)}px ${(Math.sin((a * Math.PI) / 180) * 4).toFixed(1)}px 0 rgba(8,10,20,0.92)`),
+  ...[0, 45, 90, 135, 180, 225, 270, 315].map((a) => `${(Math.cos((a * Math.PI) / 180) * 5).toFixed(1)}px ${(Math.sin((a * Math.PI) / 180) * 5).toFixed(1)}px 0 rgba(8,10,20,0.94)`),
   "0 6px 18px rgba(0,0,0,0.6)",
   "0 0 34px rgba(0,0,0,0.45)",
 ].join(", ");
 
 // The captions of one line: its words appear in time with the voice (`words` holds when each is said), a phrase at a time.
-export const EduCaptions: React.FC<{ words: Timed[]; keys?: string[]; box?: string[]; t: number }> = ({ words, keys, box, t }) => {
+// `lead` is for the first line of the video: its first word is already up on the very first frame (the hook picture has its words).
+// A yellow box grows with the words it holds: each boxed word brings its own part of the box, so a box is never drawn before
+// its word is said, and never wider than the words that are showing.
+export const EduCaptions: React.FC<{ words: Timed[]; keys?: string[]; box?: string[]; t: number; lead?: boolean }> = ({ words, keys, box, t, lead }) => {
   const group = boxGroups(words, keys, box);
   const list = phrases(words, group);
-  let now = -1;
+  const at = (i: number) => (lead && i === 0 ? -0.2 : words[i].a);
+  let now = lead ? 0 : -1;
   list.forEach((p, i) => {
-    if (t >= words[p[0]].a - 0.03) now = i;
+    if (t >= at(p[0]) - 0.03) now = i;
   });
   if (now < 0) return null;
   const p = list[now];
@@ -131,26 +137,28 @@ export const EduCaptions: React.FC<{ words: Timed[]; keys?: string[]; box?: stri
             return (
               <React.Fragment key={i}>
                 {space}
-                <Word text={words[i].w} at={words[i].a} t={t} />
+                <Word text={words[i].w} at={at(i)} t={t} />
               </React.Fragment>
             );
           }
-          // a boxed word (or a few in a row): the yellow box pops up with its first word
-          const dt = t - words[part[0]].a;
-          const k = dt < 0 ? 0 : spring({ frame: dt * FPS, fps: FPS, config: { damping: 10, stiffness: 300, mass: 0.5 } });
+          const m = part.length;
           return (
             <React.Fragment key={part[0]}>
               {space}
-              <span style={{ display: "inline-block", position: "relative", whiteSpace: "nowrap", padding: "0 0.2em", margin: "0 0.02em" }}>
-                <span style={{ position: "absolute", inset: "0.04em 0 0.02em 0", background: EDU_YELLOW, borderRadius: 14, transform: `scale(${0.5 + 0.5 * k})`, opacity: Math.min(1, dt / 0.04), boxShadow: "0 6px 18px rgba(0,0,0,0.35)" }} />
-                <span style={{ position: "relative" }}>
-                  {part.map((i, j) => (
-                    <React.Fragment key={i}>
-                      {j > 0 ? " " : ""}
-                      <Word text={words[i].w} at={words[i].a} t={t} ink />
-                    </React.Fragment>
-                  ))}
-                </span>
+              <span style={{ display: "inline-block", whiteSpace: "nowrap", margin: "0 0.02em" }}>
+                {part.map((i, j) => {
+                  const dt = t - at(i);
+                  const k = dt < 0 ? 0 : spring({ frame: dt * FPS, fps: FPS, config: { damping: 12, stiffness: 560, mass: 0.4 } });
+                  const first = j === 0;
+                  const lastW = j === m - 1;
+                  const r = m === 1 ? "14px" : first ? "14px 0 0 14px" : lastW ? "0 14px 14px 0" : "0";
+                  return (
+                    <span key={i} style={{ display: "inline-block", position: "relative", padding: `0 ${lastW ? "0.2em" : "0.3em"} 0 ${first ? "0.2em" : "0"}`, opacity: dt < 0 ? 0 : Math.min(1, dt / 0.04) }}>
+                      <span style={{ position: "absolute", inset: "0.04em 0 0.02em 0", background: EDU_YELLOW, borderRadius: r, transform: first ? `scale(${0.7 + 0.3 * k})` : undefined, boxShadow: "0 6px 18px rgba(0,0,0,0.35)" }} />
+                      <span style={{ position: "relative", color: EDU_INK }}>{words[i].w}</span>
+                    </span>
+                  );
+                })}
               </span>
             </React.Fragment>
           );
@@ -160,23 +168,54 @@ export const EduCaptions: React.FC<{ words: Timed[]; keys?: string[]; box?: stri
   );
 };
 
+// A soft dark scrim under the captions of a picture (a vertical gradient: clear at 58% of the height, 55% black at the bottom), so
+// white words read on bright footage such as cream newsprint.
+export const EduScrim: React.FC = () => (
+  <div style={{ position: "absolute", left: 0, right: 0, top: "58%", bottom: 0, background: "linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0.55))" }} />
+);
+
+// Is a file of the public folder there? Asked once per file (a missing file makes the video component wait for ever, so a scene
+// must not mount it before it knows). null while the answer is on its way, or when not asked. Education format scenes only.
+const known = new Map<string, boolean>();
+export const useAssetThere = (url: string, ask: boolean): boolean | null => {
+  const [there, setThere] = useState<boolean | null>(known.get(url) ?? null);
+  useEffect(() => {
+    if (!ask || there !== null) return;
+    const handle = delayRender(`Is ${url} there`);
+    let live = true;
+    fetch(url, { method: "HEAD" })
+      .then((r) => r.ok)
+      .catch(() => true) // an answer we can't read: let the component try, as everywhere else
+      .then((ok) => {
+        known.set(url, ok);
+        if (live) setThere(ok);
+        continueRender(handle);
+      });
+    return () => {
+      live = false;
+    };
+  }, [url, ask, there]);
+  return there;
+};
+
 // A big "?" that pops in over a picture (an SVG group, for a scene's own SVG).
-export const EduQuestion: React.FC<{ t: number; at: number; x?: number; y?: number }> = ({ t, at, x = 540, y = 640 }) => {
+export const EduQuestion: React.FC<{ t: number; at: number; x?: number; y?: number; size?: number }> = ({ t, at, x = 540, y = 640, size = 640 }) => {
   const dt = t - at;
   if (dt < 0) return null;
   const k = spring({ frame: dt * FPS, fps: FPS, config: { damping: 9, stiffness: 170, mass: 0.7 } });
   const wobble = Math.sin(dt * 6) * 4 * Math.exp(-dt * 1.8);
   return (
     <g transform={`translate(${x} ${y}) rotate(${-7 + wobble}) scale(${k})`} opacity={Math.min(1, dt / 0.06)}>
-      <text textAnchor="middle" dy="0.36em" fontFamily={SANS} fontWeight={900} fontSize={640} fill={EDU_YELLOW} stroke="#0a0e1c" strokeWidth={34} strokeLinejoin="round" paintOrder="stroke">
+      <text textAnchor="middle" dy="0.36em" fontFamily={SANS} fontWeight={900} fontSize={size} fill={EDU_YELLOW} stroke="#0a0e1c" strokeWidth={size * 0.053} strokeLinejoin="round" paintOrder="stroke">
         ?
       </text>
     </g>
   );
 };
 
-// A small boxed label that pops in over a picture at (x, y), as shares of the frame (0 to 1).
-export const EduLabel: React.FC<{ t: number; at: number; text: string; x: number; y: number; color?: string }> = ({ t, at, text, x, y, color }) => {
+// A small boxed label that pops in over a picture at (x, y), as shares of the frame (0 to 1). `pointer` draws a short leader line
+// from the label down to the thing it names (px; the label sits above that, never on it).
+export const EduLabel: React.FC<{ t: number; at: number; text: string; x: number; y: number; color?: string; pointer?: number }> = ({ t, at, text, x, y, color, pointer }) => {
   const dt = t - at;
   if (dt < 0) return null;
   const k = spring({ frame: dt * FPS, fps: FPS, config: { damping: 10, stiffness: 300, mass: 0.5 } });
@@ -185,6 +224,13 @@ export const EduLabel: React.FC<{ t: number; at: number; text: string; x: number
   const h = size * 1.5;
   return (
     <g transform={`translate(${x * 1080} ${y * 1920}) scale(${k})`} opacity={Math.min(1, dt / 0.05)}>
+      {pointer ? (
+        <g stroke="#0a0e1c" strokeLinecap="round">
+          <line x1={0} y1={h / 2} x2={0} y2={h / 2 + pointer} strokeWidth={13} />
+          <line x1={0} y1={h / 2} x2={0} y2={h / 2 + pointer} strokeWidth={7} stroke={color ?? "#ffffff"} />
+          <circle cx={0} cy={h / 2 + pointer} r={11} fill={color ?? "#ffffff"} strokeWidth={4} />
+        </g>
+      ) : null}
       <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={14} fill={color ?? "#ffffff"} stroke="#0a0e1c" strokeWidth={5} />
       <text textAnchor="middle" dy="0.36em" fontFamily={SANS} fontWeight={900} fontSize={size} letterSpacing={1} fill={EDU_INK}>
         {text}

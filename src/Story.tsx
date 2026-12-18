@@ -112,9 +112,9 @@ const CaptionSlot: React.FC<{ text: string; speak: number; len: number; words?: 
 };
 
 // The education format's captions of one line: word by word with the voice, one yellow box on the line's key words.
-const EduCaptionSlot: React.FC<{ text: string; speak: number; words?: { w: string; a: number; b: number }[]; keys?: string[]; box?: string[] }> = ({ text, speak, words, keys, box }) => {
+const EduCaptionSlot: React.FC<{ text: string; speak: number; words?: { w: string; a: number; b: number }[]; keys?: string[]; box?: string[]; lead?: boolean }> = ({ text, speak, words, keys, box, lead }) => {
   const t = useCurrentFrame() / FPS;
-  return <EduCaptions words={timeWords(text, speak, words)} keys={keys} box={box} t={t} />;
+  return <EduCaptions words={timeWords(text, speak, words)} keys={keys} box={box} t={t} lead={lead} />;
 };
 
 const SceneEnd: React.FC<{ p: Record<string, unknown>; look: string; number: number; heroDef: PieceDef }> = ({ p, look, number, heroDef }) => {
@@ -239,7 +239,7 @@ export const StoryVideo: React.FC<{ story: Story }> = ({ story }) => {
       {slots.map((s, i) => (hook && i === 0 ? null :
         <Sequence key={`c${i}`} from={f(s.start)} durationInFrames={f(s.len)} layout="none">
           {edu ? (
-            <EduCaptionSlot text={s.line.text} speak={speakSeconds(s.line)} words={s.line.words} keys={s.line.key} box={s.line.box} />
+            <EduCaptionSlot text={s.line.text} speak={speakSeconds(s.line)} words={s.line.words} keys={s.line.key} box={s.line.box} lead={i === 0} />
           ) : (
             <CaptionSlot text={s.line.text} speak={speakSeconds(s.line)} len={s.len} words={s.line.words} paper={paper} look={look} />
           )}
