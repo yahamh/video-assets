@@ -38,7 +38,7 @@ type V = [number, number];
 // Everything is a pure function of the scene's clock t, easing in, and something moves in every second (the ray's light, the
 // marching dashes, the glow, the sheen on the stone, the room); the scene works at any length.
 
-const S = 470; // pixels per radius of the stone (a stone 940 wide, so the push in at the key moment still keeps its corners in the frame)
+const S = 455; // pixels per radius of the stone (a stone 940 wide, so the push in at the key moment still keeps its corners in the frame)
 const K = S / 400; // the sizes below were drawn for 400
 const CX = 540; // the stone's middle
 const TY = 1010; // where the table (flat bottom) is (low enough for the eye above the stone, clear of the top bar and of the captions)

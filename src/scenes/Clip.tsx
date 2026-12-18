@@ -26,6 +26,11 @@ type Count = { at: number; n: number | string };
 // loopTo, loopSkip, loopDur (education format, the last line): the first frame of another clip (np-a.mp4, from loopSkip seconds in) fades in over the
 // last loopDur seconds of this line, so a replay of the video starts where it ends.
 // move with it.
+// focus ([[x, y], [x, y]], education format): in place of a fixed push-in point, the picture is pushed in (zoom) around a point that
+// moves from the first place to the second (0 to 1 across the frame, in the clip's own picture) and keeps that point at the
+// middle of the frame (as near as the picture's own edges allow), so a clip of two stones side by side can be pushed in on each
+// in turn without cutting either at the edge. focusAt ([a, b], 0 to 1 across the line, 0.4 and 0.6 by default) is when it travels, focusTo ([x, y], 0.5 and 0.43) where
+// on the frame the point is held.
 export const Clip: React.FC<SceneProps> = ({ t, dur, p, hook, edu }) => {
   const src = str(p.src, "");
   // education format: a clip file that is missing (or not asked about yet) shows the dark background instead of failing
@@ -40,9 +45,18 @@ export const Clip: React.FC<SceneProps> = ({ t, dur, p, hook, edu }) => {
   const counter = Array.isArray(p.counter) ? (p.counter as Count[]) : [];
   const u = dur > 0 ? t / dur : 0;
   const zr = edu ? (Array.isArray(p.zoom) && p.zoom.length === 2 ? [num(p.zoom[0], 1), num(p.zoom[1], 1)] : [num(p.zoom, 1), num(p.zoom, 1)]) : [1, 1];
-  const zOx = num(p.zoomX, 0.5);
-  const zOy = num(p.zoomY, 0.43);
   const zNow = zr[0] + (zr[1] - zr[0]) * ease(prog(u, 0, 1));
+  // the point of the frame that stays put while pushing in: fixed (zoomX, zoomY), or worked out so a moving focus point sits at focusTo
+  const fc = edu && Array.isArray(p.focus) && p.focus.length === 2 && p.focus.every((q) => Array.isArray(q) && q.length === 2) ? (p.focus as number[][]) : null;
+  const fa = Array.isArray(p.focusAt) && p.focusAt.length === 2 ? [num(p.focusAt[0], 0.4), num(p.focusAt[1], 0.6)] : [0.4, 0.6];
+  const fk = ease(prog(u, fa[0], fa[1]));
+  const fx = fc ? num(fc[0][0], 0.5) + (num(fc[1][0], 0.5) - num(fc[0][0], 0.5)) * fk : 0.5;
+  const fy = fc ? num(fc[0][1], 0.43) + (num(fc[1][1], 0.43) - num(fc[0][1], 0.43)) * fk : 0.43;
+  const hold = Array.isArray(p.focusTo) && p.focusTo.length === 2 ? [num(p.focusTo[0], 0.5), num(p.focusTo[1], 0.43)] : [0.5, 0.43];
+  // kept inside the frame (0 to 1) so the pushed-in picture always covers it: near an edge the point can't quite reach the middle
+  const inFrame = (v: number) => Math.min(1, Math.max(0, v));
+  const zOx = fc && zNow > 1.001 ? inFrame((zNow * fx - hold[0]) / (zNow - 1)) : num(p.zoomX, 0.5);
+  const zOy = fc && zNow > 1.001 ? inFrame((zNow * fy - hold[1]) / (zNow - 1)) : num(p.zoomY, 0.43);
   // loopTo: another clip's first frame (after loopSkip seconds) fades in over the last loopDur seconds of the line, so the video ends on
   // the picture it begins with and a replay does not jump
   const loopTo = edu ? str(p.loopTo, "") : "";
