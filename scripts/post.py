@@ -269,6 +269,8 @@ def stats(z):
 
 def payload(story, url, slot, accounts, intro=""):  # slot None: post right away; intro: a first line for the series
     post = story["post"]
+    if "intro" in post:  # a video can leave out its series' first line or write its own (18 Dec 2026: the newspaper test is no render lesson)
+        intro = post["intro"]
     text = (intro.strip() + "\n\n" if intro.strip() else "") + post["caption"].strip() + "\n\n" + " ".join(post["hashtags"])
     title = post.get("youtube_title") or story["hook"]["text"]
     platforms = []
