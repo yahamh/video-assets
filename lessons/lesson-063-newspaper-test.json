@@ -8,7 +8,7 @@
   "music": "music-lesson-063.wav",
   "lines": [
     {
-      "text": "Is that stone a diamond? Put it on a newspaper, and the words go dark.",
+      "text": "Is it a diamond? Put it on a newspaper, and the words go dark.",
       "key": [
         "diamond",
         "dark"
@@ -21,7 +21,7 @@
       }
     },
     {
-      "text": "Do it with glass, and the headline shows through.",
+      "text": "Try glass, and the headline shows through.",
       "key": [
         "glass",
         "through"
@@ -171,8 +171,8 @@
       }
     },
     {
-      "text": "This light hits at about 41. Past the limit, it's trapped and bounces back down.",
-      "say": "This light hits at about forty one. Past the limit, it's trapped and bounces back down.",
+      "text": "It hits at about 41. Past the limit, it's trapped and bounces back.",
+      "say": "It hits at about forty one. Past the limit, it's trapped and bounces back.",
       "key": [
         "41",
         "trapped"
@@ -279,7 +279,7 @@
       }
     },
     {
-      "text": "So the light walks out, straight to your eye.",
+      "text": "So the light walks out to your eye.",
       "key": [
         "out",
         "eye"
@@ -303,7 +303,7 @@
       }
     },
     {
-      "text": "And it carries the printed letters with it.",
+      "text": "It carries the printed letters with it.",
       "key": [
         "letters"
       ],
@@ -314,7 +314,7 @@
       }
     },
     {
-      "text": "That's why the diamond looks dark, and the glass looks clear.",
+      "text": "So the diamond looks dark, and the glass looks clear.",
       "key": [
         "dark",
         "clear"
@@ -484,7 +484,7 @@
       }
     },
     {
-      "text": "It's a quick check, not proof. A shallow cut can leak light.",
+      "text": "A quick check, not proof, because a shallow cut can leak light.",
       "key": [
         "proof",
         "leak"
