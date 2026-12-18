@@ -13,6 +13,12 @@ ROOT = Path(__file__).resolve().parent.parent
 SCENES = {p.stem.lower() for p in (ROOT / "src" / "scenes").glob("*.tsx")} - {"types", "end"}
 READ_WPS, PAD_S, END_S = 3.4, 0.25, 2.0  # as in src/story.ts (voice A reads about 3.4 words a second)
 LENGTH = {"story": (30.0, 40.0), "lesson": (30.0, 45.0)}
+# The education format ("format": "edu", lessons from 063): George reads about 2.5 words a second, there is no end card (the
+# last picture stays EDU_END_S after the last line), and voice.py speeds the reading up by at most 1.15 or slows it down by
+# at most 0.9 to land between 36 and 46 s.
+EDU_WPS, EDU_END_S, EDU_LENGTH, EDU_TEMPO = 2.5, 1.2, (36.0, 46.0), (0.9, 1.15)
+EDU_LINE_WORDS = 18
+RAYS_MODES = {"enter", "diamond", "bounce", "glass", "shallow"}
 FOLDERS = {"story": "stories", "lesson": "lessons"}
 LESSON_FIRST = {"compare", "photo", "clip"}  # a lesson opens on a real render: the 3D file turning into it, or the render itself
 RENDERS = ROOT / "public" / "renders"
@@ -242,6 +248,44 @@ def real_pictures(path, s, say):
     return len(scenes)
 
 
+def _norm(w):
+    return re.sub(r"[^\w]", "", w.lower())
+
+
+def edu_line(say, i, line, text):
+    """The education format's own fields on one line: key and box (words of the caption, boxed in yellow), and the scenes."""
+    words = [_norm(w) for w in text.split()]
+    for field in ("key", "box"):
+        v = line.get(field)
+        if v is None:
+            continue
+        if not isinstance(v, list) or not all(isinstance(x, str) and x.strip() for x in v):
+            say(f"line {i}: {field} should be a list of words from the caption")
+            continue
+        for entry in v:
+            seq = [_norm(w) for w in entry.split() if _norm(w)]
+            if not any(words[k:k + len(seq)] == seq for k in range(len(words) - len(seq) + 1)):
+                say(f"line {i}: {field} {entry!r} isn't in the caption {text!r}")
+    if not line.get("key") and not re.search(r"\d", text):
+        say(f"line {i}: give key, the word or words to box in yellow (a number is boxed by itself)")
+    sc = line.get("scene") or {}
+    if sc.get("kind") == "rays":
+        if sc.get("mode", "enter") not in RAYS_MODES:
+            say(f"line {i}: rays mode {sc.get('mode')!r} isn't one of {', '.join(sorted(RAYS_MODES))}")
+        for k in ("pavilion", "crown", "n", "table", "x", "limitDigits"):
+            if k in sc and (not isinstance(sc[k], (int, float)) or isinstance(sc[k], bool)):
+                say(f"line {i}: rays {k} should be a number")
+    ov = sc.get("overlay")
+    if ov is not None:
+        if sc.get("kind") != "clip" or not isinstance(ov, dict):
+            say(f"line {i}: overlay is an object on a clip scene ({{q: true, labels: [...]}})")
+        else:
+            for lab in ov.get("labels") or []:
+                ok = isinstance(lab, dict) and isinstance(lab.get("text"), str) and all(isinstance(lab.get(k), (int, float)) and 0 <= lab[k] <= 1 for k in ("x", "y", "at"))
+                if not ok:
+                    say(f"line {i}: each overlay label needs text, x, y and at (0 to 1)")
+
+
 def check(path, seen):
     problems = []
     say = lambda m: problems.append(f"{path.name}: {m}")
@@ -255,6 +299,11 @@ def check(path, seen):
     if problems:
         return problems
     series = "lesson" if s.get("series") == "lesson" else "story"
+    edu = s.get("format") == "edu"
+    if s.get("format") not in (None, "edu"):
+        say(f'format {s.get("format")!r} isn\'t one I know: leave it out or use "edu"')
+    if edu and series != "lesson":
+        say('format "edu" is for lessons (series "lesson")')
     if path.stem != s["id"]:
         say(f"file name should be {s['id']}.json")
     if path.parent.name != FOLDERS[series]:
@@ -312,13 +361,14 @@ def check(path, seen):
         if any(n > 2 for n in gems.values()):
             say("the same plain gem (shape and color) three times: a story that needs a different stone on every line shows the real piece instead")
     total = END_S
+    speech = fixed = 0.0  # education format: seconds of voice at EDU_WPS, and of pads, holds and the end
     spoken = " ".join(l.get("say") or l.get("text", "") for l in s["lines"])
     sentences = [x.split() for x in re.split(r"(?<=[.!?])\s+", spoken.strip()) if x.strip()]
     tiny = [" ".join(x) for x in sentences if len(x) < 4]
-    if len(tiny) > 1:
+    if len(tiny) > 1 and not edu:  # the education format chains short beats on purpose ("Same shape. Same size. So why?")
         say(f"too many tiny sentences ({' / '.join(tiny)}): a string of fragments sounds machine-made, join them")
     for a, b in zip(sentences, sentences[1:]):
-        if len(a) < 6 and len(b) < 6:
+        if len(a) < 6 and len(b) < 6 and not edu:
             say(f"two short sentences in a row ({' '.join(a)} / {' '.join(b)}): join them or give one more to say")
     if sentences and sum(map(len, sentences)) / len(sentences) < 7:
         say("sentences average under 7 words: it reads like a list of punchlines, let some run on")
@@ -345,24 +395,42 @@ def check(path, seen):
             if isinstance(pic, str) and pic and not (RENDERS / pic).is_file():
                 say(f"line {i}: there's no public/renders/{pic}")
         n = len(text.split())
-        if n > 12:
-            say(f"line {i}: {n} words, keep a line to 12 or fewer")
+        top = EDU_LINE_WORDS if edu else 12
+        if n > top:
+            say(f"line {i}: {n} words, keep a line to {top} or fewer")
         if re.search(r"\d", spoken) or re.search(r"\b[IVXLC]{2,}\b", spoken):
             say(f"line {i}: write numbers and Roman numerals out in 'say' ({spoken!r})")
-        if re.search(r"[—–!?]", text + spoken):
-            say(f"line {i}: no dashes, exclamation marks or questions")
+        if re.search(r"[—–!]" if edu else r"[—–!?]", text + spoken):  # a question is the point of an education video's third line
+            say(f"line {i}: no dashes, exclamation marks{'' if edu else ' or questions'}")
+        if edu:
+            edu_line(say, i, line, text)
         low = f" {text.lower()} {spoken.lower()} "
         for b in BANNED:
             if b in low:
                 say(f"line {i}: {b.strip()!r} sounds made up or salesy, say it plainly")
         ends = re.search(r"[.!?][\"')\]]*$", spoken.strip())
-        total += len(spoken.split()) / READ_WPS + (PAD_S if ends else 0) + (line.get("hold") or 0)
-    lo, hi = LENGTH[series]
-    if not lo <= total <= hi:
-        say(f"runs about {total:.0f} s, aim for {lo:.0f} to {hi:.0f}")
+        if edu:
+            speech += len(spoken.split()) / EDU_WPS
+            fixed += (PAD_S if ends else 0) + (line.get("hold") or 0)
+        else:
+            total += len(spoken.split()) / READ_WPS + (PAD_S if ends else 0) + (line.get("hold") or 0)
+    if edu:
+        lo, hi = EDU_LENGTH
+        fixed += EDU_END_S
+        fast, slow = speech / EDU_TEMPO[1] + fixed, speech / EDU_TEMPO[0] + fixed
+        if fast > hi:
+            say(f"runs about {speech + fixed:.0f} s and {fast:.0f} s even read 15% faster, aim for {lo:.0f} to {hi:.0f}")
+        elif slow < lo:
+            say(f"runs about {speech + fixed:.0f} s and only {slow:.0f} s even read 10% slower, aim for {lo:.0f} to {hi:.0f}")
+    else:
+        lo, hi = LENGTH[series]
+        if not lo <= total <= hi:
+            say(f"runs about {total:.0f} s, aim for {lo:.0f} to {hi:.0f}")
     hook = s.get("hook") or {}
     words = len(str(hook.get("text", "")).split())
-    if not 3 <= words <= 7:
+    if edu:
+        pass  # no hook words: the picture and the first caption are the hook
+    elif not 3 <= words <= 7:
         say(f"hook.text needs 3 to 7 words (has {words})")
     elif s["lines"] and hook["text"] != s["lines"][0].get("text"):
         say("the first line should read out the hook text, word for word")

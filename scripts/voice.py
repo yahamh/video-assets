@@ -32,6 +32,10 @@ MIN_SCORE = 0.8  # share of words whisper must hear as written
 RATE = (1.6, 4.6)  # words a second a take must fall within
 MIN_S, MAX_S = 31.0, 39.5  # shortest and longest a story may run, end card included (ali: 30 to 40 s)
 END_S, PAD_S = 2.0, 0.25  # must match src/story.ts
+# The education format ("format": "edu", lessons from 063): 40 to 46 s as the Shorts it follows, with no end card (the last
+# picture stays EDU_END_S after the last line: src/story.ts EDU_END_S). George reads about 2.5 words a second, so a 110 word
+# script comes out at about 48 s and is sped up (at most MAX_TEMPO) to fit.
+EDU_MIN_S, EDU_MAX_S, EDU_END_S = 36.0, 46.0, 1.2
 MAX_WPS = 3.8  # read faster than this and it sounds rushed (voice A read 4.3 a second in whole sentences)
 MIN_TEMPO, MAX_TEMPO = 0.9, 1.15
 LUFS = -18.0
@@ -325,15 +329,17 @@ def main():
             takes.append((lines[i], says[i], path, len(piece) / reader.sr, pad, heard_w, heard_t))
 
     # Slow a rushed reading or a short story down, or speed a long one up, every line by the same amount.
+    edu = story.get("format") == "edu"
+    min_s, max_s, end_s = (EDU_MIN_S, EDU_MAX_S, EDU_END_S) if edu else (MIN_S, MAX_S, END_S)
     speak = sum(t[3] for t in takes)
-    fixed = sum(t[4] + (t[0].get("hold") or 0) for t in takes) + END_S
+    fixed = sum(t[4] + (t[0].get("hold") or 0) for t in takes) + end_s
     tempo = voice.get("tempo", 1.0)
     rate = sum(len(words_of(t[1])) for t in takes) / max(speak, 0.1)
     tempo = min(tempo, max(MIN_TEMPO, MAX_WPS / rate))
-    if speak / tempo + fixed < MIN_S:
-        tempo = max(MIN_TEMPO, min(tempo, speak / (MIN_S - fixed)))
-    if speak / tempo + fixed > MAX_S:
-        tempo = min(MAX_TEMPO, speak / (MAX_S - fixed))
+    if speak / tempo + fixed < min_s:
+        tempo = max(MIN_TEMPO, min(tempo, speak / (min_s - fixed)))
+    if speak / tempo + fixed > max_s:
+        tempo = min(MAX_TEMPO, speak / (max_s - fixed))
     print(f"voice {speak:.1f} s at {rate:.1f} words/s, tempo {tempo:.3f}, story {speak / tempo + fixed:.1f} s")
 
     for line, say, path, _, pad, heard_w, heard_t in takes:

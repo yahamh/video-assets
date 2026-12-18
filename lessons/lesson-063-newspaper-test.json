@@ -1,0 +1,170 @@
+{
+  "id": "lesson-063-newspaper-test",
+  "series": "lesson",
+  "format": "edu",
+  "number": 63,
+  "title": "The newspaper test",
+  "topic": "newspaper test diamond light",
+  "music": "music-lesson-063.wav",
+  "lines": [
+    {
+      "text": "Put a diamond on a newspaper, and the words disappear.",
+      "key": [
+        "diamond",
+        "disappear"
+      ],
+      "scene": {
+        "kind": "clip",
+        "src": "np-a.mp4",
+        "seconds": 4.0
+      }
+    },
+    {
+      "text": "Do it with glass, and the headline shows through.",
+      "key": [
+        "glass",
+        "through"
+      ],
+      "scene": {
+        "kind": "clip",
+        "src": "np-b.mp4",
+        "seconds": 3.6
+      }
+    },
+    {
+      "text": "Same shape. Same size. So why?",
+      "key": [
+        "why"
+      ],
+      "scene": {
+        "kind": "clip",
+        "src": "np-c.mp4",
+        "seconds": 2.4,
+        "overlay": {
+          "q": true,
+          "qAt": 0.55
+        }
+      }
+    },
+    {
+      "text": "Light rises through the flat bottom, and meets a slanted facet.",
+      "key": [
+        "flat bottom"
+      ],
+      "scene": {
+        "kind": "rays",
+        "mode": "enter"
+      }
+    },
+    {
+      "text": "In a diamond, light that hits past 24.4 degrees can't leave.",
+      "say": "In a diamond, light that hits past twenty four point four degrees can't leave.",
+      "key": [
+        "24.4"
+      ],
+      "scene": {
+        "kind": "rays",
+        "mode": "diamond"
+      }
+    },
+    {
+      "text": "So it bounces across, and goes right back down.",
+      "key": [
+        "back down"
+      ],
+      "scene": {
+        "kind": "rays",
+        "mode": "bounce"
+      }
+    },
+    {
+      "text": "In glass, the limit is 42 degrees. The light walks out.",
+      "say": "In glass, the limit is forty two degrees. The light walks out.",
+      "key": [
+        "42"
+      ],
+      "scene": {
+        "kind": "rays",
+        "mode": "glass",
+        "limitDigits": 0
+      }
+    },
+    {
+      "text": "And it carries the printed letters with it.",
+      "key": [
+        "letters"
+      ],
+      "scene": {
+        "kind": "clip",
+        "src": "np-d.mp4",
+        "seconds": 3.2
+      }
+    },
+    {
+      "text": "That's why the diamond looks dark, and the glass looks clear.",
+      "key": [
+        "dark",
+        "clear"
+      ],
+      "scene": {
+        "kind": "clip",
+        "src": "np-c2.mp4",
+        "seconds": 4.2,
+        "overlay": {
+          "labels": [
+            {
+              "text": "DIAMOND",
+              "x": 0.27,
+              "y": 0.42,
+              "at": 0.12
+            },
+            {
+              "text": "GLASS",
+              "x": 0.73,
+              "y": 0.42,
+              "at": 0.45
+            }
+          ]
+        }
+      }
+    },
+    {
+      "text": "It's a quick check, not proof.",
+      "key": [
+        "not proof"
+      ],
+      "scene": {
+        "kind": "rays",
+        "mode": "shallow"
+      }
+    },
+    {
+      "text": "A diamond never lets go of light easily. It sends it back to you as sparkle.",
+      "key": [
+        "sparkle"
+      ],
+      "scene": {
+        "kind": "clip",
+        "src": "np-e.mp4",
+        "seconds": 5.0
+      }
+    }
+  ],
+  "post": {
+    "youtube_title": "Why a diamond hides the newspaper under it",
+    "caption": "Put a real diamond table-down on a newspaper and the print under it is hard to read. Put a piece of glass cut the same way there and the headline shows through. Light that rises through the table meets the slanted facets past the critical angle, 24.4 degrees for diamond and about 42 degrees for glass. In a diamond that light is reflected back down. In glass it leaves through the facet and carries the letters up to your eye. It is a quick check, not proof: a very shallow or few-faceted cut can fool it.",
+    "hashtags": [
+      "#diamond",
+      "#newspapertest",
+      "#jewelry",
+      "#gemology",
+      "#sciencefacts"
+    ]
+  },
+  "sources": [
+    "https://adiamor.com/blog/education/the-newspaper-test-for-diamond-authenticity",
+    "https://rapaport.com/trade/blog/understanding-light-leakage-in-diamonds/",
+    "https://www.gia.edu/articles/light-affect-diamond-appearance",
+    "https://www.gia.edu/diamond-cut/diamond-cut-basic-overview"
+  ]
+}

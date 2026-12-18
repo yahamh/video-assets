@@ -106,7 +106,9 @@ jobs:
             m=$(jq -r '.music // empty' "$story"); n=$(jq -r '.number + (if .series == "lesson" then 500 else 0 end)' "$story")
             # the paper look gets the bright, major-key music
             b=$(jq -r 'if .style == "paper" then "bright" else "" end' "$story")
-            [ -n "$m" ] && [ ! -f "public/$m" ] && python scripts/music.py "public/$m" 45 "$n" $b
+            # an education video can run to 46 s, so its music is made a little longer
+            sec=$(jq -r 'if .format == "edu" then 48 else 45 end' "$story")
+            [ -n "$m" ] && [ ! -f "public/$m" ] && python scripts/music.py "public/$m" "$sec" "$n" $b
           done; true
       - name: Reference voices
         if: steps.todo.outputs.stories != ''
