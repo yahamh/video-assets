@@ -168,10 +168,10 @@ export const EduCaptions: React.FC<{ words: Timed[]; keys?: string[]; box?: stri
   );
 };
 
-// A soft dark scrim under the captions of a picture (a vertical gradient: clear at 58% of the height, 55% black at the bottom), so
+// A dark scrim under the captions of a picture (a vertical gradient: clear at 48% of the height, 62% black from 69% down), so
 // white words read on bright footage such as cream newsprint.
 export const EduScrim: React.FC = () => (
-  <div style={{ position: "absolute", left: 0, right: 0, top: "58%", bottom: 0, background: "linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0.55))" }} />
+  <div style={{ position: "absolute", left: 0, right: 0, top: "48%", bottom: 0, background: "linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0.62) 40%, rgba(0,0,0,0.66))" }} />
 );
 
 // Is a file of the public folder there? Asked once per file (a missing file makes the video component wait for ever, so a scene

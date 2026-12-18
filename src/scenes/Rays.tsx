@@ -33,13 +33,15 @@ type V = [number, number];
 //   zoom     how far the picture pushes in around the ray's facet for the key moment (1.35), zoomAt [in from, in to, out from,
 //            out to] when, 0 to 1 across the line; it is back to 1 at the line's end, so the next line cuts on from it
 //   drift    [from, to] the room's slow push in over the line (1 to 1.08); lines that follow each other chain these
+//   verdict  false leaves out the red "DARK" / green "CLEAR" tag beside the eye (bounce, glass); the eye itself is always there
+//   (the eye is at the top of the stone, fixed while the picture pushes in; in glass and shallow the light that leaves reaches it)
 // Everything is a pure function of the scene's clock t, easing in, and something moves in every second (the ray's light, the
 // marching dashes, the glow, the sheen on the stone, the room); the scene works at any length.
 
-const S = 500; // pixels per radius of the stone
+const S = 470; // pixels per radius of the stone (a stone 940 wide, so the push in at the key moment still keeps its corners in the frame)
 const K = S / 400; // the sizes below were drawn for 400
 const CX = 540; // the stone's middle
-const TY = 930; // where the table (flat bottom) is
+const TY = 1010; // where the table (flat bottom) is (low enough for the eye above the stone, clear of the top bar and of the captions)
 const START = 0.17; // the paper, below the table, where the ray starts (in radii)
 const PAPER_H = 120;
 
@@ -241,6 +243,38 @@ const paperBars = (clearX: number): [number, number, number][] => {
   return out;
 };
 
+// The viewer's eye, looking down at the stone from above: a white almond with a blue iris, so "the light comes back up" and "the light
+// goes back down" have someone to reach or miss.
+const Eye: React.FC<{ c: V; k: number }> = ({ c, k }) => (
+  <g transform={`translate(${c[0]} ${c[1]}) scale(${0.6 + 0.4 * k})`} opacity={k}>
+    <path d="M -66 0 C -34 -50 34 -50 66 0 C 34 50 -34 50 -66 0 Z" fill="#ffffff" stroke="#0a0e1c" strokeWidth={7} strokeLinejoin="round" />
+    <circle cx={0} cy={2} r={25} fill={EDGE} stroke="#0a0e1c" strokeWidth={5} />
+    <circle cx={0} cy={2} r={11} fill="#0a0e1c" />
+    <circle cx={8} cy={-6} r={5} fill="#ffffff" />
+  </g>
+);
+
+// What the eye gets: a red cross and "DARK" when the light goes back down, a green tick and "CLEAR" when it walks out.
+const Verdict: React.FC<{ c: V; text: string; ok: boolean; dt: number }> = ({ c, text, ok, dt }) => {
+  if (dt < 0) return null;
+  const k = spring({ frame: dt * FPS, fps: FPS, config: { damping: 10, stiffness: 300, mass: 0.5 } });
+  const size = 54;
+  const w = textWidth(text, size) + 150;
+  const h = 88;
+  const col = ok ? EXIT : RED;
+  return (
+    <g transform={`translate(${c[0]} ${c[1]}) scale(${k})`} opacity={Math.min(1, dt / 0.05)}>
+      <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={22} fill={col} stroke="#0a0e1c" strokeWidth={6} />
+      <g transform={`translate(${-w / 2 + 58} 0)`} stroke="#0a0e1c" strokeWidth={12} strokeLinecap="round" strokeLinejoin="round" fill="none">
+        {ok ? <polyline points="-20,2 -6,16 22,-16" /> : (<><line x1={-17} y1={-17} x2={17} y2={17} /><line x1={17} y1={-17} x2={-17} y2={17} /></>)}
+      </g>
+      <text x={34} textAnchor="middle" dy="0.36em" fontFamily={SANS} fontWeight={900} fontSize={size} letterSpacing={2} fill={EDU_INK}>
+        {text}
+      </text>
+    </g>
+  );
+};
+
 // The room behind the diagram: the desk and the newspaper of the 3D clips, dimmed to about a third, softly blurred, tinted navy,
 // and drifting slowly. np-bg.png is a render of the room with no stone; until it is in public/clips, a frame of np-a.mp4 from
 // before the stone drops in does the same job. With neither, the navy alone.
@@ -320,6 +354,9 @@ export const Rays: React.FC<SceneProps> = ({ t, dur, p }) => {
   const outDir: V = [last.out[0], -last.out[1]];
   const exitEnd = plus(pts[pts.length - 1], outDir, outLen);
   const approach: V[] = tilt === 0 ? [start, pts[0]] : [start, tableX, pts[0]];
+  const eyeC: V = [CX, sp(P[4])[1] - 108]; // the viewer's eye, above the top of the stone
+  const eyeK = cont ? 1 : stoneIn;
+  const zp = (v: V): V => [P1[0] + (v[0] - P1[0]) * z, P1[1] + (v[1] - P1[1]) * z]; // a point of the diagram once pushed in
   const legK = (i: number) => {
     switch (mode) {
       case "enter":
@@ -365,7 +402,7 @@ export const Rays: React.FC<SceneProps> = ({ t, dur, p }) => {
   const dash = -t * 70;
 
   // the push in on the facet for the key moment, and back
-  const zoomTo = num(p.zoom, mode === "shallow" ? 1.2 : 1.35);
+  const zoomTo = num(p.zoom, 1.1);
   const zat = Array.isArray(p.zoomAt) && p.zoomAt.length === 4 ? (p.zoomAt as number[]) : def.zoom;
   const u = dur > 0 ? t / dur : 0;
   const z = 1 + (zoomTo - 1) * ease(prog(u, zat[0], zat[1])) * (1 - ease(prog(u, zat[2], zat[3])));
@@ -401,10 +438,10 @@ export const Rays: React.FC<SceneProps> = ({ t, dur, p }) => {
 
         {/* the heading: what the stone is made of */}
         <g opacity={titleIn}>
-          <text x={540} y={198} textAnchor="middle" fontFamily={SANS} fontWeight={900} fontSize={72} letterSpacing={4} fill="#ffffff" stroke="#0a0e1c" strokeWidth={8} paintOrder="stroke" strokeLinejoin="round">
+          <text x={540} y={250} textAnchor="middle" fontFamily={SANS} fontWeight={900} fontSize={72} letterSpacing={4} fill="#ffffff" stroke="#0a0e1c" strokeWidth={8} paintOrder="stroke" strokeLinejoin="round">
             {title}
           </text>
-          <text x={540} y={262} textAnchor="middle" fontFamily={SANS} fontWeight={800} fontSize={50} fill={EDGE} stroke="#0a0e1c" strokeWidth={7} paintOrder="stroke" strokeLinejoin="round">
+          <text x={540} y={312} textAnchor="middle" fontFamily={SANS} fontWeight={800} fontSize={50} fill={EDGE} stroke="#0a0e1c" strokeWidth={7} paintOrder="stroke" strokeLinejoin="round">
             {sub}
           </text>
         </g>
@@ -416,7 +453,7 @@ export const Rays: React.FC<SceneProps> = ({ t, dur, p }) => {
             {paperBars(start[0]).map(([x, y, w], i) => (
               <rect key={i} x={x} y={TY + y - 8} width={w} height={16} rx={8} fill="#3a372e" opacity={0.74} />
             ))}
-            <text x={540} y={TY + PAPER_H + 64} opacity={Math.max(0, 1 - (z - 1) * 3)} textAnchor="middle" fontFamily={SANS} fontWeight={900} fontSize={46} letterSpacing={9} fill="#e6dcbc" stroke="#0a0e1c" strokeWidth={7} paintOrder="stroke" strokeLinejoin="round">
+            <text x={540} y={TY + PAPER_H + 64} opacity={Math.max(0, 1 - (z - 1) * 3)} textAnchor="middle" fontFamily={SANS} fontWeight={900} fontSize={52} letterSpacing={9} fill="#e6dcbc" stroke="#0a0e1c" strokeWidth={7} paintOrder="stroke" strokeLinejoin="round">
               NEWSPAPER
             </text>
             <circle cx={start[0]} cy={start[1]} r={19} fill={RAY} />
@@ -502,7 +539,17 @@ export const Rays: React.FC<SceneProps> = ({ t, dur, p }) => {
             </g>
           )}
           {mode === "shallow" && <Flash p={P1} dt={since("flash0")} />}
+
         </g>
+
+        {/* the viewer's eye (it stays put while the picture pushes in), and what reaches it */}
+        <line x1={eyeC[0]} y1={eyeC[1] + 52} x2={eyeC[0]} y2={zp(sp(P[4]))[1] - 10} stroke="#ffffff" strokeWidth={5} strokeDasharray="3 13" strokeLinecap="round" opacity={0.55 * eyeK} />
+        {(mode === "glass" || mode === "shallow") && exitK > 0.97 && (
+          <line x1={zp(exitEnd)[0]} y1={zp(exitEnd)[1]} x2={eyeC[0] - 40} y2={eyeC[1] + 8} stroke={EXIT} strokeWidth={6} strokeDasharray="4 16" strokeDashoffset={dash} strokeLinecap="round" opacity={0.85} />
+        )}
+        <Eye c={eyeC} k={eyeK} />
+        {mode === "bounce" && p.verdict !== false && <Verdict c={[eyeC[0] - 70 - (textWidth("DARK", 54) + 150) / 2 - 16, eyeC[1]]} text="DARK" ok={false} dt={t - 0.8 * dur} />}
+        {mode === "glass" && p.verdict !== false && <Verdict c={[eyeC[0] + 70 + (textWidth("CLEAR", 54) + 150) / 2 + 16, eyeC[1]]} text="CLEAR" ok dt={t - 0.7 * dur} />}
 
         {mode === "shallow" && since("label") > 0 && <NumBox c={[num(p.labelX, 0.27) * 1080, num(p.labelY, 0.225) * 1920]} text={str(p.label, "light leaks")} dt={since("label")} size={56} />}
       </svg>

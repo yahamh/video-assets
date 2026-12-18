@@ -42,7 +42,7 @@ export type Story = {
 const READ_WPS = 3.4; // about how fast voice A reads
 export const PAD_S = 0.25;
 export const END_S = 2.0;
-export const EDU_END_S = 1.2; // the education format has no end card: the last picture stays this long after the last line
+export const EDU_END_S = 0.5; // the education format has no end card: the last picture stays this long after the last line
 
 export const speakSeconds = (l: Line) => l.seconds ?? (l.say ?? l.text).split(/\s+/).length / READ_WPS;
 export const lineSeconds = (l: Line) => speakSeconds(l) + (l.pad ?? PAD_S) + (l.hold ?? 0);

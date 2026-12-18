@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, OffthreadVideo, staticFile } from "remotion";
-import { BG, DISPLAY, FPS, GOLD, GOLD_LIGHT, IVORY, SANS, popped } from "../look";
+import { BG, DISPLAY, FPS, GOLD, GOLD_LIGHT, IVORY, SANS, ease, popped, prog } from "../look";
 import { EDU_NAVY, EduLabel, EduQuestion, EduScrim, useAssetThere } from "../Edu";
 import { SceneProps, num, str } from "./types";
 
@@ -21,7 +21,9 @@ type Count = { at: number; n: number | string };
 // frame, at 0 to 1 across the line, color optional) over the picture. A label that sits over a moving stone takes `kf`, its place
 // at moments of the line ([[u, x, y], ...], u 0 to 1, in between it moves in a straight line), and `pointer` (px), a short line
 // down from the label to the stone it names: the label stays above the stone, never on it. skip: seconds of the file left out at
-// its start (a clip that opens on an empty picture; the rest is played across the line).
+// its start (a clip that opens on an empty picture; the rest is played across the line). zoom (a number, or [from, to] across the
+// line, 1 by default) pushes the picture in around zoomX, zoomY (0.5, 0.43: the point of the frame that stays put); the labels
+// move with it.
 export const Clip: React.FC<SceneProps> = ({ t, dur, p, hook, edu }) => {
   const src = str(p.src, "");
   // education format: a clip file that is missing (or not asked about yet) shows the dark background instead of failing
@@ -35,6 +37,10 @@ export const Clip: React.FC<SceneProps> = ({ t, dur, p, hook, edu }) => {
   const chips = (Array.isArray(p.chips) ? (p.chips as Chip[]) : []).slice(0, 6);
   const counter = Array.isArray(p.counter) ? (p.counter as Count[]) : [];
   const u = dur > 0 ? t / dur : 0;
+  const zr = edu ? (Array.isArray(p.zoom) && p.zoom.length === 2 ? [num(p.zoom[0], 1), num(p.zoom[1], 1)] : [num(p.zoom, 1), num(p.zoom, 1)]) : [1, 1];
+  const zOx = num(p.zoomX, 0.5);
+  const zOy = num(p.zoomY, 0.43);
+  const zNow = zr[0] + (zr[1] - zr[0]) * ease(prog(u, 0, 1));
   const now = counter.filter((c) => u >= c.at).slice(-1)[0];
   const since = now ? (u - now.at) * dur : 0;
   const ov = edu ? ({ ...p, ...(p.overlay && typeof p.overlay === "object" ? (p.overlay as Record<string, unknown>) : {}) } as { q?: unknown; qAt?: unknown; qX?: unknown; qY?: unknown; qSize?: unknown; labels?: unknown }) : {};
@@ -43,20 +49,27 @@ export const Clip: React.FC<SceneProps> = ({ t, dur, p, hook, edu }) => {
   // where a label is at this moment: its own place, or along its key frames
   const place = (l: Label): [number, number] => {
     const kf = Array.isArray(l.kf) ? l.kf.filter((k) => Array.isArray(k) && k.length === 3) : [];
-    if (!kf.length) return [num(l.x, 0.5), num(l.y, 0.5)];
-    if (u <= kf[0][0]) return [kf[0][1], kf[0][2]];
+    const zoomed = (x: number, y: number): [number, number] => [zOx + (x - zOx) * zNow, zOy + (y - zOy) * zNow];
+    if (!kf.length) return zoomed(num(l.x, 0.5), num(l.y, 0.5));
+    if (u <= kf[0][0]) return zoomed(kf[0][1], kf[0][2]);
     for (let i = 1; i < kf.length; i++) {
       if (u <= kf[i][0]) {
         const k = (u - kf[i - 1][0]) / Math.max(1e-6, kf[i][0] - kf[i - 1][0]);
-        return [kf[i - 1][1] + (kf[i][1] - kf[i - 1][1]) * k, kf[i - 1][2] + (kf[i][2] - kf[i - 1][2]) * k];
+        return zoomed(kf[i - 1][1] + (kf[i][1] - kf[i - 1][1]) * k, kf[i - 1][2] + (kf[i][2] - kf[i - 1][2]) * k);
       }
     }
     const e = kf[kf.length - 1];
-    return [e[1], e[2]];
+    return zoomed(e[1], e[2]);
   };
   return (
     <AbsoluteFill style={{ background: edu ? EDU_NAVY : BG }}>
-      {there && <OffthreadVideo src={staticFile(`clips/${src}`)} playbackRate={rate} {...(skip > 0 ? { startFrom: Math.round(skip * FPS) } : {})} muted style={{ width: 1080, height: 1920 }} />}
+      {there && (
+        <div style={{ position: "absolute", inset: 0, overflow: "hidden" }}>
+          <div style={{ position: "absolute", inset: 0, transform: zNow !== 1 ? `scale(${zNow})` : undefined, transformOrigin: `${zOx * 100}% ${zOy * 100}%` }}>
+            <OffthreadVideo src={staticFile(`clips/${src}`)} playbackRate={rate} {...(skip > 0 ? { startFrom: Math.round(skip * FPS) } : {})} muted style={{ width: 1080, height: 1920 }} />
+          </div>
+        </div>
+      )}
       {edu && <EduScrim />}
       <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute" }}>
         {label && (
