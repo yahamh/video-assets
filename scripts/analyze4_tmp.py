@@ -80,4 +80,20 @@ for name, path, params in [
     print(name, json.dumps(out[name])[:600], flush=True)
     time.sleep(1)
 save("account.json", out)
+
+# growth check: follower history and account totals, one call per metric group so a refused metric names itself
+extra = {}
+for name, path, params in [
+    ("ig-followers", "/analytics/instagram/account-insights", {"accountId": ids.get("instagram"), "metrics": "follower_count", "metricType": "time_series"}),
+    ("ig-reach", "/analytics/instagram/account-insights", {"accountId": ids.get("instagram"), "metrics": "reach", "metricType": "time_series"}),
+    ("ig-totals", "/analytics/instagram/account-insights", {"accountId": ids.get("instagram"), "metrics": "views,profile_views,follows_and_unfollows", "metricType": "total_value"}),
+    ("tt-followers", "/analytics/tiktok/account-insights", {"accountId": ids.get("tiktok"), "metrics": "follower_count", "metricType": "time_series"}),
+    ("fb-followers", "/analytics/facebook/page-insights", {"accountId": ids.get("facebook"), "metrics": "page_follows,page_daily_follows,page_daily_unfollows_unique", "metricType": "time_series"}),
+    ("yt-followers", "/analytics/youtube/channel-insights", {"accountId": ids.get("youtube"), "metrics": "subscribers", "metricType": "time_series"}),
+    ("yt-channel", "/analytics/youtube/daily-views", {"accountId": ids.get("youtube"), "videoId": ""}),
+]:
+    extra[name] = call(path, params)
+    print(name, json.dumps(extra[name])[:500], flush=True)
+    time.sleep(1)
+save("followers-series.json", extra)
 print("done")
