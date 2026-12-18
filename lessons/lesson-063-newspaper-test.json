@@ -143,29 +143,154 @@
         "bounces"
       ],
       "scene": {
-        "kind": "rays",
-        "mode": "bounce",
-        "drift": [
-          1.06,
-          1.09
-        ]
+        "kind": "clip",
+        "src": "np-x1.mp4",
+        "seconds": 4.5,
+        "overlay": {
+          "labels": [
+            {
+              "text": "41°",
+              "x": 0.64,
+              "y": 0.334,
+              "at": 0.4,
+              "kf": [
+                [
+                  0.0,
+                  0.6318,
+                  0.3319
+                ],
+                [
+                  0.25,
+                  0.634,
+                  0.3317
+                ],
+                [
+                  0.5,
+                  0.639,
+                  0.3311
+                ],
+                [
+                  0.75,
+                  0.6443,
+                  0.3304
+                ],
+                [
+                  1.0,
+                  0.6468,
+                  0.3303
+                ]
+              ],
+              "pointer": 34
+            },
+            {
+              "text": "DARK",
+              "x": 0.5,
+              "y": 0.255,
+              "at": 0.86,
+              "color": "#FF4D4D",
+              "kf": [
+                [
+                  0.0,
+                  0.5,
+                  0.2611
+                ],
+                [
+                  0.25,
+                  0.5,
+                  0.2599
+                ],
+                [
+                  0.5,
+                  0.5,
+                  0.2572
+                ],
+                [
+                  0.75,
+                  0.5,
+                  0.2544
+                ],
+                [
+                  1.0,
+                  0.5,
+                  0.253
+                ]
+              ],
+              "pointer": 50
+            }
+          ]
+        }
       }
     },
     {
-      "text": "Ordinary glass has a limit of 42. The light walks out.",
-      "say": "Ordinary glass has a limit of forty two. The light walks out.",
+      "text": "Ordinary glass has a limit of 42.",
+      "say": "Ordinary glass has a limit of forty two.",
       "key": [
-        "42",
-        "out"
+        "42"
       ],
       "scene": {
         "kind": "rays",
         "mode": "glass",
         "limitDigits": 0,
+        "cont": false,
+        "verdict": false,
+        "at": {
+          "out0": 2,
+          "out1": 3
+        },
         "drift": [
           1.09,
           1.12
         ]
+      }
+    },
+    {
+      "text": "So the light walks out.",
+      "key": [
+        "out"
+      ],
+      "scene": {
+        "kind": "clip",
+        "src": "np-x2.mp4",
+        "seconds": 4.0,
+        "overlay": {
+          "labels": [
+            {
+              "text": "CLEAR",
+              "x": 0.31,
+              "y": 0.088,
+              "at": 0.88,
+              "color": "#7CFC9A",
+              "kf": [
+                [
+                  0.0,
+                  0.6256,
+                  0.4428
+                ],
+                [
+                  0.25,
+                  0.6305,
+                  0.388
+                ],
+                [
+                  0.5,
+                  0.5686,
+                  0.2735
+                ],
+                [
+                  0.75,
+                  0.3866,
+                  0.1437
+                ],
+                [
+                  1.0,
+                  0.3115,
+                  0.0898
+                ]
+              ],
+              "pointer": 34
+            }
+          ]
+        }
       }
     },
     {
@@ -363,7 +488,10 @@
         "zoom": [
           1.2,
           1.45
-        ]
+        ],
+        "loopTo": "np-a.mp4",
+        "loopSkip": 0.75,
+        "loopDur": 0.35
       }
     }
   ],

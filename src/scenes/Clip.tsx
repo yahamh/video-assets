@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, OffthreadVideo, staticFile } from "remotion";
+import { AbsoluteFill, Freeze, OffthreadVideo, staticFile } from "remotion";
 import { BG, DISPLAY, FPS, GOLD, GOLD_LIGHT, IVORY, SANS, ease, popped, prog } from "../look";
 import { EDU_NAVY, EduLabel, EduQuestion, EduScrim, useAssetThere } from "../Edu";
 import { SceneProps, num, str } from "./types";
@@ -23,6 +23,8 @@ type Count = { at: number; n: number | string };
 // down from the label to the stone it names: the label stays above the stone, never on it. skip: seconds of the file left out at
 // its start (a clip that opens on an empty picture; the rest is played across the line). zoom (a number, or [from, to] across the
 // line, 1 by default) pushes the picture in around zoomX, zoomY (0.5, 0.43: the point of the frame that stays put); the labels
+// loopTo, loopSkip, loopDur (education format, the last line): the first frame of another clip (np-a.mp4, from loopSkip seconds in) fades in over the
+// last loopDur seconds of this line, so a replay of the video starts where it ends.
 // move with it.
 export const Clip: React.FC<SceneProps> = ({ t, dur, p, hook, edu }) => {
   const src = str(p.src, "");
@@ -41,6 +43,12 @@ export const Clip: React.FC<SceneProps> = ({ t, dur, p, hook, edu }) => {
   const zOx = num(p.zoomX, 0.5);
   const zOy = num(p.zoomY, 0.43);
   const zNow = zr[0] + (zr[1] - zr[0]) * ease(prog(u, 0, 1));
+  // loopTo: another clip's first frame (after loopSkip seconds) fades in over the last loopDur seconds of the line, so the video ends on
+  // the picture it begins with and a replay does not jump
+  const loopTo = edu ? str(p.loopTo, "") : "";
+  const loopSkip = Math.max(0, num(p.loopSkip, 0));
+  const loopDur = Math.max(0.05, num(p.loopDur, 0.3));
+  const loopK = loopTo ? ease(prog(t, dur - loopDur, dur)) : 0;
   const now = counter.filter((c) => u >= c.at).slice(-1)[0];
   const since = now ? (u - now.at) * dur : 0;
   const ov = edu ? ({ ...p, ...(p.overlay && typeof p.overlay === "object" ? (p.overlay as Record<string, unknown>) : {}) } as { q?: unknown; qAt?: unknown; qX?: unknown; qY?: unknown; qSize?: unknown; labels?: unknown }) : {};
@@ -68,6 +76,13 @@ export const Clip: React.FC<SceneProps> = ({ t, dur, p, hook, edu }) => {
           <div style={{ position: "absolute", inset: 0, transform: zNow !== 1 ? `scale(${zNow})` : undefined, transformOrigin: `${zOx * 100}% ${zOy * 100}%` }}>
             <OffthreadVideo src={staticFile(`clips/${src}`)} playbackRate={rate} {...(skip > 0 ? { startFrom: Math.round(skip * FPS) } : {})} muted style={{ width: 1080, height: 1920 }} />
           </div>
+          {loopTo && loopK > 0 && (
+            <div style={{ position: "absolute", inset: 0, opacity: loopK }}>
+              <Freeze frame={0}>
+                <OffthreadVideo src={staticFile(`clips/${loopTo}`)} {...(loopSkip > 0 ? { startFrom: Math.round(loopSkip * FPS) } : {})} muted style={{ width: 1080, height: 1920 }} />
+              </Freeze>
+            </div>
+          )}
         </div>
       )}
       {edu && <EduScrim />}
