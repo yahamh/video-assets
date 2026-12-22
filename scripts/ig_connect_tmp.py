@@ -39,3 +39,15 @@ if acc:
 os.makedirs("analysis4", exist_ok=True)
 json.dump(out, open("analysis4/ig-connect.json", "w"), indent=1)
 print(json.dumps(out, indent=1))
+if os.environ.get("MODE") == "post":  # read one post back, and Instagram's public page for it
+    import re
+    pid_, code = open("ig-connect.txt").read().split("\n")[-2].split(" ")[1:3]
+    s, d = get("/posts/" + pid_)
+    out["post"] = {"status": s, "data": d.get("post", d)}
+    for u in (f"https://www.instagram.com/reel/{code}/embed/captioned/", f"https://www.instagram.com/reel/{code}/"):
+        try:
+            h = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36"}), timeout=30).read().decode("utf8", "replace")
+            out[u] = {"len": len(h), "golden": [h[max(0, m.start()-80):m.end()+80] for m in re.finditer("Golden Ascent|Afterlight", h)][:3], "title": re.findall(r"<title>(.*?)</title>", h)[:1], "og": re.findall(r'og:(?:title|description)" content="([^"]{0,200})', h)[:2], "fifty": "Fifty parts" in h}
+        except Exception as e:
+            out[u] = str(e)[:200]
+    json.dump(out, open("analysis4/ig-connect.json", "w"), indent=1)
