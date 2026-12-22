@@ -279,6 +279,8 @@ def payload(story, url, slot, accounts, intro=""):  # slot None: post right away
         if name == "youtube":
             entry["platformSpecificData"] = {"title": title[:100], "visibility": "public", "madeForKids": False,
                                              "containsSyntheticMedia": False, "categoryId": "27"}  # Education
+        if name == "instagram" and post.get("instagram_cover_ms"):  # the frame shown as the Reel's cover (22 Dec 2026: a film that opens in the dark)
+            entry["platformSpecificData"] = {"thumbOffset": int(post["instagram_cover_ms"])}
         platforms.append(entry)
     body = {"content": text, "mediaItems": [{"url": url, "type": "video"}], "platforms": platforms}
     body.update({"publishNow": True} if slot is None else {"scheduledFor": iso(slot), "timezone": "UTC"})
