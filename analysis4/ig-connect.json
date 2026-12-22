@@ -5,13 +5,29 @@
   "username": "trygema",
   "platform": "instagram",
   "isActive": true,
-  "loginMethod": null,
+  "loginMethod": "facebook_login",
   "permissions": [
-   "instagram_business_basic",
-   "instagram_business_content_publish",
-   "instagram_business_manage_insights",
-   "instagram_business_manage_comments",
-   "instagram_business_manage_messages"
+   "read_insights",
+   "pages_show_list",
+   "ads_management",
+   "ads_read",
+   "business_management",
+   "pages_messaging",
+   "instagram_basic",
+   "instagram_manage_comments",
+   "instagram_manage_insights",
+   "instagram_content_publish",
+   "leads_retrieval",
+   "instagram_manage_messages",
+   "pages_read_engagement",
+   "pages_manage_metadata",
+   "pages_read_user_content",
+   "pages_manage_ads",
+   "pages_manage_posts",
+   "pages_manage_engagement",
+   "instagram_manage_events",
+   "instagram_manage_engagement",
+   "public_profile"
   ],
   "fields": [
    "_id",
@@ -55,17 +71,5 @@
    "username",
    "workspaceId"
   ]
- },
- "asked": [
-  "posting",
-  "analytics",
-  "comments",
-  "messaging"
- ],
- "connect_status": 200,
- "keys": [
-  "authUrl",
-  "state"
- ],
- "host": "www.facebook.com"
+ }
 }
