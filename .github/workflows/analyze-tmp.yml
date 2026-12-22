@@ -5,7 +5,7 @@ name: Analyze tmp
 on:
   push:
     branches: [analysis-tmp]
-    paths: [scripts/analyze4_tmp.py, analysis-run.txt, ig-audio-queries.txt, ig-connect.txt]
+    paths: [scripts/analyze4_tmp.py, analysis-run.txt, ig-audio-queries.txt, ig-connect.txt, ig-audio2-queries.txt]
 
 permissions:
   contents: write
@@ -13,7 +13,7 @@ permissions:
 jobs:
   go:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - name: Read Zernio
@@ -27,6 +27,10 @@ jobs:
           if git log -1 --name-only --format= | grep -q ig-audio-queries.txt; then
             (sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg) >/dev/null 2>&1 || echo "no ffmpeg"; pip install -q librosa==0.10.2.post1 2>&1 | tail -1
             python3 scripts/ig_audio_tmp.py
+          elif git log -1 --name-only --format= | grep -q ig-audio2-queries.txt; then
+            (sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg) >/dev/null 2>&1 &
+            pip install -q torch --index-url https://download.pytorch.org/whl/cpu 2>&1 | tail -1; pip install -q "transformers<5" librosa==0.10.2.post1 2>&1 | tail -1; wait
+            python3 scripts/ig_audio2_tmp.py
           elif ! git log -1 --name-only --format= | grep -q ig-connect.txt; then
             python3 scripts/analyze4_tmp.py
           fi
