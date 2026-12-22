@@ -22,7 +22,7 @@ jobs:
           ZERNIO_API_URL: ${{ secrets.ZERNIO_API_URL }}
         run: |
           if git log -1 --name-only --format= | grep -q ig-audio-queries.txt; then
-            sudo apt-get install -y -q ffmpeg >/dev/null 2>&1; pip install -q librosa==0.10.2.post1 2>&1 | tail -1
+            (sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg) >/dev/null 2>&1 || echo "no ffmpeg"; pip install -q librosa==0.10.2.post1 2>&1 | tail -1
             python3 scripts/ig_audio_tmp.py
           else
             python3 scripts/analyze4_tmp.py
