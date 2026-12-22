@@ -281,6 +281,8 @@ def payload(story, url, slot, accounts, intro=""):  # slot None: post right away
                                              "containsSyntheticMedia": False, "categoryId": "27"}  # Education
         if name == "instagram" and post.get("instagram_cover_ms"):  # the frame shown as the Reel's cover (22 Dec 2026: a film that opens in the dark)
             entry["platformSpecificData"] = {"thumbOffset": int(post["instagram_cover_ms"])}
+        if name == "instagram" and post.get("instagram_audio_id"):  # a song from Instagram's own library (ali 22 Dec 2026: "choose ig music"); the video file itself is silent
+            entry.setdefault("platformSpecificData", {})["audioConfiguration"] = {"audioId": str(post["instagram_audio_id"]), "audioVolume": 100}
         platforms.append(entry)
     body = {"content": text, "mediaItems": [{"url": url, "type": "video"}], "platforms": platforms}
     body.update({"publishNow": True} if slot is None else {"scheduledFor": iso(slot), "timezone": "UTC"})
