@@ -19,8 +19,14 @@ if acc:
     pid = p.get("_id") or p.get("id") if isinstance(p, dict) else p
     out["account"] = {"id": ACC, "username": acc.get("username"), "platform": acc.get("platform"),
                       "isActive": acc.get("isActive"), "loginMethod": acc.get("loginMethod") or (acc.get("metadata") or {}).get("loginMethod")}
+    perms = acc.get("permissions") or (acc.get("metadata") or {}).get("permissions") or []
+    out["account"]["permissions"] = perms
+    out["account"]["fields"] = sorted(acc)
     if os.environ.get("MODE") == "link":
-        q = urllib.parse.urlencode({"profileId": pid, "loginMethod": "facebook_login", "reconnectAccountId": ACC})
+        flat = json.dumps(perms)
+        areas = ["posting", "analytics"] + (["comments"] if "comments" in flat or not perms else []) + (["messaging"] if "messages" in flat or "messaging" in flat else [])
+        out["asked"] = areas  # what the account already allows today; never ads or leads
+        q = urllib.parse.urlencode({"profileId": pid, "loginMethod": "facebook_login", "reconnectAccountId": ACC, "scopes": ",".join(areas)})
         s2, r = get("/connect/instagram?" + q)
         out["connect_status"] = s2
         out["keys"] = sorted(r)
