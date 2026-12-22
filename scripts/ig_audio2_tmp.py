@@ -28,7 +28,7 @@ def keep(t):
     a,b,c=m(t,0,3),m(t,4,14),m(t,15,31); t["lift"]=round(c-b,1); return a>-40 and b>-34 and c-b>=1.5
 n=len(L); L=sorted([t for t in L if keep(t)],key=lambda t:-min(t["lift"],8))[:110]; print("found",len(T),"loaded",n,"kept",len(L))
 import torch, librosa; from transformers import ClapModel, ClapProcessor
-torch.set_num_threads(4); N="laion/larger_clap_music"; M=ClapModel.from_pretrained(N).eval(); P=ClapProcessor.from_pretrained(N)
+torch.set_num_threads(4); N="laion/clap-htsat-unfused"; M=ClapModel.from_pretrained(N).eval(); P=ClapProcessor.from_pretrained(N)
 TX=["elegant cinematic instrumental music for a luxury watch commercial","slow building orchestral strings and piano, emotional and premium","minimal modern electronic music, refined and calm, for a product film","a person singing with vocals","rap vocals, hip hop","lofi hip hop beat","cheerful corporate ukulele music, stock music","cheesy pop dance music","country or folk music with banjo","dark tense trailer music","bad quality, amateur music"]
 KEYS=["watch_ad","strings_build","minimal_elec","singing","rap","lofi","corporate","dance","folk","dark","bad"]
 with torch.no_grad():
@@ -40,8 +40,9 @@ with torch.no_grad():
             except Exception as e: last=e
         ae=M.get_audio_features(**x); ae=getattr(ae,"pooler_output",ae); ae=ae/ae.norm(dim=-1,keepdim=True); s=(ae@te.T).numpy()
         t["clap"]={k:[round(float(v),3) for v in s[:,i]] for i,k in enumerate(KEYS)}
+sd={k:round(float(np.std([np.mean(t["clap"][k]) for t in L])),4) for k in KEYS}; print("spread",sd)
 def beats(t):
     y=librosa.resample(t.pop("_y"),orig_sr=48000,target_sr=22050); o=librosa.onset.onset_strength(y=y,sr=22050); tp,b=librosa.beat.beat_track(onset_envelope=o,sr=22050); b=librosa.frames_to_time(b,sr=22050)
     t["tempo"]=round(float(np.atleast_1d(tp)[0]),1); t["cuts"]=[round(float(b[np.argmin(abs(b-c))]-c),2) for c in(6.5,14.5,17.5,20.5,23.5,26.5)] if len(b) else None; return t
 L=[beats(t) for t in L]
-json.dump({"found":len(T),"err":err,"tracks":L},open("analysis4/ig-audio2.json","w"),separators=(",",":")); print("saved",len(L))
+json.dump({"found":len(T),"err":err,"spread":sd,"tracks":L},open("analysis4/ig-audio2.json","w"),separators=(",",":")); print("saved",len(L))
