@@ -1,5 +1,5 @@
 {
- "ft-pixel-granulation-gold-balls": {
+ "ft-plugin-blender": {
   "zernio": [
    200,
    "published",
@@ -7,75 +7,75 @@
     {
      "platform": "facebook",
      "status": "published",
-     "platformPostId": "2334025147167531",
-     "platformPostUrl": "https://www.facebook.com/watch/?v=2334025147167531",
+     "platformPostId": "1740836514285812",
+     "platformPostUrl": "https://www.facebook.com/watch/?v=1740836514285812",
      "errorMessage": null,
      "deletedAt": null
     },
     {
      "platform": "instagram",
      "status": "published",
-     "platformPostId": "18108070967048322",
-     "platformPostUrl": "https://www.instagram.com/reel/DhPWBbdN7Dw/",
+     "platformPostId": "18141432709728477",
+     "platformPostUrl": "https://www.instagram.com/reel/DhSr-dah0hT/",
      "errorMessage": null,
      "deletedAt": null
     },
     {
      "platform": "tiktok",
      "status": "published",
-     "platformPostId": "7722001858297990421",
-     "platformPostUrl": "https://www.tiktok.com/@hey.gema/video/7722001858297990421",
+     "platformPostId": "7722483647906843905",
+     "platformPostUrl": "https://www.tiktok.com/@hey.gema/video/7722483647906843905",
      "errorMessage": null,
      "deletedAt": null
     },
     {
      "platform": "youtube",
      "status": "published",
-     "platformPostId": "hKWp8byBsaw",
-     "platformPostUrl": "https://www.youtube.com/watch?v=hKWp8byBsaw",
+     "platformPostId": "1g7LWztqs6o",
+     "platformPostUrl": "https://www.youtube.com/watch?v=1g7LWztqs6o",
      "errorMessage": null,
      "deletedAt": null
     }
    ]
   ],
   "analytics": [
-   200,
+   202,
    {
     "status": "published",
-    "message": "Analytics are unavailable for some platforms. See platformAnalytics for per-platform details.",
+    "message": "Analytics are being synced from the platform. Please try again in a few moments.",
     "error": null,
-    "syncStatus": "partial"
+    "syncStatus": "pending"
    },
    [
     {
      "platform": "facebook",
      "status": "published",
-     "syncStatus": "synced",
+     "syncStatus": "pending",
      "error": null,
-     "views": 31,
-     "skip": 0
-    },
-    {
-     "platform": "tiktok",
-     "status": "published",
-     "syncStatus": "synced",
-     "error": null,
-     "views": 0,
-     "skip": 0
-    },
-    {
-     "platform": "youtube",
-     "status": "published",
-     "syncStatus": "synced",
-     "error": null,
-     "views": 24,
-     "skip": 0
+     "views": null,
+     "skip": null
     },
     {
      "platform": "instagram",
      "status": "published",
-     "syncStatus": "unavailable",
-     "error": "This post was removed from the platform, so it has no analytics.",
+     "syncStatus": "pending",
+     "error": null,
+     "views": null,
+     "skip": null
+    },
+    {
+     "platform": "tiktok",
+     "status": "published",
+     "syncStatus": "pending",
+     "error": null,
+     "views": null,
+     "skip": null
+    },
+    {
+     "platform": "youtube",
+     "status": "published",
+     "syncStatus": "pending",
+     "error": null,
      "views": null,
      "skip": null
     }
@@ -83,12 +83,12 @@
   ],
   "embed": [
    200,
-   79370,
+   148449,
    false,
-   false
+   true
   ]
  },
- "ft-pixel-geode-gray-rock": {
+ "ft-plugin-freecad": {
   "zernio": [
    200,
    "published",
@@ -96,75 +96,75 @@
     {
      "platform": "facebook",
      "status": "published",
-     "platformPostId": "1186361813934307",
-     "platformPostUrl": "https://www.facebook.com/watch/?v=1186361813934307",
+     "platformPostId": "1814427829664496",
+     "platformPostUrl": "https://www.facebook.com/watch/?v=1814427829664496",
      "errorMessage": null,
      "deletedAt": null
     },
     {
      "platform": "instagram",
      "status": "published",
-     "platformPostId": "18456404359133420",
-     "platformPostUrl": "https://www.instagram.com/reel/DhPzmB0u-dp/",
+     "platformPostId": "18139957357738626",
+     "platformPostUrl": "https://www.instagram.com/reel/DhSr71Wu6sL/",
      "errorMessage": null,
      "deletedAt": null
     },
     {
      "platform": "tiktok",
      "status": "published",
-     "platformPostId": "7722068549786684693",
-     "platformPostUrl": "https://www.tiktok.com/@hey.gema/video/7722068549786684693",
+     "platformPostId": "7722483663954283784",
+     "platformPostUrl": "https://www.tiktok.com/@hey.gema/video/7722483663954283784",
      "errorMessage": null,
      "deletedAt": null
     },
     {
      "platform": "youtube",
      "status": "published",
-     "platformPostId": "EyQ7QV34Ovw",
-     "platformPostUrl": "https://www.youtube.com/watch?v=EyQ7QV34Ovw",
+     "platformPostId": "Zk2dpUZfU1g",
+     "platformPostUrl": "https://www.youtube.com/watch?v=Zk2dpUZfU1g",
      "errorMessage": null,
      "deletedAt": null
     }
    ]
   ],
   "analytics": [
-   200,
+   202,
    {
     "status": "published",
-    "message": "Analytics are unavailable for some platforms. See platformAnalytics for per-platform details.",
+    "message": "Analytics are being synced from the platform. Please try again in a few moments.",
     "error": null,
-    "syncStatus": "partial"
+    "syncStatus": "pending"
    },
    [
     {
      "platform": "facebook",
      "status": "published",
-     "syncStatus": "synced",
+     "syncStatus": "pending",
      "error": null,
-     "views": 219,
-     "skip": 0
-    },
-    {
-     "platform": "tiktok",
-     "status": "published",
-     "syncStatus": "synced",
-     "error": null,
-     "views": 0,
-     "skip": 0
-    },
-    {
-     "platform": "youtube",
-     "status": "published",
-     "syncStatus": "synced",
-     "error": null,
-     "views": 38,
-     "skip": 0
+     "views": null,
+     "skip": null
     },
     {
      "platform": "instagram",
      "status": "published",
-     "syncStatus": "unavailable",
-     "error": "This post was removed from the platform, so it has no analytics.",
+     "syncStatus": "pending",
+     "error": null,
+     "views": null,
+     "skip": null
+    },
+    {
+     "platform": "tiktok",
+     "status": "published",
+     "syncStatus": "pending",
+     "error": null,
+     "views": null,
+     "skip": null
+    },
+    {
+     "platform": "youtube",
+     "status": "published",
+     "syncStatus": "pending",
+     "error": null,
      "views": null,
      "skip": null
     }
@@ -172,9 +172,9 @@
   ],
   "embed": [
    200,
-   79373,
+   148598,
    false,
-   false
+   true
   ]
  },
  "ft-chair-slow-light": {
@@ -213,96 +213,7 @@
   ],
   "embed": [
    200,
-   148096,
-   false,
-   true
-  ]
- },
- "ft-inside-jewel-prong-setting": {
-  "zernio": [
-   200,
-   "published",
-   [
-    {
-     "platform": "facebook",
-     "status": "published",
-     "platformPostId": "1777526456651386",
-     "platformPostUrl": "https://www.facebook.com/watch/?v=1777526456651386",
-     "errorMessage": null,
-     "deletedAt": null
-    },
-    {
-     "platform": "instagram",
-     "status": "published",
-     "platformPostId": "18132296320920998",
-     "platformPostUrl": "https://www.instagram.com/reel/DhKgb6VCJOz/",
-     "errorMessage": null,
-     "deletedAt": null
-    },
-    {
-     "platform": "tiktok",
-     "status": "published",
-     "platformPostId": "7721304854232042760",
-     "platformPostUrl": "https://www.tiktok.com/@hey.gema/video/7721304854232042760",
-     "errorMessage": null,
-     "deletedAt": null
-    },
-    {
-     "platform": "youtube",
-     "status": "published",
-     "platformPostId": "pjxg9eJb9FQ",
-     "platformPostUrl": "https://www.youtube.com/watch?v=pjxg9eJb9FQ",
-     "errorMessage": null,
-     "deletedAt": null
-    }
-   ]
-  ],
-  "analytics": [
-   200,
-   {
-    "status": "published",
-    "message": null,
-    "error": null,
-    "syncStatus": "synced"
-   },
-   [
-    {
-     "platform": "facebook",
-     "status": "published",
-     "syncStatus": "synced",
-     "error": null,
-     "views": 93,
-     "skip": 0
-    },
-    {
-     "platform": "instagram",
-     "status": "published",
-     "syncStatus": "synced",
-     "error": null,
-     "views": 1957,
-     "skip": 19.3
-    },
-    {
-     "platform": "tiktok",
-     "status": "published",
-     "syncStatus": "synced",
-     "error": null,
-     "views": 0,
-     "skip": 0
-    },
-    {
-     "platform": "youtube",
-     "status": "published",
-     "syncStatus": "synced",
-     "error": null,
-     "views": 1161,
-     "skip": 0
-    }
-   ]
-  ],
-  "embed": [
-   200,
-   147565,
+   148301,
    false,
    true
   ]
