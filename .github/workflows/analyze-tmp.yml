@@ -5,7 +5,7 @@ name: Analyze tmp
 on:
   push:
     branches: [analysis-tmp]
-    paths: [scripts/analyze4_tmp.py, analysis-run.txt, ig-audio-queries.txt, ig-connect.txt, ig-audio2-queries.txt]
+    paths: [scripts/analyze4_tmp.py, analysis-run.txt, ig-audio-queries.txt, ig-connect.txt, ig-audio2-queries.txt, ig-check.txt]
 
 permissions:
   contents: write
@@ -23,6 +23,9 @@ jobs:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           ZERNIO_API_URL: ${{ secrets.ZERNIO_API_URL }}
         run: |
+          if git log -1 --name-only --format= | grep -q ig-check.txt; then
+            python3 scripts/ig_check_tmp.py; exit 0
+          fi
           if git log -1 --name-only --format= | grep -q ig-connect.txt; then
             MODE=$(tail -1 ig-connect.txt | cut -d' ' -f1) python3 scripts/ig_connect_tmp.py
           fi
