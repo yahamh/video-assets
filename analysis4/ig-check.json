@@ -1,5 +1,5 @@
 {
- "ft-plugin-blender": {
+ "ft-carpet-trick": {
   "zernio": [
    200,
    "published",
@@ -7,32 +7,32 @@
     {
      "platform": "facebook",
      "status": "published",
-     "platformPostId": "1740836514285812",
-     "platformPostUrl": "https://www.facebook.com/watch/?v=1740836514285812",
+     "platformPostId": "1160429016829574",
+     "platformPostUrl": "https://www.facebook.com/watch/?v=1160429016829574",
      "errorMessage": null,
      "deletedAt": null
     },
     {
      "platform": "instagram",
      "status": "published",
-     "platformPostId": "18141432709728477",
-     "platformPostUrl": "https://www.instagram.com/reel/DhSr-dah0hT/",
+     "platformPostId": "18023594618997091",
+     "platformPostUrl": "https://www.instagram.com/reel/Dhi-wgZBG4C/",
      "errorMessage": null,
      "deletedAt": null
     },
     {
      "platform": "tiktok",
      "status": "published",
-     "platformPostId": "7722483647906843905",
-     "platformPostUrl": "https://www.tiktok.com/@hey.gema/video/7722483647906843905",
+     "platformPostId": "7724831908965764404",
+     "platformPostUrl": "https://www.tiktok.com/@hey.gema/video/7724831908965764404",
      "errorMessage": null,
      "deletedAt": null
     },
     {
      "platform": "youtube",
      "status": "published",
-     "platformPostId": "1g7LWztqs6o",
-     "platformPostUrl": "https://www.youtube.com/watch?v=1g7LWztqs6o",
+     "platformPostId": "06thTEwiKIc",
+     "platformPostUrl": "https://www.youtube.com/watch?v=06thTEwiKIc",
      "errorMessage": null,
      "deletedAt": null
     }
@@ -83,7 +83,7 @@
   ],
   "embed": [
    200,
-   148449,
+   149583,
    false,
    true
   ]
@@ -128,71 +128,6 @@
    ]
   ],
   "analytics": [
-   202,
-   {
-    "status": "published",
-    "message": "Analytics are being synced from the platform. Please try again in a few moments.",
-    "error": null,
-    "syncStatus": "pending"
-   },
-   [
-    {
-     "platform": "facebook",
-     "status": "published",
-     "syncStatus": "pending",
-     "error": null,
-     "views": null,
-     "skip": null
-    },
-    {
-     "platform": "instagram",
-     "status": "published",
-     "syncStatus": "pending",
-     "error": null,
-     "views": null,
-     "skip": null
-    },
-    {
-     "platform": "tiktok",
-     "status": "published",
-     "syncStatus": "pending",
-     "error": null,
-     "views": null,
-     "skip": null
-    },
-    {
-     "platform": "youtube",
-     "status": "published",
-     "syncStatus": "pending",
-     "error": null,
-     "views": null,
-     "skip": null
-    }
-   ]
-  ],
-  "embed": [
-   200,
-   148598,
-   false,
-   true
-  ]
- },
- "ft-chair-slow-light": {
-  "zernio": [
-   200,
-   "published",
-   [
-    {
-     "platform": "instagram",
-     "status": "published",
-     "platformPostId": "18047450051892893",
-     "platformPostUrl": "https://www.instagram.com/reel/DhQHb--pfST/",
-     "errorMessage": null,
-     "deletedAt": null
-    }
-   ]
-  ],
-  "analytics": [
    200,
    {
     "status": "published",
@@ -202,18 +137,42 @@
    },
    [
     {
+     "platform": "facebook",
+     "status": "published",
+     "syncStatus": "synced",
+     "error": null,
+     "views": 6,
+     "skip": 0
+    },
+    {
      "platform": "instagram",
      "status": "published",
      "syncStatus": "synced",
      "error": null,
-     "views": 160,
-     "skip": 86.8
+     "views": 162,
+     "skip": 61.7
+    },
+    {
+     "platform": "tiktok",
+     "status": "published",
+     "syncStatus": "synced",
+     "error": null,
+     "views": 0,
+     "skip": 0
+    },
+    {
+     "platform": "youtube",
+     "status": "published",
+     "syncStatus": "synced",
+     "error": null,
+     "views": 450,
+     "skip": 0
     }
    ]
   ],
   "embed": [
    200,
-   148301,
+   149683,
    false,
    true
   ]
