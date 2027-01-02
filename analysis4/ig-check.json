@@ -1,5 +1,5 @@
 {
- "ft-gold-scale": {
+ "ft-one-carat": {
   "zernio": [
    200,
    "published",
@@ -7,32 +7,32 @@
     {
      "platform": "facebook",
      "status": "published",
-     "platformPostId": "2051642606240705",
-     "platformPostUrl": "https://www.facebook.com/watch/?v=2051642606240705",
+     "platformPostId": "1500135798182706",
+     "platformPostUrl": "https://www.facebook.com/watch/?v=1500135798182706",
      "errorMessage": null,
      "deletedAt": null
     },
     {
      "platform": "instagram",
      "status": "published",
-     "platformPostId": "18090131537335362",
-     "platformPostUrl": "https://www.instagram.com/reel/Dhnnckbn4-I/",
+     "platformPostId": "18047035013890175",
+     "platformPostUrl": "https://www.instagram.com/reel/Dhswv-WQJap/",
      "errorMessage": null,
      "deletedAt": null
     },
     {
      "platform": "tiktok",
      "status": "published",
-     "platformPostId": "7725500045751029012",
-     "platformPostUrl": "https://www.tiktok.com/@hey.gema/video/7725500045751029012",
+     "platformPostId": "7726241291121577268",
+     "platformPostUrl": "https://www.tiktok.com/@hey.gema/video/7726241291121577268",
      "errorMessage": null,
      "deletedAt": null
     },
     {
      "platform": "youtube",
      "status": "published",
-     "platformPostId": "-atK6MYorTc",
-     "platformPostUrl": "https://www.youtube.com/watch?v=-atK6MYorTc",
+     "platformPostId": "O266eGB_O50",
+     "platformPostUrl": "https://www.youtube.com/watch?v=O266eGB_O50",
      "errorMessage": null,
      "deletedAt": null
     }
@@ -42,9 +42,9 @@
    202,
    {
     "status": "published",
-    "message": "Some platform analytics are still being synced. Displayed data may be incomplete.",
+    "message": "Analytics are being synced from the platform. Please try again in a few moments.",
     "error": null,
-    "syncStatus": "partial"
+    "syncStatus": "pending"
    },
    [
     {
@@ -66,10 +66,10 @@
     {
      "platform": "tiktok",
      "status": "published",
-     "syncStatus": "synced",
+     "syncStatus": "pending",
      "error": null,
-     "views": 0,
-     "skip": 0
+     "views": null,
+     "skip": null
     },
     {
      "platform": "youtube",
@@ -82,8 +82,8 @@
    ]
   ],
   "embed": [
-   429,
-   0,
+   200,
+   80548,
    false,
    false
   ]
